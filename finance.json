@@ -1,88 +1,68 @@
 {
   "schemaVersion": 1,
-  "cutoffAt": "2026-11-28T18:56:47.712Z",
-  "generatedAt": "2026-11-28T19:04:24.094Z",
+  "cutoffAt": "2026-11-28T21:44:53.363Z",
+  "generatedAt": "2026-11-28T21:48:42.021Z",
   "model": "gpt-6.2-sol",
   "sources": [
     {
       "id": "src1",
-      "label": "Associated Press — Friday US index closes",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2"
+      "label": "Investing.com — US large-cap price index daily closes",
+      "url": "https://www.investing.com/indices/us-spx-500-historical-data"
     },
     {
       "id": "src2",
-      "label": "FRED — broad US price index, prior close",
-      "url": "https://fred.stlouisfed.org/series/SP500"
+      "label": "Investing.com — Nasdaq Composite daily closes",
+      "url": "https://www.investing.com/indices/nasdaq-composite-historical-data"
     },
     {
       "id": "src3",
-      "label": "FRED — Nasdaq Composite, prior close",
-      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+      "label": "Investing.com — Shanghai Composite daily closes",
+      "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
     },
     {
       "id": "src4",
-      "label": "Investing.com — Shanghai Composite daily close table",
-      "url": "https://uk.investing.com/indices/shanghai-composite-historical-data"
-    },
-    {
-      "id": "src5",
-      "label": "Investing.com — mainland large-cap index daily close table",
+      "label": "Investing.com — CSI benchmark daily closes",
       "url": "https://cn.investing.com/indices/csi300-historical-data"
     },
     {
+      "id": "src5",
+      "label": "Xinhua Finance — US closing report",
+      "url": "https://www.cnfin.com/gs-lb/detail/20261128/4501645_1.html"
+    },
+    {
       "id": "src6",
-      "label": "Xinhua Finance — Friday mainland closing report",
-      "url": "https://www.cnfin.com/gs-lb/detail/20261127/4501204_1.html"
+      "label": "Xinhua Finance — mainland closing report",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261127/4501205_1.html"
     },
     {
       "id": "src7",
-      "label": "US Census Bureau — advance economic indicators release",
-      "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
+      "label": "Shanghai Stock Exchange — issuer interim dividend filing",
+      "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/600519_20261128_3ZUX.pdf"
     },
     {
       "id": "src8",
-      "label": "National Bureau of Statistics of China — industrial profits release",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965949.html"
+      "label": "CNINFO — issuer quarterly financial report",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF"
     },
     {
       "id": "src9",
-      "label": "China Securities Regulatory Commission — State Council meeting readout",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml"
+      "label": "US Census Bureau — archived Advance Economic Indicators report",
+      "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
     },
     {
       "id": "src10",
-      "label": "Hong Kong Exchanges — Guinea engineering contract filing",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112702005.pdf"
+      "label": "China National Bureau of Statistics — industrial enterprise profits release",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965949.html"
     },
     {
       "id": "src11",
-      "label": "Shanghai Stock Exchange — Guinea engineering contract filing",
-      "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/601068_20261128_ENBQ.pdf"
-    },
-    {
-      "id": "src12",
-      "label": "Hong Kong Exchanges — contractor quarterly financial report",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1015/2026101501264.pdf"
-    },
-    {
-      "id": "src13",
-      "label": "Issuer filing — US hardware maker quarterly earnings release",
+      "label": "Issuer filing — fiscal quarterly earnings release exhibit",
       "url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm"
     },
     {
-      "id": "src14",
-      "label": "Issuer filing — US hardware maker prior fiscal quarter end",
-      "url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000039/exhibit991earnings8kq2fy27.htm"
-    },
-    {
-      "id": "src15",
-      "label": "US Bureau of Economic Analysis — personal income and outlays release",
-      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
-    },
-    {
-      "id": "src16",
-      "label": "Nasdaq Trader — Thanksgiving closure and early-close notice",
-      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-69"
+      "id": "src12",
+      "label": "Issuer release — preceding fiscal quarter boundary",
+      "url": "https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results"
     }
   ],
   "markets": [
@@ -117,13 +97,104 @@
       "previousClose": 3900.55,
       "changePercent": 4.17,
       "sourceIds": [
-        "src5"
+        "src4"
       ]
     }
   ],
   "stories": [
     {
-      "id": "f1",
+      "id": "f2",
+      "market": "us",
+      "category": "economy",
+      "publishedOn": "2026-11-27",
+      "company": null,
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 149500000000,
+          "unit": "USD",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Release front page, advance goods trade: deficit stated as a positive magnitude at headline precision."
+        },
+        {
+          "id": "m2",
+          "value": 10.7,
+          "unit": "percent",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "mom",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Front-page indicator table: monthly percentage increase in the goods deficit."
+        },
+        {
+          "id": "m3",
+          "value": 365300000000,
+          "unit": "USD",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Advance goods trade section: seasonally adjusted imports at headline precision."
+        },
+        {
+          "id": "m4",
+          "value": 215800000000,
+          "unit": "USD",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Advance goods trade section: seasonally adjusted exports at headline precision."
+        },
+        {
+          "id": "m5",
+          "value": 0.9,
+          "unit": "percent",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "mom",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Advance wholesale inventories section: preliminary monthly increase after seasonal and trading-day adjustment."
+        },
+        {
+          "id": "m6",
+          "value": 0.8,
+          "unit": "percent",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "mom",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Advance retail inventories section: preliminary monthly increase after seasonal and trading-day adjustment."
+        }
+      ],
+      "sourceIds": [
+        "src9"
+      ],
+      "evidence": "The front-page indicator table and accompanying sections show a wider goods deficit as imports rose more in dollar terms than exports. Advance wholesale and retail inventories also increased. The estimates are not adjusted for price changes."
+    },
+    {
+      "id": "f3",
       "market": "cn",
       "category": "economy",
       "publishedOn": "2026-11-27",
@@ -138,9 +209,9 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src10"
           ],
-          "evidence": "Total profit in the aggregate row of the industry breakdown table."
+          "evidence": "Main financial indicators table, total row: cumulative industrial profit."
         },
         {
           "id": "m2",
@@ -151,38 +222,12 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src10"
           ],
-          "evidence": "Comparable-basis growth in total profit in the aggregate row of the industry breakdown table."
+          "evidence": "Main financial indicators table, total row: cumulative profit growth on the bureau's comparable basis."
         },
         {
           "id": "m3",
-          "value": 118414480000000,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Operating revenue in the aggregate row of the industry breakdown table."
-        },
-        {
-          "id": "m4",
-          "value": 6.7,
-          "unit": "percent",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "yoy",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Comparable-basis operating revenue growth in the aggregate row of the industry breakdown table."
-        },
-        {
-          "id": "m5",
           "value": 20.1,
           "unit": "percent",
           "periodStart": "2026-10-01",
@@ -190,25 +235,38 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src10"
           ],
-          "evidence": "Standalone latest-month profit growth in the paragraph before the charts."
+          "evidence": "Standalone monthly paragraph above the charts: profit growth for the reporting month alone."
         },
         {
-          "id": "m6",
-          "value": 100.9,
-          "unit": "percent",
+          "id": "m4",
+          "value": 118414480000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src10"
+          ],
+          "evidence": "Main financial indicators table, total row: cumulative operating revenue."
+        },
+        {
+          "id": "m5",
+          "value": 0.45,
+          "unit": "percentage-points",
           "periodStart": "2026-01-01",
           "periodEnd": "2026-10-31",
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src10"
           ],
-          "evidence": "The industry breakdown table gives the precise year-on-year change in total profit for computer, communications and other electronic equipment manufacturing; the narrative rounds it."
+          "evidence": "Revenue, cost and margin paragraph: increase in the cumulative profit margin."
         },
         {
-          "id": "m7",
+          "id": "m6",
           "value": -26,
           "unit": "percent",
           "periodStart": "2026-01-01",
@@ -216,12 +274,12 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src10"
           ],
-          "evidence": "Total profit change in the motor vehicle manufacturing row of the industry breakdown table."
+          "evidence": "Industry breakdown: cumulative profit declined in motor-vehicle manufacturing."
         },
         {
-          "id": "m8",
+          "id": "m7",
           "value": 10.5,
           "unit": "percent",
           "periodStart": "2026-10-31",
@@ -229,196 +287,28 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src10"
           ],
-          "evidence": "Growth in the month-end accounts receivable balance in the balance-sheet discussion."
-        }
-      ],
-      "sourceIds": [
-        "src8"
-      ],
-      "evidence": "The industry breakdown shows profit growing faster than revenue and contrasts electronics gains with falling automotive profits. The balance-sheet discussion reports higher receivables and a longer average collection period."
-    },
-    {
-      "id": "f2",
-      "market": "us",
-      "category": "economy",
-      "publishedOn": "2026-11-27",
-      "company": null,
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 149478000000,
-          "unit": "USD",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "Magnitude of the negative goods balance in the seasonally adjusted principal end-use trade table, latest month."
+          "evidence": "Month-end balance paragraph: accounts receivable increased from the comparable prior-year date."
         },
         {
-          "id": "m2",
-          "value": 135081000000,
-          "unit": "USD",
-          "periodStart": "2026-09-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "Magnitude of the negative goods balance in the seasonally adjusted principal end-use trade table, preceding month."
-        },
-        {
-          "id": "m3",
-          "value": 365297000000,
-          "unit": "USD",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "Total imports in the seasonally adjusted principal end-use trade table."
-        },
-        {
-          "id": "m4",
-          "value": 215819000000,
-          "unit": "USD",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "Total exports in the seasonally adjusted principal end-use trade table."
-        },
-        {
-          "id": "m5",
-          "value": 0.9,
+          "id": "m8",
+          "value": 12,
           "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "Monthly change in estimated wholesale inventories in the release highlights."
-        },
-        {
-          "id": "m6",
-          "value": 0.8,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "Monthly change in estimated retail inventories in the release highlights."
-        }
-      ],
-      "sourceIds": [
-        "src7"
-      ],
-      "evidence": "The advance release and seasonally adjusted principal end-use table show imports rising more than exports. The release highlights also report higher estimated wholesale and retail inventories."
-    },
-    {
-      "id": "f3",
-      "market": "cn",
-      "category": "economy",
-      "publishedOn": "2026-11-27",
-      "company": null,
-      "metrics": [],
-      "sourceIds": [
-        "src9"
-      ],
-      "evidence": "The capital-market paragraph calls for stronger stabilization mechanisms, greater dividends and buybacks, more support for long-term institutional investment, and enforcement against financial fraud and improper share sales. It does not specify new funding amounts or implementation dates."
-    },
-    {
-      "id": "f6",
-      "market": "us",
-      "category": "economy",
-      "publishedOn": "2026-11-25",
-      "company": null,
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 0.5,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "Real disposable personal income change in the latest-month column of the personal income and related measures table."
-        },
-        {
-          "id": "m2",
-          "value": 0.3,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "Current-dollar personal consumption expenditures change in the latest-month column of the related measures table."
-        },
-        {
-          "id": "m3",
-          "value": 0,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "The related measures table shows real consumption unchanged at its published precision; the release narrative reports a slight decline."
-        },
-        {
-          "id": "m4",
-          "value": 0.3,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "Headline consumption price index change in the latest-month column of the related measures table."
-        },
-        {
-          "id": "m5",
-          "value": 3.3,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
+          "periodStart": "2026-10-31",
           "periodEnd": "2026-10-31",
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src15"
+            "src10"
           ],
-          "evidence": "Annual change in the consumption price index excluding food and energy in the price discussion."
+          "evidence": "Month-end balance paragraph: inventories of finished goods increased from the comparable prior-year date."
         }
       ],
       "sourceIds": [
-        "src15"
+        "src10"
       ],
-      "evidence": "The related measures table shows rising real after-tax income and rising nominal spending, but virtually unchanged real spending. The release identifies compensation, government social benefits and asset income as contributors to the increase in personal income."
+      "evidence": "The main financial indicators table and standalone monthly paragraph distinguish cumulative and monthly profit growth. The industry breakdown shows electronics strength alongside weaker auto manufacturing profits. The month-end paragraphs report rising receivables and finished inventories; the notes explain survey coverage and comparability."
     }
   ],
   "locales": {
@@ -430,66 +320,22 @@
       },
       "stories": [
         {
-          "id": "f1",
-          "title": "China’s industrial profits rise, but collections slow",
-          "summary": "China’s statistics bureau reported stronger industrial profits, with electronics manufacturers posting gains while automakers’ profits fell.",
-          "impact": "Higher accounting profits can make expansion easier to finance, but customers taking longer to pay can leave suppliers short of cash.",
-          "what": "The release covers industrial businesses above a national revenue threshold, not just listed manufacturers. Cumulative profit rose faster than operating revenue, and the latest month also showed a year-on-year profit gain. The industry breakdown is more revealing than the headline: computer, communications and other electronic equipment manufacturers posted much stronger profits, while vehicle makers moved in the opposite direction.",
-          "why": "A manufacturer can count a sale before the customer actually pays. If unpaid bills build up, or finished goods sit in storage longer, the business still has to fund payroll and materials while it waits for cash. The release showed slower collections and slower inventory turnover, so rising profits do not necessarily translate into more spending on equipment, better terms for suppliers or more hiring. The sector split also means the headline is a poor guide to any specific A-share manufacturer.",
-          "uncertainty": "The survey excludes businesses below its revenue threshold and does not provide a consolidated operating cash flow figure. The bureau adjusts the year-on-year comparison for changes in the businesses covered, so previously published totals are not a substitute for its comparable growth rates.",
-          "watch": "Look for shorter collection times and faster inventory turnover in the next release, and check listed manufacturers’ cash flow statements for evidence that higher profits are turning into cash.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Cumulative industrial profit"
-            },
-            {
-              "id": "m2",
-              "label": "Cumulative industrial profit growth"
-            },
-            {
-              "id": "m3",
-              "label": "Cumulative industrial operating revenue"
-            },
-            {
-              "id": "m4",
-              "label": "Cumulative industrial operating revenue growth"
-            },
-            {
-              "id": "m5",
-              "label": "Latest-month industrial profit growth"
-            },
-            {
-              "id": "m6",
-              "label": "Cumulative electronics manufacturing profit growth"
-            },
-            {
-              "id": "m7",
-              "label": "Cumulative motor vehicle manufacturing profit change"
-            },
-            {
-              "id": "m8",
-              "label": "Month-end receivables growth"
-            }
-          ]
-        },
-        {
           "id": "f2",
-          "title": "US goods deficit widens as imports outpace exports",
-          "summary": "The Census Bureau’s advance report showed imports rising faster than exports as wholesalers and retailers carried more inventory.",
-          "impact": "Businesses could face higher storage and financing costs if those inventories build faster than customers buy them.",
-          "what": "The goods deficit is the dollar value of merchandise imports minus merchandise exports. It widened even though exports increased, because the value of goods entering the country rose more. The same release estimated that wholesalers and retailers ended the month with more inventory than they held the previous month. Those stock figures are measured in dollars, not in physical units.",
-          "why": "When goods show up in warehouses, it can mean businesses expect sales to pick up, want protection from supply disruptions or simply have stock they have not been able to sell. The distinction matters for households: planned stock can keep products on shelves, whereas unsold stock can eventually lead to markdowns or fewer orders from suppliers. The wider goods gap is relevant to economic growth estimates, but it does not by itself show that domestic demand weakened.",
-          "uncertainty": "These are advance estimates, adjusted for seasonal patterns but not for price changes. They do not establish whether the import increase came from greater volumes or higher prices, and the goods balance does not include services.",
-          "watch": "Compare the full trade release with the advance estimates, then check whether retail sales keep pace with inventories or stocks continue to build.",
+          "title": "US goods trade gap widens as imports outpace exports",
+          "summary": "The Census Bureau's advance release showed imports rising more than exports in dollar terms, widening the goods deficit.",
+          "impact": "The wider gap and rising inventories complicate the growth picture because imports can support sales or fill warehouses without representing domestic production.",
+          "what": "The report measures trade in physical goods and separately estimates the value of merchandise held by wholesalers and retailers at month-end. Goods exports increased, so the wider deficit is not a story of exports falling; the import bill simply rose by more. Wholesale and retail inventories also increased from the prior month. The reported trade and inventory values are seasonally adjusted but not adjusted for price changes, and the release is an early estimate rather than the full trade account.",
+          "why": "Imports are subtracted in the calculation of gross domestic product to avoid counting goods produced abroad as domestic output when those goods already appear in spending or inventory. That accounting rule does not make rising imports inherently bad: imported equipment can help a business expand, and imported merchandise can give retailers stock to sell. The practical question for businesses is whether the added stock matches demand. If sales keep pace, fuller shelves can support revenue and reduce stockouts. If they do not, retailers may have to discount merchandise or cut their next orders, while wholesalers tie up cash in goods that have yet to sell. That is why inventory levels are more useful when read alongside sales.",
+          "uncertainty": "A dollar increase does not show how much physical volume changed. The advance figures can be revised, and the goods balance excludes services. The release does not establish whether the import rise reflects stronger demand, shipment timing, higher prices or a combination, nor does it settle the contribution of trade or inventories to real economic growth.",
+          "watch": "Watch the full goods-and-services trade release for revisions and the services balance. Compare subsequent sales and inventory-to-sales ratios to see whether merchandise is moving through the supply chain or accumulating faster than businesses can sell it.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Latest-month goods trade deficit"
+              "label": "Goods trade deficit"
             },
             {
               "id": "m2",
-              "label": "Previous-month goods trade deficit"
+              "label": "Monthly change in goods trade deficit"
             },
             {
               "id": "m3",
@@ -501,127 +347,84 @@
             },
             {
               "id": "m5",
-              "label": "Wholesale inventory change"
+              "label": "Monthly change in wholesale inventories"
             },
             {
               "id": "m6",
-              "label": "Retail inventory change"
+              "label": "Monthly change in retail inventories"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "China’s State Council calls for stronger stock-market support",
-          "summary": "China’s cabinet called for stronger market stabilization tools, more dividends and buybacks, and better access for long-term institutional funds.",
-          "impact": "The measures could change who provides liquidity during selloffs and how listed companies use their cash, but the readout does not say what will be deployed or when.",
-          "what": "The meeting readout called for better use of existing measures and preparation of additional policies. It proposed strengthening the stabilization role of state-backed investors and improving the rules that guide insurance funds, corporate annuities and social security funds into the market. It also called for enforcement against financial fraud and improper reductions of shareholdings. This was a statement of policy direction, not an announcement that new funds had already entered the market.",
-          "why": "Long-term investors can make it easier to trade when other investors are selling, although their presence cannot remove the risk of losses. The dividend and buyback proposals work differently: dividends put cash directly in shareholders’ hands, while repurchases use company cash to acquire its own shares. For households exposed through funds and for businesses raising equity, the lasting effects depend on how the rules shape actual buying, payouts and disclosure.",
-          "uncertainty": "The readout gives no new funding amount, purchase timetable or eligibility rules. Friday’s rally does not establish which measures, if any, investors were pricing in.",
-          "watch": "Look for implementing rules, disclosures of institutional purchases, and filings that distinguish announced buyback authorizations from executed purchases.",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "US spending barely moves after inflation",
-          "summary": "The earlier household report showed purchasing power rising while inflation-adjusted spending remained broadly flat.",
-          "impact": "Retailers and service providers should not read higher dollar spending as evidence that customers bought more.",
-          "what": "The Bureau of Economic Analysis found that disposable income, the income households have after personal taxes, increased even after adjusting for prices. Households spent more in dollar terms, with services accounting for most of that increase. Real spending slipped slightly in the underlying estimate and rounded to flat in the published growth table. The release attributes the broader rise in personal income to compensation, benefits and income from assets.",
-          "why": "The distinction between dollars spent and goods or services purchased is important when prices are rising. A household can pay more for the same basket, and a business can collect more revenue without selling more. Stronger real after-tax income can help households absorb future expenses or rebuild savings, but it did not produce an immediate rise in real spending in this report. The consumption price index excluding food and energy provides a separate view of inflation that is less affected by swings in those categories.",
-          "uncertainty": "An exceptional Medicare premium rebate contributed to the increase in social benefits, so part of the income gain should not be assumed to recur. The figures are national estimates subject to revision and do not show how the gains were distributed across households.",
-          "watch": "Look for real spending to pick up alongside recurring wage income, and check whether the next release revises the latest spending estimate or shows further cooling in monthly price growth.",
+          "title": "China's industrial profits rise unevenly",
+          "summary": "China's statistics bureau reported higher profits at larger industrial firms, with electronics manufacturers and automakers moving in opposite directions.",
+          "impact": "Better aggregate profitability can give producers room to invest, but rising unpaid bills and finished stock make cash collection a separate test.",
+          "what": "The release distinguishes the latest month's profit growth from cumulative results since the start of the year. The cumulative profit margin improved, meaning covered businesses retained more profit relative to sales on the bureau's measure. The industry breakdown shows strong profit growth in computer, communications and other electronics manufacturing, while auto manufacturing profits fell. At the reporting date, accounts receivable and stocks of finished goods were higher than a year earlier, and the bureau reported that collections and inventory turnover took longer on average.",
+          "why": "A producer can book a sale and recognize profit before the customer pays. If customers take longer to settle invoices, the producer may have to use its own cash or borrow to pay workers and suppliers in the meantime. Finished goods can absorb cash too: manufacturers have already paid some production costs even if the stock is still on hand. A wider profit margin therefore helps, but it does not eliminate funding pressure. The sector split matters for mainland shares because listed electronics companies, automakers and their suppliers face different conditions. For households, the implications are indirect: employers with durable profits and reliable collections have more flexibility to maintain production and investment, but the report does not establish that hiring or pay has risen.",
+          "uncertainty": "The survey covers industrial companies above the bureau's size threshold, not every factory, the service economy or just listed companies. The bureau adjusts its year-over-year comparisons for changes in the reporting population, so dividing the latest totals by previously published totals is not a substitute. The report also cannot show whether slower collection is concentrated in particular companies or reflects a broader deterioration in payment terms.",
+          "watch": "In the next release, compare profit margins with collection times and finished-goods turnover. For individual A shares, check whether operating cash flow corroborates reported profits and whether management explains changes in customer payments or inventories.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Real disposable income change"
+              "label": "Year-to-date industrial profit"
             },
             {
               "id": "m2",
-              "label": "Nominal household spending change"
+              "label": "Year-to-date industrial profit growth"
             },
             {
               "id": "m3",
-              "label": "Real household spending change, rounded"
+              "label": "Industrial profit growth for the latest month"
             },
             {
               "id": "m4",
-              "label": "Monthly consumption price change"
+              "label": "Year-to-date industrial operating revenue"
             },
             {
               "id": "m5",
-              "label": "Annual consumption inflation excluding food and energy"
+              "label": "Year-over-year change in year-to-date profit margin"
+            },
+            {
+              "id": "m6",
+              "label": "Year-to-date auto manufacturing profit growth"
+            },
+            {
+              "id": "m7",
+              "label": "Year-over-year growth in month-end receivables"
+            },
+            {
+              "id": "m8",
+              "label": "Year-over-year growth in month-end finished inventories"
             }
           ]
         }
       ]
     },
     "zh-CN": {
-      "status": "本期涵盖美国和中国的财经动态。请留意各条消息的发布日期；近期发布的公司报告仅用于帮助理解背景。",
+      "status": "本期关注美国和中国的经济动态。请留意各条消息的发布日期；近期发布的公司报告仅用于解读背景。",
       "marketSummary": {
-        "us": "部分收盘数据未能核实。凡有数据的指数，均保留各自对应的交易日期。",
-        "cn": "部分收盘数据未能核实。凡有数据的指数，均保留各自对应的交易日期。"
+        "us": "部分收盘数据未能核实。已有数据的指数均保留各自对应的交易日期。",
+        "cn": "部分收盘数据未能核实。已有数据的指数均保留各自对应的交易日期。"
       },
       "stories": [
         {
-          "id": "f1",
-          "title": "中国工业企业利润增长，但回款放慢",
-          "summary": "中国国家统计局公布的数据显示，工业企业利润增长，其中电子设备制造企业利润上升，汽车制造企业利润下降。",
-          "impact": "账面利润增加，有助于企业为扩张筹措资金；但如果客户付款变慢，供应商仍可能面临现金短缺。",
-          "what": "这项统计覆盖达到国家规定营收门槛的工业企业，并不限于上市制造企业。累计利润增速高于营业收入增速，最近公布月份的利润也较上年同期增长。分行业看，比只看整体数据更能看出差异：计算机、通信和其他电子设备制造业利润明显增长，汽车制造业利润则有所下降。",
-          "why": "制造企业可以在客户实际付款前确认销售收入。如果应收账款积压，或产成品在仓库里放得更久，企业在等回款时仍要支付工资和材料费用。数据显示，企业回款和存货周转都在放慢，因此利润增长不一定意味着企业会增加设备投入、给供应商更好的交易条件或招更多员工。不同行业的表现也有差异，不能仅凭整体数据判断某家A股制造企业的经营状况。",
-          "uncertainty": "这项调查不包括未达到营收门槛的企业，也未公布汇总的经营现金流数据。统计局会根据纳入统计的企业范围变化调整同比比较口径，因此不能用此前公布的总额代替按可比口径计算的增速。",
-          "watch": "关注下次发布的数据是否显示回款周期缩短、存货周转加快，并查看上市制造企业的现金流量表，了解利润增长是否转化成了现金流入。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "工业企业累计利润总额"
-            },
-            {
-              "id": "m2",
-              "label": "工业企业累计利润增速"
-            },
-            {
-              "id": "m3",
-              "label": "工业企业累计营业收入"
-            },
-            {
-              "id": "m4",
-              "label": "工业企业累计营业收入增速"
-            },
-            {
-              "id": "m5",
-              "label": "最新月份工业企业利润增速"
-            },
-            {
-              "id": "m6",
-              "label": "电子设备制造业累计利润增速"
-            },
-            {
-              "id": "m7",
-              "label": "汽车制造业累计利润变动"
-            },
-            {
-              "id": "m8",
-              "label": "月末应收账款增速"
-            }
-          ]
-        },
-        {
           "id": "f2",
-          "title": "美国进口增幅超过出口，货物贸易逆差扩大",
-          "summary": "美国人口普查局的初步报告显示，进口增幅超过出口，批发商和零售商的库存也有所增加。",
-          "impact": "如果库存积累的速度超过销售速度，企业的仓储和融资成本可能上升。",
-          "what": "货物贸易逆差是指用美元计价的货物进口额超过出口额的差额。尽管出口额有所增加，但进口额增加得更多，因此逆差扩大。同一份报告估计，批发商和零售商的月末库存均高于上月末。这些库存数据按美元金额计算，而不是按商品件数等实物数量计算。",
-          "why": "仓库里的商品增加，可能是因为企业预期销售好转，也可能是为了防范供应中断，或者只是因为商品没卖出去。对家庭来说，这些原因的区别很重要：有计划地备货有助于维持货架供应，而滞销库存最终可能促使商家降价，或减少向供应商下单。货物贸易逆差扩大与经济增长估算有关，但仅凭这一点不能断定美国国内需求走弱。",
-          "uncertainty": "这些是初步估算，已剔除季节性因素的影响，但未剔除价格变动的影响。数据无法确定进口额上升是因为进口量增加，还是因为价格上涨。货物贸易差额也不包括服务贸易。",
-          "watch": "将正式发布的完整贸易数据与初步估算对照，再看零售销售能否跟上库存增势，还是库存会继续积累。",
+          "title": "美国进口额增幅超过出口额，货物贸易逆差扩大",
+          "summary": "美国人口普查局公布的初步数据显示，按金额计算，进口额比出口额增加得更多，导致货物贸易逆差扩大。",
+          "impact": "贸易逆差扩大、库存上升，让经济增长形势更难判断。进口商品可以用来满足销售需求，也可以补充库存，但并不属于国内生产。",
+          "what": "这份报告统计实物商品贸易，并另行估算批发商和零售商在月末持有的商品价值。货物出口额有所上升，因此逆差扩大并不是因为出口额下降，而是因为进口额增加得更多。批发库存和零售库存也比上月增加。报告中的贸易和库存金额均经过季节性调整，但未剔除价格变动的影响。这些数据是初步估算，并非完整的贸易统计。",
+          "why": "计算国内生产总值时，如果进口商品已经计入支出或库存，就要扣除进口额，以免把国外生产的商品算作国内产出。这种核算方法并不意味着进口增加本身是坏事：进口设备可以帮助企业扩大经营，进口商品也可以为零售商补充可供销售的货源。对企业来说，关键是新增库存能否匹配需求。如果销量跟得上，货源更充足有助于增加营收、减少缺货。如果销量跟不上，零售商可能不得不打折促销，或减少后续订货；批发商的资金则会被尚未售出的商品占用。因此，结合销售数据看库存，更能说明问题。",
+          "uncertainty": "金额增加并不能说明实际货物数量变动了多少。初步数据可能修订，而且货物贸易差额不包括服务贸易。这份报告无法确定进口额上升是因为需求增强、货物发运时间变化、价格上涨，还是这些因素共同作用，也无法确定贸易或库存对实际经济增长的贡献。",
+          "watch": "关注完整的货物和服务贸易报告，看看数据是否修订，以及服务贸易差额如何。结合后续销售数据和库存销售比，判断商品是在供应链中顺利流转，还是积压的速度超过了企业销售的速度。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "最新月份货物贸易逆差"
+              "label": "货物贸易逆差"
             },
             {
               "id": "m2",
-              "label": "上一月份货物贸易逆差"
+              "label": "货物贸易逆差环比变动"
             },
             {
               "id": "m3",
@@ -633,127 +436,84 @@
             },
             {
               "id": "m5",
-              "label": "批发库存变动"
+              "label": "批发库存环比变动"
             },
             {
               "id": "m6",
-              "label": "零售库存变动"
+              "label": "零售库存环比变动"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "中国国务院提出加大对股市的支持力度",
-          "summary": "中国国务院提出强化稳市工具，推动上市公司增加分红和回购，并为长期机构资金入市创造更好的条件。",
-          "impact": "这些措施可能改变市场遭遇抛售时由谁提供流动性，也可能影响上市公司如何使用现金，但会议通报没有说明会推出哪些措施，也没有给出时间安排。",
-          "what": "会议通报提出，更好地运用现有措施，并储备后续政策。通报建议强化有国家支持的投资机构稳定市场的作用，完善引导保险资金、企业年金和社保基金入市的规则。通报还要求查处财务造假和违规减持。这是在说明政策方向，并不是宣布已有新增资金入市。",
-          "why": "当其他投资者抛售时，长期投资者的参与可能让交易更容易成交，但并不能消除亏损风险。分红和回购的作用不同：分红是把现金直接发给股东，回购则是公司用自己的现金买回自家股票。对通过基金投资股市的家庭和通过发行股票筹资的企业来说，长期影响取决于规则会如何影响实际买入、股东回报和信息披露。",
-          "uncertainty": "通报没有公布新增资金规模、买入时间表或参与资格规则。仅凭周五股市上涨，无法判断投资者是否已把相关措施计入股价，也无法判断计入了哪些措施。",
-          "watch": "关注实施细则、机构买入情况的披露，以及上市公司公告中获准回购的计划和已经实际完成的回购。",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "扣除通胀影响后，美国居民支出基本持平",
-          "summary": "此前发布的居民收支报告显示，居民购买力有所提高，但扣除通胀影响后的支出大体持平。",
-          "impact": "对零售商和服务提供商来说，消费者花的钱变多，不代表买到的商品或服务变多。",
-          "what": "美国经济分析局的数据显示，可支配收入，也就是居民缴纳个人税款后可用于消费或储蓄的收入，在扣除价格变动影响后仍有所增长。按美元金额计算，居民支出有所增加，增量主要来自服务支出。按原始估算，实际支出略有下降，但在公布的增速表中，经四舍五入后显示为持平。报告指出，个人收入整体上升，原因包括雇员报酬、福利和资产收入增加。",
-          "why": "物价上涨时，花出去的金额与实际买到的商品或服务需要分开看。家庭买同样的东西可能要花更多钱，企业也可能在销量没有增加的情况下获得更多营收。实际税后收入增长，可以帮助家庭应付未来开支或恢复储蓄，但这份报告并未显示实际支出随即上升。剔除食品和能源的个人消费支出价格指数提供了另一个观察通胀的角度，受这两类价格波动的影响较小。",
-          "uncertainty": "美国联邦医保的特殊保费返还带动了社会福利收入增长，因此不能假定这部分收入增幅会再次出现。这些数据是全国层面的估算，之后可能修订，也没有显示不同家庭分别获得了多少收入增长。",
-          "watch": "关注经常性工资收入增长时，实际支出是否随之回升，以及下次发布的数据是否会修订最新的支出估算，或显示消费价格月度涨幅进一步放缓。",
+          "title": "中国规模以上工业企业利润上升，行业表现分化",
+          "summary": "中国国家统计局公布的数据显示，规模以上工业企业利润有所增长，但电子设备制造业和汽车制造业的利润走势相反。",
+          "impact": "整体盈利能力改善，可以为制造企业腾出更多投资空间。但应收账款和产成品库存都在增加，利润能否转化为现金仍需观察。",
+          "what": "这份报告分别列出最新月份的利润增速和年初以来的累计数据。累计营业收入利润率有所提高，意味着按统计局口径，纳入统计的企业从营收中获得的利润占比提高。分行业看，计算机、通信和其他电子设备制造业利润增长强劲，汽车制造业利润则有所下降。截至报告期末，应收账款和产成品库存均高于上年同期。统计局还指出，应收账款平均回收时间和产成品库存周转时间均有所延长。",
+          "why": "制造企业可以在客户付款前确认销售收入和利润。如果客户付款变慢，企业在等待回款期间可能需要动用自有资金或借款来支付工资和供应商货款。产成品库存也会占用资金：商品即使还没卖出去，企业也已经支付了部分生产成本。因此，利润率提高有帮助，但并不能消除资金压力。行业表现分化对中国内地股市也很重要，因为上市的电子设备制造商、汽车制造商及其供应商面临的经营状况不同。对家庭而言，影响是间接的：如果雇主能持续盈利、稳定回款，就更有余地维持生产和投资，但这份报告并不能说明招聘增加或工资上涨。",
+          "uncertainty": "调查对象是达到统计局规模门槛的工业企业，并不涵盖所有工厂或服务业，也不限于上市公司。统计局在计算同比数据时会考虑纳入统计的企业范围变化，因此，不能直接用最新公布的总额除以此前公布的总额来替代官方同比计算。报告也无法说明回款变慢是集中在个别企业，还是反映出付款条件普遍变差。",
+          "watch": "结合下一期报告中的利润率、应收账款回收时间和产成品库存周转时间观察。就个别A股公司而言，可看经营现金流是否与披露的利润相符，以及管理层是否解释了客户付款或库存的变化。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "实际可支配收入变动"
+              "label": "年初至今工业企业利润总额"
             },
             {
               "id": "m2",
-              "label": "名义居民消费支出变动"
+              "label": "年初至今工业企业利润增速"
             },
             {
               "id": "m3",
-              "label": "实际居民消费支出变动（取整后）"
+              "label": "最新月份工业企业利润增速"
             },
             {
               "id": "m4",
-              "label": "个人消费支出价格指数环比变动"
+              "label": "年初至今工业企业营业收入"
             },
             {
               "id": "m5",
-              "label": "核心个人消费支出价格指数同比涨幅（剔除食品和能源）"
+              "label": "年初至今营业收入利润率同比变动"
+            },
+            {
+              "id": "m6",
+              "label": "年初至今汽车制造业利润增速"
+            },
+            {
+              "id": "m7",
+              "label": "月末应收账款同比增速"
+            },
+            {
+              "id": "m8",
+              "label": "月末产成品存货同比增速"
             }
           ]
         }
       ]
     },
     "fr": {
-      "status": "Cette édition couvre l’actualité aux États-Unis et en Chine. Vérifiez la date de chaque publication : les rapports récents des entreprises sont présentés pour donner du contexte.",
+      "status": "Cette édition couvre l’actualité économique des États-Unis et de la Chine. Vérifiez la date de chaque publication : les rapports récents des entreprises sont présentés pour aider à comprendre le contexte.",
       "marketSummary": {
-        "us": "Certaines données de clôture n’ont pas pu être vérifiées. Chaque indice disponible est présenté à la date de sa propre séance.",
-        "cn": "Certaines données de clôture n’ont pas pu être vérifiées. Chaque indice disponible est présenté à la date de sa propre séance."
+        "us": "Certains niveaux de clôture n’ont pas pu être vérifiés. Chaque indice pour lequel une donnée est disponible conserve sa propre date de séance.",
+        "cn": "Certains niveaux de clôture n’ont pas pu être vérifiés. Chaque indice pour lequel une donnée est disponible conserve sa propre date de séance."
       },
       "stories": [
         {
-          "id": "f1",
-          "title": "En Chine, les bénéfices industriels progressent, mais les clients paient plus lentement",
-          "summary": "Le bureau chinois des statistiques a annoncé une hausse des bénéfices industriels. Ceux des fabricants de matériel électronique ont progressé, tandis que ceux des constructeurs automobiles ont reculé.",
-          "impact": "Des bénéfices comptables plus élevés peuvent faciliter le financement du développement des entreprises. Mais si les clients tardent à payer, les fournisseurs peuvent manquer de trésorerie.",
-          "what": "La publication couvre les entreprises industrielles dont le chiffre d’affaires dépasse un seuil fixé au niveau national, et pas seulement les fabricants cotés en Bourse. Les bénéfices cumulés ont progressé plus vite que le chiffre d’affaires, et les bénéfices du dernier mois ont aussi augmenté par rapport au même mois de l’année précédente. Le détail par secteur est plus révélateur que le résultat global : les bénéfices des fabricants d’ordinateurs, de matériel de communication et d’autres équipements électroniques ont fortement progressé, tandis que ceux des constructeurs automobiles ont reculé.",
-          "why": "Un fabricant peut comptabiliser une vente avant que le client ne la paie. Si les factures en attente de paiement s’accumulent ou si les produits finis restent plus longtemps en stock, l’entreprise doit quand même payer les salaires et les matériaux en attendant d’encaisser ses ventes. La publication fait état de délais de paiement plus longs et de stocks qui s’écoulent plus lentement. La hausse des bénéfices ne se traduit donc pas forcément par davantage de dépenses en équipements, de meilleures conditions pour les fournisseurs ou plus d’embauches. Les écarts entre secteurs font aussi du résultat global un mauvais indicateur de la situation d’un fabricant dont les actions de catégorie A sont cotées en Chine continentale.",
-          "uncertainty": "L’enquête exclut les entreprises dont le chiffre d’affaires est inférieur au seuil retenu et ne fournit pas de chiffre consolidé pour les flux de trésorerie d’exploitation. Le bureau tient compte des changements dans la liste des entreprises couvertes lorsqu’il compare les résultats d’une année sur l’autre. Les totaux déjà publiés ne peuvent donc pas remplacer ses taux de croissance calculés à périmètre comparable.",
-          "watch": "Dans la prochaine publication, vérifiez si les clients paient plus vite et si les stocks s’écoulent plus rapidement. Les tableaux de flux de trésorerie des fabricants cotés permettront de voir si la hausse des bénéfices se traduit par davantage de liquidités.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Bénéfices industriels cumulés"
-            },
-            {
-              "id": "m2",
-              "label": "Croissance des bénéfices industriels cumulés"
-            },
-            {
-              "id": "m3",
-              "label": "Chiffre d’affaires industriel cumulé"
-            },
-            {
-              "id": "m4",
-              "label": "Croissance du chiffre d’affaires industriel cumulé"
-            },
-            {
-              "id": "m5",
-              "label": "Croissance des bénéfices industriels au dernier mois"
-            },
-            {
-              "id": "m6",
-              "label": "Croissance des bénéfices cumulés de la fabrication d’équipements électroniques"
-            },
-            {
-              "id": "m7",
-              "label": "Variation des bénéfices cumulés de la construction automobile"
-            },
-            {
-              "id": "m8",
-              "label": "Croissance des créances clients en fin de mois"
-            }
-          ]
-        },
-        {
           "id": "f2",
-          "title": "Le déficit commercial américain de biens se creuse, les importations progressant plus vite que les exportations",
-          "summary": "Le rapport préliminaire du Bureau du recensement indique que les importations ont progressé plus vite que les exportations, tandis que les stocks des grossistes et des détaillants ont augmenté.",
-          "impact": "Les coûts de stockage et de financement pourraient augmenter si les stocks grossissent plus vite que les clients ne les écoulent par leurs achats.",
-          "what": "Le déficit commercial de biens correspond à la valeur en dollars des marchandises importées moins celle des marchandises exportées. Il s’est creusé malgré la hausse des exportations, parce que la valeur des importations a davantage augmenté. Selon la même publication, les grossistes et les détaillants auraient terminé le mois avec des stocks plus élevés que le mois précédent. Ces stocks sont mesurés en dollars, et non en quantités de marchandises.",
-          "why": "L’arrivée de marchandises dans les entrepôts peut signifier que les entreprises s’attendent à vendre davantage, qu’elles veulent se protéger contre des problèmes d’approvisionnement ou qu’elles n’ont tout simplement pas réussi à écouler leurs stocks. La distinction compte pour les ménages : des stocks constitués à l’avance peuvent éviter les rayons vides, tandis que des invendus peuvent finir par entraîner des baisses de prix ou une réduction des commandes auprès des fournisseurs. Le creusement du déficit de biens entre dans les estimations de la croissance économique, mais il ne suffit pas à montrer que la demande intérieure s’est affaiblie.",
-          "uncertainty": "Ces estimations préliminaires sont corrigées des variations saisonnières, mais pas des variations de prix. Elles ne permettent pas de dire si les importations ont augmenté parce que les quantités étaient plus importantes ou parce que les prix étaient plus élevés. Le solde des échanges de biens n’inclut pas les services.",
-          "watch": "Comparez le rapport complet sur le commerce extérieur aux estimations préliminaires, puis vérifiez si les ventes au détail progressent au même rythme que les stocks ou si les marchandises continuent de s’accumuler.",
+          "title": "États-Unis : le déficit du commerce de biens se creuse, les importations progressant davantage que les exportations",
+          "summary": "Selon l’estimation préliminaire du Bureau du recensement américain, les importations ont augmenté davantage que les exportations en valeur, en dollars, ce qui a creusé le déficit du commerce de biens.",
+          "impact": "Le creusement du déficit et la hausse des stocks compliquent la lecture de la croissance : les importations peuvent alimenter les ventes ou remplir les entrepôts sans correspondre à une production nationale.",
+          "what": "Le rapport mesure les échanges de biens matériels et estime séparément la valeur des marchandises que les grossistes et les détaillants détiennent en fin de mois. Les exportations de biens ont progressé : le déficit ne s’est donc pas creusé parce qu’elles ont reculé, mais parce que la valeur des importations a davantage augmenté. Les stocks des grossistes et des détaillants ont également progressé par rapport au mois précédent. Les valeurs des échanges et des stocks sont corrigées des variations saisonnières, mais pas des variations de prix. Cette publication fournit une estimation préliminaire, et non le bilan complet des échanges.",
+          "why": "Dans le calcul du produit intérieur brut, on soustrait les importations pour éviter de compter comme production nationale des biens fabriqués à l’étranger qui figurent déjà dans les dépenses ou les stocks. Cette règle comptable ne signifie pas qu’une hausse des importations soit mauvaise en soi : du matériel importé peut aider une entreprise à se développer, et des marchandises importées peuvent permettre aux détaillants de garnir leurs rayons. Pour les entreprises, la question est de savoir si les stocks supplémentaires correspondent à la demande. Si les ventes suivent, des rayons mieux approvisionnés peuvent soutenir le chiffre d’affaires et limiter les ruptures de stock. Sinon, les détaillants risquent de devoir baisser leurs prix ou réduire leurs prochaines commandes, tandis que les grossistes immobilisent de la trésorerie dans des marchandises encore invendues. C’est pourquoi les chiffres des stocks sont plus utiles lorsqu’on les rapproche de ceux des ventes.",
+          "uncertainty": "Une hausse en dollars ne dit pas dans quelle mesure les quantités échangées ont varié. Les chiffres préliminaires peuvent être révisés, et le solde du commerce de biens ne tient pas compte des services. Le rapport ne permet pas de savoir si la hausse des importations tient à une demande plus forte, au calendrier des livraisons, à des prix plus élevés ou à une combinaison de ces facteurs. Il ne permet pas non plus d’établir la contribution des échanges ou des stocks à la croissance économique réelle.",
+          "watch": "La publication complète sur le commerce de biens et de services permettra de suivre les révisions et le solde des échanges de services. Les prochaines données sur les ventes et les ratios stocks sur ventes aideront à voir si les marchandises circulent dans la chaîne d’approvisionnement ou s’accumulent plus vite que les entreprises ne les vendent.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Déficit commercial de biens au dernier mois"
+              "label": "Déficit du commerce de biens"
             },
             {
               "id": "m2",
-              "label": "Déficit commercial de biens au mois précédent"
+              "label": "Variation mensuelle du déficit du commerce de biens"
             },
             {
               "id": "m3",
@@ -765,127 +525,84 @@
             },
             {
               "id": "m5",
-              "label": "Variation des stocks du commerce de gros"
+              "label": "Variation mensuelle des stocks des grossistes"
             },
             {
               "id": "m6",
-              "label": "Variation des stocks du commerce de détail"
+              "label": "Variation mensuelle des stocks des détaillants"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Le Conseil des affaires d’État chinois appelle à mieux soutenir le marché boursier",
-          "summary": "Le gouvernement chinois a demandé des outils plus efficaces pour stabiliser la Bourse, davantage de dividendes et de rachats d’actions, ainsi qu’un meilleur accès au marché pour les investisseurs institutionnels de long terme.",
-          "impact": "Ces mesures pourraient changer quels investisseurs facilitent les échanges lors des vagues de ventes et comment les sociétés cotées utilisent leur trésorerie. Le compte rendu ne précise toutefois pas quelles mesures seront mises en œuvre ni quand.",
-          "what": "Le compte rendu de la réunion appelle à mieux utiliser les mesures existantes et à en préparer de nouvelles. Il propose de renforcer le rôle des investisseurs soutenus par l’État dans la stabilisation du marché et d’améliorer les règles qui encadrent l’investissement en Bourse des fonds d’assurance, des régimes de retraite d’entreprise et des fonds de sécurité sociale. Il demande aussi de faire appliquer les règles contre la fraude financière et les cessions irrégulières de participations. Ce texte fixe une orientation : il n’annonce pas que de nouveaux capitaux sont déjà entrés sur le marché.",
-          "why": "Les investisseurs de long terme peuvent faciliter les échanges quand d’autres investisseurs vendent, mais leur présence n’élimine pas le risque de pertes. Les dividendes et les rachats d’actions fonctionnent différemment : les premiers versent de l’argent directement aux actionnaires, tandis que les seconds mobilisent la trésorerie de l’entreprise pour qu’elle rachète ses propres actions. Pour les ménages qui investissent par l’intermédiaire de fonds et pour les entreprises qui lèvent des capitaux en émettant des actions, les effets durables dépendront de la façon dont les règles influencent les achats, les versements aux actionnaires et la publication d’informations.",
-          "uncertainty": "Le compte rendu ne précise ni montant de financement supplémentaire, ni calendrier d’achat, ni critères d’éligibilité. La hausse de vendredi ne permet pas de savoir si les cours intégraient certaines de ces mesures, ni lesquelles.",
-          "watch": "Surveillez les règles d’application, les informations publiées sur les achats des investisseurs institutionnels et les déclarations qui distinguent les autorisations de rachat annoncées des rachats effectivement réalisés.",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "Aux États-Unis, les dépenses des ménages bougent à peine après correction de l’inflation",
-          "summary": "Le rapport publié précédemment sur les ménages indiquait une hausse du pouvoir d’achat, alors que les dépenses corrigées de l’inflation restaient globalement stables.",
-          "impact": "Pour les détaillants et les prestataires de services, la hausse des dépenses en dollars ne suffit pas à conclure que les clients ont acheté davantage.",
-          "what": "Le Bureau d’analyse économique a constaté que le revenu disponible, c’est-à-dire ce qui reste aux ménages après les impôts personnels, avait augmenté même après correction de la hausse des prix. Les ménages ont dépensé davantage en dollars, principalement dans les services. Dans l’estimation avant arrondi, les dépenses réelles ont légèrement reculé, mais l’arrondi les fait apparaître stables dans le tableau publié. Le rapport attribue la hausse plus générale du revenu des particuliers aux rémunérations, aux prestations et aux revenus tirés du patrimoine.",
-          "why": "Quand les prix montent, il faut distinguer les sommes dépensées des quantités de biens et de services achetées. Un ménage peut payer plus cher pour le même panier, et une entreprise peut voir son chiffre d’affaires augmenter sans vendre davantage. La hausse du revenu après impôts, corrigé de l’inflation, peut aider les ménages à faire face à de futures dépenses ou à reconstituer leur épargne. Dans ce rapport, elle ne s’est toutefois pas traduite par une hausse immédiate des dépenses réelles. L’indice des prix à la consommation hors alimentation et énergie donne un autre aperçu de l’inflation, moins sensible aux variations de prix dans ces catégories.",
-          "uncertainty": "Un remboursement exceptionnel de cotisations à Medicare a contribué à la hausse des prestations sociales. Il ne faut donc pas supposer que toute la hausse du revenu se répétera. Les chiffres sont des estimations nationales qui peuvent être révisées et ne montrent pas comment les gains se répartissent entre les ménages.",
-          "watch": "Vérifiez si les dépenses réelles repartent à la hausse avec les revenus salariaux réguliers et si la prochaine publication révise la dernière estimation des dépenses ou fait état d’un nouveau ralentissement de la hausse mensuelle des prix.",
+          "title": "Chine : les bénéfices industriels progressent, mais pas dans tous les secteurs",
+          "summary": "Le bureau chinois des statistiques a annoncé une hausse des bénéfices dans les grandes entreprises industrielles, avec des bénéfices en hausse chez les fabricants de produits électroniques et en baisse chez les constructeurs automobiles.",
+          "impact": "Une meilleure rentabilité globale peut donner aux industriels plus de marge pour investir. Mais avec davantage de factures impayées et de produits finis en stock, l’encaissement des ventes reste un enjeu à part.",
+          "what": "La publication distingue l’évolution des bénéfices du dernier mois de celle des bénéfices cumulés depuis le début de l’année. La marge bénéficiaire cumulée s’est améliorée : selon la mesure du bureau, les entreprises couvertes ont dégagé davantage de bénéfices par rapport à leur chiffre d’affaires. Le détail par secteur montre une forte hausse des bénéfices dans la fabrication de matériel informatique, d’équipements de communication et d’autres produits électroniques, alors que les bénéfices de la construction automobile ont reculé. À la date du relevé, les créances clients et les stocks de produits finis étaient en hausse sur un an. Le bureau indique aussi qu’en moyenne, il fallait plus de temps pour encaisser les factures et écouler les stocks.",
+          "why": "Un fabricant peut comptabiliser une vente et le bénéfice correspondant avant que le client ne paie. Si les clients mettent plus de temps à régler leurs factures, le fabricant peut devoir puiser dans sa trésorerie ou emprunter pour payer ses salariés et ses fournisseurs en attendant. Les produits finis peuvent aussi immobiliser de la trésorerie : les fabricants ont déjà payé une partie des coûts de production, même si les produits sont encore en stock. Une meilleure marge bénéficiaire aide donc, sans pour autant faire disparaître les tensions de financement. Les écarts entre secteurs sont importants pour les actions de Chine continentale, car les entreprises d’électronique cotées, les constructeurs automobiles cotés et leurs fournisseurs ne font pas face aux mêmes conditions. Pour les ménages, les effets sont indirects : les employeurs dont les bénéfices se maintiennent et dont les clients paient de façon régulière ont plus de latitude pour maintenir leur production et leurs investissements. Le rapport ne montre toutefois pas que les embauches ou les salaires ont augmenté.",
+          "uncertainty": "L’enquête couvre les entreprises industrielles qui dépassent le seuil de taille fixé par le bureau. Elle ne couvre donc ni toutes les usines ni le secteur des services, et ne se limite pas aux entreprises cotées. Le bureau tient compte des changements dans le groupe d’entreprises couvertes pour calculer les évolutions en glissement annuel : diviser les derniers totaux par ceux publiés auparavant ne donne pas une comparaison équivalente. Le rapport ne permet pas non plus de savoir si les retards d’encaissement se concentrent dans certaines entreprises ou reflètent une dégradation plus générale des conditions de paiement.",
+          "watch": "Dans la prochaine publication, comparez les marges bénéficiaires aux délais d’encaissement et à la rotation des stocks de produits finis. Pour chaque action de catégorie A examinée, vérifiez si les flux de trésorerie d’exploitation confirment les bénéfices publiés et si la direction explique les changements dans les paiements des clients ou dans les stocks.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Variation du revenu disponible réel"
+              "label": "Bénéfices industriels cumulés depuis le début de l’année"
             },
             {
               "id": "m2",
-              "label": "Variation des dépenses des ménages en valeur nominale"
+              "label": "Croissance des bénéfices industriels cumulés depuis le début de l’année"
             },
             {
               "id": "m3",
-              "label": "Variation des dépenses réelles des ménages, après arrondi"
+              "label": "Croissance des bénéfices industriels du dernier mois"
             },
             {
               "id": "m4",
-              "label": "Variation mensuelle des prix à la consommation"
+              "label": "Chiffre d’affaires des entreprises industrielles cumulé depuis le début de l’année"
             },
             {
               "id": "m5",
-              "label": "Inflation annuelle des prix à la consommation hors alimentation et énergie"
+              "label": "Variation en glissement annuel de la marge bénéficiaire cumulée depuis le début de l’année"
+            },
+            {
+              "id": "m6",
+              "label": "Croissance des bénéfices de la construction automobile cumulés depuis le début de l’année"
+            },
+            {
+              "id": "m7",
+              "label": "Croissance en glissement annuel des créances clients en fin de mois"
+            },
+            {
+              "id": "m8",
+              "label": "Croissance en glissement annuel des stocks de produits finis en fin de mois"
             }
           ]
         }
       ]
     },
     "es": {
-      "status": "Esta edición cubre novedades de Estados Unidos y China. Consulta la fecha de cada publicación: los informes empresariales recientes se presentan como material de contexto.",
+      "status": "Esta edición cubre novedades de Estados Unidos y China. Consulta la fecha de cada publicación: los informes empresariales recientes se presentan para explicar el contexto.",
       "marketSummary": {
-        "us": "No se pudieron verificar algunos datos de cierre. Cada índice disponible conserva la fecha de la sesión a la que corresponde.",
-        "cn": "No se pudieron verificar algunos datos de cierre. Cada índice disponible conserva la fecha de la sesión a la que corresponde."
+        "us": "No se pudieron verificar algunos datos de cierre. Cada índice disponible conserva la fecha de su propia sesión bursátil.",
+        "cn": "No se pudieron verificar algunos datos de cierre. Cada índice disponible conserva la fecha de su propia sesión bursátil."
       },
       "stories": [
         {
-          "id": "f1",
-          "title": "Suben los beneficios industriales en China, pero las empresas tardan más en cobrar",
-          "summary": "La oficina de estadística de China informó de un aumento de los beneficios industriales: mejoraron los de los fabricantes de productos electrónicos y cayeron los de los fabricantes de automóviles.",
-          "impact": "El aumento de los beneficios contables puede facilitar la financiación de una ampliación del negocio, pero si los clientes tardan más en pagar, los proveedores pueden quedarse sin suficiente efectivo.",
-          "what": "El informe abarca las empresas industriales cuyos ingresos superan un umbral nacional, no solo los fabricantes que cotizan en bolsa. Los beneficios acumulados crecieron más rápido que los ingresos de explotación, y en el último mes también aumentaron respecto al mismo mes del año anterior. El desglose por actividad dice más que el dato general: los beneficios de los fabricantes de equipos informáticos, de comunicaciones y otros equipos electrónicos mejoraron notablemente, mientras que los de los fabricantes de vehículos cayeron.",
-          "why": "Un fabricante puede registrar una venta antes de que el cliente pague. Si se acumulan las facturas pendientes de cobro o los productos terminados pasan más tiempo en el almacén, la empresa tiene que seguir pagando salarios y materiales mientras espera el dinero. El informe mostró que las empresas tardaban más en cobrar y en dar salida a sus existencias. Por eso, el aumento de los beneficios no se traduce necesariamente en más gasto en equipos, mejores condiciones para los proveedores o más contrataciones. Además, las diferencias entre sectores hacen que el dato general sirva de poco para evaluar a un fabricante concreto que cotice con acciones de clase A.",
-          "uncertainty": "La encuesta excluye a las empresas cuyos ingresos no alcanzan el umbral y no ofrece una cifra consolidada de flujo de caja operativo. La oficina ajusta la comparación interanual para tener en cuenta los cambios en las empresas incluidas, por lo que los totales publicados anteriormente no sustituyen a sus tasas de crecimiento calculadas sobre una base comparable.",
-          "watch": "En el próximo informe, fíjate en si se acortan los plazos de cobro y se acelera la rotación de existencias. Los estados de flujos de efectivo de los fabricantes que cotizan en bolsa pueden mostrar si el aumento de los beneficios se está convirtiendo en efectivo.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Beneficios industriales acumulados"
-            },
-            {
-              "id": "m2",
-              "label": "Crecimiento de los beneficios industriales acumulados"
-            },
-            {
-              "id": "m3",
-              "label": "Ingresos de explotación industriales acumulados"
-            },
-            {
-              "id": "m4",
-              "label": "Crecimiento de los ingresos de explotación industriales acumulados"
-            },
-            {
-              "id": "m5",
-              "label": "Crecimiento de los beneficios industriales en el último mes"
-            },
-            {
-              "id": "m6",
-              "label": "Crecimiento de los beneficios acumulados de la fabricación de productos electrónicos"
-            },
-            {
-              "id": "m7",
-              "label": "Variación de los beneficios acumulados de la fabricación de vehículos de motor"
-            },
-            {
-              "id": "m8",
-              "label": "Crecimiento de las cuentas por cobrar al cierre del mes"
-            }
-          ]
-        },
-        {
           "id": "f2",
-          "title": "Se amplía el déficit comercial de bienes de Estados Unidos al crecer más las importaciones que las exportaciones",
-          "summary": "El informe preliminar de la Oficina del Censo mostró que las importaciones crecieron más que las exportaciones y que aumentaron las existencias de mayoristas y minoristas.",
-          "impact": "Las empresas podrían afrontar mayores costes de almacenamiento y financiación si las existencias se acumulan más rápido de lo que los clientes las compran.",
-          "what": "El déficit comercial de bienes se calcula restando el valor en dólares de las exportaciones de mercancías al de las importaciones. El déficit aumentó pese al crecimiento de las exportaciones, porque el valor de los bienes que entraron al país subió más. El mismo informe estimó que mayoristas y minoristas cerraron el mes con más existencias que al cierre del mes anterior. Esas existencias se miden en dólares, no en unidades físicas.",
-          "why": "Cuando llegan mercancías a los almacenes, puede ser porque las empresas esperan vender más, quieren protegerse ante interrupciones del suministro o simplemente no han logrado vender lo que ya tienen. La diferencia importa para los hogares: las existencias previstas pueden mantener los productos en las estanterías, mientras que las mercancías sin vender pueden acabar dando lugar a rebajas o a menos pedidos a los proveedores. El aumento del déficit de bienes importa para las estimaciones de crecimiento económico, pero no demuestra por sí solo que se haya debilitado la demanda interna.",
-          "uncertainty": "Son estimaciones preliminares ajustadas por estacionalidad, pero no por cambios de precios. No permiten saber si el aumento de las importaciones se debió a un mayor volumen o a precios más altos. La balanza comercial de bienes no incluye los servicios.",
-          "watch": "Compara el informe completo de comercio exterior con las estimaciones preliminares y observa si las ventas minoristas crecen al ritmo de las existencias o si estas siguen acumulándose.",
+          "title": "Se amplía el déficit comercial de bienes de Estados Unidos: las importaciones crecen más que las exportaciones",
+          "summary": "El informe preliminar de la Oficina del Censo mostró que, en dólares, las importaciones aumentaron más que las exportaciones, lo que amplió el déficit comercial de bienes.",
+          "impact": "El mayor déficit y el aumento de los inventarios dificultan la lectura del crecimiento: las importaciones pueden abastecer las ventas o llenar los almacenes sin representar producción nacional.",
+          "what": "El informe mide el comercio de bienes físicos y estima por separado el valor de las mercancías que tenían en inventario los mayoristas y los minoristas al cierre del mes. Las exportaciones de bienes aumentaron, así que el déficit no se amplió porque cayeran las exportaciones, sino porque el valor de las importaciones subió más. Los inventarios mayoristas y minoristas también aumentaron respecto al mes anterior. Los valores publicados del comercio y los inventarios están ajustados por estacionalidad, pero no por cambios en los precios. Se trata de una estimación preliminar, no del informe completo de comercio exterior.",
+          "why": "Al calcular el producto interno bruto, se restan las importaciones para no contar como producción nacional bienes fabricados en el extranjero que ya figuran en el gasto o en los inventarios. Esa regla contable no significa que importar más sea malo de por sí: la maquinaria importada puede ayudar a una empresa a expandirse, y la mercancía importada puede abastecer a los comercios. Para las empresas, la cuestión es si el aumento de las existencias se corresponde con la demanda. Si las ventas crecen al mismo ritmo, tener más productos disponibles puede favorecer los ingresos y reducir la falta de existencias. Si no, los minoristas quizá tengan que rebajar precios o reducir sus próximos pedidos, mientras los mayoristas mantienen dinero inmovilizado en mercancía que todavía no han vendido. Por eso, los inventarios se interpretan mejor junto con las ventas.",
+          "uncertainty": "Un aumento en dólares no indica cuánto cambió el volumen físico. Las cifras preliminares pueden revisarse y el saldo comercial de bienes no incluye los servicios. El informe no permite determinar si el aumento de las importaciones se debe a una mayor demanda, al momento en que se registraron los envíos, a precios más altos o a una combinación de esos factores. Tampoco aclara en qué medida el comercio o los inventarios contribuyeron al crecimiento económico real.",
+          "watch": "El informe completo de comercio de bienes y servicios permitirá ver las revisiones y el saldo de servicios. Las ventas posteriores y la relación entre inventarios y ventas ayudarán a distinguir si la mercancía avanza por la cadena de suministro o se acumula más rápido de lo que las empresas pueden venderla.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Déficit comercial de bienes del último mes"
+              "label": "Déficit comercial de bienes"
             },
             {
               "id": "m2",
-              "label": "Déficit comercial de bienes del mes anterior"
+              "label": "Variación mensual del déficit comercial de bienes"
             },
             {
               "id": "m3",
@@ -897,127 +614,84 @@
             },
             {
               "id": "m5",
-              "label": "Variación de las existencias mayoristas"
+              "label": "Variación mensual de los inventarios mayoristas"
             },
             {
               "id": "m6",
-              "label": "Variación de las existencias minoristas"
+              "label": "Variación mensual de los inventarios minoristas"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "El Consejo de Estado de China pide reforzar el apoyo a la bolsa",
-          "summary": "El Gobierno chino pidió reforzar los mecanismos de estabilización del mercado, aumentar los dividendos y las recompras de acciones y facilitar el acceso a la bolsa de los fondos institucionales que invierten a largo plazo.",
-          "impact": "Las medidas podrían cambiar quién aporta liquidez en momentos de fuertes ventas y cómo usan su efectivo las empresas cotizadas, pero el comunicado no dice qué medidas se aplicarán ni cuándo.",
-          "what": "El comunicado de la reunión pidió aprovechar mejor las medidas vigentes y preparar otras nuevas. Propuso reforzar el papel de los inversores respaldados por el Estado en la estabilización del mercado y mejorar las normas que regulan la entrada en bolsa de fondos de aseguradoras, planes de pensiones de empresa y fondos de la seguridad social. También pidió aplicar la normativa contra el fraude financiero y las reducciones indebidas de participaciones accionariales. El comunicado marcó una orientación de política, pero no anunció que ya hubiera entrado dinero nuevo en el mercado.",
-          "why": "Los inversores a largo plazo pueden facilitar las operaciones cuando otros inversores venden, aunque su presencia no elimina el riesgo de pérdidas. Los dividendos y las recompras funcionan de manera distinta: los dividendos entregan efectivo directamente a los accionistas, mientras que las recompras usan el efectivo de la empresa para adquirir sus propias acciones. Para los hogares que invierten a través de fondos y las empresas que buscan captar capital mediante acciones, los efectos duraderos dependerán de cómo influyan las normas en las compras efectivas, los pagos a los accionistas y la información que se haga pública.",
-          "uncertainty": "El comunicado no indica cuánto dinero nuevo se destinaría, cuándo se harían las compras ni qué requisitos se aplicarían. El repunte del viernes no permite saber si los inversores ya estaban teniendo en cuenta alguna medida en los precios ni, de ser así, cuál.",
-          "watch": "Fíjate en las normas de aplicación, en la información que se publique sobre compras institucionales y en los documentos que distingan las autorizaciones de recompra anunciadas de las compras efectivamente realizadas.",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "El gasto en Estados Unidos apenas cambia tras descontar la inflación",
-          "summary": "El informe anterior sobre los hogares mostró que el poder adquisitivo aumentó, mientras que el gasto ajustado por inflación se mantuvo prácticamente estable.",
-          "impact": "Para los comercios y los proveedores de servicios, un mayor gasto en dólares no demuestra que los clientes hayan comprado más.",
-          "what": "La Oficina de Análisis Económico observó que la renta disponible, es decir, lo que les queda a los hogares después de pagar los impuestos personales, aumentó incluso después de ajustar por los precios. Los hogares gastaron más en dólares, y los servicios explicaron la mayor parte del aumento. El gasto real bajó ligeramente en la estimación antes del redondeo, pero en la tabla de crecimiento publicada figura como estable. El informe atribuye el aumento general de la renta personal a las remuneraciones, las prestaciones y los ingresos procedentes de activos.",
-          "why": "Cuando suben los precios, importa distinguir entre cuánto dinero se gasta y qué bienes o servicios se compran. Un hogar puede pagar más por la misma cesta, y una empresa puede ingresar más sin vender más. Una mayor renta real después de impuestos puede ayudar a los hogares a afrontar gastos futuros o a recuperar ahorros, pero en este informe no vino acompañada de un aumento inmediato del gasto real. El índice de precios del consumo que excluye los alimentos y la energía ofrece otra forma de ver la inflación, menos afectada por las oscilaciones de precios en esas categorías.",
-          "uncertainty": "Una devolución excepcional de primas de Medicare contribuyó al aumento de las prestaciones sociales, por lo que no cabe dar por hecho que se repita esa parte del aumento de la renta. Las cifras son estimaciones nacionales sujetas a revisión y no muestran cómo se repartieron las mejoras entre los hogares.",
-          "watch": "Observa si el gasto real repunta junto con los ingresos salariales habituales y si el próximo informe revisa la última estimación de gasto o muestra que el alza mensual de los precios sigue moderándose.",
+          "title": "Los beneficios industriales de China crecen de forma desigual",
+          "summary": "La oficina de estadística de China informó de un aumento de los beneficios de las empresas industriales de mayor tamaño. Los fabricantes de productos electrónicos y los de automóviles registraron evoluciones opuestas.",
+          "impact": "La mejora de la rentabilidad en conjunto puede dar a los fabricantes más margen para invertir, pero el aumento de las facturas pendientes de cobro y de los productos terminados en inventario hace que generar efectivo siga siendo un reto aparte.",
+          "what": "El informe distingue entre el crecimiento de los beneficios en el último mes y los resultados acumulados desde el inicio del año. El margen de beneficio acumulado mejoró: según la medida de la oficina de estadística, las empresas incluidas obtuvieron más beneficio en relación con sus ventas. El desglose por actividad muestra un fuerte crecimiento de los beneficios en la fabricación de equipos informáticos, de comunicaciones y otros productos electrónicos, mientras que los beneficios de los fabricantes de automóviles cayeron. En la fecha del informe, las cuentas por cobrar y los inventarios de productos terminados eran mayores que en el mismo periodo del año anterior. Según la oficina, en promedio se tardó más tanto en cobrar las facturas como en dar salida a los inventarios.",
+          "why": "Un fabricante puede registrar una venta y reconocer el beneficio antes de que pague el cliente. Si los clientes tardan más en pagar sus facturas, el fabricante quizá tenga que usar su propio efectivo o pedir prestado para pagar mientras tanto a sus trabajadores y proveedores. Los productos terminados también pueden inmovilizar dinero: los fabricantes ya han pagado parte de los costos de producción aunque la mercancía siga en el almacén. Un mayor margen de beneficio ayuda, pero no elimina las presiones de financiación. La diferencia entre sectores importa para las acciones de China continental porque las empresas de electrónica que cotizan en bolsa, los fabricantes de automóviles y sus proveedores afrontan condiciones distintas. Para los hogares, el efecto es indirecto: las empresas con beneficios sostenidos y cobros regulares tienen más margen para mantener la producción y la inversión, pero el informe no demuestra que hayan aumentado la contratación o los salarios.",
+          "uncertainty": "La encuesta abarca las empresas industriales que superan el umbral de tamaño de la oficina de estadística. No incluye todas las fábricas ni el sector servicios, y tampoco se limita a las empresas que cotizan en bolsa. La oficina ajusta sus comparaciones interanuales para tener en cuenta los cambios en el conjunto de empresas que informan, por lo que dividir los totales más recientes entre los publicados anteriormente no sustituye esa comparación. El informe tampoco permite saber si la demora en los cobros se concentra en determinadas empresas o refleja un deterioro más general de las condiciones de pago.",
+          "watch": "En la próxima publicación, conviene comparar los márgenes de beneficio con los plazos de cobro y la rotación de los inventarios de productos terminados. Para cada empresa que cotiza con acciones de clase A, lo importante es comprobar si el flujo de efectivo de las actividades de operación respalda los beneficios declarados y si la dirección explica los cambios en los pagos de clientes o en los inventarios.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Variación de la renta disponible real"
+              "label": "Beneficios industriales acumulados en el año"
             },
             {
               "id": "m2",
-              "label": "Variación del gasto nominal de los hogares"
+              "label": "Crecimiento de los beneficios industriales acumulados en el año"
             },
             {
               "id": "m3",
-              "label": "Variación del gasto real de los hogares, redondeada"
+              "label": "Crecimiento de los beneficios industriales en el último mes"
             },
             {
               "id": "m4",
-              "label": "Variación mensual de los precios del consumo"
+              "label": "Ingresos operativos industriales acumulados en el año"
             },
             {
               "id": "m5",
-              "label": "Inflación interanual del consumo sin alimentos ni energía"
+              "label": "Variación interanual del margen de beneficio acumulado en el año"
+            },
+            {
+              "id": "m6",
+              "label": "Crecimiento de los beneficios acumulados en el año en la fabricación de automóviles"
+            },
+            {
+              "id": "m7",
+              "label": "Crecimiento interanual de las cuentas por cobrar al cierre del mes"
+            },
+            {
+              "id": "m8",
+              "label": "Crecimiento interanual de los inventarios de productos terminados al cierre del mes"
             }
           ]
         }
       ]
     },
     "ja": {
-      "status": "今回は米国と中国の動きを取り上げます。各記事の公表日をご確認ください。最近の企業報告は、背景を理解するための解説として紹介しています。",
+      "status": "今回は米国と中国の動きを取り上げます。各記事の公表日をご確認ください。最近の企業報告は、背景を理解するための解説として掲載しています。",
       "marketSummary": {
-        "us": "終値データには確認できなかったものがあります。確認できた指数は、それぞれの取引日付のデータを掲載しています。",
-        "cn": "終値データには確認できなかったものがあります。確認できた指数は、それぞれの取引日付のデータを掲載しています。"
+        "us": "終値を確認できなかった指数があります。確認できた指数は、それぞれの取引日を付けて掲載しています。",
+        "cn": "終値を確認できなかった指数があります。確認できた指数は、それぞれの取引日を付けて掲載しています。"
       },
       "stories": [
         {
-          "id": "f1",
-          "title": "中国の工業企業は増益、売掛金の回収は遅く",
-          "summary": "中国国家統計局によると、工業企業の利益は増えました。電子機器メーカーが増益となる一方、自動車メーカーは減益でした。",
-          "impact": "会計上の利益が増えると事業拡大の資金を調達しやすくなることがありますが、取引先からの入金が遅くなると、供給業者は手元資金が不足するおそれがあります。",
-          "what": "この統計は、国が定める売上高の基準を上回る工業企業が対象で、上場メーカーに限りません。累計利益は営業収入を上回るペースで増え、直近月の利益も前年同月を上回りました。全体の数字よりも、業種別の内訳を見ると違いがよく分かります。コンピューターや通信機器などの電子機器メーカーでは利益が大きく伸びましたが、自動車メーカーでは減りました。",
-          "why": "メーカーは、取引先から実際に入金される前に売上を計上できます。未回収の代金が積み上がったり、製品が倉庫に長くとどまったりしても、入金を待つ間の人件費や材料費は賄わなければなりません。今回の統計では、売掛金の回収も在庫の回転も遅くなりました。このため、増益が設備投資の拡大、供給業者との取引条件の改善、採用の増加につながるとは限りません。業種による差もあるため、全体の数字だけでは、中国本土の株式市場に上場する個々のメーカーの状況は判断しにくいです。",
-          "uncertainty": "売上高が基準に満たない企業は調査対象外で、対象企業全体の営業キャッシュフローも公表されていません。統計局は調査対象企業の入れ替わりを調整したうえで前年と比較しているため、過去に公表された合計額を使っても、比較条件をそろえた伸び率の代わりにはなりません。",
-          "watch": "次回の発表では、回収にかかる日数が短くなり、在庫の回転が速くなるかが注目点です。上場メーカーのキャッシュフロー計算書では、増益が実際の現金収入につながっているかを確認できます。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "工業企業の累計利益"
-            },
-            {
-              "id": "m2",
-              "label": "工業企業の累計利益の伸び率"
-            },
-            {
-              "id": "m3",
-              "label": "工業企業の累計営業収入"
-            },
-            {
-              "id": "m4",
-              "label": "工業企業の累計営業収入の伸び率"
-            },
-            {
-              "id": "m5",
-              "label": "工業企業の直近月の利益の伸び率"
-            },
-            {
-              "id": "m6",
-              "label": "電子機器製造業の累計利益の伸び率"
-            },
-            {
-              "id": "m7",
-              "label": "自動車製造業の累計利益の増減率"
-            },
-            {
-              "id": "m8",
-              "label": "月末の売掛金残高の伸び率"
-            }
-          ]
-        },
-        {
           "id": "f2",
-          "title": "米国のモノの貿易赤字が拡大、輸入の伸びが輸出を上回る",
-          "summary": "米国勢調査局の速報では、輸入の伸びが輸出を上回り、卸売業と小売業の在庫も増えました。",
-          "impact": "売れ行き以上のペースで在庫が積み上がれば、企業の保管費や資金調達費が増える可能性があります。",
-          "what": "モノの貿易赤字は、商品の輸入額から輸出額を差し引いたドル建ての金額です。輸出額は増えましたが、輸入額の増加のほうが大きかったため、赤字は拡大しました。同じ発表では、卸売業と小売業の月末在庫が前月末より増えたと推計されました。在庫は商品の個数や量ではなく、ドル建ての金額で示されています。",
-          "why": "倉庫に商品が増えるのは、企業が売上の回復を見込んでいるためかもしれません。供給の途絶に備えている場合も、単に売れ残っている場合もあります。この違いは家計にも関わります。計画的に確保した在庫は店頭での品切れを防げますが、売れ残りが増えると、いずれ値下げや仕入れ先への発注減につながることがあります。モノの貿易赤字の拡大は経済成長率の推計に関係しますが、それだけで国内需要が弱まったとは言えません。",
-          "uncertainty": "速報値には季節調整が施されていますが、価格変動は調整されていません。輸入額の増加が数量の増加によるものか、価格の上昇によるものかは分かりません。また、この貿易収支にはサービスが含まれていません。",
-          "watch": "貿易統計の本発表で速報値からの変化を確認し、小売売上高が在庫の増加に追いつくか、それとも在庫が積み上がり続けるかに注目です。",
+          "title": "米国の財貿易赤字が拡大、輸入額の伸びが輸出額を上回る",
+          "summary": "米国勢調査局の速報によると、ドルで見た輸入額の増加幅が輸出額の増加幅を上回り、財の貿易赤字が拡大しました。",
+          "impact": "貿易赤字の拡大と在庫の増加で、経済成長の実態が読み取りにくくなります。輸入品は売上を支えたり倉庫の在庫を増やしたりしますが、国内で生産されたものではないためです。",
+          "what": "この報告は、サービスを含まないモノの貿易を集計し、卸売業者と小売業者が月末に保有する商品の金額を別に推計しています。輸出額も増えているため、赤字が拡大したのは輸出が落ち込んだからではなく、輸入額の増加幅のほうが大きかったためです。卸売在庫と小売在庫も前月から増えました。貿易額と在庫額は季節による変動を調整していますが、物価の変動は調整していません。今回の発表は速報値で、貿易統計の全体版ではありません。",
+          "why": "国内総生産（GDP）の計算では、支出や在庫にすでに含まれる輸入品を国内の生産として数えないよう、輸入額を差し引きます。ただし、この計算上の扱いは、輸入の増加そのものが悪いという意味ではありません。輸入した設備は事業拡大に役立ち、輸入した商品は小売業者の品ぞろえを支えます。企業にとって大切なのは、増えた在庫が需要に見合っているかどうかです。販売が在庫の増加に見合って伸びれば、品ぞろえの充実は売上高を支え、品切れを減らすのに役立ちます。販売が追いつかなければ、小売業者は値下げや次回の発注削減を迫られることがあり、卸売業者は売れ残った商品に資金を取られます。そのため、在庫は販売の動きと合わせて見ると実態をつかみやすくなります。",
+          "uncertainty": "ドルで見た金額が増えても、実際の取引量がどの程度変わったかは分かりません。速報値は改定されることがあり、財の貿易収支にサービスは含まれません。輸入額の増加が需要の強まり、出荷時期、価格上昇のどれによるものか、あるいはそれらが重なった結果なのかは、この発表だけでは分かりません。貿易や在庫が実質経済成長にどの程度寄与したかも、まだ判断できません。",
+          "watch": "財とサービスを含む貿易統計の全体版では、速報値の改定とサービス収支が注目点です。その後の売上高と在庫売上高比率を合わせて見ると、商品が流通の各段階を順調に通過しているのか、それとも販売が追いつかず在庫が積み上がっているのかを見極める手がかりになります。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "直近月の財貿易赤字額"
+              "label": "財の貿易赤字額"
             },
             {
               "id": "m2",
-              "label": "前月の財貿易赤字額"
+              "label": "財の貿易赤字額の前月からの変化"
             },
             {
               "id": "m3",
@@ -1029,127 +703,84 @@
             },
             {
               "id": "m5",
-              "label": "卸売在庫の増減率"
+              "label": "卸売在庫の前月からの変化"
             },
             {
               "id": "m6",
-              "label": "小売在庫の増減率"
+              "label": "小売在庫の前月からの変化"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "中国国務院、株式市場の下支え強化を求める",
-          "summary": "中国国務院は、市場を安定させる手段を強化し、配当や自社株買いを増やすとともに、機関投資家の長期資金が市場に入りやすくするよう求めました。",
-          "impact": "株が売り込まれる局面で誰が買い手となって取引を支えるかや、上場企業が手元資金をどう使うかが変わる可能性があります。ただし、会合の発表では、どの措置をいつ実施するかは示されていません。",
-          "what": "会合の発表では、既存の措置をより有効に使い、追加策を準備するよう求めました。政府の支援を受ける投資家が市場の安定に果たす役割を強め、保険資金や企業年金、社会保障基金が市場に投資しやすくなるようルールを整える案も示しました。また、会計不正や不適切な保有株の売却を取り締まるよう求めました。今回は政策の方向性を示したもので、新たな資金がすでに市場に入ったという発表ではありません。",
-          "why": "長期投資家がいると、ほかの投資家が売りに回るときでも取引が成立しやすくなりますが、損失のリスクがなくなるわけではありません。配当と自社株買いの仕組みは異なります。配当では株主が直接現金を受け取り、自社株買いでは企業が手元資金を使って自社の株式を買い戻します。投資信託などを通じて株式に投資する家計や、株式を発行して資金を調達する企業への長期的な影響は、ルールが実際の買い付けや株主還元、情報開示をどう変えるかに左右されます。",
-          "uncertainty": "会合の発表では、新たな資金の規模や買い付けの時期、対象となる条件は示されていません。金曜日の株価上昇だけでは、投資家が何らかの措置を織り込んでいたのか、織り込んでいたとすればどの措置だったのかは分かりません。",
-          "watch": "具体的な実施ルールや、機関投資家による買い付けの開示が注目点です。自社株買いについては、企業の開示資料で、発表された取得枠と実際に買い付けた実績を区別して見ることが大切です。",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "米国の家計支出、物価上昇を除くとほぼ横ばい",
-          "summary": "先に公表された家計関連の統計では、家計の購買力が高まった一方、物価変動を除いた実質支出はほぼ横ばいでした。",
-          "impact": "小売業やサービス業にとって、ドル建ての支出額が増えただけでは、顧客が商品やサービスをより多く買ったとは言えません。",
-          "what": "米経済分析局によると、個人にかかる税金を差し引いた後に家計に残る可処分所得は、物価変動を除いても増えました。ドル建ての家計支出は増え、その伸びの大半をサービスが占めました。実質支出は推計上わずかに減りましたが、公表された伸び率の表では端数処理により横ばいとなりました。個人所得全体の増加には、雇用者報酬や給付、資産からの所得が寄与したとされています。",
-          "why": "物価が上がるときは、支払った金額と実際に買った商品やサービスの量を区別することが重要です。家計は同じ内容の買い物でも支払額が増えることがあり、企業は販売量が増えなくても売上高が伸びることがあります。税引き後の実質所得が増えれば、今後の出費に対応したり、貯蓄を立て直したりしやすくなりますが、今回の統計では実質支出のすぐの増加にはつながりませんでした。食品とエネルギーを除く個人消費支出物価指数を見ると、これらの品目の値動きに左右されにくい形で物価上昇を捉えられます。",
-          "uncertainty": "メディケアの保険料の例外的な払い戻しが社会給付の増加に寄与したため、所得の伸びのうち、その分が今後も続くとは限りません。数値は全国の推計値で、後から改定される可能性があり、所得の伸びが世帯ごとにどう分布したかは分かりません。",
-          "watch": "継続的に得られる賃金収入の動きとともに、実質支出が上向くかが注目点です。次回の発表では、直近の支出の推計値が改定されるか、前月比で見た物価の上昇ペースがさらに鈍るかも焦点です。",
+          "title": "中国の工業企業は増益、業種によって明暗",
+          "summary": "中国国家統計局によると、一定規模以上の工業企業の利益が増えました。電子機器メーカーが増益だった一方、自動車メーカーは減益でした。",
+          "impact": "企業全体で収益性が改善すれば、メーカーには投資の余地が生まれます。ただ、売掛金と製品在庫も増えており、利益を上げることと、実際に資金を回収できることは別の問題です。",
+          "what": "今回の発表では、直近月の利益の伸びと年初からの累計実績を分けて示しています。累計の利益率は改善しました。統計局の指標で見ると、対象企業では売上高に対して手元に残る利益の割合が高まったということです。業種別では、コンピューター・通信機器などの電子機器製造業で利益が大きく伸びた一方、自動車製造業では利益が減りました。集計時点の売掛金と製品在庫はいずれも前年を上回り、統計局によると、代金の回収にも製品在庫がはけるまでにも、平均して以前より時間がかかりました。",
+          "why": "メーカーは、取引先から代金を受け取る前でも、売上や利益を計上できます。入金が遅くなると、その間の従業員の給与や仕入れ先への支払いを、手元資金や借り入れでまかなわなければならないことがあります。製品在庫にも資金が取られます。商品がまだ売れていなくても、製造費用の一部はすでに支払っているからです。利益率の改善はプラス材料ですが、資金繰りの負担がなくなるわけではありません。こうした業種ごとの差は、中国本土の株式市場にも関係します。上場する電子機器メーカーや自動車メーカー、それぞれの部品などの供給企業が置かれている状況は異なるためです。家計への影響は間接的です。安定して利益を上げ、代金を着実に回収できる企業は生産や投資を維持しやすくなりますが、この報告から採用が増えたり賃金が上がったりしたとは言えません。",
+          "uncertainty": "調査対象は、統計局が定めた規模基準を上回る工業企業です。すべての工場やサービス業を対象としているわけではなく、上場企業だけに限った調査でもありません。統計局は調査対象企業の入れ替わりを調整したうえで前年比を算出しているため、今回の集計額を過去に公表された集計額で割っても、同じ比較にはなりません。また、代金回収の遅れが特定の企業に集中しているのか、支払い条件が広く悪化しているのかも、この報告だけでは分かりません。",
+          "watch": "次回の発表では、利益率とあわせて、売掛金の回収にかかる期間や製品在庫の回転状況が注目点です。個別の中国Ａ株では、公表された利益が営業キャッシュフローにも裏付けられているか、取引先からの入金や在庫の変化について経営陣が説明しているかが確認点です。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "実質可処分所得の増減率"
+              "label": "工業企業の年初来累計利益"
             },
             {
               "id": "m2",
-              "label": "名目家計支出の増減率"
+              "label": "工業企業の年初来累計利益の前年同期比増減率"
             },
             {
               "id": "m3",
-              "label": "実質家計支出の増減率（端数処理後）"
+              "label": "工業企業の直近月の利益増減率"
             },
             {
               "id": "m4",
-              "label": "個人消費支出物価指数の前月比"
+              "label": "工業企業の年初来累計売上高"
             },
             {
               "id": "m5",
-              "label": "個人消費支出物価指数の前年比（食品・エネルギーを除く）"
+              "label": "年初来累計の利益率の前年同期からの変化"
+            },
+            {
+              "id": "m6",
+              "label": "自動車製造業の年初来累計利益の前年同期比増減率"
+            },
+            {
+              "id": "m7",
+              "label": "月末の売掛金残高の前年同月比増減率"
+            },
+            {
+              "id": "m8",
+              "label": "月末の製品在庫の前年同月比増減率"
             }
           ]
         }
       ]
     },
     "pt": {
-      "status": "Esta edição cobre acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação: os relatórios empresariais recentes são apresentados para ajudar a entender o contexto.",
+      "status": "Esta edição reúne notícias dos Estados Unidos e da China. Confira a data de publicação de cada notícia. Relatórios recentes de empresas são apresentados para ajudar a entender o contexto.",
       "marketSummary": {
-        "us": "Alguns dados de fechamento não puderam ser confirmados. Cada índice com dados disponíveis mantém a data do pregão a que se refere.",
-        "cn": "Alguns dados de fechamento não puderam ser confirmados. Cada índice com dados disponíveis mantém a data do pregão a que se refere."
+        "us": "Alguns dados de fechamento não puderam ser verificados. Cada índice com dados disponíveis mantém a data do pregão a que se refere.",
+        "cn": "Alguns dados de fechamento não puderam ser verificados. Cada índice com dados disponíveis mantém a data do pregão a que se refere."
       },
       "stories": [
         {
-          "id": "f1",
-          "title": "Lucro industrial da China sobe, mas clientes demoram mais para pagar",
-          "summary": "O órgão de estatísticas da China registrou alta no lucro industrial: os fabricantes de eletrônicos lucraram mais, enquanto os lucros das montadoras caíram.",
-          "impact": "Lucros contábeis maiores podem facilitar o financiamento da expansão, mas atrasos nos pagamentos dos clientes podem deixar os fornecedores com pouco dinheiro em caixa.",
-          "what": "O relatório abrange empresas industriais com receita acima de um limite nacional, não apenas fabricantes com ações em bolsa. O lucro acumulado cresceu mais que a receita operacional, e o lucro do mês mais recente também subiu em relação ao mesmo mês do ano anterior. O detalhamento por setor diz mais que o resultado geral: os lucros dos fabricantes de computadores, equipamentos de comunicação e outros aparelhos eletrônicos cresceram com bem mais força, enquanto os das montadoras caíram.",
-          "why": "Um fabricante pode registrar uma venda antes de o cliente pagar. Se as contas a receber se acumulam ou os produtos acabados ficam mais tempo no estoque, a empresa ainda precisa pagar salários e materiais enquanto espera o dinheiro entrar. O relatório mostrou que os pagamentos demoraram mais e que o giro dos estoques ficou mais lento. Por isso, o aumento dos lucros não significa necessariamente mais gastos com equipamentos, melhores condições para fornecedores ou mais contratações. As diferenças entre setores também fazem com que o resultado geral diga pouco sobre um fabricante específico com ações do tipo A.",
-          "uncertainty": "A pesquisa exclui empresas com receita abaixo do limite e não informa o fluxo de caixa operacional consolidado. O órgão ajusta a comparação com o ano anterior para levar em conta mudanças no conjunto de empresas pesquisadas. Por isso, os totais publicados anteriormente não substituem as taxas de crescimento calculadas em bases comparáveis.",
-          "watch": "Na próxima divulgação, veja se os prazos de recebimento encurtam e se os estoques giram mais rápido. Nas demonstrações de fluxo de caixa dos fabricantes com ações em bolsa, procure sinais de que os lucros maiores estão se convertendo em dinheiro em caixa.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Lucro industrial acumulado"
-            },
-            {
-              "id": "m2",
-              "label": "Crescimento do lucro industrial acumulado"
-            },
-            {
-              "id": "m3",
-              "label": "Receita operacional industrial acumulada"
-            },
-            {
-              "id": "m4",
-              "label": "Crescimento da receita operacional industrial acumulada"
-            },
-            {
-              "id": "m5",
-              "label": "Crescimento do lucro industrial no mês mais recente"
-            },
-            {
-              "id": "m6",
-              "label": "Crescimento do lucro acumulado na fabricação de eletrônicos"
-            },
-            {
-              "id": "m7",
-              "label": "Variação do lucro acumulado na fabricação de veículos automotores"
-            },
-            {
-              "id": "m8",
-              "label": "Crescimento das contas a receber no fim do mês"
-            }
-          ]
-        },
-        {
           "id": "f2",
-          "title": "Déficit dos Estados Unidos no comércio de bens aumenta com importações crescendo mais que exportações",
-          "summary": "O relatório preliminar do Escritório do Censo mostrou que as importações cresceram mais que as exportações e que os estoques do atacado e do varejo aumentaram.",
-          "impact": "As empresas podem ter custos maiores de armazenagem e financiamento se os estoques crescerem mais rápido que as compras dos clientes.",
-          "what": "O déficit no comércio de bens é o valor, em dólares, das importações de mercadorias menos o das exportações. Ele aumentou mesmo com a alta das exportações, pois o valor das mercadorias que entraram no país cresceu mais. O mesmo relatório estimou que atacadistas e varejistas encerraram o mês com estoques maiores que os do mês anterior. Esses estoques são medidos em dólares, não em quantidade de produtos.",
-          "why": "O acúmulo de mercadorias nos depósitos pode significar que as empresas esperam vender mais, querem se proteger de interrupções no fornecimento ou simplesmente não conseguiram vender o que tinham em estoque. A diferença importa para as famílias: estoques planejados podem manter as prateleiras abastecidas, enquanto mercadorias encalhadas podem acabar levando a descontos ou a menos pedidos aos fornecedores. O aumento do déficit no comércio de bens é relevante para as estimativas de crescimento econômico, mas, por si só, não mostra que a demanda interna enfraqueceu.",
-          "uncertainty": "As estimativas são preliminares e levam em conta padrões sazonais, mas não variações de preços. Elas não mostram se a alta das importações veio de volumes maiores ou de preços mais altos. O saldo do comércio de bens não inclui serviços.",
-          "watch": "Compare o relatório completo de comércio exterior com as estimativas preliminares. Depois, veja se as vendas no varejo acompanham o aumento dos estoques ou se as mercadorias continuam se acumulando.",
+          "title": "Déficit comercial de bens dos EUA aumenta porque importações crescem mais que exportações",
+          "summary": "A divulgação preliminar do Escritório do Censo dos EUA mostrou que, em dólares, as importações cresceram mais que as exportações, ampliando o déficit comercial de bens.",
+          "impact": "O déficit maior e o aumento dos estoques dificultam a leitura do crescimento econômico: as importações podem abastecer as vendas ou encher os depósitos sem representar produção no país.",
+          "what": "O relatório mede o comércio de bens físicos e estima separadamente o valor das mercadorias em estoque no atacado e no varejo no fim do mês. As exportações de bens cresceram. O déficit aumentou não porque as exportações caíram, mas porque o valor das importações subiu mais. Os estoques no atacado e no varejo também cresceram em relação ao mês anterior. Os valores do comércio e dos estoques têm ajuste sazonal, mas não descontam as variações de preços. A divulgação traz estimativas preliminares, não o balanço completo do comércio exterior.",
+          "why": "As importações são subtraídas no cálculo do produto interno bruto para evitar que bens produzidos no exterior sejam contados como produção do país quando já aparecem nos gastos ou nos estoques. Essa regra contábil não significa que o aumento das importações seja ruim por si só: equipamentos importados podem ajudar uma empresa a expandir suas atividades, e mercadorias importadas podem abastecer o varejo. Para as empresas, a questão é saber se o estoque extra corresponde à demanda. Se as vendas acompanharem o aumento dos estoques, prateleiras mais cheias podem ajudar a sustentar a receita e reduzir a falta de produtos. Caso contrário, os varejistas podem ter de dar descontos ou reduzir os próximos pedidos, enquanto os atacadistas ficam com dinheiro parado em mercadorias que ainda não venderam. Por isso, os dados de estoque são mais úteis quando analisados junto com os de vendas.",
+          "uncertainty": "Um aumento em dólares não mostra quanto mudou a quantidade de bens negociados. Os dados preliminares podem ser revisados, e o saldo do comércio de bens não inclui serviços. A divulgação não esclarece se a alta das importações reflete demanda mais forte, o calendário dos embarques, preços mais altos ou uma combinação desses fatores. Também não determina a contribuição do comércio ou dos estoques para o crescimento econômico descontada a inflação.",
+          "watch": "Acompanhe a divulgação completa do comércio de bens e serviços para conferir eventuais revisões e o saldo de serviços. Compare os próximos dados de vendas e a relação entre estoques e vendas para ver se as mercadorias estão circulando pela cadeia de fornecimento ou se estão se acumulando mais rápido do que as empresas conseguem vendê-las.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Déficit no comércio de bens no mês mais recente"
+              "label": "Déficit comercial de bens"
             },
             {
               "id": "m2",
-              "label": "Déficit no comércio de bens no mês anterior"
+              "label": "Variação mensal do déficit comercial de bens"
             },
             {
               "id": "m3",
@@ -1161,186 +792,144 @@
             },
             {
               "id": "m5",
-              "label": "Variação dos estoques no atacado"
+              "label": "Variação mensal dos estoques no atacado"
             },
             {
               "id": "m6",
-              "label": "Variação dos estoques no varejo"
+              "label": "Variação mensal dos estoques no varejo"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Conselho de Estado da China pede mais apoio ao mercado de ações",
-          "summary": "O governo chinês defendeu mecanismos mais fortes para estabilizar o mercado, mais dividendos e recompras de ações, e mais facilidade para que fundos de investidores institucionais de longo prazo entrem no mercado.",
-          "impact": "As medidas podem mudar quem dá liquidez ao mercado em momentos de venda intensa e como as empresas com ações em bolsa usam seu caixa. O comunicado, porém, não diz quais medidas serão adotadas nem quando.",
-          "what": "O comunicado da reunião defendeu um melhor uso das medidas existentes e a preparação de novas políticas. Propôs reforçar o papel dos investidores com respaldo estatal na estabilização do mercado e aprimorar as regras para a entrada de recursos de seguradoras, planos de previdência empresarial e fundos de seguridade social. Também pediu fiscalização e punição para fraudes financeiras e reduções irregulares de participações acionárias. O comunicado indicou o rumo da política, mas não anunciou que novos recursos já tivessem entrado no mercado.",
-          "why": "Investidores de longo prazo podem facilitar as negociações quando outros investidores estão vendendo, mas sua presença não elimina o risco de perdas. As propostas de dividendos e recompras funcionam de maneiras diferentes: os dividendos colocam dinheiro diretamente nas mãos dos acionistas, enquanto as recompras usam o caixa da empresa para adquirir suas próprias ações. Para as famílias que têm exposição à bolsa por meio de fundos e para as empresas que captam recursos emitindo ações, os efeitos duradouros dependem de como as regras influenciam as compras efetivas, os pagamentos aos acionistas e a divulgação de informações.",
-          "uncertainty": "O comunicado não informa valores de novos recursos, cronograma de compras nem critérios de elegibilidade. A alta de sexta-feira não permite saber se os investidores já levavam alguma dessas medidas em conta nos preços, nem quais.",
-          "watch": "Acompanhe as regras de implementação, as divulgações de compras por investidores institucionais e os documentos que distinguem autorizações de recompra anunciadas de compras efetivamente realizadas.",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "Gastos das famílias nos Estados Unidos quase não mudam após ajuste pela inflação",
-          "summary": "O relatório anterior sobre as famílias mostrou alta no poder de compra, enquanto os gastos ajustados pela inflação ficaram praticamente estáveis.",
-          "impact": "Para varejistas e prestadores de serviços, o aumento do gasto em dólares não é sinal de que os clientes compraram mais.",
-          "what": "O Escritório de Análise Econômica constatou que a renda disponível, ou seja, o que sobra da renda das famílias após os impostos pessoais, cresceu mesmo descontando a inflação. As famílias gastaram mais em dólares, e os serviços responderam pela maior parte da alta. A estimativa sem arredondamento mostrou uma leve queda nos gastos reais, mas a tabela publicada registrou estabilidade após o arredondamento. O relatório atribui a alta mais ampla da renda pessoal a remunerações, benefícios e rendimentos de ativos.",
-          "why": "Quando os preços sobem, é importante distinguir quanto se gasta em dólares de quanto se compra em bens e serviços. Uma família pode pagar mais pela mesma cesta de compras, e uma empresa pode faturar mais sem aumentar o volume de vendas. Uma renda maior após impostos e descontada a inflação pode ajudar as famílias a arcar com despesas futuras ou recompor suas economias, mas, neste relatório, não veio acompanhada de aumento imediato nos gastos reais. O índice de preços do consumo que exclui alimentos e energia oferece uma leitura da inflação menos afetada pelas oscilações de preços nessas categorias.",
-          "uncertainty": "Um reembolso excepcional de prêmios do Medicare contribuiu para a alta dos benefícios sociais. Por isso, não se deve presumir que todo o ganho de renda vá se repetir. Os dados são estimativas nacionais sujeitas a revisão e não mostram como os ganhos se distribuíram entre as famílias.",
-          "watch": "Veja se os gastos reais ganham força junto com a renda regular do trabalho e se a próxima divulgação revisa a estimativa mais recente de gastos ou mostra nova desaceleração na alta mensal dos preços.",
+          "title": "Lucros da indústria chinesa sobem, mas variam por setor",
+          "summary": "O órgão de estatísticas da China registrou aumento dos lucros nas empresas industriais de maior porte, com alta entre os fabricantes de eletrônicos e queda entre as montadoras.",
+          "impact": "A melhora da rentabilidade no conjunto da indústria pode dar às empresas mais espaço para investir. Mas, com mais valores a receber e mais produtos acabados em estoque, é preciso olhar separadamente para o dinheiro que de fato entra no caixa.",
+          "what": "A divulgação separa o crescimento dos lucros no mês mais recente dos resultados acumulados desde o início do ano. A margem de lucro acumulada melhorou: pelo critério do órgão, uma parcela maior da receita de vendas ficou como lucro nas empresas pesquisadas. Os lucros cresceram fortemente na fabricação de computadores, equipamentos de comunicação e outros produtos eletrônicos, mas caíram na fabricação de automóveis. Na data de referência do relatório, as contas a receber e os estoques de produtos acabados estavam acima do nível do mesmo período do ano anterior. Segundo o órgão, as empresas levaram mais tempo, em média, para receber dos clientes e renovar seus estoques.",
+          "why": "Um fabricante pode registrar uma venda e reconhecer o lucro antes de receber do cliente. Se os clientes demorarem mais para pagar, o fabricante pode ter de usar o próprio caixa ou tomar empréstimos para pagar funcionários e fornecedores enquanto espera. Os estoques de produtos acabados também podem prender dinheiro: as empresas já arcaram com parte dos custos de produção, mesmo que os produtos ainda não tenham sido vendidos. Uma margem de lucro maior ajuda, mas não elimina a pressão sobre o caixa. A diferença entre os setores importa para as ações da China continental porque as empresas de eletrônicos, as montadoras e seus fornecedores listados em bolsa enfrentam condições diferentes. Para as famílias, os efeitos são indiretos: empregadores com lucros sustentáveis e pagamentos de clientes em dia têm mais flexibilidade para manter a produção e os investimentos, mas o relatório não mostra se houve aumento nas contratações ou nos salários.",
+          "uncertainty": "A pesquisa abrange empresas industriais acima do limite de porte definido pelo órgão. Ela não cobre todas as fábricas nem o setor de serviços e não se limita a empresas listadas em bolsa. O órgão ajusta as comparações com o ano anterior para levar em conta mudanças no conjunto de empresas pesquisadas. Por isso, dividir os totais mais recentes pelos publicados antes não substitui a comparação oficial. O relatório também não mostra se a demora nos recebimentos se concentra em determinadas empresas ou reflete uma piora mais ampla nas condições de pagamento.",
+          "watch": "Na próxima divulgação, compare as margens de lucro com os prazos de recebimento e o giro dos estoques de produtos acabados. Ao analisar empresas com ações da classe A, veja se o fluxo de caixa operacional confirma os lucros divulgados e se a administração explica as mudanças nos pagamentos dos clientes ou nos estoques.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Variação da renda disponível real"
+              "label": "Lucro da indústria acumulado no ano"
             },
             {
               "id": "m2",
-              "label": "Variação nominal dos gastos das famílias"
+              "label": "Crescimento do lucro da indústria no acumulado do ano"
             },
             {
               "id": "m3",
-              "label": "Variação real dos gastos das famílias, com arredondamento"
+              "label": "Crescimento do lucro da indústria no mês mais recente"
             },
             {
               "id": "m4",
-              "label": "Variação mensal dos preços do consumo"
+              "label": "Receita operacional da indústria acumulada no ano"
             },
             {
               "id": "m5",
-              "label": "Inflação anual do consumo, excluindo alimentos e energia"
+              "label": "Variação da margem de lucro acumulada no ano ante o mesmo período do ano anterior"
+            },
+            {
+              "id": "m6",
+              "label": "Crescimento do lucro da indústria automobilística no acumulado do ano"
+            },
+            {
+              "id": "m7",
+              "label": "Crescimento das contas a receber no fim do mês ante o mesmo mês do ano anterior"
+            },
+            {
+              "id": "m8",
+              "label": "Crescimento dos estoques de produtos acabados no fim do mês ante o mesmo mês do ano anterior"
             }
           ]
         }
       ]
     },
     "zh-TW": {
-      "status": "本期涵蓋美國與中國的最新動態。請留意各篇的發布日期；近期的企業報告用於說明背景。",
+      "status": "本期涵蓋美國與中國的經濟動態。請留意各項資料的發布日期；近期發布的公司報告在本期用於解說背景。",
       "marketSummary": {
-        "us": "部分收盤資料無法查證。可取得資料的指數均保留各自的交易日期。",
-        "cn": "部分收盤資料無法查證。可取得資料的指數均保留各自的交易日期。"
+        "us": "部分收盤資料未能核實。可取得資料的指數均保留各自的交易日期。",
+        "cn": "部分收盤資料未能核實。可取得資料的指數均保留各自的交易日期。"
       },
       "stories": [
         {
-          "id": "f1",
-          "title": "中國工業利潤成長，但收款變慢",
-          "summary": "中國國家統計局公布，工業企業利潤成長，其中電子設備製造商的利潤上升，汽車製造商的利潤則下滑。",
-          "impact": "帳面利潤增加，可能讓企業更容易籌措擴張所需的資金；但如果客戶付款變慢，供應商仍可能面臨現金短缺。",
-          "what": "這份統計涵蓋達到全國統一營收門檻的工業企業，不限於上市製造商。累計利潤的增幅高於營業收入，最新月份的利潤也較去年同期增加。分產業的表現比整體數字更能說明情況：電腦、通訊及其他電子設備製造商的利潤明顯成長，汽車製造商的利潤則下滑。",
-          "why": "製造商可以在客戶實際付款前認列營收。如果未收回的貨款愈積愈多，或製成品在倉庫放得更久，企業在等現金入帳時，仍得支付薪資和材料費。這份統計顯示，收款和存貨周轉都變慢了，因此利潤上升不見得會帶來更多設備支出、更有利於供應商的交易條件，或更多聘僱。各產業的表現也不同，不能只憑整體數字判斷個別Ａ股製造商的情況。",
-          "uncertainty": "這項調查不涵蓋未達營收門檻的企業，也沒有公布整體的營業活動現金流量。統計局會因應納入統計的企業變動，調整與去年同期的比較基準，因此不能用先前公布的總額取代按可比口徑計算的成長率。",
-          "watch": "留意下次公布的資料是否顯示收款時間縮短、存貨周轉加快，並從上市製造商的現金流量表觀察增加的利潤是否真的帶來更多現金。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "工業企業累計利潤"
-            },
-            {
-              "id": "m2",
-              "label": "工業企業累計利潤成長率"
-            },
-            {
-              "id": "m3",
-              "label": "工業企業累計營業收入"
-            },
-            {
-              "id": "m4",
-              "label": "工業企業累計營業收入成長率"
-            },
-            {
-              "id": "m5",
-              "label": "最新月份工業企業利潤年增率"
-            },
-            {
-              "id": "m6",
-              "label": "電子設備製造業累計利潤成長率"
-            },
-            {
-              "id": "m7",
-              "label": "汽車製造業累計利潤變動"
-            },
-            {
-              "id": "m8",
-              "label": "月底應收帳款成長率"
-            }
-          ]
-        },
-        {
           "id": "f2",
-          "title": "美國貨品進口增幅超過出口，貿易逆差擴大",
-          "summary": "美國人口普查局的初估報告顯示，貨品進口增幅超過出口，批發商和零售商的存貨也增加。",
-          "impact": "如果存貨累積得比商品賣出去還快，企業的倉儲和融資成本可能上升。",
-          "what": "貨品貿易逆差是以美元計算的貨品進口金額減去出口金額。雖然出口增加，但進口金額增加得更多，因此逆差擴大。這份報告也估計，批發商和零售商的月底存貨都比前個月多。存貨是以美元金額衡量，不是以商品件數或其他實物單位計算。",
-          "why": "倉庫裡的存貨增加，可能是企業預期銷售會好轉、想預防供應中斷，也可能只是商品賣不出去。這對家庭有不同影響：有計畫的備貨有助於讓貨架上有貨可買；賣不掉的庫存則可能讓商家日後降價，或減少向供應商下單。貨品貿易逆差擴大會影響經濟成長估計，但光憑這點不能判定國內需求轉弱。",
-          "uncertainty": "這些初估數據已排除季節因素，但未扣除價格變動的影響，因此無法判斷進口金額增加是因為進口量變多，還是價格上漲。貨品貿易差額也不包含服務貿易。",
-          "watch": "將完整的貿易報告與初估數據相比，再觀察零售銷售能否跟上存貨增幅，或是庫存繼續累積。",
+          "title": "美國貨品進口金額增加得比出口多，貿易逆差擴大",
+          "summary": "美國人口普查局公布的初步估計顯示，以金額計算，貨品進口比出口增加得更多，使貨品貿易逆差擴大。",
+          "impact": "逆差擴大，加上庫存增加，讓經濟成長的情況更難判讀。進口商品可以用來銷售或補充庫存，但不算國內生產。",
+          "what": "這份報告統計實體貨品的貿易情況，並另外估算批發商和零售商在月底持有的商品價值。貨品出口金額也有增加，所以逆差擴大並不是因為出口下滑，而是進口金額增加得更多。批發和零售庫存也都比上個月增加。報告中的貿易金額與庫存價值都已做季節調整，但未扣除價格變動的影響。這次公布的是初步估計，不是完整的貿易統計。",
+          "why": "計算國內生產毛額時，會扣除進口，因為國外生產的貨品若已計入支出或庫存，就不能再算成國內產出。這項計算方式並不表示進口增加本身是壞事：進口設備能幫助企業擴大營運，進口商品則能讓零售商有貨可賣。對企業而言，重點是新增的庫存能不能配合需求。若銷售跟得上，貨架上的商品更充足，有助於增加營收、減少缺貨。若銷售跟不上，零售商可能得降價促銷，或減少下次的訂貨量；批發商的資金則會卡在尚未賣出的商品上。因此，把庫存和銷售放在一起看，更能了解實際情況。",
+          "uncertainty": "金額增加，並不能看出實際交易量變動了多少。初步數字可能修正，貨品貿易差額也不包含服務貿易。這份資料無法確認進口增加是因為需求變強、出貨時間不同、價格上升，還是多種因素同時作用；也還不能確定貿易或庫存對實質經濟成長的貢獻。",
+          "watch": "留意完整的貨品與服務貿易報告是否修正初估，以及服務貿易的差額。對照後續銷售與庫存銷售比，可以看出商品是在供應鏈中順利流轉，還是累積得比企業賣得快。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "最新月份貨品貿易逆差"
+              "label": "貨品貿易逆差"
             },
             {
               "id": "m2",
-              "label": "前月貨品貿易逆差"
+              "label": "貨品貿易逆差月變動"
             },
             {
               "id": "m3",
-              "label": "貨品進口額"
+              "label": "貨品進口金額"
             },
             {
               "id": "m4",
-              "label": "貨品出口額"
+              "label": "貨品出口金額"
             },
             {
               "id": "m5",
-              "label": "批發業存貨變動"
+              "label": "批發庫存月變動"
             },
             {
               "id": "m6",
-              "label": "零售業存貨變動"
+              "label": "零售庫存月變動"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "中國國務院要求加強股市支持措施",
-          "summary": "中國國務院要求強化穩定市場的工具、增加股利發放與庫藏股買回，並讓機構的長期資金更容易進入股市。",
-          "impact": "這些措施可能改變股市出現賣壓時由誰提供流動性，也可能改變上市公司運用現金的方式。不過，會議通報未說明會採取哪些措施，或何時實施。",
-          "what": "會議通報要求更有效運用現有措施，並準備推出更多政策。通報提出要強化有政府支持的投資機構穩定市場的作用，並完善引導保險資金、企業年金和社會保障基金進入股市的規則。通報也要求查處財務造假和違規減持。這是在說明政策方向，不是宣布已有新資金進場。",
-          "why": "其他投資人賣出時，長期投資人有助於讓交易更容易成交，但不能消除虧損風險。發放股利和買回庫藏股的做法不同：現金股利是直接把現金發給股東，庫藏股買回則是公司用現金買回自家股票。對透過基金投資股市的家庭，以及發行股票籌資的企業來說，長期影響取決於規則如何影響實際買進、股利發放與資訊揭露。",
-          "uncertainty": "會議通報沒有交代新增資金的金額、買進時程或適用資格。週五的股市上漲，無法證明股價已反映哪些措施，甚至無法確定是否反映了這些措施。",
-          "watch": "留意後續執行細則、機構買進的揭露資訊，以及能區分已公布的買回授權與實際買回情況的公司申報資料。",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "扣除通膨後，美國家庭支出幾乎持平",
-          "summary": "先前公布的家庭收支報告顯示，家庭購買力提高，但扣除通膨後的支出大致持平。",
-          "impact": "對零售商和服務業者來說，消費金額增加，不代表顧客買了更多商品或服務。",
-          "what": "美國經濟分析局指出，可支配所得，也就是家庭繳納個人稅後可運用的所得，在扣除物價變動後仍有增加。以美元計算，家庭支出上升，增幅主要來自服務支出。按取整前的估計，實質支出略為下滑，但公布的成長率表經取整後顯示持平。報告指出，整體個人所得上升來自勞動報酬、福利給付與資產所得。",
-          "why": "物價上漲時，花了多少錢和買到多少商品或服務是不同的事。家庭買同樣的東西可能要花更多錢，企業也可能在銷量沒增加的情況下提高營收。扣除物價變動後的稅後所得增加，有助於家庭負擔未來開銷或補回儲蓄，但這份報告並未顯示實質支出隨即增加。排除食品和能源的個人消費支出物價指數，則提供另一種觀察通膨的方式，較不受這些類別價格波動的影響。",
-          "uncertainty": "聯邦醫療保險（Medicare）的特殊保費退費推升了社會福利給付，因此不能假設這部分所得增幅還會出現。這些全國性估計日後可能修正，也看不出所得增幅如何分布在不同家庭之間。",
-          "watch": "觀察實質支出是否隨經常性的薪資所得增加而回升，並留意下次發布的資料是否修正最新的支出估計，或顯示物價月增幅進一步放緩。",
+          "title": "中國工業企業利潤上升，但各產業表現不一",
+          "summary": "中國國家統計局公布，達到統計規模門檻的工業企業利潤增加，其中電子製造業利潤上升，汽車製造業利潤下滑。",
+          "impact": "整體獲利改善，可能讓製造商有更多投資空間；但應收帳款和成品庫存都在增加，能否順利收回現金仍是另一回事。",
+          "what": "報告分別列出最新月份的利潤成長情況，以及年初至今的累計表現。累計利潤率有所改善，表示按統計局的計算方式，納入統計的企業從營收中留下的利潤比重提高。分產業來看，電腦、通訊及其他電子設備製造業的利潤大幅成長，汽車製造業的利潤則下滑。截至統計基準日，應收帳款和成品庫存都比去年同期增加。統計局也指出，平均收款時間拉長，庫存周轉也變慢。",
+          "why": "客戶還沒付款，製造商就可能已經認列營收和利潤。若客戶付得更慢，廠商在等待收款期間，可能得動用手頭現金或借款來支付薪資及供應商款項。成品庫存也會占用資金：即使商品還沒賣掉，廠商已經付了部分生產成本。因此，利潤率提高雖然有幫助，卻不代表資金壓力就此消失。產業間的差異對中國大陸股市很重要，因為上市電子公司、車廠及其供應商面對的經營情況並不相同。對家庭而言，影響較間接：如果雇主能維持獲利、穩定收款，就更有餘裕維持生產和投資，但這份報告不能證明雇用人數或薪資已經增加。",
+          "uncertainty": "這項調查涵蓋符合統計局規模門檻的工業企業，並未涵蓋所有工廠或服務業，也不限於上市公司。統計局做年增比較時，會針對納入統計的企業名單變動進行調整，因此不能直接用最新總額除以先前公布的總額來取代官方比較。報告也無法判斷收款變慢是集中在特定企業，還是反映付款條件普遍惡化。",
+          "watch": "下次公布資料時，可對照利潤率、收款所需時間與成品庫存周轉情況。若看個別 A 股，可留意營業活動現金流量是否與帳面獲利相符，以及管理層是否說明客戶付款或庫存的變化。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "實質可支配所得變動"
+              "label": "年初至今累計工業企業利潤"
             },
             {
               "id": "m2",
-              "label": "名目家庭支出變動"
+              "label": "年初至今累計工業企業利潤成長率"
             },
             {
               "id": "m3",
-              "label": "實質家庭支出變動（取整後）"
+              "label": "最新月份工業企業利潤成長率"
             },
             {
               "id": "m4",
-              "label": "個人消費支出物價月變動率"
+              "label": "年初至今累計工業企業營收"
             },
             {
               "id": "m5",
-              "label": "核心個人消費支出物價年增率（不含食品與能源）"
+              "label": "年初至今累計利潤率較去年同期變動"
+            },
+            {
+              "id": "m6",
+              "label": "年初至今累計汽車製造業利潤成長率"
+            },
+            {
+              "id": "m7",
+              "label": "月底應收帳款年增率"
+            },
+            {
+              "id": "m8",
+              "label": "月底成品庫存年增率"
             }
           ]
         }
