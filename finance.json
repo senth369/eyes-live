@@ -1,101 +1,90 @@
 {
   "schemaVersion": 1,
-  "cutoffAt": "2026-12-04T07:19:10.012Z",
-  "generatedAt": "2026-12-04T07:26:16.867Z",
+  "cutoffAt": "2026-12-04T16:59:43.569Z",
+  "generatedAt": "2026-12-04T17:07:28.498Z",
   "model": "gpt-6.2-sol",
   "sources": [
     {
       "id": "src1",
-      "label": "Portfolio Terminal daily US index close",
-      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-3-2026"
-    },
-    {
-      "id": "src2",
-      "label": "FRED broad US equity price index",
+      "label": "FRED daily broad US equity price index",
       "url": "https://fred.stlouisfed.org/series/SP500"
     },
     {
-      "id": "src3",
-      "label": "FRED Nasdaq Composite daily closes",
+      "id": "src2",
+      "label": "FRED daily Nasdaq Composite price index",
       "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
     },
     {
+      "id": "src3",
+      "label": "Xinhua Finance mainland equity closing report",
+      "url": "https://www.cnfin.com/gs-lb/detail/20261204/4504604_1.html"
+    },
+    {
       "id": "src4",
-      "label": "Investing.com Shanghai Composite historical closes",
-      "url": "https://hk.investing.com/indices/shanghai-composite-historical-data"
+      "label": "FX newswire mainland index closing figures",
+      "url": "https://www.fx168news.com/express/fastnews/1479981"
     },
     {
       "id": "src5",
-      "label": "Investing.com CSI benchmark historical closes",
-      "url": "https://hk.investing.com/indices/csi300-historical-data"
+      "label": "Investing daily mainland large-cap index data",
+      "url": "https://cn.investing.com/indices/csi300-historical-data"
     },
     {
       "id": "src6",
-      "label": "US Labor Department weekly unemployment insurance release",
-      "url": "https://oui.doleta.gov/press/2026/120326.pdf"
+      "label": "US Bureau of Labor Statistics archived employment release",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
     },
     {
       "id": "src7",
-      "label": "US Labor Department employment report and release notice",
-      "url": "https://www.dol.gov/newsroom/economicdata/empsit_11062026.pdf"
+      "label": "China National Bureau of Statistics wholesale input price release",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html"
     },
     {
       "id": "src8",
-      "label": "SEC exhibit containing the grocer’s quarterly results",
-      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm"
+      "label": "Automation software quarterly earnings exhibit filed with the SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm"
     },
     {
       "id": "src9",
-      "label": "SEC quarterly filing establishing the preceding fiscal period",
-      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926108926/kr-20260815x10q.htm"
+      "label": "China Ministry of Commerce services trade release",
+      "url": "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_7c028d8e3fd349d6b1a8d91ca3cfc0d5.html"
     },
     {
       "id": "src10",
-      "label": "Cybersecurity issuer’s quarterly earnings release",
-      "url": "https://investors.sentinelone.com/press-releases/news-details/2026/SentinelOne-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+      "label": "Grocery retailer quarterly earnings exhibit filed with the SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm"
     },
     {
       "id": "src11",
-      "label": "CNINFO proposed change of control progress filing",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704009.PDF"
+      "label": "Grocery retailer preceding quarterly filing and fiscal calendar",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926108926/kr-20260815x10q.htm"
     },
     {
       "id": "src12",
-      "label": "CNINFO issuer investor briefing transcript",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-09-11/1225561099.PDF"
-    },
-    {
-      "id": "src13",
-      "label": "CNINFO monthly vehicle production and sales filing",
+      "label": "Mainland automaker production and sales filing",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701659.PDF"
-    },
-    {
-      "id": "src14",
-      "label": "CNINFO automaker quarterly financial filing",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF"
-    },
-    {
-      "id": "src15",
-      "label": "China National Bureau of Statistics purchasing managers release",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html?+target="
     }
   ],
   "markets": [
     {
       "id": "sp500",
-      "sessionDate": null,
-      "close": null,
-      "previousClose": null,
-      "changePercent": null,
-      "sourceIds": []
+      "sessionDate": "2026-12-03",
+      "close": 7405.98,
+      "previousClose": 7401.26,
+      "changePercent": 0.06,
+      "sourceIds": [
+        "src1"
+      ]
     },
     {
       "id": "nasdaq",
-      "sessionDate": null,
-      "close": null,
-      "previousClose": null,
-      "changePercent": null,
-      "sourceIds": []
+      "sessionDate": "2026-12-03",
+      "close": 24773.02,
+      "previousClose": 24689.01,
+      "changePercent": 0.34,
+      "sourceIds": [
+        "src2"
+      ]
     },
     {
       "id": "sse",
@@ -104,26 +93,354 @@
       "previousClose": 3664.02,
       "changePercent": -1.24,
       "sourceIds": [
+        "src3",
         "src4"
       ]
     },
     {
       "id": "csi300",
-      "sessionDate": "2026-12-04",
-      "close": 4005.79,
-      "previousClose": 4059.93,
-      "changePercent": -1.33,
-      "sourceIds": [
-        "src5"
-      ]
+      "sessionDate": null,
+      "close": null,
+      "previousClose": null,
+      "changePercent": null,
+      "sourceIds": []
     }
   ],
   "stories": [
     {
+      "id": "f1",
+      "market": "us",
+      "category": "economy",
+      "publishedOn": "2026-12-04",
+      "company": null,
+      "metrics": [
+        {
+          "id": "m1",
+          "value": -6000,
+          "unit": "count",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src6"
+          ],
+          "evidence": "Establishment survey summary reports the seasonally adjusted change in total nonfarm payrolls."
+        },
+        {
+          "id": "m2",
+          "value": 4,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src6"
+          ],
+          "evidence": "Household survey table, seasonally adjusted unemployment rate row."
+        },
+        {
+          "id": "m3",
+          "value": 0.2,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "mom",
+          "basis": "reported",
+          "sourceIds": [
+            "src6"
+          ],
+          "evidence": "Establishment survey earnings paragraph reports monthly growth in average hourly pay for private nonfarm employees."
+        },
+        {
+          "id": "m4",
+          "value": 3,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src6"
+          ],
+          "evidence": "Establishment survey earnings paragraph reports annual growth in average hourly pay for private nonfarm employees."
+        },
+        {
+          "id": "m5",
+          "value": 144000,
+          "unit": "count",
+          "periodStart": "2026-10-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src6"
+          ],
+          "evidence": "Payroll revision paragraph gives the revised October change in total nonfarm employment."
+        }
+      ],
+      "sourceIds": [
+        "src6"
+      ],
+      "evidence": "The archived November employment release separates employer payrolls from household unemployment, reports continued hourly wage growth, and revises prior payroll gains downward."
+    },
+    {
+      "id": "f2",
+      "market": "cn",
+      "category": "economy",
+      "publishedOn": "2026-12-04",
+      "company": null,
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 41,
+          "unit": "count",
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "Opening paragraph counts products with lower prices than in mid-November."
+        },
+        {
+          "id": "m2",
+          "value": 7,
+          "unit": "count",
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "Opening paragraph counts products with higher prices than in mid-November."
+        },
+        {
+          "id": "m3",
+          "value": 2,
+          "unit": "count",
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "Opening paragraph counts products with unchanged prices versus mid-November."
+        }
+      ],
+      "sourceIds": [
+        "src7"
+      ],
+      "evidence": "The opening tally shows widespread declines from mid-November. Copper and diesel fell in the product table. The methodology defines these as wholesale and distributor selling prices."
+    },
+    {
+      "id": "f3",
+      "market": "us",
+      "category": "earnings",
+      "publishedOn": "2026-12-03",
+      "company": {
+        "name": "UiPath, Inc.",
+        "ticker": "PATH",
+        "exchange": "NYSE"
+      },
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 461446000,
+          "unit": "USD",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "Condensed consolidated statement of operations, fiscal quarter total revenue row."
+        },
+        {
+          "id": "m2",
+          "value": 12,
+          "unit": "percent",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "Quarterly financial highlights report rounded annual revenue growth."
+        },
+        {
+          "id": "m3",
+          "value": 79914000,
+          "unit": "USD",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "Condensed consolidated statement of operations, fiscal quarter operating income row."
+        },
+        {
+          "id": "m4",
+          "value": 97888000,
+          "unit": "USD",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "Condensed consolidated statement of operations, fiscal quarter net income row."
+        },
+        {
+          "id": "m5",
+          "value": 46000000,
+          "unit": "USD",
+          "periodStart": "2026-08-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "Quarterly financial highlights disclose rounded operating cash flow; the cash flow statement itself is year to date."
+        },
+        {
+          "id": "m6",
+          "value": 502000000,
+          "unit": "USD",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2027-01-31",
+          "comparison": "level",
+          "basis": "guidance",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "Financial outlook gives the lower end of next fiscal quarter revenue guidance."
+        },
+        {
+          "id": "m7",
+          "value": 507000000,
+          "unit": "USD",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2027-01-31",
+          "comparison": "level",
+          "basis": "guidance",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "Financial outlook gives the upper end of next fiscal quarter revenue guidance."
+        }
+      ],
+      "sourceIds": [
+        "src8"
+      ],
+      "evidence": "The filed earnings exhibit shows higher quarterly sales and operating income but lower net income against a prior-year tax benefit. The highlights report quarterly operating cash flow, and the outlook flags currency pressure."
+    },
+    {
       "id": "f4",
       "market": "cn",
+      "category": "economy",
+      "publishedOn": "2026-12-03",
+      "company": null,
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 6399390000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Opening paragraph gives the cumulative sum of services exports and imports."
+        },
+        {
+          "id": "m2",
+          "value": 8.7,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Opening paragraph gives annual growth in cumulative services trade."
+        },
+        {
+          "id": "m3",
+          "value": 14,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Opening paragraph gives annual growth in cumulative services exports."
+        },
+        {
+          "id": "m4",
+          "value": 5.5,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Opening paragraph gives annual growth in cumulative services imports."
+        },
+        {
+          "id": "m5",
+          "value": 1355850000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Opening paragraph gives the cumulative services deficit as a positive magnitude."
+        },
+        {
+          "id": "m6",
+          "value": 36.9,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src9"
+          ],
+          "evidence": "Transport section gives annual growth in the combined value of transport service exports and imports."
+        }
+      ],
+      "sourceIds": [
+        "src9"
+      ],
+      "evidence": "The Commerce Ministry's opening breakdown shows faster growth in services exports than imports and a narrower cumulative deficit. The transport section reports a large increase in trade in both directions."
+    },
+    {
+      "id": "f6",
+      "market": "cn",
       "category": "company",
-      "publishedOn": "2026-12-02",
+      "publishedOn": "2026-12-01",
       "company": {
         "name": "BYD Company Limited",
         "ticker": "002594",
@@ -139,12 +456,25 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src13"
+            "src12"
           ],
-          "evidence": "Current-month sales column in the new-energy vehicle total row."
+          "evidence": "Production and sales table, new energy vehicle row, current monthly sales column."
         },
         {
           "id": "m2",
+          "value": 480186,
+          "unit": "count",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2025-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src12"
+          ],
+          "evidence": "Production and sales table, new energy vehicle row, prior-year monthly sales column."
+        },
+        {
+          "id": "m3",
           "value": 322520,
           "unit": "count",
           "periodStart": "2026-11-01",
@@ -152,12 +482,12 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src13"
+            "src12"
           ],
-          "evidence": "Current-month sales column in the battery-electric passenger vehicle row."
+          "evidence": "Production and sales table, battery-electric passenger vehicle row, current monthly sales column."
         },
         {
-          "id": "m3",
+          "id": "m4",
           "value": 170567,
           "unit": "count",
           "periodStart": "2026-11-01",
@@ -165,12 +495,12 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src13"
+            "src12"
           ],
-          "evidence": "Current-month sales column in the plug-in hybrid passenger vehicle row."
+          "evidence": "Production and sales table, plug-in hybrid passenger vehicle row, current monthly sales column."
         },
         {
-          "id": "m4",
+          "id": "m5",
           "value": 172834,
           "unit": "count",
           "periodStart": "2026-11-01",
@@ -178,291 +508,90 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src13"
+            "src12"
           ],
-          "evidence": "Monthly new-energy vehicle exports in the note below the table."
-        },
-        {
-          "id": "m5",
-          "value": -1.44,
-          "unit": "percent",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "yoy",
-          "basis": "reported",
-          "sourceIds": [
-            "src13"
-          ],
-          "evidence": "Cumulative sales change in the new-energy vehicle total row."
-        },
-        {
-          "id": "m6",
-          "value": 566303672000,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Operating revenue in the year-to-date column of the key financial data table."
-        },
-        {
-          "id": "m7",
-          "value": 22344978000,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Net profit attributable to listed-company shareholders in the year-to-date column."
-        },
-        {
-          "id": "m8",
-          "value": 54469572000,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Net operating cash flow in the year-to-date column of the key financial data table."
+          "evidence": "Note below the production and sales table gives current monthly new energy vehicle exports."
         }
       ],
       "sourceIds": [
-        "src13",
-        "src14"
+        "src12"
       ],
-      "evidence": "The monthly filing shows higher vehicle sales than a year earlier, led by battery-electric passenger vehicles, despite lower plug-in hybrid sales. Cumulative vehicle sales remain below the prior-year period. The earlier quarterly filing provides separate financial context, not financial results for the sales month."
-    },
-    {
-      "id": "f5",
-      "market": "us",
-      "category": "earnings",
-      "publishedOn": "2026-12-03",
-      "company": {
-        "name": "SentinelOne, Inc.",
-        "ticker": "S",
-        "exchange": "New York Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 314676000,
-          "unit": "USD",
-          "periodStart": "2026-08-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Current-quarter revenue in the consolidated statement of operations."
-        },
-        {
-          "id": "m2",
-          "value": -40753000,
-          "unit": "USD",
-          "periodStart": "2026-08-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Current-quarter GAAP net loss in the consolidated statement of operations."
-        },
-        {
-          "id": "m3",
-          "value": 33308000,
-          "unit": "USD",
-          "periodStart": "2026-08-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Quarterly GAAP cash from operations in the selected cash flow information table."
-        },
-        {
-          "id": "m4",
-          "value": 65256000,
-          "unit": "USD",
-          "periodStart": "2026-02-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Fiscal year-to-date cash from operations in the selected cash flow information table."
-        },
-        {
-          "id": "m5",
-          "value": 1209000000,
-          "unit": "USD",
-          "periodStart": "2026-02-01",
-          "periodEnd": "2027-01-31",
-          "comparison": "level",
-          "basis": "guidance",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Full fiscal year revenue forecast in the financial outlook table."
-        }
-      ],
-      "sourceIds": [
-        "src10"
-      ],
-      "evidence": "The issuer release reports revenue growth, a narrower GAAP net loss and higher quarterly operating cash flow. The longer year-to-date cash flow comparison was weaker. The financial outlook raises full-year revenue guidance."
-    },
-    {
-      "id": "f6",
-      "market": "cn",
-      "category": "economy",
-      "publishedOn": "2026-11-30",
-      "company": null,
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 49.4,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "Headline manufacturing purchasing managers index, in the manufacturing breakdown table."
-        },
-        {
-          "id": "m2",
-          "value": 50.5,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "Production component in the manufacturing breakdown table."
-        },
-        {
-          "id": "m3",
-          "value": 49.4,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "New orders component in the manufacturing breakdown table."
-        },
-        {
-          "id": "m4",
-          "value": 49.7,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "Headline business activity measure in the nonmanufacturing breakdown table."
-        },
-        {
-          "id": "m5",
-          "value": 50,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "Composite output index in the release’s combined activity section."
-        }
-      ],
-      "sourceIds": [
-        "src15"
-      ],
-      "evidence": "The original release shows manufacturing sentiment improved but remained in contraction territory. Production crossed into expansion while new orders stayed below neutral. Nonmanufacturing activity was unchanged and the composite output index returned to neutral."
+      "evidence": "The monthly filing shows higher total new energy vehicle sales than a year earlier, with battery-electric passenger sales rising and plug-in hybrid passenger sales falling. The note separately discloses exports and flags the figures as unaudited."
     }
   ],
   "locales": {
     "en": {
       "status": "This edition covers US and China developments. Check each publication date; recent company reports are presented as background explainers.",
       "marketSummary": {
-        "us": "Some closing observations could not be verified. Each available index retains its own trading date.",
-        "cn": "Both tracked indexes fell in their latest verified sessions. The dated closes describe those sessions, not current trading."
+        "us": "Both tracked indexes rose in their latest verified sessions. The dated closes describe those sessions, not current trading.",
+        "cn": "Some closing observations could not be verified. Each available index retains its own trading date."
       },
       "stories": [
         {
-          "id": "f4",
-          "title": "Battery-electric models lead the rebound in BYD vehicle sales",
-          "summary": "BYD reported higher monthly new-energy vehicle sales than a year earlier, with battery-electric passenger vehicles offsetting a decline in plug-in hybrids.",
-          "impact": "The change in what the automaker sells matters because higher vehicle volume need not translate into higher margins or stronger cash flow.",
-          "what": "BYD makes battery-electric and plug-in hybrid vehicles. Its monthly filing shows that battery-electric passenger vehicle sales rose, plug-in hybrid passenger vehicle sales fell, and total new-energy vehicle sales increased from a year earlier. Cumulative vehicle sales were still below the comparable period. The company separately reported export volume. The revenue, profit and operating cash figures shown here come from the earlier quarterly filing and cover the fiscal year through September, not the month covered by the vehicle update.",
-          "why": "As the sales mix changes, so can the average amount collected per vehicle. That depends on which models customers buy, what discounts apply and where the company sells them. Exports may broaden the customer base, but distribution and shipping costs can affect what the automaker keeps. For shoppers, the relevant evidence is whether model availability and prices actually change in their market, not just whether the manufacturer posts a higher global sales count.",
-          "uncertainty": "The monthly figures are preliminary. The filing does not show average selling prices, export margins, dealer inventories or when cash was collected.",
-          "watch": "Compare the next sales report with the next financial filing, looking for whether the shift in vehicle mix shows up in revenue, margins and operating cash flow.",
+          "id": "f1",
+          "title": "US payroll growth stalls while hourly pay rises",
+          "summary": "US employers reported little net change in payrolls, while the unemployment rate edged down and average hourly pay rose.",
+          "impact": "The report points to weaker job creation without a clear break in household employment or wage growth.",
+          "what": "The Bureau of Labor Statistics reported a small net payroll decline after a gain in the preceding month, which it revised lower. The payroll estimate comes from employers and counts jobs. The unemployment rate comes from a separate household survey and measures the share of people in the labor force who are jobless and looking for work or on temporary layoff. Those measures can move in different directions without contradicting each other.",
+          "why": "For households, getting hired and getting a raise are different channels through which the labor market supports spending. Continued wage growth can help people who are already employed, while weaker payroll growth can make a job search or a move to another employer harder. For businesses, that mix can mean less pressure to expand headcount even as labor costs keep rising. For interest rates, the report does not settle whether demand is slowing enough to ease inflation.",
+          "uncertainty": "The latest payroll estimate is preliminary, and the agency characterized the change as little different from flat. The household result does not establish that finding a job became easier.",
+          "watch": "Look for payroll revisions, the breadth of hiring across industries, and the next inflation report to judge whether softer hiring is becoming persistent.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Monthly new-energy vehicle sales"
+              "label": "Nonfarm payroll change"
             },
             {
               "id": "m2",
-              "label": "Monthly battery-electric passenger vehicle sales"
+              "label": "Unemployment rate"
             },
             {
               "id": "m3",
-              "label": "Monthly plug-in hybrid passenger vehicle sales"
+              "label": "Average hourly earnings growth from prior month"
             },
             {
               "id": "m4",
-              "label": "Monthly new-energy vehicle exports"
+              "label": "Average hourly earnings growth from prior year"
             },
             {
               "id": "m5",
-              "label": "Year-to-date vehicle sales growth"
-            },
-            {
-              "id": "m6",
-              "label": "Earlier fiscal year-to-date operating revenue"
-            },
-            {
-              "id": "m7",
-              "label": "Earlier fiscal year-to-date attributable net profit"
-            },
-            {
-              "id": "m8",
-              "label": "Earlier fiscal year-to-date operating cash flow"
+              "label": "Revised October payroll change"
             }
           ]
         },
         {
-          "id": "f5",
-          "title": "SentinelOne grows revenue but remains unprofitable under standard accounting",
-          "summary": "SentinelOne reported higher quarterly revenue, a narrower net loss and more cash from operations than in the comparable quarter.",
-          "impact": "The results show improvement in the quarter, but weaker fiscal year-to-date operating cash flow argues against reading it as a steady trend.",
-          "what": "SentinelOne sells cybersecurity software that helps organizations monitor and protect devices, cloud systems and other parts of their networks. Its earnings release showed growth in revenue and in the annualized value of recurring business. The company still posted a net loss under standard accounting rules and raised its full-year revenue outlook. The cash tables show a stronger quarter but a weaker fiscal year-to-date comparison for operating cash flow.",
-          "why": "Subscription revenue is generally recognized over the service period, while customers may pay on a different schedule. That timing can lift cash flow in a quarter without producing an equivalent change in profit. Share-based compensation is another reason the measures can diverge: it is an expense even when it does not require a cash payment at the time. For business customers, the commercial question is whether moving more security work onto a shared platform justifies the cost and effort of switching.",
-          "uncertainty": "Annualized recurring revenue is not cash already collected, and the full-year outlook is not realized sales. The latest quarter alone cannot establish that collections or accounting profitability will keep improving.",
-          "watch": "Check whether recurring business translates into recognized revenue and operating cash over a longer period, and whether the reported net loss continues to narrow.",
+          "id": "f2",
+          "title": "Wholesale input prices fall across much of China’s survey",
+          "summary": "China’s statistics bureau reported widespread declines in monitored wholesale input prices in late November, including copper and diesel.",
+          "impact": "Cheaper inputs can ease costs for manufacturers and freight operators but reduce selling prices for some suppliers.",
+          "what": "The release tracks prices quoted or charged by businesses such as wholesalers, distributors and agents. Its product table shows price declines in copper, diesel and several steel products compared with the preceding survey window. The headline counts how many products rose or fell; it does not average price changes across products or weight them by how much businesses buy.",
+          "why": "A cable maker that buys copper on short contracts may see lower replacement costs for inventory. A freight operator that pays market-linked diesel prices may spend less on fuel. Neither gets the full benefit automatically: customers can bargain for lower prices, and a company may still be using inventory it bought at higher prices. For a metals or chemicals supplier, falling quotations can instead mean less revenue per shipment. Equity investors should distinguish businesses that buy these materials from businesses that sell them.",
+          "uncertainty": "The survey does not show whether weaker demand, greater supply or other factors drove the declines. Wholesale prices are not factory-gate prices or household retail prices, and the short reporting window can capture temporary swings.",
+          "watch": "Compare the next survey with official producer prices and company disclosures on selling prices, inventory costs and margins.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Monitored products with lower prices"
+            },
+            {
+              "id": "m2",
+              "label": "Monitored products with higher prices"
+            },
+            {
+              "id": "m3",
+              "label": "Monitored products with unchanged prices"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "UiPath grows sales and operating profit as currency weighs on outlook",
+          "summary": "UiPath reported higher quarterly revenue and operating income, but net income fell against a year-earlier period that included a tax benefit.",
+          "impact": "The results show stronger operations, while currency makes it harder to judge underlying demand from the next dollar revenue figure alone.",
+          "what": "UiPath sells software that helps businesses automate repetitive tasks and connect workflows across different applications. Its earnings exhibit shows that sales rose and operating expenses fell from the year-earlier quarter. Reported operating income improved, but the prior-year tax benefit made the net income comparison tougher. The company separately reported positive operating cash flow for the quarter and cited a less favorable currency backdrop in its outlook.",
+          "why": "Operating income measures what remains after the costs of running the business, before items such as taxes. Net income includes those items, which is why operating income and net income can move in opposite directions. Cash from operations answers a different question: whether the business generated cash through day-to-day activity after allowing for items such as the timing of customer payments. For customers weighing an automation project, the provider’s ability to fund product development matters, but the provider’s results cannot establish whether a particular project will save money.",
+          "uncertainty": "The operating cash number is rounded in the release, and quarterly cash collections can be uneven. Management’s next-quarter revenue range is guidance, not realized sales.",
+          "watch": "Look for next-quarter customer renewals, revenue growth excluding currency effects if disclosed, and whether operating cash generation keeps pace with reported profits.",
           "metricLabels": [
             {
               "id": "m1",
@@ -470,116 +599,172 @@
             },
             {
               "id": "m2",
-              "label": "Quarterly net income or loss"
+              "label": "Quarterly revenue growth from prior year"
             },
             {
               "id": "m3",
-              "label": "Quarterly operating cash flow"
+              "label": "Quarterly GAAP operating income"
             },
             {
               "id": "m4",
-              "label": "Fiscal year-to-date operating cash flow"
+              "label": "Quarterly GAAP net income"
             },
             {
               "id": "m5",
-              "label": "Full-year revenue guidance"
+              "label": "Quarterly operating cash flow, rounded"
+            },
+            {
+              "id": "m6",
+              "label": "Next-quarter revenue guidance low end"
+            },
+            {
+              "id": "m7",
+              "label": "Next-quarter revenue guidance high end"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "China’s services trade deficit narrows as exports grow faster",
+          "summary": "China’s Commerce Ministry reported that services exports grew faster than imports in the year through October, narrowing the services trade deficit.",
+          "impact": "The increase in cross-border services activity is relevant to transport and business service providers, but it does not establish stronger profits.",
+          "what": "The ministry’s cumulative release covers services sold abroad and services bought from abroad, rather than goods crossing the border. Imports still exceeded exports even as the gap narrowed. Transport trade grew strongly in value, with imports and exports both rising. The release also reported growth in exports of knowledge-intensive services, which include activities such as insurance and cultural services.",
+          "why": "A company can earn export revenue without sending a physical product overseas. A logistics provider can sell transport services across borders, and a business services firm can bill an overseas customer for work performed in China. Rising trade can therefore broaden the sources of overseas revenue beyond manufacturing. But what matters for margins is whether providers are handling more work at profitable rates. For businesses buying transport, stronger spending on freight services is not necessarily good news if it reflects more expensive shipments rather than more shipments.",
+          "uncertainty": "These are cumulative yuan values, not standalone October figures or measures of real volumes. The release does not separate the effects of prices, exchange rates and activity or provide margins for listed companies.",
+          "watch": "Look for the next services trade release and compare it with transport companies’ own disclosures on volumes, rates and costs.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Year-to-date services trade value"
+            },
+            {
+              "id": "m2",
+              "label": "Year-to-date services trade growth from prior year"
+            },
+            {
+              "id": "m3",
+              "label": "Year-to-date services export growth from prior year"
+            },
+            {
+              "id": "m4",
+              "label": "Year-to-date services import growth from prior year"
+            },
+            {
+              "id": "m5",
+              "label": "Year-to-date services trade deficit"
+            },
+            {
+              "id": "m6",
+              "label": "Year-to-date transport services trade growth from prior year"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "China’s factories report better production but weak orders",
-          "summary": "The earlier official business survey showed factory production returning to expansion while new orders and nonmanufacturing activity remained in contraction territory.",
-          "impact": "More production is a tentative improvement, but it is less likely to last if customers are not placing more orders.",
-          "what": "The National Bureau of Statistics survey asks purchasing managers whether conditions have improved, worsened or stayed the same compared with the preceding month. The headline manufacturing reading improved but remained below neutral. Factory production moved into expansion, while the new orders reading was unchanged and still in contraction territory. Nonmanufacturing activity was also below neutral, with retail and real estate among the weaker service areas. The broader measure combining factory output and nonmanufacturing activity returned to neutral.",
-          "why": "A factory can raise output to fill existing orders even if fresh demand is weak. If new orders fail to follow, manufacturers may have to discount stock, carry more inventory or slow production later. That matters for listed companies because inventory ties up cash before a sale is collected. It also matters for households: subdued activity in customer-facing industries can limit employers’ willingness to hire even when some factories are busier.",
-          "uncertainty": "The survey measures how widespread reported changes are, not how many goods were produced or how much companies earned. It does not show why any individual factory increased production.",
-          "watch": "Check whether new orders move into expansion in the next survey and whether subsequent industrial production and retail sales data confirm a broader improvement.",
+          "title": "BYD’s November vehicle sales rise as the sales mix shifts",
+          "summary": "BYD’s November bulletin showed higher new energy vehicle sales than a year earlier, with battery-electric passenger vehicles rising and plug-in hybrids falling.",
+          "impact": "The shift changes which products drive volume, but the bulletin cannot show whether the vehicles sold earned better margins.",
+          "what": "BYD is a Shenzhen-listed vehicle maker that sells battery-electric and plug-in hybrid models. Its monthly production and sales filing breaks out passenger vehicles by powertrain and reports a separate export total. The gain in battery-electric passenger vehicle sales came alongside weaker plug-in hybrid sales, so the rise in overall volume was not shared across the passenger lineup. The bulletin is an operating update rather than a financial statement.",
+          "why": "For a carmaker, unit sales help show how much product is moving, but the economics also depend on which models sell, what customers pay and how much the vehicles cost to build and ship. Higher volume can help spread fixed factory costs. It can also come with discounts, higher logistics costs or more money tied up in inventory and receivables. The mix matters for suppliers too: a shift toward battery-electric cars can change demand for components even if total vehicle sales change little.",
+          "uncertainty": "The figures are unaudited. The bulletin does not disclose realized prices, retail registrations, inventory, revenue, profit or operating cash flow for the month.",
+          "watch": "Compare the next sales bulletin with the next financial report’s revenue, gross margin, inventory and cash from operations to see whether the volume gains translate into stronger financial results.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Manufacturing purchasing managers index"
+              "label": "November new energy vehicle sales"
             },
             {
               "id": "m2",
-              "label": "Manufacturing production index"
+              "label": "Prior-year November new energy vehicle sales"
             },
             {
               "id": "m3",
-              "label": "Manufacturing new orders index"
+              "label": "November battery-electric passenger vehicle sales"
             },
             {
               "id": "m4",
-              "label": "Nonmanufacturing business activity index"
+              "label": "November plug-in hybrid passenger vehicle sales"
             },
             {
               "id": "m5",
-              "label": "Composite output index"
+              "label": "November new energy vehicle exports"
             }
           ]
         }
       ]
     },
     "zh-CN": {
-      "status": "本期关注美国和中国的财经动态。请留意各条内容的发布日期；近期公司报告在本期用于解读背景。",
+      "status": "本期涵盖美国和中国的动态。请留意各条内容的发布日期；近期公司报告用于提供背景解读。",
       "marketSummary": {
-        "us": "部分收盘数据未能核实。能核实的指数收盘数据均保留各自对应的交易日期。",
-        "cn": "所追踪的指数在各自最近一个经核实的交易日均收跌。标注日期的收盘数据反映的是当日行情，并非实时走势。"
+        "us": "跟踪的指数在各自最近经核实的交易日均收涨。标注日期的收盘数据反映的是对应交易日的表现，不是实时行情。",
+        "cn": "部分收盘数据未能核实。已取得数据的指数均保留各自对应的交易日期。"
       },
       "stories": [
         {
-          "id": "f4",
-          "title": "纯电车型带动比亚迪汽车销量回升",
-          "summary": "比亚迪公布的当月新能源汽车销量同比增长，纯电动乘用车销量的增量抵消了插电式混合动力乘用车销量的下滑。",
-          "impact": "卖出去的是哪些车型很重要，因为销量增加不一定意味着利润率提高或现金流改善。",
-          "what": "比亚迪生产纯电动汽车和插电式混合动力汽车。月度公告显示，纯电动乘用车销量同比上升，插电式混合动力乘用车销量同比下降，新能源汽车总销量同比增长。汽车累计销量仍低于上年同期。公司还单独披露了出口量。这里列出的营收、净利润和经营现金流数据来自此前的季度财报，覆盖本财年年初至该报告期末，并非销量公告所涉月份的数据。",
-          "why": "不同车型在总销量中的占比变了，平均每辆车的销售收入也可能随之变化。这取决于消费者买什么车型、购车折扣有多大，以及车辆在哪些市场售出。出口可能扩大客户群，但分销和运输成本会影响车企实际能赚到多少。对购车者来说，关键是当地市场能买到哪些车型、价格是否真的变了，而不只是车企公布的全球销量是否增加。",
-          "uncertainty": "月度销量是初步数据。公告没有披露平均售价、出口业务利润率、经销商库存或实际收到车款的时间。",
-          "watch": "对照下次销量公告和财报，看看不同车型的销量占比变化是否反映在营收、利润率和经营现金流上。",
+          "id": "f1",
+          "title": "美国非农就业增长停滞，平均时薪上升",
+          "summary": "美国雇主报告的非农就业人数基本持平，失业率小幅下降，平均时薪有所上升。",
+          "impact": "报告显示新增就业势头减弱，但住户调查反映的就业状况和工资增势并未显现明显转折。",
+          "what": "美国劳工统计局报告称，非农就业人数小幅净减少；上月为净增加，但增幅已被下修。非农就业数据来自雇主调查，统计的是岗位数。失业率来自另行开展的住户调查，衡量劳动力人口中没有工作且正在求职、或处于临时裁员状态的人所占的比例。由于统计来源和口径不同，非农就业人数和失业率的走势并不一定一致。",
+          "why": "对家庭来说，找到工作和获得加薪是劳动力市场支撑消费的不同途径。工资继续上涨有利于在职者，但就业增长放缓可能让求职或跳槽变得更难。对企业来说，即使劳动力成本继续上升，扩招的压力也可能减轻。就利率而言，这份报告还不足以判断需求是否已放缓到足以缓解通胀的程度。",
+          "uncertainty": "最新的非农就业人数为初步估计，劳工统计局认为变动幅度接近于持平。住户调查结果也不能说明工作变得更好找了。",
+          "watch": "关注非农就业人数的修订、招聘回暖或走弱涉及的行业范围，以及下次通胀报告，以判断招聘走弱是否正在持续。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "当月新能源汽车销量"
+              "label": "非农就业人数变动"
             },
             {
               "id": "m2",
-              "label": "当月纯电动乘用车销量"
+              "label": "失业率"
             },
             {
               "id": "m3",
-              "label": "当月插电式混合动力乘用车销量"
+              "label": "平均时薪环比增幅"
             },
             {
               "id": "m4",
-              "label": "当月新能源汽车出口量"
+              "label": "平均时薪同比增幅"
             },
             {
               "id": "m5",
-              "label": "年初至今汽车销量同比增速"
-            },
-            {
-              "id": "m6",
-              "label": "此前财报披露的财年累计营业收入"
-            },
-            {
-              "id": "m7",
-              "label": "此前财报披露的财年累计归母净利润"
-            },
-            {
-              "id": "m8",
-              "label": "此前财报披露的财年累计经营现金流"
+              "label": "上月非农就业人数变动修订值"
             }
           ]
         },
         {
-          "id": "f5",
-          "title": "SentinelOne营收增长，但按会计准则计算仍亏损",
-          "summary": "SentinelOne公布的季度营收同比增长，净亏损收窄，经营现金流也高于上年同期。",
-          "impact": "当季业绩有所改善，但本财年累计经营现金流不及上年同期，不能据此认定改善已形成稳定趋势。",
-          "what": "SentinelOne销售网络安全软件，帮助各类机构监控和保护设备、云端系统及网络中的其他部分。财报显示，营收和年度经常性收入均有所增长。公司按会计准则计算仍录得净亏损，同时上调了全年营收指引。现金流量表显示，当季经营现金流同比改善，但本财年累计经营现金流不及上年同期。",
-          "why": "订阅收入通常在提供服务期间逐步计入营收，但客户付款的时间可能不同。这样的时间差可能让当季经营现金流增加，而利润未必同幅改善。股权激励也会让两者出现差异：即使当时不用付现金，也要计入费用。对企业客户来说，关键是把更多安全工作转到同个平台后，带来的好处能否抵得上切换所需的成本和精力。",
-          "uncertainty": "年度经常性收入是按年折算的指标，不等于已经收到的现金；全年营收指引也不等于已经实现的销售收入。仅凭最新季度的数据，还不能判断回款或按会计准则衡量的盈利表现是否会持续改善。",
-          "watch": "拉长观察时间，看看经常性业务能否转化为财报中确认的营收和经营现金流，以及净亏损是否继续收窄。",
+          "id": "f2",
+          "title": "中国监测的生产资料批发价格普遍下跌",
+          "summary": "中国国家统计局报告称，调查月下旬，监测范围内的生产资料批发价格普遍下跌，其中包括铜和柴油。",
+          "impact": "原材料和燃料价格下跌可能缓解制造商和货运企业的成本压力，但也可能压低部分供应商的售价。",
+          "what": "这份报告跟踪批发商、经销商和代理商等企业的报价或成交价格。产品表显示，与上个调查期相比，铜、柴油和多种钢材的价格下跌。报告的总体数据统计涨价或降价的产品有多少，并不是把不同产品的价格变动取平均，也没有按企业的采购量加权。",
+          "why": "按短期合同采购铜的电缆制造商，补充库存的成本可能下降。按市场联动价格购买柴油的货运企业，燃料支出也可能减少。但企业未必能获得降价带来的全部好处：客户可能要求降价，企业也可能还在消耗此前高价购入的库存。对金属或化工产品供应商来说，报价下跌反而可能减少每批发货带来的营收。对股票投资者来说，买入这些材料的企业与出售这些材料的企业，受到的影响并不相同。",
+          "uncertainty": "调查未说明价格下跌是由需求走弱、供应增加，还是其他因素造成的。批发价格不同于工业品出厂价格或居民零售价格，调查覆盖的时段较短，也可能反映的是暂时波动。",
+          "watch": "将下次调查结果与官方工业生产者价格数据对照，并留意企业披露的售价、库存成本和利润率。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "价格下跌的监测产品数量"
+            },
+            {
+              "id": "m2",
+              "label": "价格上涨的监测产品数量"
+            },
+            {
+              "id": "m3",
+              "label": "价格持平的监测产品数量"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "UiPath营收和营业利润增长，汇率拖累业绩展望",
+          "summary": "UiPath公布的季度营收和营业利润同比上升，但净利润同比下降；上年同期的净利润曾受益于税收优惠。",
+          "impact": "业绩显示公司的经营表现改善，但受汇率影响，仅凭下次公布的美元营收更难判断实际需求的变化。",
+          "what": "UiPath销售的软件可以帮助企业将重复性任务自动化，并打通不同应用程序中的工作流程。业绩报告显示，季度营收同比上升，营业费用同比下降。公司公布的营业利润有所改善，但上年同期的税收优惠抬高了净利润的比较基准。公司还单独披露，本季度经营现金流为正，并在业绩展望中指出汇率环境变得更不利。",
+          "why": "营业利润反映扣除经营成本和费用后、计入所得税等项目之前的盈利。净利润则计入这些项目，所以营业利润和净利润可能朝不同方向变化。经营现金流回答的是另一个问题：考虑客户何时付款等因素后，企业的日常经营是否带来了现金。对正在评估自动化项目的客户来说，供应商能否为产品研发提供资金很重要，但供应商的业绩无法说明某个具体项目能否省钱。",
+          "uncertainty": "报告中的经营现金流金额经过取整，客户回款也可能在不同季度之间不均衡。管理层给出的下季度营收区间是业绩指引，并非已经实现的营收。",
+          "watch": "关注下季度客户续约情况、剔除汇率影响后的营收增速（如有披露），以及经营现金流能否跟上账面利润的增长。",
           "metricLabels": [
             {
               "id": "m1",
@@ -587,51 +772,95 @@
             },
             {
               "id": "m2",
-              "label": "季度净利润或净亏损"
+              "label": "季度营收同比增幅"
             },
             {
               "id": "m3",
-              "label": "季度经营现金流"
+              "label": "按美国通用会计准则计算的季度营业利润"
             },
             {
               "id": "m4",
-              "label": "财年累计经营现金流"
+              "label": "按美国通用会计准则计算的季度净利润"
             },
             {
               "id": "m5",
-              "label": "全年营收指引"
+              "label": "季度经营现金流（取整）"
+            },
+            {
+              "id": "m6",
+              "label": "下季度营收指引下限"
+            },
+            {
+              "id": "m7",
+              "label": "下季度营收指引上限"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "中国服务出口增速快于进口，服务贸易逆差收窄",
+          "summary": "中国商务部报告称，从年初到报告月，服务出口增速快于进口，服务贸易逆差收窄。",
+          "impact": "跨境服务贸易增长与运输和商务服务企业相关，但不能据此认定它们的利润有所改善。",
+          "what": "商务部公布的是累计数据，统计卖给境外客户的服务和从境外购买的服务，而不是跨境运输的货物。尽管差距缩小，服务进口额仍高于出口额。运输服务贸易额明显增长，进口和出口均有上升。报告还显示，知识密集型服务出口增长，这类服务包括保险和文化服务等。",
+          "why": "企业不必把实物产品运往海外，也能获得出口收入。物流企业可以跨境销售运输服务，商务服务企业也可以就其在中国完成的工作向境外客户收费。因此，服务贸易增长可以让海外收入的来源不局限于制造业。不过，利润率能否改善，取决于服务商能否以有利可图的价格承接更多业务。对于购买运输服务的企业来说，如果货运支出增加是因为运费上涨，而不是因为运送的货物更多，那就未必是好消息。",
+          "uncertainty": "这些数据是以人民币计价的累计金额，并非报告月的单月数据，也不代表实际服务量。报告没有区分价格、汇率和业务量各自的影响，也没有提供上市公司的利润率。",
+          "watch": "留意下次服务贸易数据，并与运输企业披露的业务量、运价和成本对照。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "年内累计服务贸易额"
+            },
+            {
+              "id": "m2",
+              "label": "年内累计服务贸易额同比增幅"
+            },
+            {
+              "id": "m3",
+              "label": "年内累计服务出口额同比增幅"
+            },
+            {
+              "id": "m4",
+              "label": "年内累计服务进口额同比增幅"
+            },
+            {
+              "id": "m5",
+              "label": "年内累计服务贸易逆差"
+            },
+            {
+              "id": "m6",
+              "label": "年内累计运输服务贸易额同比增幅"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "中国制造业生产回暖，但新订单仍偏弱",
-          "summary": "此前公布的官方调查显示，制造业生产重回扩张区间，但新订单和非制造业商务活动仍处于收缩区间。",
-          "impact": "生产回升是初步改善的迹象，但如果客户没有增加订单，回升就更难持续。",
-          "what": "国家统计局的调查询问企业采购经理，相关经营情况与上月相比是好转、转差还是持平。制造业采购经理指数有所回升，但仍低于荣枯线。制造业生产指数回到扩张区间，新订单指数与上月持平，仍处于收缩区间。非制造业商务活动指数也低于荣枯线，服务业中零售和房地产等行业表现较弱。综合反映制造业生产和非制造业商务活动的指数回到荣枯线。",
-          "why": "即使新增需求偏弱，工厂也可以为了完成已有订单而提高产量。如果新订单跟不上，制造商之后可能不得不降价清货、承担更多库存，或放慢生产。这关系到上市公司的现金流，因为商品卖出并收到货款之前，库存会占用资金。这也关系到居民就业：即使部分工厂更忙，面向消费者的行业如果仍然低迷，企业招聘的意愿也可能受限。",
-          "uncertainty": "这项调查反映的是企业报告的变化有多普遍，而不是实际生产了多少商品，也不是企业赚了多少钱。调查也无法说明某家工厂为什么提高产量。",
-          "watch": "留意下次调查中的新订单指数能否回到扩张区间，以及后续工业生产和零售销售数据能否印证更广泛的改善。",
+          "title": "比亚迪月度汽车销量同比上升，销售结构发生变化",
+          "summary": "比亚迪月度公告显示，新能源汽车销量同比上升，其中纯电动乘用车销量增加，插电式混合动力乘用车销量下降。",
+          "impact": "带动销量的车型发生了变化，但公告无法说明售出车辆的利润率是否有所改善。",
+          "what": "比亚迪是在深圳上市的汽车制造商，销售纯电动和插电式混合动力车型。其月度产销公告按动力类型分别列出乘用车数据，并单独披露出口总量。纯电动乘用车销量增长的同时，插电式混合动力乘用车销量下降，因此整体销量上升并不意味着各类乘用车销量都在增长。这份公告是经营数据更新，并非财务报表。",
+          "why": "对车企来说，销量能说明卖出了多少车，但赚不赚钱还取决于卖的是哪些车型、客户实际支付多少，以及生产和运输成本有多高。销量上升有助于摊薄工厂的固定成本，但也可能伴随降价促销、物流成本上升，或更多资金被库存和应收账款占用。销售结构对供应商同样重要：即使汽车总销量变化不大，销售结构向纯电动车倾斜，也可能改变对零部件的需求。",
+          "uncertainty": "数据未经审计。公告未披露该月的实际成交价格、零售上牌量、库存、营收、利润或经营现金流。",
+          "watch": "将下次产销公告与下份财报中的营收、毛利率、库存和经营现金流对照，了解销量增长是否转化为更好的财务表现。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "制造业采购经理指数"
+              "label": "报告月新能源汽车销量"
             },
             {
               "id": "m2",
-              "label": "制造业生产指数"
+              "label": "上年同月新能源汽车销量"
             },
             {
               "id": "m3",
-              "label": "制造业新订单指数"
+              "label": "报告月纯电动乘用车销量"
             },
             {
               "id": "m4",
-              "label": "非制造业商务活动指数"
+              "label": "报告月插电式混合动力乘用车销量"
             },
             {
               "id": "m5",
-              "label": "综合PMI产出指数"
+              "label": "报告月新能源汽车出口量"
             }
           ]
         }
@@ -640,63 +869,75 @@
     "fr": {
       "status": "Cette édition couvre l’actualité des États-Unis et de la Chine. Vérifiez la date de chaque publication : les rapports récents des entreprises servent à expliquer le contexte.",
       "marketSummary": {
-        "us": "Certaines données de clôture n’ont pas pu être vérifiées. Pour chaque indice disponible, la clôture est présentée à la date de la séance correspondante.",
-        "cn": "Les indices suivis ont reculé lors de leur dernière séance vérifiée. Les cours de clôture indiqués correspondent à ces séances, et non aux échanges en cours."
+        "us": "Les indices suivis ont tous progressé lors de leur dernière séance vérifiée. Les cours de clôture correspondent aux séances indiquées et ne reflètent pas les échanges en cours.",
+        "cn": "Certains cours de clôture n’ont pas pu être vérifiés. Chaque indice pour lequel un cours est disponible conserve sa propre date de séance."
       },
       "stories": [
         {
-          "id": "f4",
-          "title": "Les modèles électriques à batterie tirent le rebond des ventes de BYD",
-          "summary": "BYD indique que ses ventes mensuelles de véhicules à énergies nouvelles ont progressé par rapport au même mois de l’an dernier. La hausse des ventes de voitures électriques à batterie a compensé le recul des hybrides rechargeables.",
-          "impact": "La répartition des ventes entre les modèles compte : vendre davantage de véhicules ne se traduit pas forcément par de meilleures marges ni par une hausse des flux de trésorerie.",
-          "what": "BYD fabrique des véhicules électriques à batterie et des hybrides rechargeables. D’après sa déclaration mensuelle, par rapport au même mois de l’an dernier, les ventes de voitures électriques à batterie ont augmenté, celles de voitures hybrides rechargeables ont baissé et les ventes totales de véhicules à énergies nouvelles ont progressé. Les ventes cumulées de véhicules restaient inférieures à celles de la période comparable. Le constructeur a publié séparément ses volumes d’exportation. Les chiffres de chiffre d’affaires, de bénéfice et de flux de trésorerie d’exploitation présentés ici proviennent du rapport trimestriel précédent. Ils couvrent l’exercice depuis son début jusqu’en septembre, et non le mois auquel se rapporte le bilan des ventes de véhicules.",
-          "why": "Quand la répartition des ventes entre les modèles évolue, le montant moyen encaissé par véhicule peut aussi changer. Il dépend des modèles achetés, des remises accordées et des marchés où le constructeur vend ses véhicules. Les exportations peuvent élargir sa clientèle, mais les coûts de distribution et de transport peuvent réduire ce qu’il en retire. Pour les acheteurs, ce qui compte, c’est de savoir si les prix et la disponibilité des modèles changent réellement sur leur marché, pas seulement si le constructeur vend davantage de véhicules dans le monde.",
-          "uncertainty": "Les chiffres mensuels sont provisoires. La déclaration ne précise ni les prix de vente moyens, ni les marges à l’exportation, ni les stocks des concessionnaires, ni les dates d’encaissement.",
-          "watch": "La comparaison du prochain bilan des ventes avec le prochain rapport financier permettra de voir si la nouvelle répartition des ventes entre les modèles se reflète dans le chiffre d’affaires, les marges et les flux de trésorerie d’exploitation.",
+          "id": "f1",
+          "title": "Aux États-Unis, l’emploi stagne tandis que le salaire horaire augmente",
+          "summary": "Les employeurs américains ont fait état d’un nombre d’emplois presque stable, tandis que le taux de chômage a légèrement baissé et que le salaire horaire moyen a augmenté.",
+          "impact": "Le rapport signale un affaiblissement des créations d’emplois, sans rupture nette dans l’évolution de l’emploi mesuré auprès des ménages ni dans la progression des salaires.",
+          "what": "Le Bureau américain des statistiques du travail a signalé une légère baisse nette de l’emploi salarié après la hausse du mois précédent, qu’il a révisée à la baisse. L’estimation de l’emploi salarié repose sur une enquête auprès des employeurs et compte les postes. Le taux de chômage est calculé à partir d’une enquête distincte auprès des ménages. Il mesure la part de la population active qui est sans emploi et en recherche de travail ou qui est temporairement mise à pied. Ces indicateurs peuvent évoluer en sens opposés sans se contredire.",
+          "why": "Pour les ménages, décrocher un emploi et obtenir une augmentation sont des façons différentes dont le marché du travail soutient les dépenses. La hausse des salaires peut aider les personnes qui ont déjà un emploi, tandis que le ralentissement des créations de postes peut rendre plus difficile la recherche d’un emploi ou le passage chez un autre employeur. Pour les entreprises, cette situation peut réduire le besoin de recruter alors même que les coûts de main-d’œuvre continuent d’augmenter. Quant aux taux d’intérêt, le rapport ne permet pas de dire si la demande ralentit assez pour atténuer l’inflation.",
+          "uncertainty": "La dernière estimation de l’emploi salarié est provisoire, et le Bureau a décrit la variation comme proche de la stabilité. Les résultats de l’enquête auprès des ménages ne prouvent pas qu’il est devenu plus facile de trouver un emploi.",
+          "watch": "Les révisions de l’emploi salarié, la répartition des embauches entre les secteurs et le prochain rapport sur l’inflation aideront à voir si le ralentissement des embauches s’installe.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ventes mensuelles de véhicules à énergies nouvelles"
+              "label": "Variation de l’emploi salarié non agricole"
             },
             {
               "id": "m2",
-              "label": "Ventes mensuelles de voitures électriques à batterie"
+              "label": "Taux de chômage"
             },
             {
               "id": "m3",
-              "label": "Ventes mensuelles de voitures hybrides rechargeables"
+              "label": "Variation mensuelle du salaire horaire moyen"
             },
             {
               "id": "m4",
-              "label": "Exportations mensuelles de véhicules à énergies nouvelles"
+              "label": "Variation du salaire horaire moyen sur un an"
             },
             {
               "id": "m5",
-              "label": "Variation des ventes de véhicules depuis le début de l’année"
-            },
-            {
-              "id": "m6",
-              "label": "Chiffre d’affaires cumulé de l’exercice (rapport précédent)"
-            },
-            {
-              "id": "m7",
-              "label": "Résultat net cumulé de l’exercice, part du groupe (rapport précédent)"
-            },
-            {
-              "id": "m8",
-              "label": "Flux de trésorerie d’exploitation cumulés de l’exercice (rapport précédent)"
+              "label": "Variation révisée de l’emploi salarié non agricole en octobre"
             }
           ]
         },
         {
-          "id": "f5",
-          "title": "Le chiffre d’affaires de SentinelOne progresse, mais l’entreprise reste déficitaire selon les normes comptables",
-          "summary": "SentinelOne a publié un chiffre d’affaires trimestriel en hausse, une perte nette moins élevée et des flux de trésorerie d’exploitation plus importants que sur le trimestre comparable.",
-          "impact": "Les résultats s’améliorent sur le trimestre, mais le recul des flux de trésorerie d’exploitation depuis le début de l’exercice invite à ne pas y voir une amélioration régulière.",
-          "what": "SentinelOne vend des logiciels de cybersécurité qui aident les organisations à surveiller et à protéger leurs appareils, leurs systèmes dans le cloud et d’autres éléments de leurs réseaux. Son communiqué de résultats fait état d’une hausse du chiffre d’affaires et du revenu récurrent annualisé. L’entreprise reste en perte nette selon les normes comptables et a relevé sa prévision de chiffre d’affaires pour l’ensemble de l’exercice. Les tableaux de trésorerie montrent une amélioration des flux de trésorerie d’exploitation sur le trimestre, mais une dégradation en cumul depuis le début de l’exercice par rapport à la période comparable.",
-          "why": "Le chiffre d’affaires des abonnements est généralement comptabilisé au fil de la période de service, alors que les clients peuvent payer selon un autre calendrier. Ce décalage peut améliorer les flux de trésorerie sur un trimestre sans faire progresser le résultat comptable dans les mêmes proportions. La rémunération en actions peut aussi expliquer cet écart : elle est comptabilisée comme une charge même si elle ne donne pas lieu à un paiement à ce moment-là. Pour les entreprises clientes, la question est de savoir si le fait de regrouper davantage de tâches de sécurité sur une même plateforme justifie le coût et les efforts du changement.",
-          "uncertainty": "Le revenu récurrent annualisé ne correspond pas à de l’argent déjà encaissé, et la prévision annuelle de chiffre d’affaires ne correspond pas à des ventes déjà réalisées. Le dernier trimestre ne suffit pas à établir que les encaissements ou la rentabilité comptable continueront de s’améliorer.",
-          "watch": "Sur une période plus longue, il reste à voir si l’activité récurrente se traduit par du chiffre d’affaires comptabilisé et des flux de trésorerie d’exploitation, et si la perte nette publiée continue de se réduire.",
+          "id": "f2",
+          "title": "En Chine, les prix de gros des intrants reculent dans une grande partie de l’enquête",
+          "summary": "Le bureau chinois des statistiques a signalé une baisse généralisée des prix de gros des intrants suivis fin novembre, notamment ceux du cuivre et du gazole.",
+          "impact": "Des intrants moins chers peuvent alléger les coûts des fabricants et des transporteurs de marchandises, mais aussi faire baisser les prix de vente de certains fournisseurs.",
+          "what": "La publication suit les prix proposés ou facturés par des entreprises comme les grossistes, les distributeurs et les agents commerciaux. Le tableau par produit fait apparaître une baisse des prix du cuivre, du gazole et de divers produits sidérurgiques par rapport à la période d’enquête précédente. L’indicateur principal dénombre les produits dont le prix a augmenté ou diminué : il ne calcule pas de moyenne des variations et ne les pondère pas en fonction des quantités achetées par les entreprises.",
+          "why": "Un fabricant de câbles qui achète son cuivre par contrat de courte durée peut payer moins cher pour renouveler ses stocks. Un transporteur dont le prix du gazole suit le marché peut dépenser moins en carburant. Mais ces entreprises ne profitent pas forcément de toute la baisse : leurs clients peuvent négocier des prix plus bas, et elles peuvent encore utiliser des stocks achetés plus cher. À l’inverse, pour un fournisseur de métaux ou de produits chimiques, une baisse des prix peut réduire le chiffre d’affaires par livraison. Pour les investisseurs en actions, il importe donc de distinguer les entreprises qui achètent ces matières de celles qui les vendent.",
+          "uncertainty": "L’enquête ne dit pas si les baisses tiennent à une demande plus faible, à une offre plus abondante ou à d’autres facteurs. Les prix de gros ne sont ni les prix à la sortie d’usine ni les prix de détail payés par les ménages. La courte période observée peut aussi faire ressortir des variations passagères.",
+          "watch": "La prochaine enquête est à comparer avec les prix officiels à la production et les informations publiées par les entreprises sur leurs prix de vente, le coût de leurs stocks et leurs marges.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Produits suivis dont le prix a baissé"
+            },
+            {
+              "id": "m2",
+              "label": "Produits suivis dont le prix a augmenté"
+            },
+            {
+              "id": "m3",
+              "label": "Produits suivis dont le prix est resté stable"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "UiPath : le chiffre d’affaires et le résultat d’exploitation progressent, mais les changes pèsent sur les perspectives",
+          "summary": "UiPath a annoncé une hausse de son chiffre d’affaires et de son résultat d’exploitation trimestriels. Le résultat net a toutefois baissé par rapport à la même période de l’année précédente, qui avait bénéficié d’un avantage fiscal.",
+          "impact": "L’activité s’est améliorée, mais les effets de change compliquent la lecture de la demande réelle à partir du seul prochain chiffre d’affaires en dollars.",
+          "what": "UiPath vend des logiciels qui aident les entreprises à automatiser les tâches répétitives et à relier des processus de travail entre différentes applications. Les documents accompagnant ses résultats montrent que, par rapport au même trimestre de l’année précédente, les ventes ont augmenté et les charges d’exploitation ont diminué. Le résultat d’exploitation publié s’est amélioré, mais l’avantage fiscal de l’année précédente a rendu la comparaison du résultat net moins favorable. UiPath a également annoncé un flux de trésorerie d’exploitation positif pour le trimestre et signalé que les taux de change étaient moins favorables à ses perspectives.",
+          "why": "Le résultat d’exploitation mesure ce qui reste après les dépenses liées au fonctionnement de l’entreprise, avant des éléments comme les impôts. Le résultat net tient compte de ces éléments, ce qui explique pourquoi les résultats d’exploitation et net peuvent évoluer en sens opposés. Le flux de trésorerie d’exploitation répond à une autre question : l’activité courante a-t-elle généré des liquidités, compte tenu notamment du moment où les clients règlent leurs factures ? Pour les clients qui envisagent un projet d’automatisation, la capacité du fournisseur à financer le développement de ses produits compte, mais ses résultats ne permettent pas de savoir si un projet donné générera des économies.",
+          "uncertainty": "Le flux de trésorerie d’exploitation est arrondi dans le communiqué, et les encaissements peuvent varier d’un trimestre à l’autre. La fourchette de chiffre d’affaires annoncée par la direction pour le prochain trimestre est une prévision, pas un montant déjà réalisé.",
+          "watch": "Au prochain trimestre, les points à suivre sont les renouvellements de contrats clients, la croissance du chiffre d’affaires hors effets de change si elle est publiée, et l’évolution du flux de trésorerie d’exploitation par rapport aux bénéfices annoncés.",
           "metricLabels": [
             {
               "id": "m1",
@@ -704,116 +945,172 @@
             },
             {
               "id": "m2",
-              "label": "Résultat net trimestriel (bénéfice ou perte)"
+              "label": "Variation du chiffre d’affaires trimestriel par rapport au même trimestre de l’année précédente"
             },
             {
               "id": "m3",
-              "label": "Flux de trésorerie d’exploitation trimestriels"
+              "label": "Résultat d’exploitation trimestriel selon les normes GAAP"
             },
             {
               "id": "m4",
-              "label": "Flux de trésorerie d’exploitation cumulés depuis le début de l’exercice"
+              "label": "Résultat net trimestriel selon les normes GAAP"
             },
             {
               "id": "m5",
-              "label": "Prévision de chiffre d’affaires pour l’ensemble de l’exercice"
+              "label": "Flux de trésorerie d’exploitation trimestriel, arrondi"
+            },
+            {
+              "id": "m6",
+              "label": "Borne basse de la prévision de chiffre d’affaires pour le prochain trimestre"
+            },
+            {
+              "id": "m7",
+              "label": "Borne haute de la prévision de chiffre d’affaires pour le prochain trimestre"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "Le déficit chinois des échanges de services se réduit grâce à des exportations plus dynamiques",
+          "summary": "D’après le ministère chinois du Commerce, les exportations de services ont progressé plus vite que les importations sur la période allant du début de l’année à fin octobre, ce qui a réduit le déficit des échanges de services.",
+          "impact": "La hausse des échanges internationaux de services concerne les prestataires de transport et de services aux entreprises, mais ne prouve pas que leurs bénéfices augmentent.",
+          "what": "Les données cumulées du ministère portent sur les services vendus à l’étranger et achetés à l’étranger, et non sur les marchandises qui franchissent la frontière. Les importations restent supérieures aux exportations, même si l’écart s’est réduit. Les échanges de services de transport ont fortement progressé en valeur, à l’importation comme à l’exportation. La publication fait également état d’une hausse des exportations de services à forte intensité de connaissances, dont l’assurance et les services culturels.",
+          "why": "Une entreprise peut tirer des revenus de l’exportation sans expédier de produit physique à l’étranger. Un prestataire logistique peut vendre des services de transport à l’international, et une société de services aux entreprises peut facturer à un client étranger un travail réalisé en Chine. La hausse des échanges peut donc diversifier les sources de recettes à l’étranger au-delà de l’industrie manufacturière. Pour les marges, la question est de savoir si les prestataires réalisent davantage de prestations à des tarifs rentables. Pour les entreprises qui achètent du transport, dépenser davantage en fret n’est pas forcément une bonne nouvelle si cela traduit des expéditions plus coûteuses plutôt que plus nombreuses.",
+          "uncertainty": "Il s’agit de montants cumulés en yuans, et non de chiffres pour le seul mois d’octobre ou de mesures des volumes réels. La publication ne distingue pas les effets des prix, des taux de change et de l’activité, et ne donne pas les marges des sociétés cotées.",
+          "watch": "Les prochaines données sur les échanges de services sont à comparer avec les informations publiées par les transporteurs sur leurs volumes, leurs tarifs et leurs coûts.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Valeur des échanges de services depuis le début de l’année"
+            },
+            {
+              "id": "m2",
+              "label": "Variation des échanges de services depuis le début de l’année par rapport à la même période de l’année précédente"
+            },
+            {
+              "id": "m3",
+              "label": "Variation des exportations de services depuis le début de l’année par rapport à la même période de l’année précédente"
+            },
+            {
+              "id": "m4",
+              "label": "Variation des importations de services depuis le début de l’année par rapport à la même période de l’année précédente"
+            },
+            {
+              "id": "m5",
+              "label": "Déficit des échanges de services depuis le début de l’année"
+            },
+            {
+              "id": "m6",
+              "label": "Variation annuelle des échanges de services de transport cumulés depuis le début de l’année"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "En Chine, la production manufacturière repart, mais les commandes restent faibles",
-          "summary": "Selon l’enquête officielle précédente, la production manufacturière a renoué avec la croissance, tandis que les nouvelles commandes et l’activité hors industrie manufacturière restaient en zone de contraction.",
-          "impact": "La reprise de la production est un premier signe d’amélioration, mais elle risque de ne pas durer si les clients ne passent pas davantage de commandes.",
-          "what": "Dans l’enquête du Bureau national des statistiques, les directeurs des achats indiquent si la situation s’est améliorée, s’est dégradée ou est restée stable par rapport au mois précédent. L’indice principal du secteur manufacturier s’est redressé, mais il est resté sous le seuil qui sépare la hausse de la baisse. La production manufacturière est repassée en zone d’expansion, tandis que l’indice des nouvelles commandes n’a pas bougé et est resté en zone de contraction. L’activité hors industrie manufacturière est également restée sous le seuil de stabilité, avec le commerce de détail et l’immobilier parmi les secteurs de services les moins dynamiques. L’indice global, qui combine la production des usines et l’activité non manufacturière, est revenu au seuil de stabilité.",
-          "why": "Une usine peut produire davantage pour honorer les commandes déjà reçues, même si la demande de nouvelles commandes reste faible. Si les nouvelles commandes ne suivent pas, les fabricants pourraient devoir vendre leurs stocks à prix réduit, en conserver davantage ou ralentir leur production par la suite. Cela compte pour les sociétés cotées, car les stocks immobilisent de la trésorerie jusqu’à l’encaissement des ventes. Cela compte aussi pour les ménages : une activité peu dynamique dans les secteurs en contact avec les clients peut freiner les embauches, même si certaines usines tournent davantage.",
-          "uncertainty": "L’enquête mesure à quel point les changements signalés sont répandus, et non les volumes produits ou les bénéfices des entreprises. Elle n’explique pas pourquoi telle ou telle usine a augmenté sa production.",
-          "watch": "La prochaine enquête permettra de voir si les nouvelles commandes repassent en zone d’expansion. Les chiffres de la production industrielle et des ventes au détail publiés par la suite indiqueront si l’amélioration s’étend au reste de l’économie.",
+          "title": "BYD vend davantage de véhicules en novembre, et la répartition des ventes évolue",
+          "summary": "Le bulletin de novembre de BYD montre que les ventes de véhicules à énergie nouvelle ont augmenté par rapport au même mois de l’année précédente : les voitures particulières électriques à batterie ont progressé, tandis que les hybrides rechargeables ont reculé.",
+          "impact": "Les catégories de véhicules qui tirent les ventes changent, mais le bulletin ne permet pas de savoir si les véhicules vendus ont dégagé de meilleures marges.",
+          "what": "BYD est un constructeur automobile coté à Shenzhen qui vend des modèles électriques à batterie et des modèles hybrides rechargeables. Sa publication mensuelle sur la production et les ventes distingue les voitures particulières par type de motorisation et indique séparément le total des exportations. Les ventes de voitures particulières électriques à batterie ont augmenté tandis que celles des hybrides rechargeables ont reculé : la hausse globale ne s’est donc pas étendue à toute la gamme de voitures particulières. Ce bulletin présente des données sur l’activité et non des états financiers.",
+          "why": "Pour un constructeur automobile, le nombre de véhicules vendus renseigne sur le volume des ventes, mais les résultats financiers dépendent aussi des modèles vendus, du prix payé par les clients et du coût de fabrication et de livraison. Vendre davantage peut permettre de répartir les coûts fixes des usines sur plus de véhicules. Cela peut aussi s’accompagner de remises, de coûts logistiques plus élevés ou de davantage d’argent immobilisé dans les stocks et les factures en attente de paiement. La répartition des ventes compte aussi pour les fournisseurs : une part plus importante de voitures électriques à batterie peut modifier la demande de composants, même si les ventes totales de véhicules évoluent peu.",
+          "uncertainty": "Les chiffres n’ont pas été audités. Le bulletin ne communique ni les prix effectivement obtenus, ni les immatriculations au détail, ni les stocks, le chiffre d’affaires, le bénéfice ou le flux de trésorerie d’exploitation du mois.",
+          "watch": "Le prochain bulletin de ventes est à comparer au chiffre d’affaires, à la marge brute, aux stocks et au flux de trésorerie d’exploitation du prochain rapport financier pour voir si la hausse des volumes se traduit par de meilleurs résultats financiers.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Indice des directeurs des achats du secteur manufacturier"
+              "label": "Ventes de véhicules à énergie nouvelle en novembre"
             },
             {
               "id": "m2",
-              "label": "Indice de la production manufacturière"
+              "label": "Ventes de véhicules à énergie nouvelle en novembre de l’année précédente"
             },
             {
               "id": "m3",
-              "label": "Indice des nouvelles commandes dans l’industrie manufacturière"
+              "label": "Ventes de voitures particulières électriques à batterie en novembre"
             },
             {
               "id": "m4",
-              "label": "Indice d’activité du secteur non manufacturier"
+              "label": "Ventes de voitures particulières hybrides rechargeables en novembre"
             },
             {
               "id": "m5",
-              "label": "Indice composite de la production"
+              "label": "Exportations de véhicules à énergie nouvelle en novembre"
             }
           ]
         }
       ]
     },
     "es": {
-      "status": "Esta edición recoge novedades de Estados Unidos y China. Consulta la fecha de cada publicación: los informes empresariales recientes se presentan como contexto.",
+      "status": "Esta edición cubre novedades de Estados Unidos y China. Consulta la fecha de cada publicación. Los informes empresariales recientes se presentan como material de contexto.",
       "marketSummary": {
-        "us": "No se pudieron verificar algunos datos de cierre. Cada índice con datos disponibles conserva la fecha de su propia sesión bursátil.",
-        "cn": "Los índices que seguimos bajaron en sus últimas sesiones verificadas. Las cifras de cierre corresponden a las fechas indicadas y no reflejan la negociación actual."
+        "us": "Los índices que seguimos subieron en sus últimas sesiones verificadas. Los cierres corresponden a las sesiones indicadas, no a la cotización actual.",
+        "cn": "No se pudieron verificar algunos datos de cierre. Cada índice con datos disponibles conserva la fecha de su propia sesión."
       },
       "stories": [
         {
-          "id": "f4",
-          "title": "Los vehículos totalmente eléctricos lideran el repunte de las ventas de BYD",
-          "summary": "BYD informó que sus ventas mensuales de vehículos de nueva energía superaron las del mismo mes del año anterior. El aumento de las ventas de turismos totalmente eléctricos compensó la caída de los híbridos enchufables.",
-          "impact": "El cambio en los tipos de vehículos que vende BYD importa porque vender más unidades no garantiza márgenes más altos ni un mayor flujo de caja.",
-          "what": "BYD fabrica vehículos totalmente eléctricos e híbridos enchufables. Su informe mensual muestra que las ventas de turismos totalmente eléctricos subieron, las de turismos híbridos enchufables bajaron y las ventas totales de vehículos de nueva energía aumentaron frente al mismo mes del año anterior. Las ventas acumuladas de vehículos seguían por debajo de las del mismo periodo del año anterior. La empresa informó por separado del volumen de exportaciones. Los datos de ingresos, beneficio y flujo de caja operativo que se muestran aquí proceden del informe trimestral anterior y corresponden al ejercicio fiscal acumulado hasta septiembre, no al mes del informe de ventas.",
-          "why": "Si cambia el tipo de vehículos que se venden, también puede cambiar lo que BYD cobra en promedio por vehículo. Eso depende de los modelos que elijan los clientes, de los descuentos y de los mercados donde se vendan. Las exportaciones pueden ampliar la base de clientes, pero los costes de distribución y transporte influyen en cuánto le queda a la empresa. Para quienes buscan comprar un vehículo, lo importante es si cambian los precios y la disponibilidad de los modelos en su mercado, no solo si el fabricante vende más unidades en todo el mundo.",
-          "uncertainty": "Las cifras mensuales son preliminares. El informe no indica los precios medios de venta, los márgenes de exportación, las existencias de los concesionarios ni cuándo se cobraron las ventas.",
-          "watch": "Compara el próximo informe de ventas con el próximo informe financiero para ver si el cambio en los tipos de vehículos vendidos se refleja en los ingresos, los márgenes y el flujo de caja operativo.",
+          "id": "f1",
+          "title": "El empleo no agrícola se estanca en Estados Unidos mientras sube el salario por hora",
+          "summary": "Los empleadores estadounidenses registraron pocos cambios en el empleo neto, mientras que la tasa de desempleo bajó ligeramente y el salario medio por hora subió.",
+          "impact": "El informe apunta a una menor creación de empleo, sin señales claras de un cambio de tendencia en el empleo medido en los hogares ni en el crecimiento salarial.",
+          "what": "La Oficina de Estadísticas Laborales informó de una leve caída neta del empleo no agrícola tras un aumento el mes anterior, que revisó a la baja. La estimación del empleo no agrícola se basa en datos de los empleadores y cuenta puestos de trabajo. La tasa de desempleo procede de una encuesta distinta, realizada a los hogares. Mide qué parte de la población activa está sin empleo y busca trabajo o se encuentra en situación de despido temporal. Estas medidas pueden moverse en direcciones opuestas sin que haya contradicción.",
+          "why": "Para los hogares, conseguir empleo y recibir un aumento de sueldo son vías distintas por las que el mercado laboral sostiene el consumo. Si los salarios siguen subiendo, eso puede ayudar a quienes ya tienen trabajo, mientras que el menor crecimiento del empleo puede dificultar la búsqueda de trabajo o el cambio de empresa. Para las empresas, esa combinación puede significar menos presión para ampliar la plantilla, aunque los costes laborales sigan subiendo. En cuanto a los tipos de interés, el informe no aclara si la demanda se está frenando lo suficiente para aliviar la inflación.",
+          "uncertainty": "La estimación más reciente del empleo no agrícola es preliminar. La oficina señaló que el dato apenas varió. El resultado de la encuesta a los hogares no demuestra que haya sido más fácil encontrar trabajo.",
+          "watch": "Para evaluar si la debilidad de la contratación se mantiene, conviene observar las revisiones del empleo no agrícola, si la contratación se extiende a distintos sectores y el próximo informe de inflación.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ventas mensuales de vehículos de nueva energía"
+              "label": "Variación del empleo no agrícola"
             },
             {
               "id": "m2",
-              "label": "Ventas mensuales de turismos totalmente eléctricos"
+              "label": "Tasa de desempleo"
             },
             {
               "id": "m3",
-              "label": "Ventas mensuales de turismos híbridos enchufables"
+              "label": "Crecimiento mensual del salario medio por hora"
             },
             {
               "id": "m4",
-              "label": "Exportaciones mensuales de vehículos de nueva energía"
+              "label": "Crecimiento interanual del salario medio por hora"
             },
             {
               "id": "m5",
-              "label": "Variación interanual de las ventas de vehículos en lo que va de año"
-            },
-            {
-              "id": "m6",
-              "label": "Ingresos de explotación acumulados del ejercicio fiscal según el informe anterior"
-            },
-            {
-              "id": "m7",
-              "label": "Beneficio neto atribuible acumulado del ejercicio fiscal según el informe anterior"
-            },
-            {
-              "id": "m8",
-              "label": "Flujo de caja operativo acumulado del ejercicio fiscal según el informe anterior"
+              "label": "Variación revisada del empleo no agrícola en octubre"
             }
           ]
         },
         {
-          "id": "f5",
-          "title": "SentinelOne aumenta sus ingresos, pero sigue registrando pérdidas según las normas contables",
-          "summary": "SentinelOne registró más ingresos, una pérdida neta menor y un mayor flujo de caja operativo que en el trimestre comparable.",
-          "impact": "Los resultados mejoraron en el trimestre, pero el flujo de caja operativo acumulado del ejercicio fiscal fue más débil, por lo que no cabe dar por sentada una mejora sostenida.",
-          "what": "SentinelOne vende software de ciberseguridad que ayuda a las organizaciones a supervisar y proteger dispositivos, sistemas en la nube y otras partes de sus redes. Su comunicado de resultados mostró un aumento de los ingresos y del valor anualizado de su negocio recurrente. La empresa siguió registrando una pérdida neta según las normas contables y elevó su previsión de ingresos para el conjunto del ejercicio. Los datos de flujo de caja operativo muestran una mejora en el trimestre, pero un resultado más débil en el acumulado del ejercicio frente al mismo periodo del ejercicio anterior.",
-          "why": "Los ingresos por suscripciones suelen contabilizarse a lo largo del periodo en que se presta el servicio, aunque los clientes pueden pagar en otros plazos. Esa diferencia puede mejorar el flujo de caja de un trimestre sin que el beneficio aumente en la misma medida. La remuneración en acciones también puede explicar la diferencia: se contabiliza como gasto aunque no exija un pago en efectivo en ese momento. Para las empresas que contratan estos servicios, la cuestión es si trasladar más tareas de seguridad a una plataforma común compensa el coste y el esfuerzo del cambio.",
-          "uncertainty": "Los ingresos recurrentes anualizados no equivalen a dinero ya cobrado, y la previsión para el conjunto del ejercicio no equivale a ventas ya realizadas. Los datos del último trimestre no bastan para saber si los cobros o la rentabilidad contable seguirán mejorando.",
-          "watch": "Comprueba si, a lo largo de un periodo más amplio, el negocio recurrente se traduce en ingresos contabilizados y en flujo de caja operativo, y si la pérdida neta declarada sigue reduciéndose.",
+          "id": "f2",
+          "title": "Bajan los precios mayoristas de muchos insumos que sigue China",
+          "summary": "La oficina de estadística de China informó de caídas generalizadas en los precios mayoristas de los insumos que sigue a finales de noviembre, entre ellos el cobre y el diésel.",
+          "impact": "Los insumos más baratos pueden reducir los costes de fabricantes y transportistas de carga, pero también los precios de venta de algunos proveedores.",
+          "what": "El informe recoge los precios que ofrecen o cobran empresas como mayoristas, distribuidores y agentes comerciales. La tabla de productos muestra que el cobre, el diésel y varios productos siderúrgicos se abarataron respecto al periodo anterior de la encuesta. El dato principal indica cuántos productos subieron o bajaron de precio. No promedia los cambios de precio ni da más peso a los productos que las empresas compran en mayor cantidad.",
+          "why": "Un fabricante de cables que compra cobre con contratos de corta duración puede pagar menos al reponer sus existencias. Un transportista de carga que paga el diésel a precios ligados al mercado puede gastar menos en combustible. El ahorro no se traduce automáticamente en un beneficio íntegro: los clientes pueden negociar precios más bajos y las empresas pueden seguir usando existencias compradas a precios más altos. Para un proveedor de metales o productos químicos, en cambio, la caída de los precios cotizados puede significar menos ingresos por envío. A los inversores en bolsa les conviene distinguir entre las empresas que compran estos materiales y las que los venden.",
+          "uncertainty": "La encuesta no muestra si las caídas se debieron a una demanda más débil, a una mayor oferta o a otros factores. Los precios mayoristas no son los precios a la salida de fábrica ni los que pagan los hogares en los comercios. Como la encuesta abarca un periodo breve, puede reflejar cambios temporales.",
+          "watch": "Compara la próxima encuesta con los datos oficiales de precios al productor y con la información que publiquen las empresas sobre precios de venta, costes de las existencias y márgenes.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Productos de la encuesta que bajaron de precio"
+            },
+            {
+              "id": "m2",
+              "label": "Productos de la encuesta que subieron de precio"
+            },
+            {
+              "id": "m3",
+              "label": "Productos de la encuesta sin cambios de precio"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "UiPath aumenta sus ventas y su beneficio operativo, pero las divisas pesan sobre sus previsiones",
+          "summary": "UiPath registró mayores ingresos y un mayor beneficio operativo en el trimestre, pero su beneficio neto cayó frente al mismo periodo del año anterior, cuando se anotó un beneficio fiscal.",
+          "impact": "Los resultados muestran una mejora operativa, pero el efecto de las divisas dificulta evaluar la demanda subyacente solo a partir del próximo dato de ingresos en dólares.",
+          "what": "UiPath vende software que ayuda a las empresas a automatizar tareas repetitivas y a conectar procesos de trabajo entre aplicaciones. El informe de resultados muestra que las ventas subieron y los gastos operativos bajaron respecto al mismo trimestre del año anterior. El beneficio operativo declarado mejoró, pero el beneficio fiscal del año anterior hizo más exigente la comparación del beneficio neto. La empresa informó por separado de un flujo de caja operativo positivo en el trimestre y señaló en sus previsiones que el efecto de los tipos de cambio era menos favorable.",
+          "why": "El beneficio operativo mide lo que queda tras restar los costes de funcionamiento del negocio, antes de partidas como los impuestos. El beneficio neto sí incluye esas partidas, por lo que puede moverse en dirección contraria al beneficio operativo. El flujo de caja operativo responde a otra pregunta: si la actividad cotidiana generó efectivo, teniendo en cuenta, por ejemplo, cuándo pagan los clientes. Para un cliente que evalúa un proyecto de automatización, importa que el proveedor pueda financiar el desarrollo de sus productos, pero los resultados del proveedor no permiten saber si un proyecto concreto ahorrará dinero.",
+          "uncertainty": "El informe presenta redondeado el dato de flujo de caja operativo, y los cobros pueden variar de un trimestre a otro. El rango de ingresos que la dirección prevé para el próximo trimestre es una estimación, no un dato de ventas realizadas.",
+          "watch": "En el próximo trimestre, observa las renovaciones de clientes, el crecimiento de los ingresos sin el efecto de los tipos de cambio, si se publica, y si la generación de caja operativa va al mismo ritmo que los beneficios declarados.",
           "metricLabels": [
             {
               "id": "m1",
@@ -821,116 +1118,172 @@
             },
             {
               "id": "m2",
-              "label": "Resultado neto trimestral"
+              "label": "Crecimiento interanual de los ingresos trimestrales"
             },
             {
               "id": "m3",
-              "label": "Flujo de caja operativo trimestral"
+              "label": "Beneficio operativo trimestral según GAAP"
             },
             {
               "id": "m4",
-              "label": "Flujo de caja operativo acumulado del ejercicio fiscal"
+              "label": "Beneficio neto trimestral según GAAP"
             },
             {
               "id": "m5",
-              "label": "Previsión de ingresos para el conjunto del ejercicio"
+              "label": "Flujo de caja operativo trimestral, cifra redondeada"
+            },
+            {
+              "id": "m6",
+              "label": "Límite inferior de la previsión de ingresos para el próximo trimestre"
+            },
+            {
+              "id": "m7",
+              "label": "Límite superior de la previsión de ingresos para el próximo trimestre"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "El déficit de China en el comercio de servicios se reduce al crecer más las exportaciones",
+          "summary": "El Ministerio de Comercio de China informó de que, en lo que iba de año hasta octubre, las exportaciones de servicios crecieron más que las importaciones, lo que redujo el déficit en el comercio de servicios.",
+          "impact": "El aumento del comercio internacional de servicios es relevante para los proveedores de transporte y de servicios empresariales, pero no demuestra que sus beneficios hayan aumentado.",
+          "what": "El informe acumulado del ministerio recoge los servicios vendidos a clientes del exterior y los comprados a proveedores del exterior, no las mercancías que cruzan la frontera. Las importaciones siguieron superando a las exportaciones, aunque la diferencia se redujo. El valor del comercio de servicios de transporte creció con fuerza: aumentaron las importaciones y las exportaciones. El informe también señaló un aumento de las exportaciones de servicios intensivos en conocimiento, que incluyen actividades como los seguros y los servicios culturales.",
+          "why": "Una empresa puede obtener ingresos por exportaciones sin enviar un producto físico al extranjero. Un proveedor logístico puede vender servicios de transporte internacional, y una empresa de servicios empresariales puede facturar a un cliente extranjero por un trabajo realizado en China. Así, el aumento del comercio puede ampliar las fuentes de ingresos del exterior más allá de la industria manufacturera. Pero, para los márgenes, importa si los proveedores consiguen más trabajo a tarifas rentables. Para las empresas que contratan transporte de carga, gastar más en ese servicio no es necesariamente una buena noticia si se debe a que los envíos son más caros y no a que hay más envíos.",
+          "uncertainty": "Los datos son valores acumulados en yuanes. No corresponden solo a octubre ni miden el volumen real de actividad. El informe no distingue los efectos de los precios, los tipos de cambio y la actividad, ni indica los márgenes de las empresas cotizadas.",
+          "watch": "Consulta el próximo informe sobre el comercio de servicios y compáralo con los datos que publiquen las empresas de transporte sobre volúmenes, tarifas y costes.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Valor acumulado del comercio de servicios en lo que va de año"
+            },
+            {
+              "id": "m2",
+              "label": "Crecimiento interanual del comercio de servicios acumulado en el año"
+            },
+            {
+              "id": "m3",
+              "label": "Crecimiento interanual de las exportaciones de servicios acumuladas en el año"
+            },
+            {
+              "id": "m4",
+              "label": "Crecimiento interanual de las importaciones de servicios acumuladas en el año"
+            },
+            {
+              "id": "m5",
+              "label": "Déficit acumulado del comercio de servicios en lo que va de año"
+            },
+            {
+              "id": "m6",
+              "label": "Crecimiento interanual del comercio de servicios de transporte acumulado en el año"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "La producción de las fábricas chinas mejora, pero los pedidos siguen débiles",
-          "summary": "La encuesta empresarial oficial anterior mostró que la producción industrial volvió a crecer, mientras que los nuevos pedidos y la actividad no manufacturera siguieron en contracción.",
-          "impact": "El aumento de la producción apunta a una mejora incipiente, pero es menos probable que dure si los clientes no hacen más pedidos.",
-          "what": "La encuesta de la Oficina Nacional de Estadística pregunta a los responsables de compras si las condiciones han mejorado, empeorado o se han mantenido respecto al mes anterior. El índice general del sector manufacturero mejoró, pero siguió por debajo del nivel que separa el crecimiento de la contracción. La producción de las fábricas volvió a crecer, mientras que el índice de nuevos pedidos no cambió y siguió indicando contracción. La actividad no manufacturera también se mantuvo por debajo del nivel neutral, con el comercio minorista y el sector inmobiliario entre las áreas de servicios más débiles. El indicador que combina la producción de las fábricas con la actividad no manufacturera volvió al nivel neutral.",
-          "why": "Una fábrica puede producir más para atender pedidos pendientes aunque la demanda de nuevos pedidos sea débil. Si los pedidos no repuntan, los fabricantes podrían tener que rebajar los precios para vender sus existencias, acumular más productos sin vender o reducir la producción más adelante. Esto importa para las empresas que cotizan en bolsa porque el dinero invertido en existencias no se recupera hasta que se cobra la venta. También afecta a los hogares: la debilidad en los sectores que atienden directamente a los consumidores puede reducir la disposición de las empresas a contratar, aunque algunas fábricas tengan más actividad.",
-          "uncertainty": "La encuesta mide lo extendidos que están los cambios declarados, no cuántos bienes se produjeron ni cuánto ganaron las empresas. Tampoco explica por qué una fábrica concreta aumentó su producción.",
-          "watch": "Comprueba si la próxima encuesta muestra que los nuevos pedidos vuelven a crecer y si los datos posteriores de producción industrial y ventas minoristas confirman una mejora más amplia.",
+          "title": "BYD aumenta sus ventas de vehículos en noviembre y cambia la composición de sus ventas",
+          "summary": "El boletín de noviembre de BYD mostró un aumento interanual de las ventas de vehículos de nueva energía: subieron las de turismos eléctricos de batería y bajaron las de híbridos enchufables.",
+          "impact": "El cambio modifica qué tipos de vehículos impulsan el volumen de ventas, pero el boletín no permite saber si los vehículos vendidos dejaron mejores márgenes.",
+          "what": "BYD es un fabricante de vehículos que cotiza en la bolsa de Shenzhen y vende modelos eléctricos de batería e híbridos enchufables. Su informe mensual de producción y ventas desglosa los turismos por tipo de propulsión e indica por separado el total de exportaciones. Las ventas de turismos eléctricos de batería aumentaron mientras que las de híbridos enchufables bajaron, por lo que el aumento del volumen total no se extendió a toda la gama de turismos. El boletín informa sobre la actividad de la empresa, no sobre sus resultados financieros.",
+          "why": "Para un fabricante de automóviles, el número de vehículos vendidos ayuda a ver cuánto vende, pero los resultados económicos también dependen de qué modelos se venden, cuánto pagan los clientes y cuánto cuesta fabricar y enviar los vehículos. Vender más puede ayudar a repartir los costes fijos de fábrica entre más vehículos. También puede ir acompañado de descuentos, mayores costes logísticos o más dinero inmovilizado en existencias y facturas pendientes de cobro. La composición de las ventas también importa para los proveedores: un giro hacia los coches eléctricos de batería puede cambiar la demanda de componentes aunque las ventas totales de vehículos apenas varíen.",
+          "uncertainty": "Los datos no están auditados. El boletín no informa de los precios efectivos de venta, las matriculaciones de clientes finales, las existencias, los ingresos, el beneficio ni el flujo de caja operativo del mes.",
+          "watch": "Compara el próximo boletín de ventas con los ingresos, el margen bruto, las existencias y el flujo de caja operativo del próximo informe financiero para ver si el aumento del volumen se traduce en mejores resultados financieros.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Índice de gestores de compras del sector manufacturero"
+              "label": "Ventas de vehículos de nueva energía en noviembre"
             },
             {
               "id": "m2",
-              "label": "Índice de producción manufacturera"
+              "label": "Ventas de vehículos de nueva energía en noviembre del año anterior"
             },
             {
               "id": "m3",
-              "label": "Índice de nuevos pedidos del sector manufacturero"
+              "label": "Ventas de turismos eléctricos de batería en noviembre"
             },
             {
               "id": "m4",
-              "label": "Índice de actividad empresarial no manufacturera"
+              "label": "Ventas de turismos híbridos enchufables en noviembre"
             },
             {
               "id": "m5",
-              "label": "Índice compuesto de producción"
+              "label": "Exportaciones de vehículos de nueva energía en noviembre"
             }
           ]
         }
       ]
     },
     "ja": {
-      "status": "今号は米国と中国の動向を取り上げます。各記事の公表日をご確認ください。最近の企業報告は、背景を理解するための解説として掲載しています。",
+      "status": "今回は米国と中国の動きを取り上げます。各資料の公表日をご確認ください。最近の企業発表は、背景を知るための解説として紹介しています。",
       "marketSummary": {
-        "us": "終値を確認できなかった指数があります。確認できた指数には、それぞれの取引日を記載しています。",
-        "cn": "対象の株価指数はいずれも、終値を確認できた直近の取引日に下落しました。掲載している終値は、記載された取引日のもので、現在の取引状況を示すものではありません。"
+        "us": "対象の株価指数はいずれも、確認できた直近の取引日に上昇しました。日付付きの終値はその取引日のもので、現在の取引状況を示すものではありません。",
+        "cn": "終値を確認できなかったものもあります。確認できた指数には、それぞれ該当する取引日を表示しています。"
       },
       "stories": [
         {
-          "id": "f4",
-          "title": "電気自動車がBYDの販売回復をけん引",
-          "summary": "BYDが発表した月間の新エネルギー車販売は、前年同月を上回りました。バッテリー式電気自動車の乗用車の販売増が、プラグインハイブリッド乗用車の販売減を補いました。",
-          "impact": "販売台数が増えても、利益率が上がったり、キャッシュフローが改善したりするとは限りません。どの車種が売れたかも重要です。",
-          "what": "BYDは、バッテリー式電気自動車とプラグインハイブリッド車を製造しています。月次報告によると、バッテリー式電気自動車の乗用車は販売が伸び、プラグインハイブリッド乗用車は販売が減りました。新エネルギー車全体の販売は前年同月を上回りましたが、年初からの累計販売台数はなお前年同期を下回りました。同社は輸出台数も別途公表しました。ここに掲載した売上高、利益、営業キャッシュフローは、先に公表された四半期決算に基づく会計年度初めから同四半期末までの累計で、月次販売報告の対象月の数字ではありません。",
-          "why": "売れる車種の内訳が変わると、車両あたりの平均受取額も変わり得ます。どの車種が売れたか、どの程度の値引きがあったか、どの市場で売れたかによって、受取額は変わります。輸出で顧客層が広がる可能性はありますが、流通や輸送の費用は、最終的にメーカーの手元に残る金額に影響します。購入を考える人にとって重要なのは、メーカーの世界販売台数が伸びたことだけではなく、自分の市場で購入できる車種や価格が実際に変わったかどうかです。",
-          "uncertainty": "月次の販売台数は速報値です。報告書には、平均販売価格、輸出の利益率、販売店の在庫、代金を回収した時期は示されていません。",
-          "watch": "次回の販売報告と決算を照らし合わせ、売れた車種の内訳の変化が、売上高、利益率、営業キャッシュフローに表れるかを確認します。",
+          "id": "f1",
+          "title": "米国の雇用の伸びが止まる一方、平均時給は上昇",
+          "summary": "米国の事業所調査では雇用者数がほぼ横ばいでした。一方、失業率は小幅に低下し、平均時給は上昇しました。",
+          "impact": "雇用を増やす勢いは弱まっていますが、世帯調査で見た雇用や賃金の伸びが明確に崩れたわけではありません。",
+          "what": "米労働統計局によると、雇用者数は前月に増えたあと、小幅に減少しました。前月の増加幅は下方修正されました。雇用者数の推計は事業所への調査に基づき、仕事の数を集計します。一方、失業率は別の世帯調査に基づき、労働力人口のうち、仕事がなく求職中か、一時解雇中の人の割合を示します。測っているものが違うため、雇用者数と失業率の動きが食い違って見えても矛盾ではありません。",
+          "why": "家計の支出を支えるうえで、仕事に就くことと、賃金が上がることは別の働きをします。賃金の上昇が続けば、すでに働いている人の助けになりますが、雇用の伸びが鈍ると、就職や転職は難しくなりかねません。企業にとっては、増員を急ぐ必要が薄れる一方、人件費は上がり続けるという状況もあり得ます。金利を考えるうえでは、物価上昇を和らげるほど需要が鈍っているのか、この報告だけでは判断できません。",
+          "uncertainty": "今回の雇用者数は速報値で、米労働統計局はほぼ横ばいとみています。世帯調査の結果から、仕事が見つかりやすくなったとはいえません。",
+          "watch": "採用の鈍さが続くかを見る手がかりは、雇用者数の改定、採用がどの業種に広がっているか、次回の物価統計です。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "新エネルギー車の月間販売台数"
+              "label": "非農業部門雇用者数の増減"
             },
             {
               "id": "m2",
-              "label": "バッテリー式電気自動車（乗用車）の月間販売台数"
+              "label": "失業率"
             },
             {
               "id": "m3",
-              "label": "プラグインハイブリッド乗用車の月間販売台数"
+              "label": "平均時給の伸び率（前月比）"
             },
             {
               "id": "m4",
-              "label": "新エネルギー車の月間輸出台数"
+              "label": "平均時給の伸び率（前年同月比）"
             },
             {
               "id": "m5",
-              "label": "年初来累計の車両販売台数の前年同期比"
-            },
-            {
-              "id": "m6",
-              "label": "売上高（先に公表された決算の年度累計）"
-            },
-            {
-              "id": "m7",
-              "label": "親会社株主に帰属する純利益（先に公表された決算の年度累計）"
-            },
-            {
-              "id": "m8",
-              "label": "営業キャッシュフロー（先に公表された決算の年度累計）"
+              "label": "前月の非農業部門雇用者数の増減（改定値）"
             }
           ]
         },
         {
-          "id": "f5",
-          "title": "センチネルワンは増収も、会計基準に基づく純損益はなお赤字",
-          "summary": "センチネルワンの四半期決算では、前年同期に比べて売上高が増え、純損失が縮小し、営業キャッシュフローも改善しました。",
-          "impact": "四半期では改善が見られましたが、年度累計の営業キャッシュフローは前年同期より悪化しており、改善が続いているとは言い切れません。",
-          "what": "センチネルワンは、企業などが端末やクラウドシステムをはじめとするネットワークの各部分を監視・保護するためのサイバーセキュリティーソフトを販売しています。決算発表では、売上高と、継続契約から得られる売上を年換算した額が増えました。会計基準に基づく純損益はなお赤字でしたが、会社は通期の売上高見通しを引き上げました。営業キャッシュフローは四半期では前年同期より改善したものの、年度累計では前年同期より悪化しました。",
-          "why": "サブスクリプションの売上は通常、サービスを提供する期間にわたって計上されますが、顧客が代金を支払う時期はそれとは異なることがあります。そのため、ある四半期に入金が増えてキャッシュフローが改善しても、利益が同じように改善するとは限りません。株式報酬も違いが生じる理由です。その時点で現金の支払いがなくても、費用として計上されます。導入する企業にとっては、より多くのセキュリティー業務を共通のプラットフォームにまとめるメリットが、切り替えの費用や手間に見合うかがポイントです。",
-          "uncertainty": "年間経常収益は、すでに回収した現金を示すものではありません。通期見通しも、すでに実現した売上ではありません。直近の四半期だけでは、代金の回収や会計上の損益が今後も改善するかは判断できません。",
-          "watch": "より長い期間で、継続契約が実際に計上される売上や営業キャッシュフローにつながるか、純損失の縮小が続くかを確認します。",
+          "id": "f2",
+          "title": "中国の卸売調査で原材料や燃料の値下がりが広がる",
+          "summary": "中国の国家統計局によると、対象月の下旬には、銅や軽油など、調査対象の原材料や燃料の卸売価格が幅広く下がりました。",
+          "impact": "原材料や燃料の値下がりは、メーカーや貨物輸送会社のコストを抑える一方、供給業者によっては販売価格の低下につながります。",
+          "what": "この統計は、卸売業者や流通業者、代理店などが提示する価格や、実際に請求する価格を追っています。品目別の表では、前回の調査期間に比べ、銅や軽油、複数の鉄鋼製品の価格が下がりました。発表の概要で示されるのは、値上がりや値下がりをした品目の数です。品目ごとの価格変動を平均したり、企業の購入量に応じて重みを付けたりしたものではありません。",
+          "why": "短期契約で銅を仕入れるケーブルメーカーなら、在庫を補充する費用が下がる可能性があります。市況に連動する価格で軽油を買う貨物輸送会社なら、燃料費が減るかもしれません。ただし、取引先から値下げを求められたり、高値で仕入れた在庫をまだ使っていたりすれば、値下がりの恩恵をそのまま受けられるわけではありません。反対に、金属や化学製品の供給業者では、提示価格が下がると、出荷当たりの売上高が減ることがあります。株式投資の観点では、これらの製品を買う企業と売る企業とで影響が異なります。",
+          "uncertainty": "値下がりの原因が需要の弱さなのか、供給の増加なのか、あるいは別の要因なのかは、この調査では分かりません。卸売価格は工場出荷価格や消費者向けの小売価格とは異なり、調査期間が短いため、一時的な値動きが表れることもあります。",
+          "watch": "次回の調査を、公式の生産者物価統計や、企業が開示する販売価格、在庫コスト、利益率と照らし合わせると、値下がりの影響を見極める手がかりになります。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "価格が下落した調査対象品目数"
+            },
+            {
+              "id": "m2",
+              "label": "価格が上昇した調査対象品目数"
+            },
+            {
+              "id": "m3",
+              "label": "価格が横ばいだった調査対象品目数"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "UiPathは増収・営業増益、為替が売上高見通しの重しに",
+          "summary": "UiPathの四半期決算は増収・営業増益でしたが、前年同期には税負担を軽くする要因があったため、純利益は減少しました。",
+          "impact": "本業の収益は改善しましたが、為替の影響があるため、次の四半期のドル建て売上高だけでは、実際の需要の強さを判断しにくくなります。",
+          "what": "UiPathは、企業の繰り返し作業を自動化し、異なるアプリにまたがる業務の流れをつなぐソフトウェアを販売しています。決算資料によると、前年同期に比べて売上高が増え、営業費用は減りました。営業利益は改善しましたが、前年同期には税負担を軽くする要因があり、純利益の比較では不利になりました。同社はまた、当四半期の営業キャッシュフローがプラスだったと発表し、今後の見通しでは為替環境が以前ほど有利ではないと説明しました。",
+          "why": "営業利益は、売上高から事業を運営する費用を差し引いたもので、税金などは反映する前の利益です。純利益はそうした項目も反映するため、営業利益と反対方向に動くことがあります。営業キャッシュフローは別の指標で、顧客から代金を受け取る時期なども踏まえ、日々の事業で実際に現金を生み出せたかを示します。自動化の導入を検討する顧客にとって、提供企業が製品開発に資金を回せるかは重要ですが、その企業の決算だけでは、個々の導入案件で費用を削減できるかは分かりません。",
+          "uncertainty": "発表された営業キャッシュフローは丸めた値で、代金の回収額には四半期ごとにばらつきがあり得ます。経営陣が示した次の四半期の売上高の範囲は、実績ではなく会社の見通しです。",
+          "watch": "次の四半期は、顧客の契約更新の状況、開示される場合は為替の影響を除いた売上高の伸び、そして営業キャッシュフローが報告利益に見合って伸びているかが注目点です。",
           "metricLabels": [
             {
               "id": "m1",
@@ -938,116 +1291,172 @@
             },
             {
               "id": "m2",
-              "label": "四半期純損益"
+              "label": "四半期売上高の伸び率（前年同期比）"
             },
             {
               "id": "m3",
-              "label": "四半期営業キャッシュフロー"
+              "label": "四半期営業利益（GAAPベース）"
             },
             {
               "id": "m4",
-              "label": "年度累計の営業キャッシュフロー"
+              "label": "四半期純利益（GAAPベース）"
             },
             {
               "id": "m5",
-              "label": "通期売上高の会社見通し"
+              "label": "四半期営業キャッシュフロー（丸め後）"
+            },
+            {
+              "id": "m6",
+              "label": "次四半期の売上高見通しの下限"
+            },
+            {
+              "id": "m7",
+              "label": "次四半期の売上高見通しの上限"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "中国のサービス貿易赤字が縮小、輸出の伸びが輸入を上回る",
+          "summary": "中国商務部によると、年初から対象月までの累計では、サービス輸出が輸入より速く伸び、サービス貿易赤字が縮小しました。",
+          "impact": "国境を越えるサービス取引の拡大は、輸送会社や企業向けサービス会社に関係しますが、それだけで利益が伸びたとはいえません。",
+          "what": "商務部が発表した累計統計の対象は、国境を越えて運ばれるモノではなく、海外に販売したサービスと海外から購入したサービスです。差は縮まりましたが、輸入額は引き続き輸出額を上回りました。輸送サービスの貿易額は、輸出・輸入ともに増え、全体で大きく伸びました。保険や文化関連サービスなど、知識集約型サービスの輸出も増えました。",
+          "why": "企業は、モノを海外に送らなくても輸出で売上を得られます。物流会社は国境を越える輸送サービスを販売でき、企業向けサービス会社は中国国内で行った仕事の代金を海外の顧客に請求できます。このため、サービス貿易が伸びると、製造業以外でも海外から売上を得る機会が広がり得ます。ただし、利益率を左右するのは、採算の取れる料金でより多くの仕事を引き受けているかどうかです。また、輸送を利用する企業にとって、貨物輸送への支出増は、輸送件数の増加ではなく運賃の上昇によるものなら、必ずしも好材料ではありません。",
+          "uncertainty": "統計は人民元建ての累計金額で、対象月だけの数字でも、実際の取引量を示す指標でもありません。価格、為替、取引量の影響は分けて示されておらず、上場企業の利益率も分かりません。",
+          "watch": "次回のサービス貿易統計と、輸送会社が開示する取扱量、運賃、コストを照らし合わせると、金額が伸びた背景を探る手がかりになります。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "サービス貿易額（年初来累計）"
+            },
+            {
+              "id": "m2",
+              "label": "サービス貿易額の伸び率（年初来累計、前年同期比）"
+            },
+            {
+              "id": "m3",
+              "label": "サービス輸出額の伸び率（年初来累計、前年同期比）"
+            },
+            {
+              "id": "m4",
+              "label": "サービス輸入額の伸び率（年初来累計、前年同期比）"
+            },
+            {
+              "id": "m5",
+              "label": "サービス貿易赤字額（年初来累計）"
+            },
+            {
+              "id": "m6",
+              "label": "輸送サービス貿易額の伸び率（年初来累計、前年同期比）"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "中国の製造業、生産は持ち直すも新規受注は低調",
-          "summary": "先に公表された政府の景況調査では、製造業の生産が拡大に転じた一方、新規受注と非製造業の事業活動は縮小圏にとどまりました。",
-          "impact": "生産の持ち直しは改善の兆しですが、顧客からの注文が増えなければ、長続きしにくくなります。",
-          "what": "中国国家統計局の調査では、企業の購買担当者に、前月と比べて状況が改善したか、悪化したか、変わらなかったかを尋ねます。製造業購買担当者景気指数は改善しましたが、拡大と縮小の境目を下回りました。生産指数は拡大圏に入りましたが、新規受注指数は横ばいで、縮小圏にとどまりました。非製造業の事業活動も拡大と縮小の境目を下回り、サービス分野では小売業や不動産業などが低調でした。製造業の生産と非製造業の事業活動を合わせた総合指数は、拡大と縮小の境目に戻りました。",
-          "why": "新たな需要が弱くても、工場はすでに受けた注文に対応するために生産を増やせます。新規受注が増えなければ、メーカーは在庫を値下げして売ったり、在庫を多く抱えたり、後から生産を抑えたりする必要が出てくるかもしれません。上場企業にとっては、商品が売れて代金を回収するまで、在庫に資金がとられる点が重要です。家計にも関係があります。稼働が活発になる工場があっても、消費者と接する業種の活動が低調なら、企業は採用に慎重になり得ます。",
-          "uncertainty": "この調査が示すのは、改善や悪化の回答がどの程度広がっているかです。実際の生産量や企業の利益額を示すものではなく、個々の工場が生産を増やした理由もわかりません。",
-          "watch": "次回の調査で新規受注が拡大圏に入るか、その後に公表される鉱工業生産と小売売上高のデータでも、改善の広がりが確認できるかに注目します。",
+          "title": "BYDの販売台数が増加、車種別の構成に変化",
+          "summary": "BYDの月次発表によると、新エネルギー車の販売台数は前年同月を上回りました。乗用車では、電気自動車（EV）が増え、プラグインハイブリッド車（PHEV）が減りました。",
+          "impact": "販売台数を支える車種の構成は変わりましたが、販売した車両の利益率が改善したかは、この発表では分かりません。",
+          "what": "BYDは深圳に上場する自動車メーカーで、電気自動車とプラグインハイブリッド車を販売しています。月次の生産・販売報告では、乗用車の台数を動力方式別に示し、輸出台数の合計も別に公表しています。電気自動車の乗用車が伸びる一方、プラグインハイブリッド車の販売は減っており、全体の販売増が乗用車の各タイプに広がっていたわけではありません。この月次報告は事業の動きを伝えるもので、財務諸表ではありません。",
+          "why": "自動車メーカーにとって、販売台数は車がどれだけ売れているかを示しますが、採算は、どの車種が売れたか、顧客がいくら支払ったか、製造や輸送にいくらかかったかにも左右されます。販売台数が増えれば、工場の固定費をより多くの車に分散できます。一方で、値引きや物流費の上昇を伴ったり、在庫や売掛金により多くの資金が滞留したりすることもあります。販売構成は部品メーカーにも重要です。自動車全体の販売台数がほとんど変わらなくても、電気自動車の比率が高まれば、部品の需要が変わる可能性があります。",
+          "uncertainty": "公表された数値は監査を受けていません。月次報告では、実際の販売価格、小売での車両登録台数、在庫、売上高、利益、営業キャッシュフローは開示されていません。",
+          "watch": "販売台数の増加が業績の改善につながったかを見るには、次回の月次販売報告と、次の決算で示される売上高、売上総利益率、在庫、営業キャッシュフローが手がかりになります。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "製造業購買担当者景気指数（PMI）"
+              "label": "新エネルギー車販売台数（対象月）"
             },
             {
               "id": "m2",
-              "label": "製造業生産指数"
+              "label": "新エネルギー車販売台数（前年同月）"
             },
             {
               "id": "m3",
-              "label": "製造業新規受注指数"
+              "label": "電気自動車（EV）の乗用車販売台数（対象月）"
             },
             {
               "id": "m4",
-              "label": "非製造業事業活動指数"
+              "label": "プラグインハイブリッド乗用車販売台数（対象月）"
             },
             {
               "id": "m5",
-              "label": "総合産出指数"
+              "label": "新エネルギー車輸出台数（対象月）"
             }
           ]
         }
       ]
     },
     "pt": {
-      "status": "Esta edição cobre acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação. Os relatórios recentes das empresas são apresentados para ajudar a entender o contexto.",
+      "status": "Esta edição cobre acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação: os relatórios recentes de empresas são apresentados para explicar o contexto.",
       "marketSummary": {
-        "us": "Não foi possível confirmar alguns dados de fechamento. Cada índice com dados disponíveis mantém a data do pregão a que se refere.",
-        "cn": "Os índices acompanhados caíram em seus pregões mais recentes com dados confirmados. Os fechamentos apresentados se referem às datas indicadas, não às negociações atuais."
+        "us": "Os índices acompanhados subiram em seus pregões mais recentes com dados verificados. Os fechamentos se referem às datas indicadas e não refletem as negociações atuais.",
+        "cn": "Não foi possível verificar alguns dados de fechamento. Cada índice com dados disponíveis mantém a data do pregão a que eles se referem."
       },
       "stories": [
         {
-          "id": "f4",
-          "title": "Veículos totalmente elétricos lideram a recuperação das vendas da BYD",
-          "summary": "A BYD informou que as vendas mensais de veículos de nova energia aumentaram em relação ao mesmo mês do ano anterior. O avanço dos carros de passeio totalmente elétricos compensou a queda dos híbridos plug-in.",
-          "impact": "A mudança na composição das vendas importa porque vender mais veículos não significa necessariamente ter margens maiores ou gerar mais caixa.",
-          "what": "A BYD fabrica veículos totalmente elétricos e híbridos plug-in. Seu comunicado mensal mostra que, em relação ao mesmo mês do ano anterior, as vendas de carros de passeio totalmente elétricos subiram, as de carros de passeio híbridos plug-in caíram e as vendas totais de veículos de nova energia aumentaram. As vendas acumuladas de veículos ainda estavam abaixo das do período comparável. A empresa informou separadamente o volume de exportações. Os dados de receita, lucro e fluxo de caixa operacional apresentados aqui vêm do relatório trimestral anterior e cobrem o acumulado do exercício até setembro, não o mês a que se refere o comunicado de vendas.",
-          "why": "Quando muda a composição das vendas, também pode mudar o valor médio que a empresa recebe por veículo. Isso depende dos modelos que os clientes compram, dos descontos oferecidos e dos mercados onde a empresa vende. As exportações podem ampliar a base de clientes, mas os custos de distribuição e transporte afetam quanto sobra para a montadora. Para quem quer comprar um carro, o que importa é se a disponibilidade dos modelos e os preços realmente mudam no seu mercado, e não apenas se a fabricante vendeu mais no mundo.",
-          "uncertainty": "Os dados mensais são preliminares. O comunicado não informa os preços médios de venda, as margens das exportações, os estoques das concessionárias nem quando a empresa recebeu os pagamentos.",
-          "watch": "Compare o próximo relatório de vendas com o próximo relatório financeiro para ver se a mudança na composição das vendas aparece na receita, nas margens e no fluxo de caixa operacional.",
+          "id": "f1",
+          "title": "Emprego nos Estados Unidos fica praticamente estável, mas remuneração por hora sobe",
+          "summary": "Os empregadores dos Estados Unidos relataram pouca variação no saldo de postos de trabalho. A taxa de desemprego caiu ligeiramente e a remuneração média por hora subiu.",
+          "impact": "O relatório aponta para uma criação de vagas mais fraca, sem uma mudança clara na ocupação medida pela pesquisa domiciliar ou no crescimento dos salários.",
+          "what": "O Bureau de Estatísticas do Trabalho dos Estados Unidos informou uma pequena perda líquida de postos de trabalho, após uma alta no mês anterior que foi revisada para baixo. A estimativa de emprego vem de uma pesquisa com empregadores e conta postos de trabalho. A taxa de desemprego vem de uma pesquisa domiciliar separada e mede a parcela da força de trabalho que está sem emprego e procura trabalho ou está temporariamente dispensada. Esses indicadores podem seguir direções diferentes sem se contradizer.",
+          "why": "Para as famílias, conseguir emprego e receber um aumento são formas diferentes pelas quais o mercado de trabalho sustenta o consumo. A continuidade dos aumentos salariais pode ajudar quem já está empregado, enquanto a menor criação de vagas pode dificultar a busca por trabalho ou a troca de emprego. Para as empresas, isso pode significar menos pressão para contratar, mesmo com os custos de mão de obra ainda em alta. Para os juros, o relatório não esclarece se a demanda está desacelerando o suficiente para aliviar a inflação.",
+          "uncertainty": "A estimativa mais recente de emprego é preliminar, e o órgão descreveu a variação como próxima da estabilidade. O resultado da pesquisa domiciliar não demonstra que ficou mais fácil encontrar trabalho.",
+          "watch": "Acompanhe as revisões dos dados de emprego, a distribuição das contratações entre os setores e o próximo relatório de inflação para avaliar se a perda de força nas contratações está se tornando persistente.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Vendas mensais de veículos de nova energia"
+              "label": "Variação do emprego fora do setor agrícola"
             },
             {
               "id": "m2",
-              "label": "Vendas mensais de carros de passeio totalmente elétricos"
+              "label": "Taxa de desemprego"
             },
             {
               "id": "m3",
-              "label": "Vendas mensais de carros de passeio híbridos plug-in"
+              "label": "Crescimento mensal da remuneração média por hora"
             },
             {
               "id": "m4",
-              "label": "Exportações mensais de veículos de nova energia"
+              "label": "Crescimento interanual da remuneração média por hora"
             },
             {
               "id": "m5",
-              "label": "Variação das vendas de veículos no acumulado do ano"
-            },
-            {
-              "id": "m6",
-              "label": "Receita operacional acumulada no exercício, conforme o relatório anterior"
-            },
-            {
-              "id": "m7",
-              "label": "Lucro líquido atribuível aos acionistas da controladora, acumulado no exercício, conforme o relatório anterior"
-            },
-            {
-              "id": "m8",
-              "label": "Fluxo de caixa operacional acumulado no exercício, conforme o relatório anterior"
+              "label": "Variação revisada do emprego fora do setor agrícola em outubro"
             }
           ]
         },
         {
-          "id": "f5",
-          "title": "Receita da SentinelOne cresce, mas a empresa segue no prejuízo pelas normas contábeis aplicáveis",
-          "summary": "Em relação ao trimestre comparável, a SentinelOne registrou receita maior, prejuízo líquido menor e mais caixa gerado pelas operações.",
-          "impact": "Os resultados do trimestre melhoraram, mas o fluxo de caixa operacional mais fraco no acumulado do exercício torna prematuro tratar essa melhora como tendência.",
-          "what": "A SentinelOne vende software de cibersegurança que ajuda organizações a monitorar e proteger dispositivos, sistemas em nuvem e outras partes de suas redes. O comunicado de resultados mostrou crescimento da receita e do valor anualizado dos negócios recorrentes. A empresa ainda registrou prejuízo líquido pelas normas contábeis aplicáveis e elevou sua projeção de receita para o exercício completo. Os demonstrativos mostram que o fluxo de caixa operacional melhorou no trimestre, mas piorou no acumulado do exercício em relação ao período comparável.",
-          "why": "A receita de assinaturas costuma ser registrada ao longo do período em que o serviço é prestado, mas os clientes podem pagar em datas diferentes. Essa diferença de calendário pode melhorar o fluxo de caixa do trimestre sem provocar uma mudança equivalente no lucro. A remuneração baseada em ações também ajuda a explicar por que essas medidas podem divergir: ela conta como despesa mesmo quando não exige desembolso naquele momento. Para as empresas clientes, a questão é se concentrar mais tarefas de segurança numa plataforma comum compensa o custo e o esforço da mudança.",
-          "uncertainty": "A receita recorrente anualizada não representa dinheiro já recebido, e a projeção para o exercício completo não equivale a vendas realizadas. O resultado do trimestre mais recente, por si só, não permite concluir que os recebimentos ou a rentabilidade contábil continuarão a melhorar.",
-          "watch": "Veja se, ao longo de um período mais amplo, os negócios recorrentes se traduzem em receita registrada e caixa gerado pelas operações, e se o prejuízo líquido continua diminuindo.",
+          "id": "f2",
+          "title": "Preços de insumos no atacado caem em boa parte da pesquisa chinesa",
+          "summary": "O órgão de estatísticas da China informou que os preços de muitos dos insumos acompanhados no atacado caíram no fim de novembro, incluindo os do cobre e do diesel.",
+          "impact": "Insumos mais baratos podem aliviar os custos das indústrias e das transportadoras de carga, mas reduzir os preços de venda de alguns fornecedores.",
+          "what": "O levantamento acompanha os preços cotados ou cobrados por empresas como atacadistas, distribuidoras e intermediárias. A tabela mostra que o cobre, o diesel e diversos produtos siderúrgicos ficaram mais baratos em relação ao período anterior da pesquisa. O resultado em destaque conta quantos produtos subiram ou caíram de preço. Ele não calcula a média das variações nem atribui pesos conforme o volume comprado pelas empresas.",
+          "why": "Um fabricante de cabos que compra cobre por contratos de curto prazo pode gastar menos para repor estoques. Uma transportadora que paga pelo diesel com base no preço de mercado pode gastar menos com combustível. Esse benefício não chega integralmente de forma automática: os clientes podem negociar preços mais baixos, e a empresa ainda pode estar usando estoques comprados a preços mais altos. Para fornecedores de metais ou produtos químicos, a queda das cotações pode significar menos receita por remessa. Para quem investe em ações, é importante distinguir as empresas que compram esses materiais das que os vendem.",
+          "uncertainty": "O levantamento não mostra se as quedas vieram de uma demanda mais fraca, de uma oferta maior ou de outros fatores. Preços no atacado não são preços na saída da fábrica nem preços pagos pelas famílias no varejo. Como o período da pesquisa é curto, ele pode captar oscilações passageiras.",
+          "watch": "Compare o próximo levantamento com os dados oficiais de preços ao produtor e com o que as empresas divulgarem sobre preços de venda, custos de estoque e margens.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Produtos monitorados com queda de preço"
+            },
+            {
+              "id": "m2",
+              "label": "Produtos monitorados com alta de preço"
+            },
+            {
+              "id": "m3",
+              "label": "Produtos monitorados com preço estável"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "UiPath aumenta receita e lucro operacional, mas câmbio pesa nas projeções",
+          "summary": "A UiPath registrou aumento da receita e do lucro operacional no trimestre, mas o lucro líquido caiu em relação ao mesmo período do ano anterior, quando houve um benefício fiscal.",
+          "impact": "Os resultados mostram uma melhora operacional, mas o câmbio dificulta avaliar a demanda subjacente apenas pela próxima receita divulgada em dólares.",
+          "what": "A UiPath vende software que ajuda empresas a automatizar tarefas repetitivas e a conectar fluxos de trabalho entre aplicativos. O demonstrativo de resultados mostra que a receita subiu e as despesas operacionais caíram em relação ao mesmo trimestre do ano anterior. O lucro operacional divulgado melhorou, mas o benefício fiscal do ano anterior tornou a comparação do lucro líquido mais exigente. A empresa também informou fluxo de caixa operacional positivo no trimestre e apontou um cenário cambial menos favorável em suas projeções.",
+          "why": "O lucro operacional mostra o que sobra depois dos custos e despesas de operar o negócio, antes de itens como impostos. O lucro líquido inclui esses itens, por isso pode seguir uma direção diferente do lucro operacional. O fluxo de caixa operacional responde a outra pergunta: se as atividades do dia a dia geraram caixa, levando em conta fatores como o momento em que os clientes pagam. Para quem avalia um projeto de automação, importa saber se o fornecedor tem condições de financiar o desenvolvimento de seus produtos. Ainda assim, os resultados do fornecedor não mostram se um projeto específico vai gerar economia.",
+          "uncertainty": "O valor do fluxo de caixa operacional foi arredondado na divulgação, e os recebimentos podem variar de um trimestre para outro. A faixa de receita para o próximo trimestre é uma projeção da administração, não receita já realizada.",
+          "watch": "Acompanhe as renovações de clientes no próximo trimestre, o crescimento da receita sem o efeito do câmbio, se divulgado, e se a geração de caixa operacional acompanha os lucros informados.",
           "metricLabels": [
             {
               "id": "m1",
@@ -1055,116 +1464,172 @@
             },
             {
               "id": "m2",
-              "label": "Lucro ou prejuízo líquido trimestral"
+              "label": "Crescimento interanual da receita trimestral"
             },
             {
               "id": "m3",
-              "label": "Fluxo de caixa operacional trimestral"
+              "label": "Lucro operacional trimestral segundo os princípios contábeis geralmente aceitos"
             },
             {
               "id": "m4",
-              "label": "Fluxo de caixa operacional acumulado no exercício"
+              "label": "Lucro líquido trimestral segundo os princípios contábeis geralmente aceitos"
             },
             {
               "id": "m5",
-              "label": "Projeção de receita para o exercício completo"
+              "label": "Fluxo de caixa operacional trimestral, arredondado"
+            },
+            {
+              "id": "m6",
+              "label": "Limite inferior da projeção de receita para o próximo trimestre"
+            },
+            {
+              "id": "m7",
+              "label": "Limite superior da projeção de receita para o próximo trimestre"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "Déficit da China no comércio de serviços diminui com avanço mais rápido das exportações",
+          "summary": "O Ministério do Comércio da China informou que, no acumulado do ano até outubro, as exportações de serviços cresceram mais do que as importações, reduzindo o déficit nesse comércio.",
+          "impact": "O aumento do comércio internacional de serviços é relevante para prestadores de serviços de transporte e empresariais, mas não demonstra que seus lucros aumentaram.",
+          "what": "O relatório acumulado do ministério cobre serviços vendidos ao exterior e comprados do exterior, e não mercadorias que cruzam a fronteira. As importações ainda superaram as exportações, embora a diferença tenha diminuído. O comércio de serviços de transporte cresceu fortemente em valor, com alta nas importações e nas exportações. O relatório também apontou crescimento nas exportações de serviços intensivos em conhecimento, que incluem atividades como seguros e serviços culturais.",
+          "why": "Uma empresa pode obter receita de exportação sem enviar um produto físico ao exterior. Uma operadora logística pode vender serviços de transporte internacional, e uma prestadora de serviços empresariais pode cobrar de um cliente estrangeiro por trabalho realizado na China. O crescimento do comércio pode, assim, ampliar as fontes de receita externa para além da indústria. Para as margens, porém, o que importa é saber se as empresas estão prestando mais serviços a preços que geram lucro. Para quem contrata transporte, gastar mais com frete não é necessariamente uma boa notícia se isso refletir fretes mais caros, e não um aumento no número de remessas.",
+          "uncertainty": "Os dados são valores acumulados em yuans, não valores isolados de outubro nem medidas de volume real. O relatório não separa os efeitos dos preços, do câmbio e do nível de atividade, nem informa as margens das empresas listadas em bolsa.",
+          "watch": "Acompanhe a próxima divulgação sobre o comércio de serviços e compare os dados com o que as transportadoras informarem sobre volumes, tarifas e custos.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Valor do comércio de serviços no acumulado do ano"
+            },
+            {
+              "id": "m2",
+              "label": "Crescimento interanual do comércio de serviços no acumulado do ano"
+            },
+            {
+              "id": "m3",
+              "label": "Crescimento interanual das exportações de serviços no acumulado do ano"
+            },
+            {
+              "id": "m4",
+              "label": "Crescimento interanual das importações de serviços no acumulado do ano"
+            },
+            {
+              "id": "m5",
+              "label": "Déficit no comércio de serviços no acumulado do ano"
+            },
+            {
+              "id": "m6",
+              "label": "Crescimento interanual do comércio de serviços de transporte no acumulado do ano"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "Fábricas chinesas relatam melhora na produção, mas pedidos seguem fracos",
-          "summary": "A pesquisa oficial anterior com empresas mostrou que a produção industrial voltou a crescer, enquanto os novos pedidos e a atividade fora da indústria de transformação continuaram em queda.",
-          "impact": "O aumento da produção é um sinal inicial de melhora, mas tem menos chance de durar se os clientes não fizerem mais pedidos.",
-          "what": "A pesquisa do órgão nacional de estatística da China pergunta aos gerentes de compras se as condições melhoraram, pioraram ou ficaram estáveis em relação ao mês anterior. O índice geral da indústria de transformação melhorou, mas permaneceu abaixo do nível que separa crescimento de queda. A produção das fábricas voltou a crescer, enquanto o índice de novos pedidos ficou estável e continuou indicando queda. A atividade fora da indústria de transformação também permaneceu abaixo do nível neutro, com o varejo e o setor imobiliário entre as áreas de serviços mais fracas. O índice mais amplo, que combina a produção das fábricas com a atividade fora da indústria de transformação, voltou ao nível neutro.",
-          "why": "Uma fábrica pode aumentar a produção para atender a pedidos que já recebeu, mesmo que a procura por novos pedidos esteja fraca. Se os novos pedidos não acompanharem a produção, os fabricantes podem ter de dar descontos para vender mercadorias em estoque, manter estoques maiores ou reduzir a produção mais adiante. Isso importa para as empresas listadas em bolsa porque o estoque deixa dinheiro parado até que a venda seja paga. Também importa para as famílias: a atividade fraca em setores que atendem diretamente ao público pode reduzir a disposição das empresas para contratar, mesmo quando algumas fábricas estão mais ocupadas.",
-          "uncertainty": "A pesquisa mede quão disseminadas são as mudanças relatadas, não a quantidade de bens produzidos nem quanto as empresas ganharam. Ela não explica por que determinada fábrica aumentou a produção.",
-          "watch": "Veja se a próxima pesquisa indica crescimento dos novos pedidos e se os dados posteriores de produção industrial e vendas no varejo confirmam uma melhora mais ampla.",
+          "title": "Vendas de veículos da BYD sobem em novembro, com mudança na composição das vendas",
+          "summary": "O boletim de novembro da BYD mostrou aumento nas vendas de veículos de novas energias em relação ao mesmo mês do ano anterior. As vendas de veículos de passeio elétricos a bateria subiram, enquanto as de híbridos plug-in caíram.",
+          "impact": "A mudança altera quais produtos sustentam o volume de vendas, mas o boletim não mostra se os veículos vendidos geraram margens melhores.",
+          "what": "A BYD é uma montadora listada na bolsa de Shenzhen que vende modelos elétricos a bateria e híbridos plug-in. Seu boletim mensal de produção e vendas detalha os veículos de passeio por tipo de motorização e informa separadamente o total exportado. O aumento nas vendas de veículos de passeio elétricos a bateria veio acompanhado de uma queda nas vendas de híbridos plug-in. Assim, a alta no volume total não se estendeu a toda a linha de veículos de passeio. O boletim é um informe operacional, não uma demonstração financeira.",
+          "why": "Para uma montadora, as vendas em unidades mostram quanto ela vende, mas o resultado financeiro também depende de quais modelos saem, de quanto os clientes pagam e do custo de fabricar e transportar os veículos. Um volume maior pode diluir os custos fixos das fábricas. Também pode vir acompanhado de descontos, custos logísticos mais altos ou mais dinheiro comprometido com estoques e contas a receber. A composição das vendas também importa para os fornecedores: uma mudança em favor dos carros elétricos a bateria pode alterar a demanda por componentes, mesmo que as vendas totais de veículos mudem pouco.",
+          "uncertainty": "Os dados não foram auditados. O boletim não divulga os preços efetivamente praticados, os emplacamentos no varejo, os estoques, a receita, o lucro nem o fluxo de caixa operacional do mês.",
+          "watch": "Compare o próximo boletim de vendas com a receita, a margem bruta, os estoques e o fluxo de caixa operacional do próximo relatório financeiro para ver se o aumento no volume se traduz em resultados financeiros melhores.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Índice de gerentes de compras da indústria de transformação"
+              "label": "Vendas de veículos de novas energias em novembro"
             },
             {
               "id": "m2",
-              "label": "Índice de produção da indústria de transformação"
+              "label": "Vendas de veículos de novas energias em novembro do ano anterior"
             },
             {
               "id": "m3",
-              "label": "Índice de novos pedidos da indústria de transformação"
+              "label": "Vendas de veículos de passeio elétricos a bateria em novembro"
             },
             {
               "id": "m4",
-              "label": "Índice de atividade fora da indústria de transformação"
+              "label": "Vendas de veículos de passeio híbridos plug-in em novembro"
             },
             {
               "id": "m5",
-              "label": "Índice composto de produção"
+              "label": "Exportações de veículos de novas energias em novembro"
             }
           ]
         }
       ]
     },
     "zh-TW": {
-      "status": "本期涵蓋美國與中國的市場與經濟動態。請留意各則消息的發布日期；近期公司報告在此用來說明背景。",
+      "status": "本期涵蓋美國與中國的最新動態。請留意各則消息的發布日期；近期企業公告用於說明背景。",
       "marketSummary": {
-        "us": "部分收盤資料無法查證。可查證的指數收盤資料各自保留原本的交易日期。",
-        "cn": "追蹤的指數在各自最近可查證的交易日均下跌。標註日期的收盤資料只反映當日行情，不代表目前走勢。"
+        "us": "追蹤的指數在各自最近可查證的交易日均上漲。標有日期的收盤資料只反映當日表現，不代表即時行情。",
+        "cn": "部分收盤資料無法查證。可查證的指數資料各自標示交易日期。"
       },
       "stories": [
         {
-          "id": "f4",
-          "title": "純電動車帶動比亞迪銷量回升",
-          "summary": "比亞迪公布的單月新能源車銷量高於去年同期，純電動乘用車銷量增加，抵銷了插電式油電混合乘用車銷量下滑的影響。",
-          "impact": "車款銷售占比的變化值得留意，因為賣出更多車，不見得能提高利潤率或改善現金流。",
-          "what": "比亞迪生產純電動車和插電式油電混合車。月度公告顯示，與去年同期相比，純電動乘用車銷量上升，插電式油電混合乘用車銷量下滑，新能源車總銷量則有所增加。不過，累計汽車銷量仍低於去年同期。公司也另外公布了出口量。此處列出的營收、淨利及營業活動現金流量取自較早公布的季報，涵蓋該會計年度起至季報期末，並非銷量公告所涵蓋的月份。",
-          "why": "不同車款的銷售占比改變時，平均每輛車的銷售金額也可能跟著變動。這取決於顧客買哪些車款、適用哪些折扣，以及車輛在哪些市場銷售。出口可能擴大客群，但通路和運輸成本會影響車廠最後能留下多少收益。對買車的人來說，真正相關的是當地買得到的車款和價格有沒有改變，而不只是車廠公布的全球銷量有沒有增加。",
-          "uncertainty": "月度數據是初步統計。公告未揭露平均售價、出口利潤率、經銷商庫存，也沒有說明何時收到款項。",
-          "watch": "比較下期銷量公告與下份財報，觀察車款銷售占比的變化是否反映在營收、利潤率及營業活動現金流量上。",
+          "id": "f1",
+          "title": "美國非農就業人數成長停滯，平均時薪上升",
+          "summary": "美國雇主回報的就業人數幾乎沒有變動，失業率微降，平均時薪則上升。",
+          "impact": "報告顯示新增就業轉弱，但家庭調查反映的就業情況與薪資成長並未明顯轉弱。",
+          "what": "美國勞工統計局公布，非農就業人數小幅淨減，前月原先公布的增幅也遭下修。非農就業估計來自雇主調查，統計的是工作職位。失業率則來自另一項家庭調查，衡量勞動人口中沒有工作、且正在找工作或遭暫時裁員的人所占的比率。這些指標的走勢可以不同，並不矛盾。",
+          "why": "對家庭來說，找到工作和獲得加薪，是勞動市場支撐消費的不同途徑。薪資持續成長，對已經有工作的人有幫助；但新增就業放緩，可能讓找工作或換工作變得更難。對企業來說，即使人事成本持續上升，增聘人手的壓力也可能減輕。至於利率，這份報告還不足以判斷需求是否已放緩到足以緩解通膨的程度。",
+          "uncertainty": "最新的非農就業人數仍是初步估計，勞工統計局形容這次變動接近持平。家庭調查的結果也不能證明工作變得更好找。",
+          "watch": "留意非農就業數據的修正、增聘是否遍及各產業，以及下次通膨報告，以判斷招聘轉弱是否成為持續趨勢。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "單月新能源車銷量"
+              "label": "非農就業人數變動"
             },
             {
               "id": "m2",
-              "label": "單月純電動乘用車銷量"
+              "label": "失業率"
             },
             {
               "id": "m3",
-              "label": "單月插電式油電混合乘用車銷量"
+              "label": "平均時薪月增率"
             },
             {
               "id": "m4",
-              "label": "單月新能源車出口量"
+              "label": "平均時薪年增率"
             },
             {
               "id": "m5",
-              "label": "年初至今汽車銷量年增率"
-            },
-            {
-              "id": "m6",
-              "label": "前次季報的會計年度累計營收"
-            },
-            {
-              "id": "m7",
-              "label": "前次季報的會計年度累計歸屬股東淨利"
-            },
-            {
-              "id": "m8",
-              "label": "前次季報的會計年度累計營業活動現金流量"
+              "label": "前月非農就業人數變動（修正後）"
             }
           ]
         },
         {
-          "id": "f5",
-          "title": "SentinelOne 營收成長，依會計準則計算仍虧損",
-          "summary": "SentinelOne 公布的單季營收高於去年同期，淨損縮小，營業活動帶來的現金也有所增加。",
-          "impact": "當季業績有所改善，但會計年度累計營業活動現金流量反而較弱，因此還不能把單季改善視為穩定趨勢。",
-          "what": "SentinelOne 銷售資安軟體，協助機構監控並保護裝置、雲端系統及網路的其他部分。財報公告顯示，營收和年化經常性營收都有成長。公司依會計準則計算仍有淨損，並上調全年營收展望。現金流量表顯示，營業活動現金流量在當季有所改善，但會計年度累計表現不如去年同期。",
-          "why": "訂閱營收通常會在提供服務的期間陸續認列，但客戶付款的時間不一定相同。這種時間差可能讓某季現金流量增加，獲利卻沒有同等幅度的變化。以股份支付的薪酬也會造成差異：即使當下不必付出現金，仍須列為費用。對企業客戶來說，重點是把更多資安工作整合到共用平台，是否值得付出轉換所需的成本與心力。",
-          "uncertainty": "年化經常性營收不等於已收到的現金，全年營收展望也不等於已實現的銷售。光看最新一季，還無法判斷收款情況或帳面獲利能力是否會持續改善。",
-          "watch": "拉長觀察期間，看看經常性業務能否轉化為認列的營收和營業活動現金流入，以及財報上的淨損是否持續縮小。",
+          "id": "f2",
+          "title": "中國調查顯示，多項生產投入品的批發價格下跌",
+          "summary": "中國國家統計局公布，該月下旬多項受監測的生產投入品批發價格下跌，包括銅與柴油。",
+          "impact": "原料和燃料變便宜，能減輕製造商與貨運業者的成本，但也可能壓低部分供應商的售價。",
+          "what": "這份報告追蹤批發商、經銷商和代理商等業者的報價或實際售價。產品明細顯示，銅、柴油及若干鋼材的價格較前次調查期間下跌。報告的重點統計是有多少品項漲價或跌價，並未將各品項的價格變動取平均，也沒有按企業的採購量加權。",
+          "why": "以短期合約採購銅的電纜製造商，補充庫存時可能花得更少；柴油採購價隨市價變動的貨運業者，也可能省下燃料費。但成本下降的好處不會全數落到業者手中：客戶可能要求降價，企業也可能還在使用先前以較高價格買進的庫存。對金屬或化學品供應商來說，報價下跌反而可能使每批出貨的營收減少。股票投資人應區分採購這些材料的企業和銷售這些材料的企業。",
+          "uncertainty": "調查沒有說明價格下跌是由需求轉弱、供給增加，還是其他因素造成。批發價格不等於出廠價或家庭面對的零售價，調查期間也較短，可能反映暫時波動。",
+          "watch": "將下次調查與官方生產者價格資料，以及企業揭露的售價、存貨成本和利潤率相互對照。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "價格下跌的受監測品項數"
+            },
+            {
+              "id": "m2",
+              "label": "價格上漲的受監測品項數"
+            },
+            {
+              "id": "m3",
+              "label": "價格持平的受監測品項數"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "UiPath 營收與營業利益成長，匯率拖累展望",
+          "summary": "UiPath 公布單季營收與營業利益上升，但淨利較去年同期下滑；去年同期曾認列所得稅利益。",
+          "impact": "財報顯示營運改善，但受到匯率影響，光看下次公布的美元營收，更難判斷實際需求。",
+          "what": "UiPath 銷售軟體，協助企業將重複性工作自動化，並串接不同應用程式的工作流程。財報附件顯示，營收較去年同期增加，營業費用則下降。帳面營業利益改善，但去年同期的所得稅利益墊高了淨利的比較基期。公司另公布當季營業活動現金流量為正，並在展望中提到匯率環境較不利。",
+          "why": "營業利益是扣除經營業務的成本和費用後、尚未計入所得稅等項目時的獲利。淨利會計入這些項目，因此可能與營業利益走勢相反。營業活動現金流量回答的是另一個問題：考量客戶何時付款等因素後，企業的日常營運是否帶來現金。對評估自動化專案的客戶來說，供應商是否有能力持續投入產品開發很重要，但供應商的財報不能證明特定專案能否省錢。",
+          "uncertainty": "公告中的營業活動現金流量是約數，各季收款也可能不均。管理層提供的下季營收區間是財測，不是已實現的營收。",
+          "watch": "留意下季的客戶續約情況、公司若有揭露的排除匯率影響後營收成長，以及營業活動帶來的現金是否跟得上帳面獲利。",
           "metricLabels": [
             {
               "id": "m1",
@@ -1172,51 +1637,95 @@
             },
             {
               "id": "m2",
-              "label": "單季淨利或淨損"
+              "label": "單季營收年增率"
             },
             {
               "id": "m3",
-              "label": "單季營業活動現金流量"
+              "label": "單季營業利益（GAAP）"
             },
             {
               "id": "m4",
-              "label": "會計年度累計營業活動現金流量"
+              "label": "單季淨利（GAAP）"
             },
             {
               "id": "m5",
-              "label": "全年營收財測"
+              "label": "單季營業活動現金流量（約數）"
+            },
+            {
+              "id": "m6",
+              "label": "下季營收財測下限"
+            },
+            {
+              "id": "m7",
+              "label": "下季營收財測上限"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "中國服務出口成長快於進口，服務貿易逆差縮小",
+          "summary": "中國商務部公布，截至該月的年初以來累計資料顯示，服務出口成長快於進口，服務貿易逆差因此縮小。",
+          "impact": "跨境服務交易增加，對運輸和商業服務業者有影響，但不代表獲利已經改善。",
+          "what": "商務部公布的是累計資料，涵蓋向境外客戶銷售及向境外業者購買的服務，而非跨境運送的貨物。雖然差距縮小，進口額仍高於出口額。運輸服務貿易額明顯成長，進口與出口均有增加。報告也指出，包含保險與文化服務在內的知識密集型服務出口有所成長。",
+          "why": "企業不必把實體商品運到國外，也能賺取出口營收。物流業者可以跨境銷售運輸服務，商業服務公司也可以就其在中國完成的工作向海外客戶收費。因此，服務貿易成長能讓海外營收來源不再侷限於製造業。不過，業者的利潤率取決於能否用有利可圖的價格承接更多業務。對購買運輸服務的企業來說，如果貨運支出增加是因為運費變貴，而不是運量增加，就不見得是好消息。",
+          "uncertainty": "這些資料是以人民幣計算的累計金額，不是當月資料，也不衡量實際交易量。報告沒有拆分價格、匯率與交易活動的影響，也未提供上市公司的利潤率。",
+          "watch": "留意下次公布的服務貿易資料，並與運輸公司自行揭露的運量、運價和成本對照。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "年初至今累計服務貿易額"
+            },
+            {
+              "id": "m2",
+              "label": "年初至今累計服務貿易額年增率"
+            },
+            {
+              "id": "m3",
+              "label": "年初至今累計服務出口額年增率"
+            },
+            {
+              "id": "m4",
+              "label": "年初至今累計服務進口額年增率"
+            },
+            {
+              "id": "m5",
+              "label": "年初至今累計服務貿易逆差"
+            },
+            {
+              "id": "m6",
+              "label": "年初至今累計運輸服務貿易額年增率"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "中國工廠生產好轉，新訂單仍疲弱",
-          "summary": "先前公布的官方景氣調查顯示，工廠生產重回擴張，但新訂單和非製造業活動仍處於萎縮區間。",
-          "impact": "生產回升是初步好轉的訊號，但如果客戶沒有增加下單，改善就較難持續。",
-          "what": "中國國家統計局詢問採購經理，營運狀況比上月好轉、變差，還是持平。製造業整體指數有所回升，但仍低於榮枯分界。工廠生產轉為擴張，新訂單指數則持平，仍處於萎縮區間。非製造業活動也低於榮枯分界，其中零售和房地產是較疲弱的服務業。綜合反映工廠產出與非製造業活動的指數則回到榮枯分界。",
-          "why": "即使新增需求疲弱，工廠仍可提高產量來完成手上的訂單。如果新訂單沒有跟上，製造商之後可能得降價出清、累積更多庫存，或放慢生產。這對上市公司很重要，因為庫存在賣出並收回貨款前會占用現金。這也關係到家庭：即使部分工廠更忙，直接面對消費者的產業若營運冷清，雇主也可能不太願意增聘人手。",
-          "uncertainty": "這項調查反映受訪企業回報的變化有多普遍，不代表實際生產了多少商品，也不代表企業賺了多少。調查也看不出個別工廠為何提高產量。",
-          "watch": "留意下期調查的新訂單是否轉為擴張，以及後續的工業生產與零售銷售數據能否證實好轉已擴及其他領域。",
+          "title": "比亞迪當月汽車銷量上升，銷售組合改變",
+          "summary": "比亞迪的月度公告顯示，新能源車銷量較去年同期成長，其中純電動乘用車銷量增加，插電式油電混合乘用車銷量則下降。",
+          "impact": "帶動銷量的車款類型有所改變，但公告看不出售出車輛的利潤率是否提高。",
+          "what": "比亞迪是在深圳上市的汽車製造商，銷售純電動及插電式油電混合車款。每月產銷公告按動力類型列出乘用車銷量，並另行公布出口總量。純電動乘用車銷量增加，插電式油電混合乘用車銷量卻下滑，顯示整體銷量成長並非來自所有類型的乘用車。這份公告提供的是營運資訊，不是財務報表。",
+          "why": "對車廠來說，銷量反映賣出了多少車，但獲利還要看賣的是哪些車款、客戶實際支付多少，以及製造和運送成本。銷量提高有助於分攤工廠的固定成本，但也可能伴隨折扣、物流成本上升，或有更多資金卡在存貨與應收帳款。銷售組合對供應商也很重要：即使整體汽車銷量變化不大，純電動車占比提高仍可能改變零組件需求。",
+          "uncertainty": "這些數據未經查核。公告未揭露當月實際成交價、零售車輛登記量、存貨、營收、獲利或營業活動現金流量。",
+          "watch": "把下次產銷公告與下期財報的營收、毛利率、存貨及營業活動現金流量對照，看看銷量成長是否帶來更好的財務表現。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "製造業採購經理人指數"
+              "label": "當月新能源車銷量"
             },
             {
               "id": "m2",
-              "label": "製造業生產指數"
+              "label": "去年同月新能源車銷量"
             },
             {
               "id": "m3",
-              "label": "製造業新訂單指數"
+              "label": "當月純電動乘用車銷量"
             },
             {
               "id": "m4",
-              "label": "非製造業商務活動指數"
+              "label": "當月插電式油電混合乘用車銷量"
             },
             {
               "id": "m5",
-              "label": "綜合產出指數"
+              "label": "當月新能源車出口量"
             }
           ]
         }
