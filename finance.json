@@ -1,67 +1,82 @@
 {
   "schemaVersion": 1,
-  "cutoffAt": "2026-12-05T21:54:31.886Z",
-  "generatedAt": "2026-12-05T21:58:43.500Z",
+  "cutoffAt": "2026-12-06T01:40:36.697Z",
+  "generatedAt": "2026-12-06T01:47:42.481Z",
   "model": "gpt-6.2-sol",
   "sources": [
     {
       "id": "src1",
-      "label": "ChartExchange broad US index closing data",
-      "url": "https://chartexchange.com/symbol/index-spx/historical/"
+      "label": "Investing.com — US large-cap benchmark daily closing table",
+      "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
     },
     {
       "id": "src2",
-      "label": "Federal Reserve Bank of St. Louis Nasdaq Composite closing data",
-      "url": "https://fred.stlouisfed.org/data/NASDAQCOM"
+      "label": "Investing.com — Nasdaq Composite daily closing table",
+      "url": "https://ca.investing.com/indices/nasdaq-composite-historical-data"
     },
     {
       "id": "src3",
-      "label": "Xinhua Finance mainland market closing report",
-      "url": "https://www.cnfin.com/gs-lb/detail/20261204/4504604_1.html"
+      "label": "Investing.com — Shanghai Composite daily closing table",
+      "url": "https://hk.investing.com/indices/shanghai-composite-historical-data"
     },
     {
       "id": "src4",
-      "label": "CNGold mainland closing quotes and prior closes",
-      "url": "https://stock.cngold.org/c/2026-12-04/c10923577.html"
-    },
-    {
-      "id": "src5",
-      "label": "Investing.com mainland large-cap index closing data",
+      "label": "Investing.com — Mainland large-cap benchmark daily closing table",
       "url": "https://uk.investing.com/indices/csi300-historical-data"
     },
     {
+      "id": "src5",
+      "label": "Xinhua Finance — Mainland session closing report",
+      "url": "https://www.cnfin.com/gs-lb/detail/20261204/4504604_1.html"
+    },
+    {
       "id": "src6",
-      "label": "SEC quarterly filing delay notice",
+      "label": "SEC — Late quarterly filing notice",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
     },
     {
       "id": "src7",
-      "label": "Chipmaker quarterly earnings release and financial statements",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+      "label": "Issuer newsroom — Earlier quarterly earnings release",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
     },
     {
       "id": "src8",
-      "label": "Automaker production and sales filing",
-      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-05/692B3AD95E-2814D04C4DD0EE6210173BB23E6584BE.PDF"
+      "label": "CNINFO — Optical chip acquisition announcement",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708573.PDF#page=18"
     },
     {
       "id": "src9",
-      "label": "Bureau of Labor Statistics employment situation release",
-      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      "label": "Shanghai Stock Exchange — Acquisition inquiry letter",
+      "url": "https://www.sse.com.cn/disclosure/credibility/supervision/inquiries/enquiry/c/10840002/files/a09a2989778d4147a069a2e5afc56601.pdf"
     },
     {
       "id": "src10",
-      "label": "Bank financial bond issuance filing",
-      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-05/692B3AD95E-2A81D79006FDED9C7690160E39051030.PDF"
+      "label": "CNINFO — Chip designer quarterly financial report",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637015.PDF#page=3"
     },
     {
       "id": "src11",
-      "label": "Enterprise software quarterly earnings release and financial statements",
-      "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx"
+      "label": "US Bureau of Labor Statistics — Archived employment situation release",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
     },
     {
       "id": "src12",
-      "label": "National Bureau of Statistics purchasing managers survey release",
+      "label": "CNINFO — Bank interim cash dividend announcement",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225709900.PDF#page=1"
+    },
+    {
+      "id": "src13",
+      "label": "CNINFO — Bank interim report and financial statements",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530237.PDF#page=4"
+    },
+    {
+      "id": "src14",
+      "label": "SEC — Beauty retailer quarterly earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm"
+    },
+    {
+      "id": "src15",
+      "label": "China National Bureau of Statistics — Official purchasing managers survey",
       "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html"
     }
   ],
@@ -88,25 +103,81 @@
     },
     {
       "id": "sse",
-      "sessionDate": "2026-12-04",
-      "close": 3618.69,
-      "previousClose": 3664.02,
-      "changePercent": -1.24,
-      "sourceIds": [
-        "src3",
-        "src4"
-      ]
-    },
-    {
-      "id": "csi300",
       "sessionDate": null,
       "close": null,
       "previousClose": null,
       "changePercent": null,
       "sourceIds": []
+    },
+    {
+      "id": "csi300",
+      "sessionDate": "2026-12-04",
+      "close": 4005.79,
+      "previousClose": 4059.93,
+      "changePercent": -1.33,
+      "sourceIds": [
+        "src4"
+      ]
     }
   ],
   "stories": [
+    {
+      "id": "f1",
+      "market": "us",
+      "category": "company",
+      "publishedOn": "2026-12-04",
+      "company": {
+        "name": "NVIDIA Corporation",
+        "ticker": "NVDA",
+        "exchange": "Nasdaq"
+      },
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 115844000000,
+          "unit": "USD",
+          "periodStart": "2026-07-27",
+          "periodEnd": "2026-10-25",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "Revenue row in the condensed consolidated income statement, current fiscal quarter column."
+        },
+        {
+          "id": "m2",
+          "value": 65287000000,
+          "unit": "USD",
+          "periodStart": "2026-07-27",
+          "periodEnd": "2026-10-25",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "Net income row in the condensed consolidated income statement, current fiscal quarter column."
+        },
+        {
+          "id": "m3",
+          "value": 48253000000,
+          "unit": "USD",
+          "periodStart": "2026-07-27",
+          "periodEnd": "2026-10-25",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "Net cash from operating activities in the condensed consolidated cash flow statement, current fiscal quarter column."
+        }
+      ],
+      "sourceIds": [
+        "src6",
+        "src7"
+      ],
+      "evidence": "The late filing notice narrative identifies material weaknesses, limits reliance on specified prior control assessments and describes ongoing reviews. Its other information section points to the earlier earnings release, whose income and cash flow statements supply the quarter figures."
+    },
     {
       "id": "f3",
       "market": "us",
@@ -123,9 +194,9 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src9"
+            "src11"
           ],
-          "evidence": "The establishment survey discussion reports the seasonally adjusted monthly change in total nonfarm payrolls."
+          "evidence": "The establishment survey discussion and payroll table show a small seasonally adjusted decline in nonfarm jobs."
         },
         {
           "id": "m2",
@@ -136,25 +207,12 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src9"
+            "src11"
           ],
-          "evidence": "The household survey summary gives the seasonally adjusted unemployment rate."
+          "evidence": "The household survey discussion and labor force table give the seasonally adjusted unemployment rate."
         },
         {
           "id": "m3",
-          "value": 0.2,
-          "unit": "percent",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src9"
-          ],
-          "evidence": "The establishment survey earnings discussion reports the monthly increase for all employees on private nonfarm payrolls."
-        },
-        {
-          "id": "m4",
           "value": 3,
           "unit": "percent",
           "periodStart": "2026-11-01",
@@ -162,162 +220,180 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src9"
-          ],
-          "evidence": "The same earnings discussion gives the annual increase in average hourly pay for all employees on private nonfarm payrolls."
-        }
-      ],
-      "sourceIds": [
-        "src9"
-      ],
-      "evidence": "The employment release separates the establishment survey's payroll and wage estimates from the household survey's unemployment measure. The establishment survey section also revises earlier payroll estimates."
-    },
-    {
-      "id": "f5",
-      "market": "us",
-      "category": "earnings",
-      "publishedOn": "2026-12-02",
-      "company": {
-        "name": "Salesforce, Inc.",
-        "ticker": "CRM",
-        "exchange": "New York Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 11630000000,
-          "unit": "USD",
-          "periodStart": "2026-08-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
             "src11"
           ],
-          "evidence": "The quarterly column of the consolidated statement of operations gives total revenue."
-        },
-        {
-          "id": "m2",
-          "value": 13,
-          "unit": "percent",
-          "periodStart": "2026-08-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "yoy",
-          "basis": "reported",
-          "sourceIds": [
-            "src11"
-          ],
-          "evidence": "The quarterly financial highlights give the rounded year-over-year increase in reported revenue."
-        },
-        {
-          "id": "m3",
-          "value": 2034000000,
-          "unit": "USD",
-          "periodStart": "2026-08-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src11"
-          ],
-          "evidence": "The quarterly column of the consolidated statement of operations gives GAAP net income."
+          "evidence": "The establishment survey earnings paragraph gives the annual change in average hourly earnings on private nonfarm payrolls."
         },
         {
           "id": "m4",
-          "value": 1634000000,
-          "unit": "USD",
-          "periodStart": "2026-08-01",
+          "value": -78000,
+          "unit": "count",
+          "periodStart": "2026-09-01",
           "periodEnd": "2026-10-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
             "src11"
           ],
-          "evidence": "The quarterly column of the consolidated cash flow statement gives net cash provided by operating activities."
-        },
-        {
-          "id": "m5",
-          "value": 470000000,
-          "unit": "USD",
-          "periodStart": "2026-08-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src11"
-          ],
-          "evidence": "The quarterly financial highlights identify the acquired data-management business's contribution to reported revenue."
+          "evidence": "The payroll revisions paragraph gives the combined downward revision relative to the previous release, not the net change in jobs over the interval."
         }
       ],
       "sourceIds": [
         "src11"
       ],
-      "evidence": "The financial highlights identify acquisition revenue and a higher full-year revenue guidance midpoint. The quarterly income and cash flow statements show higher revenue but lower GAAP net income and operating cash flow than a year earlier."
+      "evidence": "The archived employment release reports essentially flat nonfarm payrolls, little change in the unemployment rate, positive nominal hourly wage growth and downward revisions to prior payroll estimates."
     },
     {
-      "id": "f6",
+      "id": "f4",
       "market": "cn",
-      "category": "economy",
-      "publishedOn": "2026-11-30",
-      "company": null,
+      "category": "company",
+      "publishedOn": "2026-12-05",
+      "company": {
+        "name": "China Merchants Bank Co., Ltd.",
+        "ticker": "600036",
+        "exchange": "Shanghai Stock Exchange"
+      },
       "metrics": [
         {
           "id": "m1",
-          "value": 49.4,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
+          "value": 26304000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-06-30",
           "comparison": "level",
-          "basis": "reported",
+          "basis": "guidance",
           "sourceIds": [
             "src12"
           ],
-          "evidence": "The manufacturing section and main classification table give the seasonally adjusted headline purchasing managers index."
+          "evidence": "The distribution terms estimate the interim dividend total using the share count at the interim reporting date; actual eligibility depends on the record date."
         },
         {
           "id": "m2",
-          "value": 50.5,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
+          "value": 75143000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-06-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
             "src12"
           ],
-          "evidence": "The manufacturing main classification table gives the seasonally adjusted production subindex."
+          "evidence": "The distribution terms identify reviewed profit attributable to ordinary shareholders as the payout base."
         },
         {
           "id": "m3",
-          "value": 49.4,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
+          "value": 178181000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-06-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src12"
+            "src13"
           ],
-          "evidence": "The manufacturing main classification table gives the seasonally adjusted new orders subindex."
+          "evidence": "The interim report's key accounting data table lists consolidated operating revenue."
         },
         {
           "id": "m4",
-          "value": 49.7,
-          "unit": "index",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
+          "value": 304611000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-06-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src12"
+            "src13"
           ],
-          "evidence": "The nonmanufacturing main classification table gives the seasonally adjusted business activity index."
+          "evidence": "The consolidated cash flow statement gives net cash from operating activities for the interim period."
         }
       ],
       "sourceIds": [
-        "src12"
+        "src12",
+        "src13"
       ],
-      "evidence": "The official purchasing managers survey shows manufacturing production above the neutral mark but manufacturing new orders and nonmanufacturing activity below it. The methodology notes explain how to interpret the survey scale."
+      "evidence": "The board's distribution notice sets the interim cash dividend terms under an earlier shareholder authorization. The interim report's business overview and financial statements establish the bank's activities, revenue and operating cash flow."
+    },
+    {
+      "id": "f5",
+      "market": "us",
+      "category": "earnings",
+      "publishedOn": "2026-12-03",
+      "company": {
+        "name": "Ulta Beauty, Inc.",
+        "ticker": "ULTA",
+        "exchange": "Nasdaq"
+      },
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 3081492000,
+          "unit": "USD",
+          "periodStart": "2026-08-02",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src14"
+          ],
+          "evidence": "The consolidated income statement gives fiscal-quarter net sales."
+        },
+        {
+          "id": "m2",
+          "value": 251677000,
+          "unit": "USD",
+          "periodStart": "2026-08-02",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src14"
+          ],
+          "evidence": "The consolidated income statement gives fiscal-quarter net income."
+        },
+        {
+          "id": "m3",
+          "value": 5.8,
+          "unit": "percent",
+          "periodStart": "2026-08-02",
+          "periodEnd": "2026-10-31",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src14"
+          ],
+          "evidence": "The quarterly comparison section reports comparable sales growth, driven mainly by more transactions."
+        },
+        {
+          "id": "m4",
+          "value": 874152000,
+          "unit": "USD",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src14"
+          ],
+          "evidence": "The cash flow statement starts its fiscal year-to-date reconciliation with net income."
+        },
+        {
+          "id": "m5",
+          "value": 510073000,
+          "unit": "USD",
+          "periodStart": "2026-02-01",
+          "periodEnd": "2026-10-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src14"
+          ],
+          "evidence": "The condensed cash flow statement gives fiscal year-to-date net cash from operating activities."
+        }
+      ],
+      "sourceIds": [
+        "src14"
+      ],
+      "evidence": "The earnings release's quarterly comparison and income statement show higher sales and profit, while the outlook table raises several full-year targets. The cash flow statement covers the fiscal year to date rather than the quarter alone."
     }
   ],
   "locales": {
@@ -329,14 +405,38 @@
       },
       "stories": [
         {
+          "id": "f1",
+          "title": "Nvidia delays its quarterly filing after finding control weaknesses",
+          "summary": "Nvidia said it needed more time to file its quarterly report after identifying weaknesses in the controls it uses to prepare financial disclosures.",
+          "impact": "The delay leaves customers and investors waiting for a fuller account of risks at a major supplier of computing chips and systems.",
+          "what": "Nvidia designs chips, networking equipment and systems used to train and run artificial intelligence models. Its late filing notice said information about certain relationships did not reliably reach the staff responsible for financial reporting and that its process for escalating internal complaints was inadequate. The company withdrew reliance on specified prior assessments of its controls, including the relevant part of its auditor's report. The quarter figures shown here come from the earlier November earnings release, not from the delayed filing.",
+          "why": "A strong income statement cannot tell readers whether potentially important information made it into the disclosures. Revenue records sales, net income measures accounting profit, and operating cash flow shows cash generated by operations before investing and financing. Business customers making long-term infrastructure commitments also need to understand shipment and compliance risks that those headline measures do not capture.",
+          "uncertainty": "The company said the identified weaknesses did not cause a misstatement in its previously issued historical consolidated financial statements. Reviews of certain shipments and their possible reporting implications remained open; the notice does not establish an export violation or quantify any financial consequence.",
+          "watch": "Look for the delayed quarterly report, any changes to the previously released results or disclosures, and specific steps to make sure concerns reach the people responsible for financial reporting.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Quarterly revenue"
+            },
+            {
+              "id": "m2",
+              "label": "Quarterly GAAP net income"
+            },
+            {
+              "id": "m3",
+              "label": "Quarterly operating cash flow"
+            }
+          ]
+        },
+        {
           "id": "f3",
-          "title": "US payrolls stall as hourly pay continues to rise",
-          "summary": "US employers reported essentially flat nonfarm payrolls while unemployment changed little and average hourly earnings rose.",
-          "impact": "The hiring picture adds a reason for policymakers to watch labor demand without assuming that wage or price pressures have gone away.",
-          "what": "The Bureau of Labor Statistics measures payroll jobs in a survey of employers and unemployment in a separate survey of households. The employer survey recorded a small net decline in jobs, while the household survey showed little change in the share of people in the labor force who were unemployed. Average hourly earnings on private payrolls continued to rise. These findings are compatible: a payroll job is not the same as a person, and the surveys do not cover exactly the same groups.",
-          "why": "When hiring stalls, job seekers may have fewer options even if the unemployment rate barely moves. Pay growth can support spending for households whose earnings rise, but average hourly pay is not a measure of total household income or purchasing power after inflation. For businesses, a less active labor market could ease hiring pressure while also making some customers more cautious. For monetary policy, the distinction matters because job weakness and persistent inflation can point in different directions.",
-          "uncertainty": "Payroll estimates are revised as more employer responses arrive. The release also says the next report will incorporate annual revisions to seasonally adjusted household data.",
-          "watch": "Compare the next payroll estimate and revisions with unemployment, hours worked and upcoming inflation readings before treating the slowdown as a trend.",
+          "title": "US hiring stalls as earlier payroll estimates are cut",
+          "summary": "US payrolls were essentially flat in November, and the labor bureau revised earlier job gains down while reporting little change in unemployment.",
+          "impact": "The report points to less hiring momentum without showing a broad jump in joblessness, a distinction that matters for spending and interest rates.",
+          "what": "The employer survey showed a small net decline in jobs, with little or no monthly change across major industries. The household survey separately found little change in the unemployment rate or in the share of people working or looking for work. Average hourly pay was still higher than a year earlier. The bureau also lowered earlier payroll estimates after receiving additional information and recalculating seasonal adjustments.",
+          "why": "Payrolls count jobs at employers, while the unemployment rate measures people who are out of work and looking for it. A slowdown in job creation can therefore show up before a clear rise in unemployment. For households, fewer openings can make changing jobs harder even while workers who stay employed see nominal pay rise. Businesses weighing staffing or inventory decisions need to know whether softer hiring will translate into weaker customer demand. For the Federal Reserve, the report adds evidence on employment but does not settle what to do about inflation.",
+          "uncertainty": "The latest payroll estimate can be revised. The surveys do not measure the same thing, and average hourly earnings are not adjusted for inflation or for changes in the mix of workers.",
+          "watch": "Check whether the next payroll revision confirms the slowdown and whether job openings, hours worked and inflation point in the same direction.",
           "metricLabels": [
             {
               "id": "m1",
@@ -348,92 +448,116 @@
             },
             {
               "id": "m3",
-              "label": "Monthly hourly earnings growth"
+              "label": "Average hourly earnings growth"
             },
             {
               "id": "m4",
-              "label": "Annual hourly earnings growth"
+              "label": "Combined prior-month payroll revision"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "China Merchants Bank sets its interim cash dividend",
+          "summary": "China Merchants Bank approved the terms of an interim cash distribution to eligible ordinary shareholders.",
+          "impact": "The announcement gives shareholders a clearer view of the planned payment, but it says little about whether lending or profit is accelerating now.",
+          "what": "The bank serves households and businesses through deposits, loans, payment services and wealth management. Its board set the interim distribution under an authorization already granted by shareholders. The calculation uses reviewed interim profit attributable to ordinary shareholders and an interim share count to estimate the total. Eligibility will instead depend on the share register on the eventual record date. The announcement implements a distribution plan; it is not a fresh earnings release.",
+          "why": "A dividend transfers cash to shareholders without reducing the accounting profit already reported for the period. The operating cash flow figure answers a different question: it reflects cash movements from the bank's business, including changes in deposits and lending. That makes it a poor standalone measure of how much cash the bank can safely distribute. Capital buffers, the cost of attracting deposits and losses on loans matter more to whether a bank can sustain payouts while continuing to lend to households and businesses.",
+          "uncertainty": "The aggregate payment is an estimate, not cash already sent to shareholders. The announcement does not update current loan quality, funding costs or the capital cushion available after the distribution.",
+          "watch": "Look for the implementation notice confirming eligibility and payment details, then check the next financial report for changes in bad loans, lending margins and capital.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Estimated total interim cash dividend before tax"
+            },
+            {
+              "id": "m2",
+              "label": "Interim net income attributable to ordinary shareholders"
+            },
+            {
+              "id": "m3",
+              "label": "Interim operating revenue"
+            },
+            {
+              "id": "m4",
+              "label": "Interim operating cash flow"
             }
           ]
         },
         {
           "id": "f5",
-          "title": "Earnings explainer: Software sales rise while operating cash falls",
-          "summary": "The earlier quarterly release showed higher revenue but lower accounting profit and operating cash flow than a year earlier.",
-          "impact": "The divergence makes it important to separate revenue from acquisitions, underlying subscription demand and the timing of cash collection.",
-          "what": "Salesforce sells software that helps businesses manage sales, marketing and customer support, with subscription and support fees making up most of its revenue. Its quarterly release identifies a contribution from its acquired data-management business. Management also raised the midpoint of its full-year revenue forecast. That forecast is management's expectation, not booked sales, and the company reported lower operating cash flow and GAAP net income for the completed quarter despite the increase in revenue.",
-          "why": "A software company often recognizes subscription revenue over the life of a contract even if the customer pays on a different schedule. Accounting profit also includes expenses that need not require a cash payment in the quarter. The cash flow statement reconciles those differences; in this release, the change in unearned revenue was a larger drag on operating cash than in the comparable quarter. The distinction matters to customers and investors because repeat business can support sales while the timing of bills and payments still affects the cash available to fund product development.",
-          "uncertainty": "The quarterly release does not establish whether lower cash flow will persist. Acquisition effects and billing timing can complicate comparisons between periods.",
-          "watch": "Follow subscription and support growth excluding the acquisition, then see whether operating cash flow improves in the next comparable report.",
+          "title": "Earnings explainer: more transactions lift Ulta Beauty",
+          "summary": "Ulta Beauty reported higher quarterly sales and profit in its early December release and raised its full-year sales and operating profit outlook.",
+          "impact": "More transactions at comparable locations give a clearer sign of customer demand than sales growth from opening stores alone.",
+          "what": "The retailer sells cosmetics, skin care, hair care and fragrance through stores and online, and offers salon services. Its quarterly release attributed sales growth to gains at comparable locations and sales from new stores, with more transactions doing most of the work in the comparable measure. Merchandise margins and supply chain costs helped profitability. Management also raised its outlook, which describes what it expects for the fiscal year rather than what it has already earned.",
+          "why": "A retailer can increase sales by opening stores even if the existing business is treading water. Comparing eligible locations helps separate those effects, and transaction growth indicates more purchases rather than merely larger receipts. Cash is a separate test. The fiscal year-to-date cash flow statement shows operating cash below accounting profit, in part because inventory absorbed cash, even as operating cash improved from the comparable prior period. Retailers may pay for holiday stock before customers buy it.",
+          "uncertainty": "The release does not show how much quarterly operating cash the business generated on its own. Healthy beauty spending at this chain also does not establish that discretionary demand is strong across retailers.",
+          "watch": "Look for holiday transaction growth, the margin left after promotions and whether inventory turns into cash without heavier markdowns.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Quarterly revenue"
+              "label": "Quarterly net sales"
             },
             {
               "id": "m2",
-              "label": "Quarterly revenue growth from a year earlier"
+              "label": "Quarterly net income"
             },
             {
               "id": "m3",
-              "label": "Quarterly GAAP net income"
+              "label": "Quarterly comparable sales growth"
             },
             {
               "id": "m4",
-              "label": "Quarterly operating cash flow"
+              "label": "Fiscal year-to-date net income"
             },
             {
               "id": "m5",
-              "label": "Acquired business revenue contribution"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "China factory output improves but new orders lag",
-          "summary": "The earlier official survey showed factory production expanding even as manufacturing orders and nonmanufacturing activity remained on the contraction side.",
-          "impact": "The gap leaves open whether stronger production can last without a broader improvement in demand.",
-          "what": "China's National Bureau of Statistics asks purchasing managers whether conditions improved, worsened or stayed the same compared with the previous month. In the latest release, the manufacturing headline edged up but remained below neutral. The production measure moved above neutral, while the new-orders measure stayed below it. The nonmanufacturing activity measure, which covers services and construction, also remained below neutral.",
-          "why": "A factory can lift output while working through earlier orders or preparing stock for expected demand. The survey does not tell us which explanation drove this month's gap. If orders do not pick up, manufacturers may have less reason to maintain higher output or add shifts, and suppliers may see weaker demand for materials and components. Conversely, an improvement in orders would help show that the production pickup is being met by customers rather than simply adding to stock.",
-          "uncertainty": "The survey indicates how widespread changes are, not how many goods were produced or sold. It cannot establish whether the pattern applies to an individual listed company or whether it will persist.",
-          "watch": "Compare the next new-orders reading with industrial output, retail sales and inventory disclosures to see whether demand catches up.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Manufacturing purchasing managers index"
-            },
-            {
-              "id": "m2",
-              "label": "Manufacturing production index"
-            },
-            {
-              "id": "m3",
-              "label": "Manufacturing new orders index"
-            },
-            {
-              "id": "m4",
-              "label": "Nonmanufacturing business activity index"
+              "label": "Fiscal year-to-date operating cash flow"
             }
           ]
         }
       ]
     },
     "zh-CN": {
-      "status": "本期涵盖美国和中国的财经动态。请留意各条内容的发布日期；近期发布的公司财报在本期用作背景解读。",
+      "status": "本期关注美国和中国的财经动态。请留意各条消息的发布日期；近期发布的公司报告在这里用作背景解读。",
       "marketSummary": {
-        "us": "本期跟踪的美股指数在各自最近经核实的交易日均收跌。所列收盘数据反映的是对应交易日的表现，并非实时行情。",
-        "cn": "部分指数的收盘数据未能核实。已列出的指数数据均保留各自对应的交易日期。"
+        "us": "跟踪的指数在各自最近得到核实的交易日均收跌。标注日期的收盘数据只反映对应交易日的表现，不代表当前行情。",
+        "cn": "部分收盘数据未能核实。已列出的指数数据均保留各自对应的交易日期。"
       },
       "stories": [
         {
+          "id": "f1",
+          "title": "英伟达发现内控缺陷，推迟提交季度报告",
+          "summary": "英伟达表示，公司发现用于编制财务披露信息的内部控制存在缺陷，因此需要更多时间提交季度报告。",
+          "impact": "英伟达是重要的计算芯片和系统供应商。报告推迟后，客户和投资者还需等待公司更完整地说明相关风险。",
+          "what": "英伟达设计用于训练和运行人工智能模型的芯片、网络设备和系统。公司在延期申报通知中表示，有关某些关系的信息未能可靠地传达给负责财务报告的人员，内部投诉向上反映的流程也不够完善。公司表示，不再依赖此前的特定内控评估，包括审计师报告中的相关部分。这里展示的季度数据来自此前发布的业绩公告，而非延期提交的季度报告。",
+          "why": "即使利润表表现强劲，也不能据此判断财务披露是否纳入了可能重要的信息。营收反映销售收入，净利润衡量按会计规则计算的利润，经营现金流则反映日常经营带来的现金流动，不包括投资和融资活动。对准备长期投入基础设施的企业客户来说，发货和合规方面的风险也很重要，而这些风险并不会体现在上述主要财务指标中。",
+          "uncertainty": "公司表示，已发现的缺陷没有导致此前发布的历史合并财务报表出现错报。对部分发货情况及其可能给财务报告带来的影响，审查尚未结束。通知并未认定存在出口违规，也未量化任何财务后果。",
+          "watch": "关注延期提交的季度报告、此前公布的业绩或披露内容是否有变，以及公司会采取哪些具体措施，确保相关问题能反映给负责财务报告的人员。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "季度营收"
+            },
+            {
+              "id": "m2",
+              "label": "季度净利润（按美国通用会计准则）"
+            },
+            {
+              "id": "m3",
+              "label": "季度经营现金流"
+            }
+          ]
+        },
+        {
           "id": "f3",
-          "title": "美国非农就业人数基本持平，时薪继续上涨",
-          "summary": "美国雇主调查显示，非农就业人数基本持平，平均时薪有所上涨；失业率变化不大。",
-          "impact": "就业增长乏力，让政策制定者有更多理由关注用工需求，但不能因此认定工资上涨压力或物价上涨压力已经消失。",
-          "what": "美国劳工统计局通过雇主调查统计就业岗位，并通过独立的住户调查统计失业情况。雇主调查显示岗位略有净减少，住户调查则显示劳动力中失业者所占比例变化不大。私营部门雇员的平均时薪继续上涨。这些结果并不矛盾：岗位数不等于就业人数，调查覆盖的群体也不完全相同。",
-          "why": "招聘停滞时，即使失业率几乎不变，求职者的选择也可能减少。工资上涨有助于支撑收入增加的家庭的消费，但平均时薪既不等于家庭总收入，也不能反映扣除通胀影响后的购买力。对企业来说，就业市场降温可能缓解招聘压力，但也可能让部分顾客花钱更谨慎。对货币政策而言，区分这些信号很重要，因为就业疲软和通胀持续可能指向不同的政策方向。",
-          "uncertainty": "随着更多雇主提交调查答复，非农就业人数的估算值还会修订。报告还指出，下期报告将纳入对经季节调整的住户调查数据所做的年度修订。",
-          "watch": "在判断就业放缓是否已形成趋势前，可把下期非农就业人数估算值及修订结果与失业率、工作时长和即将发布的通胀数据对照来看。",
+          "title": "美国招聘增长近乎停滞，此前的非农就业人数估值下调",
+          "summary": "美国非农就业人数基本持平。劳工统计局下调了此前估算的新增就业人数，同时报告失业率变化不大。",
+          "impact": "报告显示招聘势头减弱，但没有显示失业大范围攀升。这个区别关系到消费支出和利率。",
+          "what": "雇主调查显示，就业岗位略有净减少，主要行业的岗位数量环比变化很小或基本不变。另一项面向家庭的调查显示，失业率变化不大，就业者和正在找工作的人所占比例也变化不大。平均时薪仍高于上年同期。劳工统计局在获得补充信息并重新计算季节性调整后，也下调了此前的非农就业人数估值。",
+          "why": "非农就业人数统计的是雇主提供的岗位，失业率衡量的则是没有工作但正在找工作的人在劳动力中所占的比例。因此，新增岗位放缓可能早于失业率明显上升。对家庭来说，即使仍有工作的人拿到的名义工资在上涨，岗位空缺减少也可能让换工作变难。企业在考虑用工或库存安排时，需要判断招聘降温是否会带来客户需求走弱。对美联储而言，这份报告补充了有关就业的证据，但还不足以决定如何应对通胀。",
+          "uncertainty": "最新的非农就业人数估值仍可能修订。雇主调查与家庭调查衡量的对象不同，平均时薪也没有针对通胀或就业人员构成的变化做调整。",
+          "watch": "关注下次非农就业数据修订是否证实了招聘放缓，以及职位空缺、工作时长和通胀数据是否指向同样的趋势。",
           "metricLabels": [
             {
               "id": "m1",
@@ -445,120 +569,92 @@
             },
             {
               "id": "m3",
-              "label": "平均时薪环比增速"
+              "label": "平均时薪增幅"
             },
             {
               "id": "m4",
-              "label": "平均时薪同比增速"
+              "label": "此前各月非农就业人数修正值合计"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "招商银行敲定中期现金分红方案",
+          "summary": "招商银行批准了向符合条件的普通股股东派发中期现金股息的具体安排。",
+          "impact": "公告让股东更清楚计划如何派息，但几乎没有说明当前贷款或利润的增长是否在加快。",
+          "what": "招商银行通过存款、贷款、支付和财富管理服务个人及企业客户。董事会根据股东此前给予的授权，确定了中期分红安排。预计派息总额是根据经审阅的中期归属于普通股股东的净利润和中期股份数量测算的。实际可以领取股息的股东，则以最终股权登记日的股东名册为准。这份公告是为了落实分红方案，并非发布新的业绩。",
+          "why": "现金分红是把现金发给股东，不会减少该期间已经报告的会计利润。经营现金流回答的是另一个问题：它反映银行业务带来的现金流动，包括存款和放贷的变化。因此，单看经营现金流，很难判断银行能稳妥地派发多少现金。银行能否持续分红，同时继续向个人和企业提供贷款，更取决于资本缓冲、吸收存款的成本以及贷款损失。",
+          "uncertainty": "派息总额是估算值，并非已经发给股东的现金。公告没有更新当前的贷款质量、资金成本，也没有说明派息后还剩多少资本缓冲。",
+          "watch": "关注分红实施公告对派息资格和付款细节的确认，以及下期财报中不良贷款、贷款利差和资本状况的变化。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "预计中期现金分红总额（税前）"
+            },
+            {
+              "id": "m2",
+              "label": "中期归属于普通股股东的净利润"
+            },
+            {
+              "id": "m3",
+              "label": "中期营业收入"
+            },
+            {
+              "id": "m4",
+              "label": "中期经营现金流"
             }
           ]
         },
         {
           "id": "f5",
-          "title": "财报解读：软件营收增长，经营现金流下降",
-          "summary": "此前发布的季度财报显示，营收同比增长，但账面利润和经营现金流均同比下降。",
-          "impact": "营收与经营现金流走势不同，需要分清收购带来的营收贡献、订阅业务本身的需求，以及客户款项何时收回。",
-          "what": "赛富时销售帮助企业管理销售、营销和客户服务的软件，营收主要来自订阅费和支持服务费。季度财报披露了被收购的数据管理业务带来的营收贡献。管理层也上调了全年营收预测区间的中点。这一预测只是管理层的预期，并非已经确认的营收。尽管已结束的季度营收有所增长，经营现金流和按公认会计原则计算的净利润却有所下降。",
-          "why": "软件公司通常在合同有效期内逐步确认订阅营收，而客户付款的时间可能与营收确认时间不同。计算账面利润时也会计入不一定在当季付现的费用。现金流量表有助于看清这些差异：这份财报显示，递延收入变动对经营现金流的拖累比上年同期更大。这对客户和投资者都很重要，因为客户续订等持续性业务可以支撑营收，但开票和收付款的时间仍会影响公司可用于产品开发的现金。",
-          "uncertainty": "这份季度财报无法说明经营现金流是否会持续处于较低水平。收购的影响和开票时间也会增加不同时期之间的比较难度。",
-          "watch": "关注剔除收购影响后的订阅及支持服务营收增速，再看下份可比财报中的经营现金流是否改善。",
+          "title": "财报解读：交易笔数增加，带动 Ulta Beauty 业绩增长",
+          "summary": "Ulta Beauty 在业绩公告中披露，季度销售额和利润均有增长，并上调了全财年的销售额和营业利润展望。",
+          "impact": "与仅靠开新店带来的销售增长相比，可比门店的交易笔数增加，更能反映顾客需求。",
+          "what": "这家零售商通过门店和线上渠道销售彩妆、护肤、护发及香氛产品，也提供美容美发服务。季度业绩公告将销售增长归因于可比门店销售额上升和新店带来的销售额，其中可比销售额的增长主要来自交易笔数增加。商品毛利和供应链成本也对盈利有利。管理层还上调了展望，这反映的是对全财年业绩的预期，而不是已经实现的业绩。",
+          "why": "即使现有业务没有增长，零售商也能通过开新店提高销售额。比较符合条件的门店，有助于区分现有门店增长和开新店各自带来的影响。交易笔数增加，说明顾客购买的次数更多，而不只是每笔消费金额更高。现金表现则需要另看。本财年截至报告期末的现金流量表显示，虽然经营现金流较上年同期有所改善，但仍低于会计利润，部分原因是库存占用了现金。零售商可能在顾客购买节日商品之前，就已经为备货付了钱。",
+          "uncertainty": "公告没有单独披露该季度产生了多少经营现金流。这家连锁店的美妆消费表现良好，也不足以说明整个零售行业的非必需品需求都很强。",
+          "watch": "关注节日期间交易笔数是否增长、促销后的利润率，以及库存能否在不加大折扣力度的情况下转化为现金。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "季度营收"
+              "label": "季度净销售额"
             },
             {
               "id": "m2",
-              "label": "季度营收同比增速"
+              "label": "季度净利润"
             },
             {
               "id": "m3",
-              "label": "季度净利润（按公认会计原则）"
+              "label": "季度可比销售额增幅"
             },
             {
               "id": "m4",
-              "label": "季度经营现金流"
+              "label": "本财年截至报告期末累计净利润"
             },
             {
               "id": "m5",
-              "label": "被收购业务的营收贡献"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "中国制造业生产改善，新订单仍显疲弱",
-          "summary": "此前公布的官方调查显示，制造业生产转为扩张，但制造业新订单和非制造业商务活动仍处于收缩区间。",
-          "impact": "生产和订单走势不同。如果需求不能更普遍地回暖，生产回升能否持续仍不明朗。",
-          "what": "中国国家统计局询问采购经理，与上月相比，经营情况是好转、变差还是持平。最新公布的数据显示，制造业采购经理指数小幅回升，但仍低于荣枯线。生产指数升至荣枯线上方，新订单指数仍低于荣枯线。涵盖服务业和建筑业的非制造业商务活动指数也仍低于荣枯线。",
-          "why": "工厂可以通过赶做先前接到的订单来提高产量，也可能为了应对预期需求而提前备货。调查无法说明哪种情况造成了本月生产与新订单之间的差距。如果订单没有回升，制造商维持较高产量或增加班次的动力可能减弱，供应商也可能面临材料和零部件需求走弱。反过来，如果新订单有所改善，就更能说明增加的产量有客户需求支撑，而不是仅仅变成库存。",
-          "uncertainty": "调查反映的是变化有多普遍，而非实际生产或售出了多少商品。它无法判断这种情况是否适用于某家上市公司，也无法判断这种情况是否会持续。",
-          "watch": "把下期新订单指数与工业产出、零售销售和披露的库存数据对照起来，看需求能否跟上生产。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "制造业采购经理指数"
-            },
-            {
-              "id": "m2",
-              "label": "制造业生产指数"
-            },
-            {
-              "id": "m3",
-              "label": "制造业新订单指数"
-            },
-            {
-              "id": "m4",
-              "label": "非制造业商务活动指数"
+              "label": "本财年截至报告期末累计经营现金流"
             }
           ]
         }
       ]
     },
     "fr": {
-      "status": "Cette édition couvre l’actualité économique et financière des États-Unis et de la Chine. Vérifiez la date de chaque publication : les résultats d’entreprise récents sont présentés pour donner du contexte.",
+      "status": "Cette édition couvre l’actualité des États-Unis et de la Chine. Vérifiez la date de chaque publication : les communications récentes des entreprises servent ici à expliquer le contexte.",
       "marketSummary": {
-        "us": "Les indices suivis ont chacun reculé lors de leur dernière séance vérifiée. Les cours de clôture se rapportent aux séances indiquées et ne reflètent pas les échanges en cours.",
-        "cn": "Certains cours de clôture n’ont pas pu être vérifiés. Chaque indice pour lequel un cours est disponible est présenté avec sa propre date de séance."
+        "us": "Les indices suivis ont reculé, chacun lors de sa dernière séance vérifiée. Les cours de clôture se rapportent aux séances indiquées, pas aux échanges en cours.",
+        "cn": "Certains cours de clôture n’ont pas pu être vérifiés. Chaque indice pour lequel un cours est disponible conserve sa propre date de séance."
       },
       "stories": [
         {
-          "id": "f3",
-          "title": "Aux États-Unis, l’emploi non agricole stagne tandis que les salaires horaires continuent d’augmenter",
-          "summary": "Les employeurs américains ont signalé un niveau d’emploi non agricole quasi stable, tandis que le taux de chômage a peu varié et que le salaire horaire moyen a augmenté.",
-          "impact": "La situation de l’emploi incite les responsables de la politique économique à surveiller les besoins de main-d’œuvre des employeurs, sans supposer que les pressions sur les salaires ou les prix ont disparu.",
-          "what": "Le Bureau américain des statistiques du travail mesure l’emploi salarié à partir d’une enquête auprès des employeurs et le chômage à partir d’une enquête distincte auprès des ménages. L’enquête auprès des employeurs fait ressortir un léger recul net de l’emploi, tandis que celle auprès des ménages montre que la part des chômeurs dans la population active a peu varié. Dans le secteur privé, le salaire horaire moyen a continué d’augmenter. Ces constats ne se contredisent pas : compter les emplois salariés n’est pas la même chose que compter les personnes, et les enquêtes ne couvrent pas exactement les mêmes populations.",
-          "why": "Quand les embauches stagnent, les personnes qui cherchent du travail peuvent avoir moins de possibilités, même si le taux de chômage bouge à peine. La hausse des salaires peut soutenir les dépenses des ménages dont les revenus augmentent, mais le salaire horaire moyen ne mesure ni l’ensemble des revenus des ménages ni leur pouvoir d’achat après prise en compte de l’inflation. Pour les entreprises, un marché du travail moins dynamique pourrait faciliter les recrutements tout en rendant certains clients plus prudents. Pour la politique monétaire, cette distinction compte : un marché du travail qui s’affaiblit et une inflation qui persiste peuvent appeler des réponses différentes.",
-          "uncertainty": "Les estimations de l’emploi salarié sont révisées à mesure que d’autres employeurs répondent à l’enquête. La publication précise également que le prochain rapport intégrera les révisions annuelles des données de l’enquête auprès des ménages corrigées des variations saisonnières.",
-          "watch": "Comparer la prochaine estimation de l’emploi salarié et les révisions avec le taux de chômage, les heures travaillées et les prochaines données d’inflation avant de voir dans ce ralentissement une tendance.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Variation de l’emploi salarié non agricole"
-            },
-            {
-              "id": "m2",
-              "label": "Taux de chômage"
-            },
-            {
-              "id": "m3",
-              "label": "Hausse mensuelle du salaire horaire moyen"
-            },
-            {
-              "id": "m4",
-              "label": "Hausse du salaire horaire moyen sur un an"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "Comprendre les résultats : les ventes de logiciels progressent, mais le flux de trésorerie d’exploitation recule",
-          "summary": "Les résultats trimestriels déjà publiés faisaient état d’un chiffre d’affaires en hausse sur un an, mais d’un bénéfice comptable et d’un flux de trésorerie d’exploitation en baisse.",
-          "impact": "Cet écart invite à distinguer ce que les acquisitions apportent au chiffre d’affaires, la demande d’abonnements hors acquisitions et le moment où les paiements sont encaissés.",
-          "what": "Salesforce vend des logiciels qui aident les entreprises à gérer leurs ventes, leur marketing et leur service client. Les abonnements et les services d’assistance représentent l’essentiel de son chiffre d’affaires. Dans ses résultats trimestriels, Salesforce indique que l’activité de gestion de données qu’elle a acquise a contribué à son chiffre d’affaires. La direction a aussi relevé le point médian de sa fourchette de prévisions de chiffre d’affaires pour l’exercice. Cette prévision reflète les attentes de la direction et non des ventes déjà comptabilisées. Pour le trimestre écoulé, malgré la hausse du chiffre d’affaires, le flux de trésorerie d’exploitation et le résultat net selon les normes comptables américaines (GAAP) ont reculé.",
-          "why": "Un éditeur de logiciels comptabilise souvent le chiffre d’affaires d’un abonnement sur la durée du contrat, même si le client paie à un autre rythme. Le bénéfice comptable tient aussi compte de charges qui ne donnent pas nécessairement lieu à un paiement pendant le trimestre. Le tableau des flux de trésorerie permet de comprendre ces écarts. Dans les résultats publiés, la variation des produits constatés d’avance a davantage pesé sur le flux de trésorerie d’exploitation que lors du trimestre comparable. Cette distinction compte pour les clients et les investisseurs : les achats récurrents peuvent soutenir les ventes, mais les dates de facturation et de règlement influent sur la trésorerie disponible pour financer le développement de produits.",
-          "uncertainty": "Les résultats trimestriels ne permettent pas de savoir si la baisse du flux de trésorerie va durer. Les effets de l’acquisition et le calendrier de facturation peuvent compliquer les comparaisons d’une période à l’autre.",
-          "watch": "Suivre la croissance du chiffre d’affaires des abonnements et de l’assistance hors acquisition, puis regarder si le flux de trésorerie d’exploitation s’améliore lors de la prochaine publication comparable.",
+          "id": "f1",
+          "title": "Nvidia retarde le dépôt de son rapport trimestriel après avoir détecté des faiblesses dans ses contrôles internes",
+          "summary": "Nvidia a annoncé avoir besoin de plus de temps pour déposer son rapport trimestriel après avoir détecté des faiblesses dans les contrôles qui encadrent la préparation de ses publications financières.",
+          "impact": "Ce retard laisse les clients et les investisseurs dans l’attente d’informations plus complètes sur les risques auxquels est exposé un fournisseur majeur de puces et de systèmes informatiques.",
+          "what": "Nvidia conçoit des puces, des équipements réseau et des systèmes qui servent à entraîner et à faire fonctionner des modèles d’intelligence artificielle. Dans son avis de retard, l’entreprise a indiqué que les informations sur certaines relations ne parvenaient pas de façon fiable aux équipes chargées de l’information financière et que sa procédure de remontée des plaintes internes était insuffisante. Nvidia a indiqué qu’il ne fallait plus se fier à certaines évaluations antérieures de ses contrôles, ni à la partie correspondante du rapport de son auditeur. Les données trimestrielles présentées ici proviennent du communiqué de résultats publié en novembre, et non du rapport dont le dépôt est retardé.",
+          "why": "De bons résultats ne disent pas si des informations potentiellement importantes ont bien été communiquées. Le chiffre d’affaires correspond aux ventes, le résultat net mesure le bénéfice comptable et le flux de trésorerie d’exploitation indique ce que l’activité génère en liquidités, hors investissement et financement. Les entreprises qui s’engagent à long terme dans des projets d’infrastructure doivent aussi comprendre les risques liés aux livraisons et au respect de la réglementation, que ces indicateurs ne reflètent pas.",
+          "uncertainty": "Selon Nvidia, les faiblesses détectées n’ont pas entraîné d’erreur dans les états financiers consolidés déjà publiés pour les périodes passées. L’examen de certaines livraisons et de leurs éventuelles conséquences pour l’information financière était encore en cours. L’avis n’établit pas d’infraction aux règles d’exportation et ne chiffre aucune conséquence financière.",
+          "watch": "À suivre : la publication du rapport trimestriel attendu, d’éventuelles modifications des résultats ou des informations déjà publiés, et les mesures concrètes pour que les problèmes signalés remontent jusqu’aux équipes chargées de l’information financière.",
           "metricLabels": [
             {
               "id": "m1",
@@ -566,68 +662,144 @@
             },
             {
               "id": "m2",
-              "label": "Croissance du chiffre d’affaires trimestriel sur un an"
-            },
-            {
-              "id": "m3",
               "label": "Résultat net trimestriel selon les normes GAAP"
             },
             {
-              "id": "m4",
+              "id": "m3",
               "label": "Flux de trésorerie d’exploitation trimestriel"
-            },
-            {
-              "id": "m5",
-              "label": "Contribution de l’activité acquise au chiffre d’affaires"
             }
           ]
         },
         {
-          "id": "f6",
-          "title": "En Chine, la production manufacturière repart à la hausse, mais les nouvelles commandes ne suivent pas",
-          "summary": "L’enquête officielle déjà publiée montrait une hausse de la production manufacturière, alors que les commandes dans ce secteur et l’activité non manufacturière restaient en zone de contraction.",
-          "impact": "Cet écart laisse ouverte la question de savoir si la hausse de la production peut durer sans amélioration plus générale de la demande.",
-          "what": "Le Bureau national des statistiques de Chine demande aux directeurs d’achat si la situation s’est améliorée, s’est dégradée ou est restée stable par rapport au mois précédent. Dans la dernière publication, l’indice global du secteur manufacturier a légèrement remonté, mais est resté sous le seuil qui sépare expansion et contraction. L’indice de la production est passé au-dessus de ce seuil, tandis que celui des nouvelles commandes est resté en dessous. L’indice de l’activité non manufacturière, qui couvre les services et la construction, est lui aussi resté sous ce seuil.",
-          "why": "Une usine peut augmenter sa production pour honorer des commandes déjà reçues ou constituer des stocks en prévision de la demande. L’enquête ne permet pas de dire ce qui explique l’écart observé ce mois-ci. Si les commandes ne reprennent pas, les fabricants pourraient être moins enclins à maintenir leur production à un niveau plus élevé ou à ajouter des équipes de travail. Les fournisseurs pourraient alors voir la demande de matériaux et de composants faiblir. À l’inverse, une reprise des commandes aiderait à montrer que la hausse de la production répond à la demande des clients plutôt que de simplement gonfler les stocks.",
-          "uncertainty": "L’enquête montre à quel point les changements sont répandus, sans mesurer les quantités produites ou vendues. Elle ne permet pas de savoir si cette situation vaut pour une entreprise cotée en particulier ni si elle va durer.",
-          "watch": "Comparer le prochain indice des nouvelles commandes aux chiffres de la production industrielle et des ventes au détail, ainsi qu’aux données publiées sur les stocks, pour voir si la demande rattrape la production.",
+          "id": "f3",
+          "title": "Les embauches marquent le pas aux États-Unis et les estimations d’emploi antérieures sont revues à la baisse",
+          "summary": "L’emploi non agricole aux États-Unis a pratiquement stagné en novembre. Le Bureau des statistiques du travail a revu à la baisse les créations d’emplois annoncées précédemment et signalé que le chômage avait peu évolué.",
+          "impact": "Le rapport témoigne d’un ralentissement des embauches sans montrer de hausse généralisée du chômage. Cette distinction compte pour les dépenses et les taux d’intérêt.",
+          "what": "L’enquête auprès des employeurs fait ressortir un léger recul net de l’emploi, avec peu ou pas de changement sur le mois dans les principaux secteurs. Menée séparément auprès des ménages, une autre enquête montre que le taux de chômage et la part des personnes qui travaillent ou cherchent un emploi ont peu changé. Le salaire horaire moyen restait en hausse sur un an. Le Bureau a également revu à la baisse les estimations d’emploi précédentes après avoir reçu des données supplémentaires et recalculé les corrections saisonnières.",
+          "why": "L’enquête auprès des employeurs compte les postes, tandis que le taux de chômage mesure la part de la population active qui n’a pas d’emploi et en cherche un. Un ralentissement des créations de postes peut donc se manifester avant une hausse nette du chômage. Pour les ménages, la raréfaction des postes à pourvoir peut rendre les changements d’emploi plus difficiles, même si les personnes qui restent en poste voient leur salaire augmenter avant prise en compte de l’inflation. Les entreprises qui doivent décider de leurs effectifs ou de leurs stocks ont besoin de savoir si le ralentissement des embauches se traduira par une baisse de la demande. Pour la Réserve fédérale, le rapport apporte de nouveaux éléments sur l’emploi, mais ne tranche pas la question de la réponse à l’inflation.",
+          "uncertainty": "La dernière estimation de l’emploi non agricole peut être révisée. Les enquêtes ne mesurent pas la même chose. Le salaire horaire moyen n’est corrigé ni de l’inflation ni des changements dans la composition de la main-d’œuvre.",
+          "watch": "À suivre : la prochaine révision des chiffres de l’emploi et la confirmation éventuelle du ralentissement, ainsi que l’évolution des postes à pourvoir, des heures travaillées et de l’inflation, pour voir si ces indicateurs vont dans le même sens.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Indice des directeurs d’achat du secteur manufacturier"
+              "label": "Variation de l’emploi non agricole"
             },
             {
               "id": "m2",
-              "label": "Indice de la production manufacturière"
+              "label": "Taux de chômage"
             },
             {
               "id": "m3",
-              "label": "Indice des nouvelles commandes du secteur manufacturier"
+              "label": "Croissance du salaire horaire moyen"
             },
             {
               "id": "m4",
-              "label": "Indice d’activité du secteur non manufacturier"
+              "label": "Révision cumulée de l’emploi non agricole des mois précédents"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "China Merchants Bank fixe son acompte sur dividende en numéraire",
+          "summary": "China Merchants Bank a approuvé les modalités du versement d’un acompte sur dividende en numéraire aux détenteurs d’actions ordinaires qui y auront droit.",
+          "impact": "L’annonce précise le versement prévu pour les actionnaires, mais renseigne peu sur une éventuelle accélération de l’activité de crédit ou de la croissance des bénéfices.",
+          "what": "La banque propose aux particuliers et aux entreprises des services de dépôt, de crédit, de paiement et de gestion de patrimoine. Son conseil d’administration a fixé l’acompte en vertu d’une autorisation déjà accordée par les actionnaires. Le montant total estimé repose sur le résultat intermédiaire attribuable aux détenteurs d’actions ordinaires, qui a fait l’objet d’un examen, ainsi que sur le nombre d’actions à la clôture de la période intermédiaire. Le droit au versement dépendra toutefois de l’inscription au registre des actionnaires à la date de référence qui sera fixée. L’annonce met en œuvre un plan de distribution : ce n’est pas une nouvelle publication de résultats.",
+          "why": "Un dividende verse des liquidités aux actionnaires sans réduire le bénéfice comptable déjà publié pour la période. Le flux de trésorerie d’exploitation mesure autre chose : les mouvements de liquidités liés à l’activité de la banque, notamment aux variations des dépôts et des prêts. À lui seul, c’est donc un mauvais indicateur du montant que la banque peut distribuer sans se fragiliser. Les réserves de fonds propres, le coût de la collecte des dépôts et les pertes sur les prêts comptent davantage pour savoir si elle peut maintenir ses versements tout en continuant à prêter aux ménages et aux entreprises.",
+          "uncertainty": "Le montant total du versement reste une estimation : il n’a pas encore été versé aux actionnaires. L’annonce ne fournit pas de données actualisées sur la qualité des prêts, les coûts de financement ni la marge de sécurité en fonds propres après la distribution.",
+          "watch": "À suivre : l’avis de mise en paiement, qui confirmera les conditions d’éligibilité et les modalités de versement, puis le prochain rapport financier pour voir comment évoluent les créances douteuses, les marges sur les prêts et les fonds propres.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Montant total estimé de l’acompte sur dividende en numéraire avant impôt"
+            },
+            {
+              "id": "m2",
+              "label": "Résultat net intermédiaire attribuable aux détenteurs d’actions ordinaires"
+            },
+            {
+              "id": "m3",
+              "label": "Produit d’exploitation de la période intermédiaire"
+            },
+            {
+              "id": "m4",
+              "label": "Flux de trésorerie d’exploitation de la période intermédiaire"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "Résultats d’Ulta Beauty : la hausse du nombre d’achats soutient l’activité",
+          "summary": "Dans son communiqué de début décembre, Ulta Beauty a annoncé une hausse des ventes et du bénéfice trimestriels et relevé ses prévisions de chiffre d’affaires et de résultat d’exploitation pour l’ensemble de l’exercice.",
+          "impact": "À périmètre comparable, la hausse du nombre d’achats renseigne mieux sur la demande des clients qu’une progression des ventes due uniquement à l’ouverture de magasins.",
+          "what": "L’enseigne vend des cosmétiques, des soins pour la peau et les cheveux ainsi que des parfums, en magasin et en ligne. Elle propose aussi des services de salon de beauté. Dans son communiqué trimestriel, elle attribue la hausse des ventes à la progression à périmètre comparable et aux ventes des nouveaux magasins. À périmètre comparable, la hausse tient surtout à l’augmentation du nombre de transactions. Les marges sur les produits et les coûts de la chaîne d’approvisionnement ont contribué à la rentabilité. La direction a également relevé ses prévisions, qui décrivent ce qu’elle attend pour l’exercice et non des résultats déjà réalisés.",
+          "why": "Une enseigne peut vendre davantage en ouvrant des magasins même si l’activité de ses magasins existants stagne. La comparaison à périmètre comparable aide à distinguer ces effets. Une hausse du nombre de transactions indique que les achats sont plus fréquents, et pas simplement que les clients dépensent davantage à chaque passage en caisse. La trésorerie s’analyse séparément. Depuis le début de l’exercice, les flux de trésorerie d’exploitation sont inférieurs au bénéfice comptable, notamment parce que les stocks ont mobilisé des liquidités. Ces flux se sont toutefois améliorés par rapport à la même période de l’exercice précédent. Les enseignes peuvent payer leurs stocks pour les fêtes avant que les clients ne les achètent.",
+          "uncertainty": "Le communiqué n’indique pas le flux de trésorerie d’exploitation du trimestre pris isolément. Le dynamisme des dépenses en produits de beauté chez Ulta Beauty ne suffit pas non plus à établir que les achats non essentiels se portent bien dans l’ensemble du commerce de détail.",
+          "watch": "À suivre : l’évolution du nombre de transactions pendant les fêtes, la marge après promotions et la capacité de l’enseigne à vendre ses stocks pour récupérer des liquidités sans accentuer les remises.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Chiffre d’affaires net trimestriel"
+            },
+            {
+              "id": "m2",
+              "label": "Résultat net trimestriel"
+            },
+            {
+              "id": "m3",
+              "label": "Croissance trimestrielle des ventes à périmètre comparable"
+            },
+            {
+              "id": "m4",
+              "label": "Résultat net cumulé depuis le début de l’exercice"
+            },
+            {
+              "id": "m5",
+              "label": "Flux de trésorerie d’exploitation cumulé depuis le début de l’exercice"
             }
           ]
         }
       ]
     },
     "es": {
-      "status": "Esta edición repasa las novedades de Estados Unidos y China. Consulta la fecha de cada publicación: los informes empresariales recientes se presentan para explicar el contexto.",
+      "status": "Esta edición cubre novedades de Estados Unidos y China. Consulta la fecha de cada publicación: los informes recientes de las empresas se presentan para dar contexto.",
       "marketSummary": {
-        "us": "Los índices que seguimos bajaron en sus últimas sesiones verificadas. Los cierres corresponden a las fechas indicadas y no reflejan la negociación actual.",
+        "us": "Los índices que seguimos bajaron en sus últimas sesiones con datos verificados. Los cierres corresponden a las fechas indicadas y no reflejan la cotización actual.",
         "cn": "No se pudieron verificar algunos datos de cierre. Cada índice con datos disponibles conserva la fecha de su propia sesión."
       },
       "stories": [
         {
+          "id": "f1",
+          "title": "Nvidia retrasa su informe trimestral tras detectar deficiencias en sus controles",
+          "summary": "Nvidia dijo que necesitaba más tiempo para presentar su informe trimestral tras detectar deficiencias en los controles que usa para preparar la información financiera que publica.",
+          "impact": "El retraso deja a clientes e inversores a la espera de una explicación más completa de los riesgos de un proveedor importante de chips y sistemas informáticos.",
+          "what": "Nvidia diseña chips, equipos de red y sistemas que sirven para entrenar y ejecutar modelos de inteligencia artificial. En el aviso del retraso, la empresa explicó que la información sobre ciertas relaciones no siempre llegaba al personal encargado de preparar los informes financieros y que el proceso para elevar las denuncias internas era inadecuado. La empresa indicó que ya no se debía confiar en determinadas evaluaciones previas de sus controles, incluida la parte pertinente del informe de su auditor. Los datos trimestrales que se muestran aquí proceden del comunicado de resultados publicado en noviembre, no del informe retrasado.",
+          "why": "Un buen estado de resultados no basta para saber si la empresa divulgó toda la información que podía ser importante. Los ingresos reflejan las ventas, el beneficio neto mide la ganancia contable y el flujo de caja operativo muestra el efectivo que genera la actividad del negocio, antes de contar las operaciones de inversión y financiación. Las empresas que asumen compromisos de infraestructura a largo plazo también necesitan entender los riesgos relacionados con los envíos y el cumplimiento de las normas, algo que esos indicadores no reflejan.",
+          "uncertainty": "Según Nvidia, las deficiencias detectadas no dieron lugar a errores en los estados financieros consolidados de periodos anteriores que ya había publicado. Seguía abierta la revisión de ciertos envíos y de sus posibles implicaciones para la información financiera. El aviso no confirma una infracción de las normas de exportación ni cuantifica ninguna consecuencia financiera.",
+          "watch": "El informe trimestral pendiente, cualquier cambio en los resultados o la información ya publicados y las medidas concretas para que las alertas lleguen a quienes preparan los informes financieros.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Ingresos trimestrales"
+            },
+            {
+              "id": "m2",
+              "label": "Beneficio neto trimestral según GAAP"
+            },
+            {
+              "id": "m3",
+              "label": "Flujo de caja operativo trimestral"
+            }
+          ]
+        },
+        {
           "id": "f3",
-          "title": "El empleo no agrícola se estanca en Estados Unidos mientras el salario por hora sigue subiendo",
-          "summary": "Las empresas estadounidenses declararon que el empleo no agrícola apenas varió. La tasa de desempleo cambió poco y el salario medio por hora subió.",
-          "impact": "El estancamiento de la contratación da a las autoridades otro motivo para vigilar la demanda de trabajadores, sin dar por hecho que hayan desaparecido las presiones sobre los salarios o los precios.",
-          "what": "La Oficina de Estadísticas Laborales mide los puestos de trabajo con una encuesta a empleadores y el desempleo con otra encuesta a hogares. La encuesta a empleadores registró una leve caída neta del empleo, mientras que la de hogares mostró pocos cambios en la proporción de personas desempleadas dentro de la población activa. El salario medio por hora en el sector privado siguió subiendo. Estos resultados son compatibles: contar puestos de trabajo no es lo mismo que contar personas, y las encuestas no abarcan exactamente los mismos grupos.",
-          "why": "Cuando la contratación se estanca, quienes buscan empleo pueden tener menos opciones aunque la tasa de desempleo apenas cambie. La subida de los salarios puede sostener el gasto de los hogares que ganan más, pero el salario medio por hora no mide ni los ingresos totales del hogar ni su poder adquisitivo una vez descontada la inflación. Para las empresas, un mercado laboral menos activo podría facilitar la contratación, pero también hacer que algunos clientes gasten con más cautela. Esta distinción importa para la política monetaria, porque la debilidad del empleo y la persistencia de la inflación pueden apuntar en direcciones distintas.",
-          "uncertainty": "Las estimaciones de empleo se revisan a medida que llegan más respuestas de los empleadores. La publicación también señala que el próximo informe incorporará las revisiones anuales de los datos de hogares ajustados por estacionalidad.",
-          "watch": "Compara la próxima estimación de empleo y sus revisiones con el desempleo, las horas trabajadas y los próximos datos de inflación antes de considerar que la desaceleración es una tendencia.",
+          "title": "La contratación se estanca en Estados Unidos y se revisa a la baja el empleo de meses anteriores",
+          "summary": "El empleo no agrícola apenas varió en noviembre. La oficina de estadísticas laborales revisó a la baja el crecimiento del empleo de meses anteriores e informó de pocos cambios en el desempleo.",
+          "impact": "El informe apunta a una pérdida de impulso en la contratación, pero no muestra un aumento generalizado del desempleo. La diferencia importa para el gasto y los tipos de interés.",
+          "what": "La encuesta a empleadores mostró una ligera caída neta del empleo y pocos o ningún cambio mensual en los principales sectores. Por su parte, la encuesta a hogares registró pocos cambios tanto en la tasa de desempleo como en la proporción de personas que trabajaban o buscaban trabajo. El salario medio por hora seguía por encima del registrado en el mismo periodo del año anterior. La oficina también redujo sus estimaciones de empleo de meses anteriores tras recibir más información y recalcular los ajustes estacionales.",
+          "why": "La encuesta a empleadores cuenta puestos de trabajo, mientras que la tasa de desempleo mide la proporción de personas activas que no tienen trabajo y lo buscan. Por eso, el menor ritmo de creación de empleo puede notarse antes de que el desempleo suba claramente. Para los hogares, tener menos vacantes disponibles puede dificultar un cambio de trabajo, aunque el salario de quienes siguen empleados suba sin descontar la inflación. Las empresas que deciden cuánta plantilla o cuántas existencias necesitan quieren saber si una contratación más débil se traducirá en menos demanda. Para la Reserva Federal, el informe aporta información sobre el empleo, pero no resuelve cómo responder a la inflación.",
+          "uncertainty": "La estimación más reciente del empleo no agrícola puede revisarse. Las encuestas miden cosas distintas, y el salario medio por hora no está ajustado por la inflación ni por cambios en la composición de la población ocupada.",
+          "watch": "Si la próxima revisión del empleo no agrícola confirma la desaceleración y si las vacantes, las horas trabajadas y la inflación apuntan en la misma dirección.",
           "metricLabels": [
             {
               "id": "m1",
@@ -639,92 +811,116 @@
             },
             {
               "id": "m3",
-              "label": "Crecimiento mensual del salario medio por hora"
+              "label": "Crecimiento del salario medio por hora"
             },
             {
               "id": "m4",
-              "label": "Crecimiento interanual del salario medio por hora"
+              "label": "Revisión conjunta del empleo no agrícola de meses anteriores"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "China Merchants Bank fija su dividendo a cuenta en efectivo",
+          "summary": "China Merchants Bank aprobó las condiciones de un dividendo a cuenta en efectivo para los accionistas ordinarios con derecho a cobrarlo.",
+          "impact": "El anuncio aclara el pago previsto para los accionistas, pero dice poco sobre si el crédito o los beneficios están creciendo más deprisa en la actualidad.",
+          "what": "El banco ofrece a hogares y empresas servicios de depósito, préstamos, pagos y gestión patrimonial. El consejo de administración fijó el dividendo a cuenta con una autorización previa de los accionistas. Para estimar el importe total, el banco usa el beneficio del periodo intermedio atribuible a los accionistas ordinarios, que ya fue revisado, y el número de acciones de ese periodo. En cambio, el derecho a cobrar dependerá de quién figure en el registro de accionistas en la fecha de corte que se establezca. El anuncio pone en marcha el plan de reparto; no es una nueva publicación de resultados.",
+          "why": "Un dividendo transfiere efectivo a los accionistas sin reducir el beneficio contable ya publicado para el periodo. El flujo de caja operativo mide algo distinto: refleja las entradas y salidas de efectivo del negocio bancario, incluidos los cambios en los depósitos y los préstamos. Por sí solo, no indica bien cuánto efectivo puede repartir el banco sin comprometer su solidez. Para saber si puede mantener los dividendos y seguir prestando a hogares y empresas, importan más el colchón de capital, el coste de captar depósitos y las pérdidas por préstamos.",
+          "uncertainty": "El importe total del pago es una estimación, no dinero que ya se haya enviado a los accionistas. El anuncio no actualiza la información sobre la calidad actual de los préstamos, el coste de la financiación ni el colchón de capital disponible tras el reparto.",
+          "watch": "El aviso de ejecución que confirme quién tiene derecho a cobrar y los detalles del pago, y después los cambios en los préstamos morosos, los márgenes del crédito y el capital que muestre el próximo informe financiero.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Dividendo a cuenta total estimado en efectivo antes de impuestos"
+            },
+            {
+              "id": "m2",
+              "label": "Beneficio neto del periodo intermedio atribuible a los accionistas ordinarios"
+            },
+            {
+              "id": "m3",
+              "label": "Ingresos operativos del periodo intermedio"
+            },
+            {
+              "id": "m4",
+              "label": "Flujo de caja operativo del periodo intermedio"
             }
           ]
         },
         {
           "id": "f5",
-          "title": "Claves de los resultados: suben las ventas de software, pero baja el flujo de caja operativo",
-          "summary": "El informe trimestral publicado anteriormente mostró un aumento interanual de los ingresos, pero una caída del beneficio contable y del flujo de caja operativo.",
-          "impact": "La diferencia hace importante distinguir entre los ingresos que aportan las adquisiciones, la demanda de suscripciones del negocio sin esas compras y el momento en que se cobra a los clientes.",
-          "what": "Salesforce vende software que ayuda a las empresas a gestionar las ventas, el marketing y la atención al cliente. La mayor parte de sus ingresos procede de las cuotas de suscripción y de los servicios de soporte. El informe trimestral señala que el negocio de gestión de datos que adquirió contribuyó a los ingresos. La dirección también elevó el punto medio de su previsión de ingresos para el ejercicio completo. Esa previsión refleja lo que espera la dirección, no ventas ya contabilizadas. En el trimestre cerrado, pese al aumento de los ingresos, la empresa registró un menor flujo de caja operativo y un menor beneficio neto según los principios contables GAAP.",
-          "why": "Una empresa de software suele contabilizar los ingresos por suscripción a lo largo de la vigencia del contrato, aunque el cliente pague en otras fechas. El beneficio contable también incluye gastos que no siempre requieren un pago dentro del trimestre. El estado de flujos de efectivo permite conciliar esas diferencias. En este informe, la variación de los ingresos diferidos, es decir, los que aún no se han reconocido contablemente, redujo el flujo de caja operativo más que en el trimestre comparable. La distinción importa a clientes e inversores: las compras recurrentes pueden sostener las ventas, pero las fechas de facturación y cobro siguen influyendo en el efectivo disponible para desarrollar productos.",
-          "uncertainty": "El informe trimestral no permite saber si el menor flujo de caja se mantendrá. El efecto de la adquisición y las fechas de facturación pueden dificultar la comparación entre períodos.",
-          "watch": "Observa cómo crecen los ingresos por suscripciones y soporte sin contar la adquisición y si el flujo de caja operativo mejora en el próximo informe comparable.",
+          "title": "Claves de los resultados: el aumento de las compras impulsa a Ulta Beauty",
+          "summary": "En su comunicado de principios de diciembre, Ulta Beauty informó de un aumento de las ventas y del beneficio trimestral y elevó sus previsiones de ventas y beneficio operativo para el ejercicio completo.",
+          "impact": "El aumento de las transacciones en los establecimientos comparables da una señal más clara de la demanda que el crecimiento de las ventas debido solo a la apertura de tiendas.",
+          "what": "La cadena vende cosméticos, productos para el cuidado de la piel y el cabello, y fragancias, tanto en tiendas como por internet. También ofrece servicios de salón de belleza. En su comunicado trimestral, atribuyó el aumento de las ventas a la mejora en los establecimientos comparables y a las ventas de tiendas nuevas. El mayor número de transacciones fue el principal motor de la mejora en los establecimientos comparables. Los márgenes de los productos y los costes de la cadena de suministro favorecieron la rentabilidad. La dirección también mejoró sus previsiones, que describen lo que espera para el ejercicio fiscal, no lo que ya ha ganado.",
+          "why": "Una cadena puede vender más al abrir tiendas aunque su negocio actual esté estancado. Comparar los establecimientos que cumplen los criterios de la empresa ayuda a separar ambos efectos, y el aumento de las transacciones indica que se hicieron más compras, no solo que aumentó el importe de cada compra. El efectivo ofrece otra forma de evaluar los resultados. El estado de flujos de efectivo acumulado del ejercicio muestra que el flujo de caja operativo fue inferior al beneficio contable, en parte porque las existencias absorbieron efectivo, aunque ese flujo mejoró frente al periodo comparable anterior. Los comercios pueden pagar las existencias de la campaña festiva antes de que los clientes las compren.",
+          "uncertainty": "El comunicado no indica cuánto efectivo generó la actividad del negocio solo en el trimestre. El buen nivel de gasto en productos de belleza en esta cadena tampoco demuestra que la demanda de productos no esenciales sea fuerte en el comercio minorista en general.",
+          "watch": "El crecimiento de las transacciones durante la campaña festiva, el margen que queda tras las promociones y si la cadena logra convertir sus existencias en efectivo sin aplicar descuentos mayores.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ingresos trimestrales"
+              "label": "Ventas netas trimestrales"
             },
             {
               "id": "m2",
-              "label": "Crecimiento interanual de los ingresos trimestrales"
+              "label": "Beneficio neto trimestral"
             },
             {
               "id": "m3",
-              "label": "Beneficio neto trimestral según GAAP"
+              "label": "Crecimiento trimestral de las ventas comparables"
             },
             {
               "id": "m4",
-              "label": "Flujo de caja operativo trimestral"
+              "label": "Beneficio neto acumulado del ejercicio fiscal"
             },
             {
               "id": "m5",
-              "label": "Aporte del negocio adquirido a los ingresos"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "La producción manufacturera de China mejora, pero los nuevos pedidos siguen rezagados",
-          "summary": "La encuesta oficial publicada anteriormente mostró que la producción manufacturera crecía, mientras que los pedidos industriales y la actividad no manufacturera seguían en terreno de contracción.",
-          "impact": "La diferencia deja abierta la pregunta de si el repunte de la producción puede mantenerse sin una mejora más amplia de la demanda.",
-          "what": "La Oficina Nacional de Estadística de China pregunta a los responsables de compras si las condiciones mejoraron, empeoraron o siguieron igual respecto al mes anterior. En la última publicación, el índice general del sector manufacturero subió ligeramente, pero siguió por debajo del nivel que separa la expansión de la contracción. El índice de producción superó ese nivel, mientras que el de nuevos pedidos siguió por debajo. El índice de actividad no manufacturera, que abarca los servicios y la construcción, también se mantuvo por debajo.",
-          "why": "Una fábrica puede aumentar la producción mientras atiende pedidos anteriores o acumula existencias en previsión de la demanda. La encuesta no permite saber cuál de esas explicaciones está detrás de la diferencia observada este mes. Si los pedidos no repuntan, los fabricantes podrían tener menos motivos para mantener la producción en niveles más altos o añadir turnos, y sus proveedores podrían recibir menos pedidos de materiales y componentes. En cambio, una mejora de los pedidos ayudaría a confirmar que hay clientes para el aumento de la producción y que este no se traduce solo en más existencias.",
-          "uncertainty": "La encuesta indica hasta qué punto se extienden los cambios, pero no el volumen de bienes producidos o vendidos. Tampoco permite determinar si ese patrón se da en una empresa cotizada concreta o si se mantendrá.",
-          "watch": "Compara el próximo dato de nuevos pedidos con los de producción industrial, ventas minoristas y existencias para ver si la demanda alcanza el ritmo de la producción.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Índice de gestores de compras del sector manufacturero"
-            },
-            {
-              "id": "m2",
-              "label": "Índice de producción manufacturera"
-            },
-            {
-              "id": "m3",
-              "label": "Índice de nuevos pedidos manufactureros"
-            },
-            {
-              "id": "m4",
-              "label": "Índice de actividad empresarial no manufacturera"
+              "label": "Flujo de caja operativo acumulado del ejercicio fiscal"
             }
           ]
         }
       ]
     },
     "ja": {
-      "status": "今回は米国と中国の動きを取り上げます。各記事の掲載日をご確認ください。最近の企業決算は、背景を理解するための解説として紹介しています。",
+      "status": "今号では、米国と中国の動きを取り上げます。各記事の公表日をご確認ください。最近の企業発表は、背景を理解するための解説として掲載しています。",
       "marketSummary": {
-        "us": "対象の株価指数はいずれも、確認できた直近の取引日には下落しました。日付付きの終値は、その取引日のもので、現在の取引状況を示すものではありません。",
-        "cn": "終値を確認できなかった指数もあります。確認できた終値は、指数ごとに該当する取引日を示しています。"
+        "us": "対象の株価指数はいずれも、終値を確認できた直近の取引日には下落しました。掲載の終値は、表示された取引日のもので、現在の値動きを示すものではありません。",
+        "cn": "終値を確認できなかった取引日もあります。確認できた指数には、それぞれの取引日を表示しています。"
       },
       "stories": [
         {
+          "id": "f1",
+          "title": "エヌビディア、内部統制の不備が判明し四半期報告書の提出を延期",
+          "summary": "エヌビディアは、財務情報を作成・開示するための内部統制に不備が見つかり、四半期報告書の提出にはさらに時間が必要だと発表しました。",
+          "impact": "演算用半導体やシステムの大手供給元が抱えるリスクについて、顧客や投資家は詳しい説明を待つことになります。",
+          "what": "エヌビディアは、人工知能モデルの学習や運用に使う半導体、ネットワーク機器、システムを設計しています。提出延期の届出によると、一部の関係先に関する情報が財務報告の担当者に確実に届かず、社内からの苦情を上位の責任者に伝える手続きも不十分でした。同社は、監査報告書の該当部分を含め、内部統制に関する過去の特定の評価には依拠できなくなったとしました。ここに掲載する四半期の数値は、延期された報告書ではなく、先に公表された決算発表に基づきます。",
+          "why": "損益計算書の数字が好調でも、重要かもしれない情報が開示に反映されたかどうかは分かりません。売上高は販売などで得た収益、純利益は会計上のもうけ、営業キャッシュフローは投資や資金調達を除く本業で生み出した現金を示します。長期にわたるインフラ投資を決める企業顧客にとっては、こうした主要指標に表れない出荷や法令順守のリスクも重要です。",
+          "uncertainty": "同社によると、見つかった不備によって、公表済みの過去の連結財務諸表に誤りが生じたわけではありません。一部の出荷と、それが財務報告に影響する可能性については、引き続き確認が行われています。この届出は、輸出規制違反があったと認定するものではなく、財務への影響も金額では示していません。",
+          "watch": "注目点は、延期された四半期報告書、公表済みの業績や開示内容に変更があるかどうか、懸念事項を財務報告の担当者に確実に届けるための具体策です。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "四半期売上高"
+            },
+            {
+              "id": "m2",
+              "label": "四半期純利益（GAAP基準）"
+            },
+            {
+              "id": "m3",
+              "label": "四半期営業キャッシュフロー"
+            }
+          ]
+        },
+        {
           "id": "f3",
-          "title": "米国の雇用は伸び悩み、平均時給は上昇が続く",
-          "summary": "米国の事業所調査では、非農業部門雇用者数はほぼ横ばいでした。失業率もほとんど変わらず、平均時給は上昇しました。",
-          "impact": "雇用の伸び悩みは、政策当局が賃金や物価の上昇圧力がなくなったと決めつけず、企業などの人手に対する需要を注視する理由になります。",
-          "what": "米労働統計局は、事業所を対象とする調査で雇用者数を、別の世帯調査で失業状況を把握します。事業所調査では雇用者数がわずかに減り、世帯調査では、働いている人と仕事を探している人を合わせた労働力人口に占める失業者の割合はほとんど変わりませんでした。民間部門の平均時給は引き続き上昇しました。事業所調査で数えるのは人ではなく仕事の数で、調査対象の範囲にも違いがあるため、これらの結果は矛盾しません。",
-          "why": "雇用が伸び悩むと、失業率がほとんど動かなくても、仕事を探す人の選択肢は減る可能性があります。賃金の上昇は、収入が増えた世帯の消費を支え得ますが、平均時給は世帯全体の所得や、物価上昇を差し引いた購買力を示すものではありません。企業にとっては、労働市場の動きが鈍ると人材を確保しやすくなる可能性がある反面、買い物に慎重になる顧客も出てきます。金融政策では、雇用の弱さと根強い物価上昇が、それぞれ異なる政策対応を促すことがあるため、この違いが重要です。",
-          "uncertainty": "雇用者数の推計値は、事業所から追加の回答が届くと改定されます。今回の発表によると、次回の報告には、季節調整済みの世帯調査データの年次改定も反映されます。",
-          "watch": "雇用の減速が続く傾向なのかを見極めるには、次回の雇用者数の推計値と改定値を、失業率や労働時間、今後発表される物価指標と照らし合わせます。",
+          "title": "米国の雇用は足踏み、過去の雇用者数の伸びも下方修正",
+          "summary": "米国の非農業部門雇用者数はほぼ横ばいでした。米労働統計局は、過去の雇用者数の伸びを下方修正する一方、失業率はほとんど変わらなかったと発表しました。",
+          "impact": "雇用の勢いは弱まっていますが、失業が広く急増したわけではありません。この違いは、消費や金利を考えるうえで重要です。",
+          "what": "事業所調査では、雇用者数は全体でわずかに減少し、主要産業の前月からの変化は小幅か、ほとんどありませんでした。別に行われた家計調査でも、失業率や、働いているか仕事を探している人の割合にはほとんど変化がありませんでした。平均時給は引き続き前年同月を上回りました。労働統計局は、追加情報を受け取り、季節的な変動の調整をやり直したうえで、過去の雇用者数の推計も引き下げました。",
+          "why": "非農業部門雇用者数は事業所の雇用の数を示し、失業率は働いておらず仕事を探している人の割合を示します。そのため、雇用の伸びが鈍っても、失業率がはっきり上昇するまでには時間差があり得ます。働き続けている人の名目賃金が上がっていても、求人が減れば転職は難しくなり得ます。人員や在庫の計画を立てる企業にとっては、採用の鈍化が顧客の需要低下につながるかが重要です。米連邦準備制度にとって、この統計は雇用を判断する材料になりますが、物価上昇にどう対応するかまで決めるものではありません。",
+          "uncertainty": "直近の雇用者数の推計は修正される可能性があります。事業所調査と家計調査では測る対象が異なり、平均時給には物価上昇や働き手の構成の変化が調整されていません。",
+          "watch": "次回の雇用者数の改定で鈍化が確認されるか、求人、労働時間、物価の動きも同じ方向を示すかが注目点です。",
           "metricLabels": [
             {
               "id": "m1",
@@ -736,92 +932,116 @@
             },
             {
               "id": "m3",
-              "label": "平均時給の前月比"
+              "label": "平均時給上昇率"
             },
             {
               "id": "m4",
-              "label": "平均時給の前年同月比"
+              "label": "過去分の雇用者数の改定幅合計"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "招商銀行、中間の現金配当を決定",
+          "summary": "招商銀行は、対象となる普通株主への中間現金配当の条件を承認しました。",
+          "impact": "株主にとっては予定されている配当の内容が明確になりますが、足元で融資や利益の伸びが加速しているかどうかは、この発表からはほとんど分かりません。",
+          "what": "招商銀行は、預金、融資、決済、資産運用などのサービスを個人や企業に提供しています。取締役会は、株主からすでに与えられていた権限に基づいて中間配当を決めました。配当総額の見積もりには、レビューを受けた普通株主に帰属する中間純利益と、中間期の株式数を使っています。実際に配当を受け取れるかは、今後定められる基準日の株主名簿で決まります。今回の発表は配当計画を実施に移すもので、新たな決算発表ではありません。",
+          "why": "配当は株主に現金を渡すもので、その期間についてすでに報告した会計上の利益を減らすわけではありません。営業キャッシュフローが示すのは別のことです。銀行の営業活動による現金の動きで、預金や融資の増減も含まれます。そのため、この指標だけでは、銀行が無理なく配当に回せる現金の額を判断しにくくなります。家計や企業への融資を続けながら配当を維持できるかを見るには、損失に備える自己資本の余裕、預金を集めるコスト、融資で生じる損失のほうが重要です。",
+          "uncertainty": "配当総額は見積もりで、すでに株主に支払われた金額ではありません。今回の発表では、足元の融資の質や資金調達コスト、配当後にどれだけ自己資本の余裕が残るかについて、新たな情報は示されていません。",
+          "watch": "まず、対象株主と支払いの詳細を確定する実施公告が注目点です。その後の決算では、不良債権、貸出利ざや、自己資本の変化が焦点になります。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "中間現金配当総額の見積もり（税引前）"
+            },
+            {
+              "id": "m2",
+              "label": "普通株主に帰属する中間純利益"
+            },
+            {
+              "id": "m3",
+              "label": "中間営業収益"
+            },
+            {
+              "id": "m4",
+              "label": "中間営業キャッシュフロー"
             }
           ]
         },
         {
           "id": "f5",
-          "title": "決算解説：ソフトウェアの売上高は増加、営業キャッシュフローは減少",
-          "summary": "先に発表された四半期決算では、前年同期より売上高が増えた一方、会計上の利益と営業キャッシュフローは減りました。",
-          "impact": "売上高と現金収支の動きが異なるため、買収による売上の上乗せ、既存のサブスクリプション事業の需要、代金を回収する時期を分けて見ることが重要です。",
-          "what": "セールスフォースは、企業の営業やマーケティング、顧客サポートを支援するソフトウェアを販売しています。売上高の大半は、継続利用契約であるサブスクリプションとサポートの料金です。四半期決算では、買収したデータ管理事業が売上高に貢献したことを明らかにしました。経営陣は通期の売上高予想レンジの中央値も引き上げました。この予想は経営陣の見通しであり、すでに計上された売上ではありません。決算対象の四半期では、増収にもかかわらず、営業キャッシュフローと米国会計基準に基づく純利益は減りました。",
-          "why": "ソフトウェア企業は、顧客が代金を支払う時期とは別に、契約期間にわたってサブスクリプションの売上を計上することがよくあります。会計上の利益の計算には、その四半期に現金の支払いを伴わない費用も含まれます。キャッシュフロー計算書では、こうした違いを調整します。今回の決算では、前受収益（代金を受け取っていても、まだ売上に計上していない分）の変動が、前年同期よりも営業キャッシュフローを大きく押し下げました。顧客や投資家にとってこの違いが重要なのは、継続契約が売上を支えていても、請求や入金の時期によって製品開発に使える現金が変わるためです。",
-          "uncertainty": "今回の四半期決算だけでは、営業キャッシュフローの低迷が続くかどうかは分かりません。買収の影響や請求の時期によって、期間ごとの比較が難しくなることがあります。",
-          "watch": "買収の影響を除いたサブスクリプションとサポートの売上高の伸びと、次に比較できる決算で営業キャッシュフローが改善するかが注目点です。",
+          "title": "決算解説：購入件数の増加がアルタ・ビューティーの業績を押し上げ",
+          "summary": "アルタ・ビューティーは決算発表で四半期の増収増益を報告し、通期の売上高と営業利益の見通しを引き上げました。",
+          "impact": "比較対象となる店舗で購入件数が増えたことは、新規出店だけによる売上増よりも、顧客の需要をはっきり示します。",
+          "what": "アルタ・ビューティーは、店舗とオンラインで化粧品、スキンケア用品、ヘアケア用品、香水を販売し、サロンのサービスも提供しています。四半期決算では、比較対象となる店舗での売上増と新店舗の売上が増収につながり、比較対象店舗の伸びは主に購入件数の増加によるものだったと説明しました。商品の利益率とサプライチェーンのコストも、収益性の改善に寄与しました。経営陣は通期見通しも引き上げましたが、これは会計年度の業績予想であり、すでに得た利益ではありません。",
+          "why": "小売企業は、既存店の売上が伸び悩んでいても、新規出店で全体の売上を伸ばせます。条件を満たす店舗同士を比べると、新規出店の影響を切り分けやすくなります。購入件数が増えたなら、単に買い物あたりの支払額が増えただけではなく、購入そのものが増えたことが分かります。現金の動きは別に見る必要があります。期初からの累計では、営業キャッシュフローは前年同期より改善しましたが、在庫に資金がかかったことなどから、会計上の利益を下回りました。小売企業は、年末商戦向けの商品が売れる前に仕入れ代金を支払うことがあります。",
+          "uncertainty": "今回の発表では、当該四半期だけで営業活動からどれだけ現金を生み出したかは分かりません。このチェーンで美容関連の消費が好調でも、小売業全体で生活必需品以外への需要が強いとは言い切れません。",
+          "watch": "年末商戦で購入件数が伸びるか、販促後にどれだけ利益率を確保できるか、値下げを強めずに在庫を販売して現金化できるかが注目点です。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "四半期売上高"
+              "label": "四半期純売上高"
             },
             {
               "id": "m2",
-              "label": "四半期売上高の前年同期比"
+              "label": "四半期純利益"
             },
             {
               "id": "m3",
-              "label": "四半期純利益（米国会計基準）"
+              "label": "四半期既存店売上高伸び率"
             },
             {
               "id": "m4",
-              "label": "四半期営業キャッシュフロー"
+              "label": "期初からの累計純利益"
             },
             {
               "id": "m5",
-              "label": "買収事業による売上寄与額"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "中国の工場生産は拡大、新規受注は振るわず",
-          "summary": "先に発表された政府の調査では、工場の生産が拡大を示す一方、製造業の受注と非製造業の事業活動は縮小を示す水準にとどまりました。",
-          "impact": "生産と受注の動きに開きがあり、需要が幅広く改善しなくても生産の拡大が続くかは不透明です。",
-          "what": "中国国家統計局は、企業の購買担当者に、前月と比べて状況が改善したか、悪化したか、変わらなかったかを尋ねています。直近の発表では、製造業の総合指数は小幅に上昇したものの、拡大と縮小の境目を下回りました。生産指数はその境目を上回りましたが、新規受注指数は下回ったままでした。サービス業や建設業を含む非製造業の事業活動指数も、境目を下回ったままでした。",
-          "why": "工場は、以前に受けた注文に対応したり、見込まれる需要に備えて在庫を積み増したりするために、生産を増やすことがあります。今回の生産と受注の差がどちらの理由で生じたのかは、この調査では分かりません。受注が回復しなければ、メーカーが生産を高い水準に保ったり、稼働シフトを増やしたりする理由は乏しくなり、仕入れ先では原材料や部品の需要が弱まる可能性があります。逆に受注が改善すれば、増産が単なる在庫の積み増しではなく、顧客の需要に支えられているかを判断する手がかりになります。",
-          "uncertainty": "この調査が示すのは、変化がどれほど広がっているかであり、生産量や販売量ではありません。こうした動きが個別の上場企業にも当てはまるか、今後も続くかは、この調査だけでは判断できません。",
-          "watch": "需要が生産の伸びに追いつくかを見る手がかりは、次回の新規受注指数と、鉱工業生産、小売売上高、在庫に関する公表資料です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "製造業購買担当者景気指数（PMI）"
-            },
-            {
-              "id": "m2",
-              "label": "製造業生産指数"
-            },
-            {
-              "id": "m3",
-              "label": "製造業新規受注指数"
-            },
-            {
-              "id": "m4",
-              "label": "非製造業事業活動指数"
+              "label": "期初からの累計営業キャッシュフロー"
             }
           ]
         }
       ]
     },
     "pt": {
-      "status": "Esta edição acompanha os acontecimentos nos EUA e na China. Confira a data de publicação de cada matéria. Os balanços recentes de empresas são apresentados para ajudar a entender o contexto.",
+      "status": "Esta edição cobre acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação: os relatórios recentes das empresas são apresentados para ajudar a entender o contexto.",
       "marketSummary": {
-        "us": "Os índices acompanhados caíram em seus pregões mais recentes com fechamento confirmado. Os valores de fechamento se referem às datas indicadas, não às negociações em curso.",
-        "cn": "Não foi possível confirmar alguns fechamentos. Cada índice com dados disponíveis mantém a data do pregão correspondente."
+        "us": "Os índices acompanhados caíram nos pregões mais recentes com fechamento confirmado. Os valores de fechamento se referem aos pregões nas datas indicadas e não às negociações atuais.",
+        "cn": "Não foi possível confirmar alguns dados de fechamento. Cada índice com dados disponíveis mantém a data do pregão correspondente."
       },
       "stories": [
         {
+          "id": "f1",
+          "title": "Nvidia adia a entrega do relatório trimestral após identificar falhas nos controles internos",
+          "summary": "A Nvidia informou que precisava de mais tempo para entregar o relatório trimestral após identificar falhas nos controles usados para preparar as informações financeiras que divulga.",
+          "impact": "Com o adiamento, clientes e investidores ficam à espera de uma explicação mais completa sobre os riscos de uma importante fornecedora de chips e sistemas de computação.",
+          "what": "A Nvidia projeta chips, equipamentos de rede e sistemas usados para treinar e executar modelos de inteligência artificial. No comunicado sobre o atraso, a empresa informou que dados sobre determinadas relações nem sempre chegavam à equipe responsável pelos relatórios financeiros e que o processo de encaminhamento de denúncias internas a instâncias superiores era inadequado. A empresa informou que determinadas avaliações anteriores de seus controles não deveriam mais servir de referência, incluindo o trecho pertinente do relatório de auditoria. Os dados do trimestre apresentados aqui vêm do comunicado de resultados divulgado em novembro, não do relatório adiado.",
+          "why": "Mesmo uma demonstração de resultados forte não revela se informações potencialmente importantes foram incluídas nas divulgações. A receita registra as vendas, o lucro líquido mede o lucro contábil e o fluxo de caixa operacional mostra o caixa gerado pelas operações antes das atividades de investimento e financiamento. Clientes empresariais que assumem compromissos de longo prazo com infraestrutura também precisam entender os riscos ligados a remessas e ao cumprimento de regras, que esses indicadores não mostram.",
+          "uncertainty": "A empresa afirmou que as falhas identificadas não causaram distorções nas demonstrações financeiras consolidadas de períodos anteriores que já haviam sido divulgadas. A análise de determinadas remessas e de seus possíveis efeitos sobre os relatórios financeiros ainda estava em andamento. O comunicado não confirma que houve violação de regras de exportação nem estima qualquer consequência financeira.",
+          "watch": "Acompanhe a publicação do relatório trimestral adiado, eventuais mudanças nos resultados ou nas informações já divulgadas e as medidas concretas para que os alertas cheguem aos responsáveis pelos relatórios financeiros.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Receita trimestral"
+            },
+            {
+              "id": "m2",
+              "label": "Lucro líquido trimestral segundo os GAAP"
+            },
+            {
+              "id": "m3",
+              "label": "Fluxo de caixa operacional trimestral"
+            }
+          ]
+        },
+        {
           "id": "f3",
-          "title": "Emprego fora do setor agrícola fica estagnado nos EUA, mas salário por hora continua subindo",
-          "summary": "Os empregadores dos EUA informaram que o total de vagas fora do setor agrícola ficou praticamente estável. A taxa de desemprego pouco mudou, enquanto o salário médio por hora subiu.",
-          "impact": "O quadro das contratações dá às autoridades mais um motivo para acompanhar a demanda por trabalhadores, sem presumir que as pressões sobre salários ou preços tenham desaparecido.",
-          "what": "O órgão de estatísticas do trabalho dos EUA mede os postos de trabalho em uma pesquisa com empregadores e o desemprego em outra pesquisa, feita com domicílios. A pesquisa com empregadores registrou uma pequena perda líquida de vagas. Já a pesquisa domiciliar mostrou pouca mudança na proporção de desempregados entre as pessoas que trabalham ou procuram emprego. O salário médio por hora no setor privado continuou subindo. Esses resultados são compatíveis: contar vagas não é o mesmo que contar pessoas, e as pesquisas não abrangem exatamente os mesmos grupos.",
-          "why": "Quando as contratações perdem força, quem procura emprego pode ter menos opções, mesmo que a taxa de desemprego quase não mude. A alta dos salários pode sustentar os gastos das famílias cuja renda do trabalho aumenta, mas o salário médio por hora não mede a renda total das famílias nem seu poder de compra descontada a inflação. Para as empresas, um mercado de trabalho menos aquecido pode facilitar as contratações, mas também deixar alguns clientes mais cautelosos. Para a política monetária, essa distinção importa porque o enfraquecimento do emprego e a inflação persistente podem apontar em direções diferentes.",
-          "uncertainty": "As estimativas de emprego são revisadas à medida que chegam mais respostas dos empregadores. O comunicado também informa que o próximo relatório incorporará as revisões anuais dos dados da pesquisa domiciliar ajustados para efeitos sazonais.",
-          "watch": "Compare a próxima estimativa de emprego e as revisões com a taxa de desemprego, as horas trabalhadas e os próximos dados de inflação antes de interpretar a desaceleração como tendência.",
+          "title": "Contratações perdem força nos Estados Unidos, e estimativas anteriores de emprego são revistas para baixo",
+          "summary": "O emprego não agrícola nos Estados Unidos ficou praticamente estável em novembro. O órgão de estatísticas do trabalho revisou para baixo as estimativas anteriores de criação de vagas e informou que o desemprego pouco mudou.",
+          "impact": "O relatório indica perda de fôlego nas contratações, mas não mostra um aumento generalizado do desemprego. Essa distinção importa para o consumo e os juros.",
+          "what": "A pesquisa com empregadores mostrou uma pequena queda líquida no número de postos de trabalho, com pouca ou nenhuma variação mensal nos principais setores. Já a pesquisa domiciliar apontou pouca mudança na taxa de desemprego e na proporção de pessoas que trabalhavam ou procuravam trabalho. A remuneração média por hora continuava acima do nível do mesmo período do ano anterior. O órgão também reduziu as estimativas anteriores de emprego após receber informações adicionais e recalcular os ajustes sazonais.",
+          "why": "O indicador de emprego não agrícola conta postos de trabalho nos empregadores pesquisados, enquanto a taxa de desemprego mede a proporção da força de trabalho que está sem emprego e procura trabalho. Assim, a criação de vagas pode desacelerar antes que fique claro se o desemprego está subindo. Com menos vagas abertas, pode ser mais difícil trocar de emprego, mesmo que a remuneração nominal de quem continua empregado aumente. Empresas que tomam decisões sobre equipes ou estoques precisam entender se a fraqueza nas contratações vai se traduzir em menor demanda dos clientes. Para o Federal Reserve, o relatório traz mais informações sobre o emprego, mas não define como lidar com a inflação.",
+          "uncertainty": "A estimativa mais recente de emprego não agrícola pode ser revisada. As pesquisas medem coisas diferentes, e a remuneração média por hora não é ajustada pela inflação nem por mudanças no perfil dos trabalhadores.",
+          "watch": "Veja se a próxima revisão dos dados de emprego confirma a desaceleração e se as vagas abertas, as horas trabalhadas e a inflação apontam na mesma direção.",
           "metricLabels": [
             {
               "id": "m1",
@@ -833,120 +1053,92 @@
             },
             {
               "id": "m3",
-              "label": "Variação mensal do salário médio por hora"
+              "label": "Crescimento da remuneração média por hora"
             },
             {
               "id": "m4",
-              "label": "Variação anual do salário médio por hora"
+              "label": "Revisão acumulada do emprego não agrícola nos meses anteriores"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "China Merchants Bank define seu dividendo intermediário em dinheiro",
+          "summary": "O China Merchants Bank aprovou as condições para distribuir um dividendo intermediário em dinheiro aos acionistas ordinários elegíveis.",
+          "impact": "O anúncio esclarece o pagamento previsto para os acionistas, mas diz pouco sobre se o crédito ou o lucro está crescendo mais rapidamente agora.",
+          "what": "O banco atende famílias e empresas com depósitos, empréstimos, serviços de pagamento e gestão de patrimônio. O conselho de administração definiu a distribuição intermediária com base em uma autorização já concedida pelos acionistas. Para estimar o valor total, o cálculo usa o lucro do período intermediário atribuível aos acionistas ordinários, já submetido a revisão, e a quantidade de ações desse período. O direito ao pagamento, porém, será determinado pelo registro de acionistas na data de corte a ser definida. O anúncio põe em prática um plano de distribuição e não traz novos resultados financeiros.",
+          "why": "Um dividendo transfere dinheiro aos acionistas sem reduzir o lucro contábil já divulgado para o período. O fluxo de caixa operacional mostra outra coisa: as entradas e saídas de caixa da atividade do banco, incluindo as variações nos depósitos e nos empréstimos. Por isso, esse indicador, por si só, é pouco útil para saber quanto o banco pode distribuir com segurança. As reservas de capital, o custo de captar depósitos e as perdas com empréstimos são mais importantes para avaliar se o banco pode manter os pagamentos e continuar emprestando a famílias e empresas.",
+          "uncertainty": "O valor total do pagamento é uma estimativa e ainda não foi transferido aos acionistas. O anúncio não atualiza os dados sobre a qualidade da carteira de crédito, os custos de captação ou a margem de capital disponível após a distribuição.",
+          "watch": "Acompanhe o aviso que confirmará quem terá direito ao dividendo e os detalhes do pagamento. No próximo relatório financeiro, veja se houve mudanças na inadimplência, nas margens de crédito e no capital.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Total estimado do dividendo intermediário em dinheiro antes de impostos"
+            },
+            {
+              "id": "m2",
+              "label": "Lucro líquido do período intermediário atribuível aos acionistas ordinários"
+            },
+            {
+              "id": "m3",
+              "label": "Receita operacional do período intermediário"
+            },
+            {
+              "id": "m4",
+              "label": "Fluxo de caixa operacional do período intermediário"
             }
           ]
         },
         {
           "id": "f5",
-          "title": "Entenda o balanço: vendas de software sobem, mas fluxo de caixa operacional cai",
-          "summary": "O balanço trimestral divulgado anteriormente mostrou aumento da receita, mas queda do lucro contábil e do fluxo de caixa operacional em relação ao mesmo período do ano anterior.",
-          "impact": "Essa diferença torna importante distinguir a receita vinda de aquisições, a demanda por assinaturas do negócio já existente e o momento em que os pagamentos entram no caixa.",
-          "what": "A Salesforce vende programas que ajudam empresas a gerenciar vendas, marketing e atendimento ao cliente. As assinaturas e os serviços de suporte respondem pela maior parte da receita. O balanço trimestral aponta a contribuição do negócio de gestão de dados que a empresa adquiriu. A direção também elevou o ponto médio da faixa de projeção da receita para o ano todo. Essa projeção reflete a expectativa da direção, não vendas já contabilizadas. No trimestre encerrado, apesar da alta da receita, a empresa registrou queda no fluxo de caixa operacional e no lucro líquido apurado segundo os princípios contábeis dos EUA, conhecidos como GAAP.",
-          "why": "Uma empresa de software costuma reconhecer a receita das assinaturas ao longo do contrato, mesmo que o cliente pague em outras datas. O lucro contábil também inclui despesas que não necessariamente exigem desembolso no trimestre. A demonstração dos fluxos de caixa ajuda a entender essas diferenças. Nesse balanço, a variação da receita diferida, que é a receita ainda não reconhecida, pesou mais sobre o caixa operacional do que no trimestre comparável. A distinção importa para clientes e investidores: as compras recorrentes podem sustentar as vendas, mas as datas de cobrança e pagamento ainda afetam o caixa disponível para financiar o desenvolvimento de produtos.",
-          "uncertainty": "O balanço trimestral não permite saber se o fluxo de caixa continuará mais baixo. Os efeitos da aquisição e as datas de cobrança podem dificultar a comparação entre períodos.",
-          "watch": "Acompanhe o crescimento da receita de assinaturas e suporte sem o efeito da aquisição. Depois, veja se o fluxo de caixa operacional melhora no próximo balanço comparável.",
+          "title": "Entenda o resultado da Ulta Beauty: mais compras ajudam a elevar as vendas",
+          "summary": "No comunicado divulgado no início de dezembro, a Ulta Beauty informou que as vendas e o lucro trimestrais subiram e elevou suas projeções de vendas e lucro operacional para o ano fiscal completo.",
+          "impact": "O aumento no número de compras nas operações comparáveis sinaliza a demanda dos clientes com mais clareza do que o crescimento de vendas que vem apenas da abertura de lojas.",
+          "what": "A varejista vende cosméticos, produtos para pele e cabelo e fragrâncias, tanto em lojas físicas quanto pela internet, além de oferecer serviços de salão de beleza. No comunicado trimestral, a empresa atribuiu o crescimento às vendas das operações comparáveis e às vendas das novas lojas. Nas operações comparáveis, o principal fator foi o aumento no número de compras. As margens sobre os produtos e os custos da cadeia de suprimentos contribuíram para a rentabilidade. A administração também elevou suas projeções, que mostram o que espera para o ano fiscal, não o que já obteve.",
+          "why": "Uma varejista pode aumentar as vendas ao abrir lojas, mesmo que as operações existentes não avancem. Comparar as operações que atendem aos critérios do indicador ajuda a separar esses efeitos. O aumento no número de compras mostra que houve mais transações, e não apenas compras de maior valor. O caixa é outra forma de avaliar o desempenho. A demonstração dos fluxos de caixa acumulados no ano fiscal mostra que o caixa gerado pelas operações ficou abaixo do lucro contábil, em parte porque os estoques consumiram caixa. Ainda assim, o caixa operacional melhorou em relação ao período comparável anterior. Varejistas podem pagar pelas mercadorias para as festas de fim de ano antes que os clientes as comprem.",
+          "uncertainty": "O comunicado não mostra quanto caixa as operações geraram apenas no trimestre. O bom desempenho das vendas de produtos de beleza nessa rede também não comprova que a demanda por produtos não essenciais esteja forte no varejo em geral.",
+          "watch": "Acompanhe o crescimento no número de compras durante as festas de fim de ano, a margem que sobra após as promoções e se os estoques viram caixa sem descontos maiores.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Receita trimestral"
+              "label": "Vendas líquidas trimestrais"
             },
             {
               "id": "m2",
-              "label": "Crescimento da receita trimestral em relação ao mesmo período do ano anterior"
+              "label": "Lucro líquido trimestral"
             },
             {
               "id": "m3",
-              "label": "Lucro líquido trimestral segundo o GAAP"
+              "label": "Crescimento trimestral das vendas comparáveis"
             },
             {
               "id": "m4",
-              "label": "Fluxo de caixa operacional trimestral"
+              "label": "Lucro líquido acumulado no ano fiscal"
             },
             {
               "id": "m5",
-              "label": "Contribuição do negócio adquirido para a receita"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "Produção das fábricas chinesas melhora, mas novos pedidos não acompanham",
-          "summary": "A pesquisa oficial divulgada anteriormente mostrou expansão da produção nas fábricas, enquanto os novos pedidos da indústria e a atividade fora da indústria de transformação continuaram indicando contração.",
-          "impact": "A diferença deixa em aberto se a produção mais forte pode se sustentar sem uma melhora mais ampla da demanda.",
-          "what": "O órgão nacional de estatísticas da China pergunta aos gerentes de compras se as condições melhoraram, pioraram ou ficaram iguais em relação ao mês anterior. Na divulgação mais recente, o índice geral da indústria de transformação subiu ligeiramente, mas ficou abaixo do nível que separa expansão de contração. O indicador de produção passou para o lado da expansão, enquanto o de novos pedidos permaneceu no lado da contração. O indicador de atividade fora da indústria de transformação, que abrange serviços e construção, também continuou abaixo do nível neutro.",
-          "why": "Uma fábrica pode aumentar a produção para atender pedidos anteriores ou formar estoques em antecipação à demanda. A pesquisa não mostra qual dessas explicações está por trás da diferença observada no mês. Se os pedidos não reagirem, os fabricantes podem ter menos motivos para manter a produção elevada ou abrir novos turnos, e os fornecedores podem ver a demanda por materiais e componentes enfraquecer. Por outro lado, uma melhora nos pedidos ajudaria a mostrar que a produção adicional está encontrando compradores, em vez de apenas aumentar os estoques.",
-          "uncertainty": "A pesquisa indica quão disseminadas são as mudanças, não o volume de bens produzidos ou vendidos. Ela não permite concluir se o padrão se aplica a uma empresa específica de capital aberto ou se vai persistir.",
-          "watch": "Compare o próximo indicador de novos pedidos com os dados de produção industrial, vendas no varejo e estoques para ver se a demanda acompanha a produção.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Índice de gerentes de compras da indústria de transformação"
-            },
-            {
-              "id": "m2",
-              "label": "Índice de produção da indústria de transformação"
-            },
-            {
-              "id": "m3",
-              "label": "Índice de novos pedidos da indústria de transformação"
-            },
-            {
-              "id": "m4",
-              "label": "Índice de atividade empresarial fora da indústria de transformação"
+              "label": "Fluxo de caixa operacional acumulado no ano fiscal"
             }
           ]
         }
       ]
     },
     "zh-TW": {
-      "status": "本期涵蓋美國與中國的財經動態。請留意各項資訊的發布日期；近期公布的公司財報在本期作為背景解讀。",
+      "status": "本期涵蓋美國與中國的最新動態。請留意各則消息的發布日期；近期的公司公告在此作為背景解讀。",
       "marketSummary": {
-        "us": "追蹤的美股指數在各自最近可查證的交易日均告下跌。標註日期的收盤行情反映當天的交易情況，不代表目前走勢。",
-        "cn": "部分指數的收盤行情無法查證。可查證的指數行情各自保留原本的交易日期。"
+        "us": "追蹤的指數在各自最近有核實資料的交易日均收跌。標有日期的收盤數據反映的是當天表現，不是即時行情。",
+        "cn": "部分收盤數據無法核實。可提供收盤數據的指數，均保留各自對應的交易日期。"
       },
       "stories": [
         {
-          "id": "f3",
-          "title": "美國非農就業近乎停滯，平均時薪持續上升",
-          "summary": "美國雇主回報的非農就業人數幾乎持平，失業率變動不大，平均時薪則有所上升。",
-          "impact": "就業成長停滯，讓政策制定者更有理由留意勞動需求，但不能因此認定薪資或物價上漲的壓力已經消退。",
-          "what": "美國勞工統計局透過雇主調查統計就業職位，並透過另一項家戶調查衡量失業情況。雇主調查顯示，就業職位小幅淨減；家戶調查則顯示，失業者占勞動力的比率變動不大。民間企業受僱者的平均時薪持續上升。這些結果並不矛盾：職位數不等於就業人數，而且調查涵蓋的對象也不完全相同。",
-          "why": "即使失業率變化不大，招募停滯仍可能讓求職者的選擇變少。薪資增加有助於收入上升的家庭維持支出，但平均時薪不等於家庭總收入，也無法反映扣除通膨後的購買力。對企業而言，就業市場降溫可能減輕招募壓力，也可能讓部分顧客在消費時更謹慎。對貨幣政策來說，就業疲弱與通膨居高不下，可能指向不同的政策方向。",
-          "uncertainty": "隨著更多雇主回覆調查，非農就業人數的估計值會再修正。這次公布的資料也指出，下次報告將納入經季節調整後家戶調查數據的例行年度修正。",
-          "watch": "可把下次公布的非農就業估計值與修正值，和失業率、工時及接下來公布的通膨數據對照，再判斷就業放緩是否形成趨勢。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "非農就業人數增減"
-            },
-            {
-              "id": "m2",
-              "label": "失業率"
-            },
-            {
-              "id": "m3",
-              "label": "平均時薪月增率"
-            },
-            {
-              "id": "m4",
-              "label": "平均時薪年增率"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "財報解讀：軟體營收增加，營業現金流卻下滑",
-          "summary": "先前公布的季度財報顯示，營收較去年同期增加，但帳面獲利和營業現金流都下滑。",
-          "impact": "營收與現金流走勢不同，因此要分開看收購帶來的營收、原有業務的訂閱需求，以及實際收款的時間。",
-          "what": "Salesforce 銷售協助企業管理業務銷售、行銷與客戶服務的軟體，營收主要來自訂閱與支援服務費用。季度財報指出，收購而來的資料管理業務為營收帶來貢獻。管理層也上調全年營收預測區間的中點。預測只是管理層的預期，不是已認列的營收。已結束的季度雖然營收增加，營業現金流和依一般公認會計原則計算的淨利卻都下滑。",
-          "why": "軟體公司通常在合約期間逐步認列訂閱營收，即使客戶付款的時間不同。帳面獲利在計算時也會扣除當季不必實際付現的費用。現金流量表會調節帳面獲利與實際現金流之間的差異。這次財報中，遞延收入的變動對營業現金流的拖累比去年同期更大。這項區別對客戶和投資人都很重要：客戶持續購買可以支撐營收，但開立帳單與收到款項的時間，仍會影響公司有多少現金可投入產品開發。",
-          "uncertainty": "這份季度財報無法確定營業現金流是否會持續偏低。收購的影響和開立帳單的時間差，都可能使不同期間的表現更難比較。",
-          "watch": "可留意扣除收購影響後，訂閱及支援服務營收的成長情況，再看下次可供比較的財報中，營業現金流是否改善。",
+          "id": "f1",
+          "title": "輝達發現內部控制缺失，延後申報季報",
+          "summary": "輝達表示，發現編製財務揭露資料的內部控制有缺失，因此需要更多時間才能提交季報。",
+          "impact": "輝達是運算晶片與系統的重要供應商。季報延後，客戶和投資人得再等候，才能更完整了解公司面臨的風險。",
+          "what": "輝達設計用於訓練及執行人工智慧模型的晶片、網路設備和系統。公司在延遲申報通知中表示，某些關係的相關資訊未能確實傳達給負責財務報導的人員，內部申訴向上通報的流程也不夠完善。公司表示不再採信先前對內部控制所做的特定評估，包括會計師查核報告中的相關部分。此處的季度數據來自先前發布的財報新聞稿，而非延後申報的季報。",
+          "why": "即使損益表表現亮眼，也無法據此判斷可能重要的資訊是否已納入財務揭露。營收反映銷售收入，淨利衡量會計上的獲利，營業活動現金流量則反映本業產生的現金，不含投資與籌資活動的現金流。準備長期投入基礎設施的企業客戶，也需要了解這些主要財務指標看不出的出貨與法規遵循風險。",
+          "uncertainty": "輝達表示，已發現的缺失並未造成先前發布的歷史合併財務報表出現不實表達。部分出貨及其可能對財務報導造成的影響仍在審查中；這份通知並未認定有違反出口規定的情事，也未量化任何財務影響。",
+          "watch": "留意延後申報的季報、先前公布的業績或揭露內容是否有變動，以及公司採取哪些具體措施，確保疑慮能傳達給負責財務報導的人員。",
           "metricLabels": [
             {
               "id": "m1",
@@ -954,47 +1146,99 @@
             },
             {
               "id": "m2",
-              "label": "季度營收年增率"
-            },
-            {
-              "id": "m3",
               "label": "季度淨利（依一般公認會計原則）"
             },
             {
-              "id": "m4",
-              "label": "季度營業現金流"
-            },
-            {
-              "id": "m5",
-              "label": "收購業務的營收貢獻"
+              "id": "m3",
+              "label": "季度營業活動現金流量"
             }
           ]
         },
         {
-          "id": "f6",
-          "title": "中國工廠生產回升，新訂單未跟上",
-          "summary": "先前公布的官方調查顯示，工廠生產轉為擴張，但製造業新訂單和非製造業活動仍處於收縮區間。",
-          "impact": "生產和訂單的落差顯示，如果需求沒有更普遍地改善，生產回升能否持續仍不明朗。",
-          "what": "中國國家統計局詢問採購經理，營運情況較上月改善、轉差，還是持平。最新公布的調查顯示，製造業採購經理人指數小幅回升，但仍低於榮枯線，也就是擴張與收縮的分界。生產指數升至榮枯線以上，新訂單指數仍在榮枯線以下。涵蓋服務業和營造業的非製造業商務活動指數，也仍低於榮枯線。",
-          "why": "工廠可能為了消化先前的訂單而增產，也可能因預期需求而提前備貨。這項調查無法判斷本月生產與訂單的落差是由哪種情況造成的。如果訂單沒有回升，製造商維持較高產量或增加班次的理由就可能減少，供應商也可能面臨原料和零組件需求轉弱。反過來說，若訂單改善，就更能說明新增的產量有客戶需求支撐，而不只是堆成庫存。",
-          "uncertainty": "這項調查反映變化有多普遍，不代表實際生產或售出了多少商品。它無法確定個別上市公司是否也有相同情況，或這種情況是否會持續。",
-          "watch": "可將下次公布的新訂單指數與工業生產、零售銷售及公布的庫存資料對照，觀察需求是否跟上生產。",
+          "id": "f3",
+          "title": "美國就業成長停滯，先前非農就業增幅下修",
+          "summary": "美國最新公布的非農就業人數幾乎持平。勞工統計局下修了先前估計的就業增幅，並指出失業率變動不大。",
+          "impact": "報告顯示招募力道減弱，但未顯示失業普遍攀升。這項差別對消費與利率都很重要。",
+          "what": "企業調查顯示，就業人數小幅淨減，主要產業較前月變動不大或持平。另據家庭調查，失業率與勞動參與率，也就是有工作或正在找工作的人所占的比率，變動都不大。平均時薪仍高於去年同期。勞工統計局收到更多資料並重新計算季節調整後，也下修了先前的非農就業人數估計。",
+          "why": "非農就業統計計算的是雇主提供的工作職位，失業率衡量的則是沒有工作、正在找工作的人在勞動人口中所占的比率。因此，新增職位可能先放緩，失業率之後才明顯上升。對家庭來說，即使仍在職的人領到的名目薪資有所增加，職缺變少也可能讓轉職更難。企業在安排人力或庫存時，需要了解招募放緩是否會使顧客需求轉弱。對聯準會而言，這份報告提供更多就業資訊，但不足以決定該如何因應通膨。",
+          "uncertainty": "最新的非農就業人數仍可能修正。企業與家庭調查衡量的對象不同，平均時薪也未針對通膨或勞工組成的變動進行調整。",
+          "watch": "留意下次非農就業人數修正是否證實成長放緩，以及職缺、工作時數與通膨是否指向相同的趨勢。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "製造業採購經理人指數"
+              "label": "非農就業人數變動"
             },
             {
               "id": "m2",
-              "label": "製造業生產指數"
+              "label": "失業率"
             },
             {
               "id": "m3",
-              "label": "製造業新訂單指數"
+              "label": "平均時薪成長率"
             },
             {
               "id": "m4",
-              "label": "非製造業商務活動指數"
+              "label": "先前月份非農就業人數修正合計"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "招商銀行敲定期中現金股利",
+          "summary": "招商銀行通過期中現金股利的發放條件，將向符合資格的普通股股東發放。",
+          "impact": "公告讓股東更清楚了解預計發放的股利，但不太能說明目前放款或獲利的成長是否正在加快。",
+          "what": "招商銀行透過存款、放款、支付與財富管理服務，服務家庭與企業客戶。董事會依股東先前授予的權限敲定了期中股利。預計發放總額是依經審閱的期中歸屬於普通股股東的淨利，以及期中股數估算；實際領取資格則以日後股權登記日的股東名冊為準。這份公告是為了執行股利分配計畫，並非發布新的財報。",
+          "why": "發放股利是把現金分配給股東，不會減少該期間已公布的會計利潤。營業活動現金流量反映的是銀行業務帶來的現金進出，包括存款和放款的變動，光靠這項數字難以判斷銀行能安全發放多少現金。銀行能否持續發放股利，同時繼續向家庭和企業放款，更取決於資本緩衝、吸收存款的成本和放款損失。",
+          "uncertainty": "股利總額仍是估計值，並非已發給股東的現金。公告沒有更新目前的放款品質、資金成本，也未說明發放股利後還有多少資本緩衝。",
+          "watch": "留意後續實施公告確認領取資格和發放細節，再看下次財報中的不良放款、放款利差與資本有何變化。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "預估期中現金股利總額（稅前）"
+            },
+            {
+              "id": "m2",
+              "label": "期中歸屬於普通股股東的淨利"
+            },
+            {
+              "id": "m3",
+              "label": "期中營業收入"
+            },
+            {
+              "id": "m4",
+              "label": "期中營業活動現金流量"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "財報解讀：交易筆數增加，帶動 Ulta Beauty 業績",
+          "summary": "Ulta Beauty 在近期公布的財報中表示，季度銷售額與獲利均成長，並上調全財年的銷售與營業利益展望。",
+          "impact": "納入比較的據點交易筆數增加，比單靠開新店帶來的銷售成長更能反映顧客需求。",
+          "what": "這家零售商透過實體門市與網路銷售彩妝、保養品、護髮產品與香氛，也提供沙龍服務。公司在季報新聞稿中表示，銷售成長來自可比據點的銷售增加及新店貢獻，而可比銷售的成長主要來自交易筆數增加。商品毛利率和供應鏈成本也有助於提升獲利。管理層調高的展望是對全財年表現的預期，不是已經實現的業績。",
+          "why": "即使既有業務沒有起色，零售商也能靠開新店拉高銷售額。比較符合條件的據點，有助於區分新店與既有業務的影響；交易筆數成長則表示購買次數增加，而不只是每筆消費金額提高。現金是另一項要看的指標。本財年迄今的現金流量表顯示，營業活動現金流量雖高於上年同期，卻仍低於帳面獲利，部分原因是庫存占用了現金。零售商可能得在顧客購買前，就先為節慶商品備貨付款。",
+          "uncertainty": "這份財報新聞稿未單獨列出該季的營業活動現金流量。這家連鎖店的美妝消費表現不錯，也不足以證明整體零售業的非必需品消費需求強勁。",
+          "watch": "留意節慶期間的交易筆數是否成長、促銷後還能保有多少利潤空間，以及庫存能否在不加大折扣的情況下轉為現金。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "季度銷售淨額"
+            },
+            {
+              "id": "m2",
+              "label": "季度淨利"
+            },
+            {
+              "id": "m3",
+              "label": "季度可比銷售成長率"
+            },
+            {
+              "id": "m4",
+              "label": "本財年迄今淨利"
+            },
+            {
+              "id": "m5",
+              "label": "本財年迄今營業活動現金流量"
             }
           ]
         }
