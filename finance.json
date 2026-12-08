@@ -1,78 +1,88 @@
 {
   "schemaVersion": 1,
-  "cutoffAt": "2026-12-08T05:40:55.800Z",
-  "generatedAt": "2026-12-08T05:45:53.293Z",
+  "cutoffAt": "2026-12-08T20:25:14.933Z",
+  "generatedAt": "2026-12-08T20:30:16.281Z",
   "model": "gpt-6.2-sol",
   "sources": [
     {
       "id": "src1",
-      "label": "Broad US equity index daily closes",
+      "label": "FRED large-cap US daily price index",
       "url": "https://fred.stlouisfed.org/series/SP500"
     },
     {
       "id": "src2",
-      "label": "Nasdaq Composite daily closes",
+      "label": "FRED Nasdaq Composite daily closes",
       "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
     },
     {
       "id": "src3",
-      "label": "Xinhua Finance mainland closing report",
-      "url": "https://www.cnfin.com/gs-lb/detail/20261207/4505549_1.html"
+      "label": "Shanghai Composite daily price table",
+      "url": "https://closelook.net/indices/stock/000001.shg/price-history/"
     },
     {
       "id": "src4",
-      "label": "Shanghai Composite historical close table",
-      "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
+      "label": "Investing.com mainland large-cap price-index close table",
+      "url": "https://hk.investing.com/indices/csi300-historical-data"
     },
     {
       "id": "src5",
-      "label": "Mainland large-cap benchmark historical close table",
-      "url": "https://www.investing.com/indices/csi300-historical-data"
+      "label": "Bureau of Labor Statistics revised productivity and costs release",
+      "url": "https://www.dol.gov/newsroom/economicdata/prod2_12082026.pdf#page=1"
     },
     {
       "id": "src6",
+      "label": "Initial open-market repurchase filing",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225711067.PDF"
+    },
+    {
+      "id": "src7",
+      "label": "Proposed semiconductor laser acquisition filing",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708573.PDF"
+    },
+    {
+      "id": "src8",
+      "label": "Semiconductor group quarterly financial filing",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637015.PDF#page=1"
+    },
+    {
+      "id": "src9",
       "label": "Homebuilder earnings release filed with the SEC",
       "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm"
     },
     {
-      "id": "src7",
-      "label": "Chip packaging share issuance review notice",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712870.PDF"
-    },
-    {
-      "id": "src8",
-      "label": "Chip packaging draft offering prospectus",
-      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-08/692B3AD95E-27F824892155579EBD6F243720DDA516.PDF"
-    },
-    {
-      "id": "src9",
-      "label": "Chip packaging quarterly financial filing",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF"
-    },
-    {
       "id": "src10",
-      "label": "Electric vehicle maker current report on merger talks",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+      "label": "Official Politburo meeting readout",
+      "url": "https://scca.miit.gov.cn/xwdt/szyw/art/2026/art_933a7050fd924d05ac5dc6eff11ed94d.html"
     },
     {
       "id": "src11",
-      "label": "Electric vehicle maker quarterly financial filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+      "label": "SEC filing on termination of merger discussions",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
     },
     {
       "id": "src12",
-      "label": "Official Politburo economic policy readout",
-      "url": "https://www.cac.gov.cn/2026-12/07/c_1798401729198362.htm"
+      "label": "Electric vehicle maker quarterly shareholder update",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
     },
     {
       "id": "src13",
-      "label": "Federal Reserve archived consumer credit release",
-      "url": "https://www.federalreserve.gov/releases/g19/20261207/g19.pdf"
+      "label": "Electric vehicle maker quarterly SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
     },
     {
       "id": "src14",
-      "label": "State Administration of Foreign Exchange reserves release",
-      "url": "https://www.safe.gov.cn/safe/2026/1207/28214.html"
+      "label": "Completion of share cancellation and change in share capital",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225712494.PDF#page=1"
+    },
+    {
+      "id": "src15",
+      "label": "Optical equipment group quarterly financial filing",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF#page=2"
+    },
+    {
+      "id": "src16",
+      "label": "Optical equipment group operating and repurchase update",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660601.PDF#page=2"
     }
   ],
   "markets": [
@@ -98,26 +108,106 @@
     },
     {
       "id": "sse",
-      "sessionDate": null,
-      "close": null,
-      "previousClose": null,
-      "changePercent": null,
-      "sourceIds": []
+      "sessionDate": "2026-12-08",
+      "close": 3639.59,
+      "previousClose": 3600.62,
+      "changePercent": 1.08,
+      "sourceIds": [
+        "src3"
+      ]
     },
     {
       "id": "csi300",
-      "sessionDate": "2026-12-07",
-      "close": 3994.11,
-      "previousClose": 4005.79,
-      "changePercent": -0.29,
+      "sessionDate": "2026-12-08",
+      "close": 4013.84,
+      "previousClose": 3994.11,
+      "changePercent": 0.49,
       "sourceIds": [
-        "src5"
+        "src4"
       ]
     }
   ],
   "stories": [
     {
       "id": "f1",
+      "market": "us",
+      "category": "economy",
+      "publishedOn": "2026-12-08",
+      "company": null,
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 4.9,
+          "unit": "percent",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "comparison": "qoq",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Revision discussion and table B show the revised annualized gain in nonfarm business output per hour."
+        },
+        {
+          "id": "m2",
+          "value": 3.6,
+          "unit": "percent",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "comparison": "qoq",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Revision discussion gives the previously published annualized gain in nonfarm business output per hour."
+        },
+        {
+          "id": "m3",
+          "value": -2,
+          "unit": "percent",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "comparison": "qoq",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Unit labor costs section gives the annualized decline for nonfarm businesses."
+        },
+        {
+          "id": "m4",
+          "value": 1.8,
+          "unit": "percent",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Unit labor costs section reports that nonfarm costs were still higher than in the year-earlier quarter."
+        },
+        {
+          "id": "m5",
+          "value": 4.1,
+          "unit": "percent",
+          "periodStart": "2026-07-01",
+          "periodEnd": "2026-09-30",
+          "comparison": "qoq",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Manufacturing section reports the annualized rise in labor costs per unit of factory output."
+        }
+      ],
+      "sourceIds": [
+        "src5"
+      ],
+      "evidence": "The release lead and revisions section show higher revised nonfarm productivity and declining quarterly unit labor costs; the manufacturing section shows rising unit labor costs."
+    },
+    {
+      "id": "f3",
       "market": "us",
       "category": "earnings",
       "publishedOn": "2026-12-07",
@@ -136,9 +226,9 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src6"
+            "src9"
           ],
-          "evidence": "The current fiscal quarter column of the condensed consolidated statements of operations totals home sales and land sales and other revenue."
+          "evidence": "Quarterly consolidated statement of operations totals home sales and land sales and other revenue."
         },
         {
           "id": "m2",
@@ -149,35 +239,35 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src6"
+            "src9"
           ],
-          "evidence": "The net income line in the condensed consolidated statements of operations gives the current fiscal quarter result."
+          "evidence": "Quarterly consolidated statement of operations gives reported net income."
         },
         {
           "id": "m3",
-          "value": 2110000000,
-          "unit": "USD",
+          "value": 2217,
+          "unit": "count",
           "periodStart": "2026-08-01",
           "periodEnd": "2026-10-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src6"
+            "src9"
           ],
-          "evidence": "The quarterly financial highlights give the rounded dollar value of net signed contracts."
+          "evidence": "Quarterly financial highlights show the number of homes under net signed contracts during the period."
         },
         {
           "id": "m4",
-          "value": 48000000,
-          "unit": "USD",
+          "value": 23,
+          "unit": "percent",
           "periodStart": "2026-08-01",
           "periodEnd": "2026-10-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src6"
+            "src9"
           ],
-          "evidence": "Quarterly financial highlights isolate pretax inventory impairments included in home sales costs."
+          "evidence": "Quarterly statement of operations gives home sales gross margin before the company's adjustments."
         },
         {
           "id": "m5",
@@ -188,15 +278,15 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src6"
+            "src9"
           ],
-          "evidence": "The chief executive's comments give a rounded operating cash flow figure for the full fiscal year, not the quarter."
+          "evidence": "Chief executive commentary gives rounded operating cash flow for the full fiscal year, not the quarter."
         }
       ],
       "sourceIds": [
-        "src6"
+        "src9"
       ],
-      "evidence": "The SEC earnings exhibit shows higher quarterly revenue, lower net income and net signed contract value, and larger home inventory write-downs than a year earlier. The executive commentary separately reports fiscal-year operating cash flow."
+      "evidence": "The quarterly highlights and consolidated statement show higher revenue but lower net income, home sales margin and new contracts than a year earlier. Management commentary gives full-year operating cash flow separately."
     },
     {
       "id": "f4",
@@ -206,100 +296,9 @@
       "company": null,
       "metrics": [],
       "sourceIds": [
-        "src12"
+        "src10"
       ],
-      "evidence": "The economic-policy paragraphs of the official meeting readout prioritize domestic demand and employment, call for more active fiscal policy and moderately loose monetary policy, and seek stability in property and capital markets."
-    },
-    {
-      "id": "f5",
-      "market": "us",
-      "category": "economy",
-      "publishedOn": "2026-12-07",
-      "company": null,
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 1.4,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src13"
-          ],
-          "evidence": "The opening paragraph and seasonally adjusted table give the preliminary annualized monthly change in total consumer credit."
-        },
-        {
-          "id": "m2",
-          "value": -2.6,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src13"
-          ],
-          "evidence": "The revolving row gives the preliminary annualized monthly change on a seasonally adjusted basis."
-        },
-        {
-          "id": "m3",
-          "value": 2.8,
-          "unit": "percent",
-          "periodStart": "2026-10-01",
-          "periodEnd": "2026-10-31",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src13"
-          ],
-          "evidence": "The nonrevolving row gives the preliminary annualized monthly change on a seasonally adjusted basis."
-        }
-      ],
-      "sourceIds": [
-        "src13"
-      ],
-      "evidence": "The archived Federal Reserve release shows slower total credit growth than in the revised prior month, with revolving balances falling and nonrevolving balances rising in the seasonally adjusted table. The coverage note excludes loans secured by real estate."
-    },
-    {
-      "id": "f6",
-      "market": "cn",
-      "category": "economy",
-      "publishedOn": "2026-12-07",
-      "company": null,
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 3384100000000,
-          "unit": "USD",
-          "periodStart": "2026-11-30",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "The opening paragraph gives the foreign exchange reserve stock at month end in dollars."
-        },
-        {
-          "id": "m2",
-          "value": -0.62,
-          "unit": "percent",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "mom",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "The opening paragraph reports the percentage decline from the prior month end."
-        }
-      ],
-      "sourceIds": [
-        "src14"
-      ],
-      "evidence": "The first paragraph gives the lower dollar value of reserves at month end; the following paragraph cites currency translation and asset-price changes among the contributors."
+      "evidence": "The economic-work paragraphs of the official readout call for more active fiscal policy, moderately loose monetary policy, stronger domestic demand, a stable property market and improved capital-market stabilization mechanisms."
     }
   ],
   "locales": {
@@ -307,671 +306,587 @@
       "status": "This edition covers US and China developments. Check each publication date; recent company reports are presented as background explainers.",
       "marketSummary": {
         "us": "Both tracked indexes fell in their latest verified sessions. The dated closes describe those sessions, not current trading.",
-        "cn": "Some closing observations could not be verified. Each available index retains its own trading date."
+        "cn": "Both tracked indexes rose in their latest verified sessions. The dated closes describe those sessions, not current trading."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Luxury homebuilder reports higher sales but lower profit",
-          "summary": "Quarterly revenue rose, but profit fell as home sales margins narrowed and inventory write-downs increased.",
-          "impact": "Weaker new contracts suggest less revenue is being lined up for future deliveries, even as completed sales held up.",
-          "what": "Toll Brothers builds and sells luxury homes and develops residential communities. Its fiscal quarter showed a contrast between what it delivered and what buyers were newly willing to sign for. Home sales revenue rose from the comparable quarter while net signed contract value fell. The home sales margin narrowed even on the company's adjusted measure, which strips out interest and inventory write-downs. The release gives operating cash flow for the fiscal year, not for the quarter.",
-          "why": "A home delivered now may have been ordered well before recent changes in mortgage rates or buyer confidence. New contracts are therefore a better early read on what could reach the closing table later, though some buyers may cancel. A write-down reduces the inventory value carried on the books and lowers profit, but it is not itself a cash payment at the time of recognition. The cash may have gone out earlier for land or construction.",
-          "uncertainty": "Management cited higher mortgage rates and other pressures on demand, but the report does not isolate their effects. Luxury buyers are not representative of the entire housing market.",
-          "watch": "Watch net orders, cancellations, incentives and the cash flow statement for evidence that weaker signings are feeding through to closings and cash generation.",
+          "title": "US productivity was stronger than first reported",
+          "summary": "US statisticians revised nonfarm business productivity higher and reported a decline in quarterly labor costs per unit of output.",
+          "impact": "Faster productivity can help employers absorb higher pay without raising prices, but the factory data point in the opposite direction.",
+          "what": "The Bureau of Labor Statistics revised its estimate of how much inflation-adjusted output nonfarm businesses produced per hour worked. The stronger result came mainly from an upward revision to output, not an increase in hours. Hourly compensation rose, but output per hour grew faster, so labor costs per unit fell on the quarter. Those costs were still higher than a year earlier, and in manufacturing they rose on the quarter.",
+          "why": "If employees produce more in the same time, a business can pay more per hour without necessarily spending more on labor for each item or service it sells. That gives companies room to protect profit margins, restrain prices or raise pay. Which outcome households see depends on competition and demand. The factory figures matter because a manufacturer facing rising labor costs may not have the same room as the broader business sector.",
+          "uncertainty": "The quarterly rates are annualized, meaning they express how fast the economy would move if the quarterly pace persisted. The release neither establishes that it will persist nor measures what households actually pay.",
+          "watch": "Look for the next productivity and compensation readings and whether consumer prices and factory costs move in the same direction.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Fiscal quarter total revenue"
+              "label": "Revised nonfarm productivity growth, annualized"
             },
             {
               "id": "m2",
-              "label": "Fiscal quarter net income"
+              "label": "Preliminary nonfarm productivity growth, annualized"
             },
             {
               "id": "m3",
-              "label": "Fiscal quarter net signed contract value"
+              "label": "Nonfarm unit labor cost change, annualized"
             },
             {
               "id": "m4",
-              "label": "Fiscal quarter home inventory write-downs before tax"
+              "label": "Nonfarm unit labor cost change from a year earlier"
             },
             {
               "id": "m5",
-              "label": "Full fiscal year operating cash flow"
+              "label": "Manufacturing unit labor cost change, annualized"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "Luxury homebuilder sells more in dollars as orders slow",
+          "summary": "Toll Brothers reported higher quarterly revenue but lower profit and fewer new home contracts than a year earlier.",
+          "impact": "The gap between completed sales and new contracts suggests the builder may have less demand to draw on in coming quarters.",
+          "what": "Toll Brothers builds and sells homes, with a focus on the luxury market. Revenue rose even though the builder delivered slightly fewer homes. Home sales gross margin narrowed and inventory write-downs increased, helping explain why the higher revenue did not translate into higher profit. New contracts weakened and the value of homes awaiting delivery declined. Management disclosed operating cash flow for the full fiscal year; that figure is not cash generated during the reported quarter.",
+          "why": "A builder generally records a home sale at closing, so revenue can reflect decisions buyers made months earlier. New signed contracts are a timelier signal of demand, although they do not guarantee delivery. Higher mortgage rates raise monthly payments even when the home price stays the same. If buyers hesitate, builders may offer financing incentives or slow construction, which can affect both margins and the volume of work available to subcontractors.",
+          "uncertainty": "The mix of homes delivered can move selling prices and margins without a change in underlying demand. This builder's luxury emphasis also limits what its results say about entry-level buyers or the national housing market.",
+          "watch": "Track new contracts, cancellations, incentives and gross margins alongside mortgage rates to see whether the order book stabilizes.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Quarterly total revenue"
+            },
+            {
+              "id": "m2",
+              "label": "Quarterly net income"
+            },
+            {
+              "id": "m3",
+              "label": "Quarterly net home contracts"
+            },
+            {
+              "id": "m4",
+              "label": "Quarterly reported home sales gross margin"
+            },
+            {
+              "id": "m5",
+              "label": "Full fiscal year operating cash flow, rounded"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "China puts household demand and jobs at the center of its policy agenda",
-          "summary": "The Politburo called for more active fiscal policy and moderately loose monetary policy, with domestic demand and employment given priority.",
-          "impact": "For mainland-listed businesses, what matters next is whether the policy stance translates into stronger customer spending or easier financing.",
-          "what": "The official readout calls for stronger consumption, stabilization in investment and property, and an improved mechanism for keeping capital markets stable. This is a statement of priorities, not a budget allocation, lending decision or record of funds disbursed. The details will matter because policies that put spending power into household budgets work differently from policies that mainly make credit available to firms.",
-          "why": "Support for jobs and incomes can help households feel more able to spend, which matters to retailers and their suppliers. Easier credit can help businesses refinance or invest, but it will not create customers by itself. For housing, steadier transactions could improve cash collection for developers and demand for businesses that supply them. A stock-market stabilization mechanism addresses a different problem: it may affect market liquidity without immediately improving the earnings of the listed companies.",
-          "uncertainty": "The readout does not specify funding amounts, eligible recipients or implementation schedules, so it is too early to assess who would benefit most.",
-          "watch": "Look for budget and central bank announcements, then test their effects against retail sales, hiring, credit uptake and housing transactions.",
+          "title": "China sets a policy direction for domestic demand and markets",
+          "summary": "China's leadership called for more active fiscal policy, moderately loose monetary policy and stronger mechanisms to stabilize capital markets.",
+          "impact": "The policy mix could support demand and financing, but domestic businesses need details on who receives support and how it is delivered.",
+          "what": "The Politburo readout put domestic demand and employment high on the economic agenda. It called for expanding consumption, halting weakness in investment and stabilizing the property market. It also called for improving the mechanisms used to support orderly capital markets. The readout describes the intended policy direction, not an enacted budget, an interest-rate decision or a new share-purchase program.",
+          "why": "Fiscal support can boost demand where the government spends or where households receive help. Easier monetary conditions can make it cheaper to refinance or take out a loan, but that only encourages new spending if lenders are willing to lend and borrowers want to borrow. Property stability matters because households weighing a home purchase and developers trying to complete projects can hold back spending when confidence is weak. Market stabilization can reduce disruption without directly improving listed companies' earnings.",
+          "uncertainty": "The readout does not specify funding amounts, eligibility or implementation dates. Support aimed at borrowers with existing debts could affect spending differently from measures that put new purchasing power in households' hands.",
+          "watch": "Look for published budget measures, central-bank operations and specific property or securities rules, then compare those actions with retail sales, credit demand and housing transactions.",
           "metricLabels": []
-        },
-        {
-          "id": "f5",
-          "title": "US consumer credit growth slows as revolving balances fall",
-          "summary": "Consumer credit grew more slowly, with installment-style borrowing rising while revolving credit declined.",
-          "impact": "The split gives retailers and lenders a more nuanced signal than the headline because different forms of borrowing moved in opposite directions.",
-          "what": "The Federal Reserve release covers most credit extended to individuals but excludes loans secured by real estate. Revolving credit includes balances on products such as credit cards, while nonrevolving credit includes auto and education loans. The published growth rates are seasonally adjusted and annualized: they describe the pace implied by the monthly movement, not what actually happened over a full year.",
-          "why": "Card balances reflect what households charge and how much they repay. A decline could reflect more repayment, less use of cards or changes in credit availability, rather than a fall in spending alone. Rising installment balances can coexist with that decline because purchases financed by installment loans and repayment schedules follow different patterns. For lenders, balances affect the pool of loans that can earn interest, but they say little by themselves about households' ability to keep up with payments.",
-          "uncertainty": "The latest observation is preliminary. The release does not separate new borrowing from repayment behavior in the headline or establish whether banks tightened lending standards.",
-          "watch": "Check the next release for revisions and compare the direction of credit balances with spending, loan originations and delinquency reports.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Total consumer credit annualized monthly change"
-            },
-            {
-              "id": "m2",
-              "label": "Revolving credit annualized monthly change"
-            },
-            {
-              "id": "m3",
-              "label": "Nonrevolving credit annualized monthly change"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "China reports a lower dollar value for foreign exchange reserves",
-          "summary": "China's foreign exchange reserves declined in dollar terms, with the currency regulator citing exchange-rate translation and asset-price moves.",
-          "impact": "A lower reported balance does not by itself establish capital flight or official selling to support the yuan.",
-          "what": "The State Administration of Foreign Exchange reported a lower month-end reserve balance. It noted that the dollar strengthened against a basket of currencies and that major financial asset prices moved in different directions. The reserve figure is a stock of assets expressed in dollars, not a measure of how much money moved across the border during the month.",
-          "why": "If an asset is held in another currency, a stronger dollar can make it worth fewer dollars on the reporting date without any sale. Changes in the market value of the assets can also move the total. The distinction matters to importers paying suppliers in foreign currencies and exporters converting overseas receipts: their costs and margins respond to exchange rates, while the reserve headline alone cannot explain why those rates moved or how authorities responded.",
-          "uncertainty": "The release does not quantify how much of the change came from valuation versus transactions, so it cannot establish official intervention or its size.",
-          "watch": "Compare the next reserves release with exchange-rate movements and published cross-border payments or settlement data before drawing conclusions about flows.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Month-end foreign exchange reserves"
-            },
-            {
-              "id": "m2",
-              "label": "Foreign exchange reserves monthly change"
-            }
-          ]
-        }
-      ]
-    },
-    "zh-CN": {
-      "status": "本期涵盖美国和中国的动态。请留意各条内容的发布日期；近期公司财报在本期用作背景解读。",
-      "marketSummary": {
-        "us": "本期跟踪的指数均在各自最近可核实的交易日下跌。标注日期的收盘数据仅反映当日行情，不代表当前走势。",
-        "cn": "部分收盘数据未能核实。可提供收盘数据的指数均保留各自对应的交易日期。"
-      },
-      "stories": [
-        {
-          "id": "f1",
-          "title": "豪宅开发商营收增长，利润下滑",
-          "summary": "季度营收增长，但住宅销售利润率下降，加上存货减记增加，利润出现下滑。",
-          "impact": "虽然已完成交付的住宅销售表现稳健，但新签合同走弱，意味着未来交付对应的营收储备可能减少。",
-          "what": "托尔兄弟建造和销售高端住宅，也开发住宅社区。公司本财季的交付表现与买家的新签约意愿出现分化：住宅销售营收较上年同期增长，但净签约金额下降。即使按公司剔除利息和存货减记影响后的调整口径计算，住宅销售利润率仍然下滑。公告披露的是整个财年的经营现金流，并未单独披露本财季的经营现金流。",
-          "why": "现在交付的住宅，可能早在近期房贷利率或买家信心发生变化之前就已签约。因此，新签合同更能提前反映日后可能完成的交易，不过部分买家可能取消合同。存货减记会降低账面上的存货价值，也会压低利润，但确认减记时并不需要支付现金。相关现金可能早已用于购地或施工。",
-          "uncertainty": "管理层提到，房贷利率上升及其他因素给需求带来压力，但报告没有单独说明各项因素的影响。豪宅买家也不能代表整个住房市场。",
-          "watch": "关注净订单、合同取消情况、购房优惠和现金流量表，看看签约走弱是否已影响交易完成和现金回笼。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "财季总营收"
-            },
-            {
-              "id": "m2",
-              "label": "财季净利润"
-            },
-            {
-              "id": "m3",
-              "label": "财季净签约金额"
-            },
-            {
-              "id": "m4",
-              "label": "财季住宅存货减记金额（税前）"
-            },
-            {
-              "id": "m5",
-              "label": "全财年经营现金流"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "中国将居民需求和就业放在政策重点位置",
-          "summary": "中共中央政治局提出实施更加积极的财政政策和适度宽松的货币政策，优先关注内需和就业。",
-          "impact": "对中国内地上市公司而言，接下来要看这一政策取向能否带动客户增加支出，或让企业更容易获得融资。",
-          "what": "官方通报提出提振消费、稳定投资和房地产市场，并完善资本市场稳定机制。通报明确的是政策重点，并不是预算拨款、贷款审批决定，也不是资金已经发放的记录。具体措施很重要，因为直接增强居民消费能力，与主要为企业提供更多信贷，发挥作用的方式不同。",
-          "why": "稳就业、稳收入有助于增强居民的消费信心，这对零售商及其供应商很重要。信贷宽松有助于企业再融资或开展投资，但不会自动带来客户。在住房市场，成交趋稳可能有助于开发商回款，也可能带动其供应商的业务需求。股市稳定机制针对的是不同的问题：它可能影响市场流动性，但不一定会马上改善上市公司的盈利。",
-          "uncertainty": "通报未说明资金规模、哪些对象符合条件或何时实施，因此目前还难以判断谁最受益。",
-          "watch": "关注预算和央行公告，再结合零售销售、招聘、信贷使用情况和住房成交数据，检验政策效果。",
-          "metricLabels": []
-        },
-        {
-          "id": "f5",
-          "title": "美国消费信贷增长放缓，循环信贷余额下降",
-          "summary": "消费信贷增速放缓，其中分期类借款增加，循环信贷减少。",
-          "impact": "不同类型的借款走势相反。对零售商和贷款机构而言，分项数据比总量更能反映实际变化。",
-          "what": "美联储发布的数据涵盖向个人提供的大部分信贷，但不包括以房地产作抵押的贷款。循环信贷包括信用卡等产品的未偿余额，非循环信贷则包括汽车贷款和教育贷款。公布的增速经过季节性调整和年化处理，反映的是按当月变化折算出的年化速度，并不是全年实际发生的变化。",
-          "why": "信用卡余额取决于居民刷了多少、又还了多少。余额下降可能是因为还款增多、刷卡减少，或取得信贷的难易程度发生了变化，不一定是消费减少。与此同时，分期贷款余额仍可能上升，因为通过分期贷款购买商品和按计划还款的节奏，与循环信贷不同。对贷款机构而言，余额会影响可产生利息收入的贷款规模，但仅凭余额很难判断居民能否按时还款。",
-          "uncertainty": "最新数据为初值。公告中的总体数据没有区分新增借款和还款行为各自的影响，也不能据此判断银行是否收紧了放贷标准。",
-          "watch": "关注下次发布时数据是否修订，并把信贷余额的走势与消费支出、新发放贷款和逾期情况对照来看。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "消费信贷总额月度变动率（年化）"
-            },
-            {
-              "id": "m2",
-              "label": "循环信贷余额月度变动率（年化）"
-            },
-            {
-              "id": "m3",
-              "label": "非循环信贷余额月度变动率（年化）"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "中国公布的外汇储备按美元计有所下降",
-          "summary": "中国外汇储备按美元计下降，外汇管理部门提到汇率折算和资产价格变动的影响。",
-          "impact": "仅凭公布的储备余额下降，不能认定出现了资本外逃，也不能认定官方卖出外汇以支撑人民币。",
-          "what": "国家外汇管理局公布的月末外汇储备余额有所下降。外汇局指出，美元对多种货币总体走强，主要金融资产价格涨跌不一。外汇储备数据反映的是以美元计价的资产存量，并不衡量当月有多少资金跨境流动。",
-          "why": "如果资产以其他货币持有，美元走强可能使这些资产在报告日折算成的美元金额减少，即使资产并未卖出。资产本身的市值变化也会影响储备总额。对用外币向供应商付款的进口商，以及需要兑换境外收入的出口商而言，这个区别很重要：汇率会影响他们的成本和利润率，但仅凭外汇储备总额，无法解释汇率为何变动，也无法判断有关部门如何应对。",
-          "uncertainty": "公告没有量化估值变动和实际交易各自对储备变化的影响，因此无法据此确认官方是否进行了干预，也无法判断干预规模。",
-          "watch": "在判断跨境资金流动情况前，可把下次公布的外汇储备数据与汇率走势、已公布的跨境收付或结算数据对照来看。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "月末外汇储备余额"
-            },
-            {
-              "id": "m2",
-              "label": "外汇储备月度变动"
-            }
-          ]
         }
       ]
     },
     "fr": {
-      "status": "Cette édition couvre l’actualité des États-Unis et de la Chine. Vérifiez la date de chaque publication : les résultats d’entreprise récents sont présentés pour aider à comprendre le contexte.",
+      "status": "Cette édition couvre l’actualité économique et financière aux États-Unis et en Chine. Vérifiez la date de chaque publication : les résultats d’entreprise récents sont présentés pour expliquer le contexte.",
       "marketSummary": {
-        "us": "Les indices suivis ont reculé lors de leurs dernières séances vérifiées. Les cours de clôture indiqués correspondent aux dates affichées et ne reflètent pas les échanges en cours.",
-        "cn": "Certains cours de clôture n’ont pas pu être vérifiés. Chaque indice pour lequel un cours est disponible conserve sa propre date de séance."
+        "us": "Les indices suivis ont tous reculé lors de leur dernière séance vérifiée. Les cours de clôture datés correspondent à ces séances, pas aux échanges en cours.",
+        "cn": "Les indices suivis ont tous progressé lors de leur dernière séance vérifiée. Les cours de clôture datés correspondent à ces séances, pas aux échanges en cours."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Un constructeur de logements haut de gamme annonce des ventes en hausse, mais un bénéfice en baisse",
-          "summary": "Le chiffre d’affaires trimestriel a progressé, mais le bénéfice a reculé : la marge sur les ventes de logements s’est réduite et les dépréciations de stocks ont augmenté.",
-          "impact": "Le recul des nouveaux contrats laisse penser que les livraisons futures pourraient générer moins de chiffre d’affaires, même si les ventes déjà conclues ont bien tenu.",
-          "what": "Toll Brothers construit et vend des logements haut de gamme et aménage des quartiers résidentiels. Les résultats du trimestre fiscal montrent un décalage entre les logements livrés et les nouveaux engagements des acheteurs. Par rapport au trimestre comparable, le chiffre d’affaires des ventes de logements a augmenté, tandis que la valeur nette des contrats signés a diminué. La marge sur les ventes de logements a reculé, même selon le calcul ajusté de l’entreprise, qui exclut les intérêts et les dépréciations de stocks. Le communiqué présente le flux de trésorerie d’exploitation pour l’exercice complet, et non pour le trimestre.",
-          "why": "Un logement livré aujourd’hui peut avoir été commandé bien avant les variations récentes des taux des prêts immobiliers ou de la confiance des acheteurs. Les nouveaux contrats donnent donc une meilleure indication des ventes qui pourraient être finalisées plus tard, même si certains acheteurs peuvent annuler. Une dépréciation réduit la valeur des stocks inscrite dans les comptes et fait baisser le bénéfice, mais elle n’entraîne pas de sortie d’argent au moment où elle est comptabilisée. L’argent a pu être dépensé plus tôt, pour l’achat du terrain ou la construction.",
-          "uncertainty": "La direction a évoqué la hausse des taux des prêts immobiliers et d’autres pressions sur la demande, mais le rapport ne permet pas de distinguer leurs effets respectifs. Les acheteurs de logements haut de gamme ne sont pas représentatifs de l’ensemble du marché immobilier.",
-          "watch": "Les commandes nettes, les annulations, les offres commerciales et le tableau des flux de trésorerie permettront de voir si le recul des signatures se répercute sur les ventes finalisées et les liquidités générées.",
+          "title": "La productivité américaine a progressé plus qu’estimé initialement",
+          "summary": "Les statisticiens américains ont revu à la hausse la croissance de la productivité des entreprises hors agriculture et signalé une baisse des coûts salariaux par unité produite sur le trimestre.",
+          "impact": "Des gains de productivité plus rapides peuvent aider les employeurs à absorber des hausses de rémunération sans relever leurs prix, mais les données de l’industrie manufacturière vont dans le sens inverse.",
+          "what": "Le Bureau américain des statistiques du travail a révisé son estimation de la production par heure travaillée dans les entreprises hors agriculture, après correction de l’inflation. Ce résultat plus favorable tient surtout à une révision à la hausse de la production, et non à une augmentation des heures travaillées. La rémunération horaire a augmenté, mais la production par heure a progressé plus vite, ce qui a fait baisser les coûts salariaux par unité produite sur le trimestre. Ces coûts restent supérieurs à leur niveau de la même période de l’exercice précédent. Dans l’industrie manufacturière, ils ont augmenté sur le trimestre.",
+          "why": "Si le personnel produit davantage dans le même temps, une entreprise peut augmenter la rémunération horaire sans forcément dépenser plus en main-d’œuvre pour chaque bien ou service vendu. Elle a ainsi plus de marge de manœuvre pour préserver sa rentabilité, limiter les hausses de prix ou augmenter les rémunérations. Ce que les ménages en retirent dépend de la concurrence et de la demande. Les chiffres de l’industrie manufacturière comptent, car un fabricant dont les coûts salariaux augmentent n’a pas forcément la même marge de manœuvre que les entreprises dans leur ensemble.",
+          "uncertainty": "Les taux trimestriels sont annualisés : ils indiquent à quel rythme l’économie évoluerait si la cadence du trimestre se maintenait. La publication ne montre ni que cette cadence va durer ni ce que les ménages paient réellement.",
+          "watch": "À suivre : les prochaines données sur la productivité et les rémunérations, ainsi que l’évolution des prix à la consommation et des coûts dans l’industrie, pour voir s’ils vont dans le même sens.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Chiffre d’affaires total du trimestre fiscal"
+              "label": "Croissance révisée de la productivité hors agriculture, en rythme annualisé"
             },
             {
               "id": "m2",
-              "label": "Résultat net du trimestre fiscal"
+              "label": "Croissance préliminaire de la productivité hors agriculture, en rythme annualisé"
             },
             {
               "id": "m3",
-              "label": "Valeur nette des contrats signés au trimestre fiscal"
+              "label": "Variation du coût salarial unitaire hors agriculture, en rythme annualisé"
             },
             {
               "id": "m4",
-              "label": "Dépréciations des stocks de logements avant impôt au trimestre fiscal"
+              "label": "Variation du coût salarial unitaire hors agriculture, en glissement annuel"
             },
             {
               "id": "m5",
-              "label": "Flux de trésorerie d’exploitation de l’exercice complet"
+              "label": "Variation du coût salarial unitaire dans l’industrie manufacturière, en rythme annualisé"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "Un constructeur de logements haut de gamme voit ses ventes augmenter en valeur, mais ses commandes ralentir",
+          "summary": "Toll Brothers a annoncé un chiffre d’affaires trimestriel en hausse, mais un bénéfice en baisse et moins de nouveaux contrats de vente de logements qu’à la même période de l’exercice précédent.",
+          "impact": "L’écart entre les ventes finalisées et les nouveaux contrats laisse penser que le constructeur pourrait avoir moins de demande sur laquelle compter au cours des prochains trimestres.",
+          "what": "Toll Brothers construit et vend des logements, principalement sur le marché haut de gamme. Son chiffre d’affaires a augmenté malgré des livraisons de logements légèrement moins nombreuses. La marge brute sur les ventes de logements a diminué et les dépréciations de stocks ont augmenté, ce qui explique en partie pourquoi la hausse du chiffre d’affaires ne s’est pas traduite par une hausse du bénéfice. Les nouveaux contrats ont reculé, tout comme la valeur des logements en attente de livraison. La direction a publié le flux de trésorerie d’exploitation pour l’ensemble de l’exercice : ce chiffre ne correspond pas à la trésorerie générée pendant le trimestre présenté.",
+          "why": "En général, un constructeur comptabilise la vente d’un logement lorsqu’elle est finalisée. Son chiffre d’affaires peut donc refléter des décisions prises par les acheteurs plusieurs mois auparavant. Les nouveaux contrats signés donnent une indication plus récente de la demande, sans garantir que les logements seront livrés. Des taux de crédit immobilier plus élevés alourdissent les mensualités, même si le prix du logement ne change pas. Si les acheteurs hésitent, les constructeurs peuvent proposer des conditions de financement plus avantageuses ou ralentir les chantiers. Cela peut peser sur les marges et modifier le volume de travail confié aux sous-traitants.",
+          "uncertainty": "Les types de logements livrés peuvent faire varier les prix de vente et les marges sans que la demande de fond change. Comme Toll Brothers se concentre sur le haut de gamme, ses résultats renseignent peu sur les acheteurs de logements d’entrée de gamme ou sur le marché national dans son ensemble.",
+          "watch": "À suivre : les nouveaux contrats, les annulations, les offres commerciales et les marges brutes, en parallèle des taux de crédit immobilier, pour voir si le carnet de commandes se stabilise.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Chiffre d’affaires total du trimestre"
+            },
+            {
+              "id": "m2",
+              "label": "Résultat net du trimestre"
+            },
+            {
+              "id": "m3",
+              "label": "Contrats de vente de logements du trimestre, nets des annulations"
+            },
+            {
+              "id": "m4",
+              "label": "Marge brute publiée sur les ventes de logements du trimestre"
+            },
+            {
+              "id": "m5",
+              "label": "Flux de trésorerie d’exploitation sur l’ensemble de l’exercice, arrondi"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "La Chine place la demande des ménages et l’emploi au cœur de ses priorités",
-          "summary": "Le Bureau politique a appelé à une politique budgétaire plus active et à une politique monétaire modérément accommodante, en donnant la priorité à la demande intérieure et à l’emploi.",
-          "impact": "Pour les entreprises cotées en Chine continentale, la question est de savoir si ces orientations se traduiront par une hausse des dépenses de leurs clients ou par un accès plus facile au financement.",
-          "what": "Le compte rendu officiel appelle à stimuler la consommation, à stabiliser l’investissement et le marché immobilier et à améliorer le dispositif de stabilisation des marchés de capitaux. Il fixe des priorités : il n’annonce ni enveloppe budgétaire ni décision de prêt et ne fait état d’aucun versement. Les modalités comptent, car les mesures qui augmentent le pouvoir d’achat des ménages n’agissent pas de la même façon que celles qui facilitent surtout l’accès des entreprises au crédit.",
-          "why": "Le soutien à l’emploi et aux revenus peut aider les ménages à se sentir davantage en mesure de dépenser, ce qui compte pour les commerçants et leurs fournisseurs. Un crédit plus accessible peut aider les entreprises à se refinancer ou à investir, mais il ne suffit pas à attirer des clients. Dans l’immobilier, des transactions plus régulières pourraient aider les promoteurs à mieux encaisser leurs ventes et soutenir la demande auprès de leurs fournisseurs. Un dispositif de stabilisation boursière répond à un autre problème : il peut rendre les échanges plus fluides sans améliorer immédiatement les bénéfices des entreprises cotées.",
-          "uncertainty": "Le compte rendu ne précise ni les montants des financements, ni les bénéficiaires éligibles, ni le calendrier de mise en œuvre. Il est donc trop tôt pour savoir qui en profiterait le plus.",
-          "watch": "Les annonces budgétaires et celles de la banque centrale seront à mettre en regard des ventes au détail, des embauches, du recours au crédit et des transactions immobilières pour en évaluer les effets.",
+          "title": "La Chine fixe ses orientations pour la demande intérieure et les marchés",
+          "summary": "Les dirigeants chinois ont appelé à une politique budgétaire plus active, à une politique monétaire modérément accommodante et à des mécanismes renforcés pour stabiliser les marchés de capitaux.",
+          "impact": "Ces orientations pourraient soutenir la demande et faciliter le financement, mais les entreprises du pays ont besoin de savoir à qui l’aide sera destinée et sous quelle forme elle sera accordée.",
+          "what": "Le communiqué du Bureau politique a placé la demande intérieure et l’emploi parmi les priorités économiques. Il appelle à stimuler la consommation, à enrayer la faiblesse de l’investissement et à stabiliser le marché immobilier. Il préconise aussi d’améliorer les mécanismes qui assurent le bon fonctionnement des marchés de capitaux. Le communiqué expose des orientations : il n’annonce ni budget adopté, ni décision sur les taux d’intérêt, ni nouveau programme d’achat d’actions.",
+          "why": "Le soutien budgétaire peut stimuler la demande dans les secteurs où l’État dépense ou lorsque des aides sont versées aux ménages. Une politique monétaire plus souple peut réduire le coût d’un nouvel emprunt ou d’un refinancement, mais elle ne stimule les dépenses que si les prêteurs sont disposés à prêter et si les emprunteurs souhaitent emprunter. La stabilité du marché immobilier compte : lorsque la confiance est faible, les ménages qui envisagent un achat et les promoteurs qui cherchent à achever leurs projets peuvent limiter leurs dépenses. Stabiliser les marchés peut réduire les perturbations sans améliorer directement les bénéfices des sociétés cotées.",
+          "uncertainty": "Le communiqué ne précise ni les montants, ni les conditions d’accès aux aides, ni le calendrier de mise en œuvre. Un soutien destiné aux emprunteurs déjà endettés pourrait avoir un effet différent sur les dépenses de celui de mesures qui augmentent directement le pouvoir d’achat des ménages.",
+          "watch": "À suivre : la publication des mesures budgétaires, les opérations de la banque centrale et les règles précises concernant l’immobilier ou les titres financiers. Ces mesures seront à mettre en regard des ventes au détail, de la demande de crédit et des transactions immobilières.",
           "metricLabels": []
-        },
+        }
+      ]
+    },
+    "zh-CN": {
+      "status": "本期涵盖美国和中国的动态。请留意各条内容的发布日期；近期公司财报在这里用于解释背景。",
+      "marketSummary": {
+        "us": "本期跟踪的美国股指在各自最近经核实的交易日均下跌。标注日期的收盘数据仅反映当日行情，不代表当前走势。",
+        "cn": "本期跟踪的中国股指在各自最近经核实的交易日均上涨。标注日期的收盘数据仅反映当日行情，不代表当前走势。"
+      },
+      "stories": [
         {
-          "id": "f5",
-          "title": "La croissance du crédit à la consommation ralentit aux États-Unis, tandis que l’encours du crédit renouvelable recule",
-          "summary": "Le crédit à la consommation a progressé moins vite : l’encours des prêts à remboursement échelonné a augmenté, tandis que celui du crédit renouvelable a diminué.",
-          "impact": "Pour les commerçants et les prêteurs, le chiffre global ne raconte pas toute l’histoire : les catégories de crédit ont évolué en sens opposés.",
-          "what": "La publication de la Réserve fédérale couvre la plupart des crédits accordés aux particuliers, mais exclut les prêts garantis par un bien immobilier. Le crédit renouvelable comprend notamment les sommes dues sur les cartes de crédit. Le crédit non renouvelable comprend, entre autres, les prêts automobiles et les prêts étudiants. Les taux de croissance publiés sont corrigés des variations saisonnières et annualisés : ils indiquent le rythme annuel correspondant à la variation du mois, et non l’évolution réellement constatée sur une année complète.",
-          "why": "L’encours des cartes de crédit dépend des achats réglés avec ces cartes et des remboursements des ménages. Une baisse peut s’expliquer par des remboursements plus importants, une moindre utilisation des cartes ou un changement dans l’accès au crédit, et pas seulement par un recul des dépenses. L’encours des prêts à remboursement échelonné peut augmenter en même temps, car les achats financés par ces prêts et leurs échéances de remboursement suivent des rythmes différents. Pour les prêteurs, les encours déterminent le volume de prêts susceptible de rapporter des intérêts, mais ne disent pas grand-chose, à eux seuls, sur la capacité des ménages à rembourser à temps.",
-          "uncertainty": "La dernière donnée est provisoire. Le chiffre global ne distingue pas les nouveaux emprunts des remboursements et ne permet pas de savoir si les banques ont durci leurs critères d’octroi de crédit.",
-          "watch": "La prochaine publication permettra de repérer d’éventuelles révisions. L’évolution des encours est à comparer à celle des dépenses, des nouveaux prêts accordés et des retards de paiement.",
+          "id": "f1",
+          "title": "美国非农劳动生产率增幅高于初值",
+          "summary": "美国统计部门上修了非农企业劳动生产率增幅，并报告称，单位产出的劳动力成本较上一季度下降。",
+          "impact": "劳动生产率提高得更快，有助于企业在不涨价的情况下消化薪酬上涨带来的成本，但制造业的成本数据走势相反。",
+          "what": "美国劳工统计局修订了非农企业每工时实际产出的估算值。这里的实际产出已剔除通胀影响。劳动生产率上修，主要是因为产出估算上调，而不是工时增加。每小时劳动报酬有所上升，但每工时产出增长更快，因此单位劳动力成本环比下降。不过，这项成本仍高于上年同期，制造业的单位劳动力成本则环比上升。",
+          "why": "如果员工能在相同时间内产出更多，企业即使提高每小时报酬，售出单位商品或服务所需的人工成本也未必增加。这样，企业就有更多空间维持利润率、控制涨价幅度或提高薪酬。家庭实际感受到什么，取决于市场竞争和需求。制造业数据值得关注，因为面临劳动力成本上涨的制造商，可能没有整个非农企业部门那么大的余地。",
+          "uncertainty": "季度变动率按年率折算，表示如果当季的变化速度持续下去，折算到全年的变动幅度会是多少。这份报告既不能说明当季的变化速度会持续，也没有衡量家庭实际支付的价格。",
+          "watch": "关注接下来公布的劳动生产率和劳动报酬数据，以及消费价格与制造业成本是否同向变化。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Variation mensuelle annualisée de l’encours total du crédit à la consommation"
+              "label": "非农劳动生产率增幅（修订值，按年率折算）"
             },
             {
               "id": "m2",
-              "label": "Variation mensuelle annualisée de l’encours du crédit renouvelable"
+              "label": "非农劳动生产率增幅（初值，按年率折算）"
             },
             {
               "id": "m3",
-              "label": "Variation mensuelle annualisée de l’encours du crédit non renouvelable"
+              "label": "非农单位劳动力成本变动率（按年率折算）"
+            },
+            {
+              "id": "m4",
+              "label": "非农单位劳动力成本同比变动率"
+            },
+            {
+              "id": "m5",
+              "label": "制造业单位劳动力成本变动率（按年率折算）"
             }
           ]
         },
         {
-          "id": "f6",
-          "title": "La Chine annonce un recul de la valeur en dollars de ses réserves de change",
-          "summary": "Les réserves de change de la Chine ont diminué en dollars. L’autorité chargée des changes a évoqué les effets de conversion des devises et les variations du prix des actifs.",
-          "impact": "La baisse du montant publié ne suffit pas à établir qu’il y a eu une fuite de capitaux ou que les autorités ont vendu des devises pour soutenir le yuan.",
-          "what": "L’Administration d’État des changes a annoncé une baisse des réserves à la fin du mois. Elle a indiqué que le dollar s’était renforcé face à un panier de devises et que les prix des principaux actifs financiers avaient évolué dans des directions différentes. Le montant des réserves représente la valeur en dollars des actifs détenus, et non les sommes qui ont franchi les frontières au cours du mois.",
-          "why": "Lorsqu’un actif est détenu dans une autre devise, un dollar plus fort peut réduire sa valeur en dollars à la date de publication, sans que l’actif ait été vendu. Les variations de la valeur de marché des actifs peuvent aussi faire évoluer le total. Cette différence compte pour les importateurs qui paient leurs fournisseurs en devises étrangères et les exportateurs qui convertissent leurs recettes encaissées à l’étranger : leurs coûts et leurs marges dépendent des taux de change, mais le montant des réserves ne suffit pas à expliquer pourquoi ces taux ont bougé ni comment les autorités ont réagi.",
-          "uncertainty": "Le communiqué ne chiffre pas la part de la variation due aux changements de valeur des actifs et celle due aux transactions. Il ne permet donc pas d’établir si les autorités sont intervenues ni, le cas échéant, de mesurer l’ampleur de leur intervention.",
-          "watch": "Avant de tirer des conclusions sur les flux de capitaux, il faudra comparer les prochaines données sur les réserves à l’évolution des taux de change et aux données publiées sur les paiements ou les règlements transfrontaliers.",
+          "id": "f3",
+          "title": "高端住宅开发商销售额上升，新签订单减少",
+          "summary": "托尔兄弟公布的季度营收高于上年同期，但利润下降，新签购房合同也有所减少。",
+          "impact": "已完成的销售与新签合同走势不同，表明未来几个季度支撑这家开发商销售的需求可能减弱。",
+          "what": "托尔兄弟主要面向高端市场建造和销售住宅。尽管交付的住宅略有减少，营收仍有所增长。住宅销售毛利率下降，存货减记增加，这在一定程度上解释了为什么营收增长没有带来更高的利润。新签合同表现转弱，待交付住宅的总价值也有所下降。管理层披露的是整个财年的经营现金流，并非报告所涉季度产生的现金流。",
+          "why": "住宅开发商通常在完成交易交割时确认销售收入，因此当期营收可能反映买家几个月前作出的决定。新签合同能更及时地反映需求，但签约并不保证最终交付。即使房价不变，房贷利率上升也会增加每月还款额。如果买家犹豫，开发商可能提供贷款优惠或放慢施工进度，从而影响利润率，也影响分包商能接到多少工程。",
+          "uncertainty": "即使实际需求没有变化，交付住宅的类型和档次不同，也可能影响售价和利润率。这家开发商主打高端住宅，其业绩对了解入门级购房者或全美住房市场的参考价值有限。",
+          "watch": "结合房贷利率，关注新签合同、合同取消情况、购房优惠和毛利率，观察在手订单是否趋稳。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Réserves de change en fin de mois"
+              "label": "季度总营收"
             },
             {
               "id": "m2",
-              "label": "Variation mensuelle des réserves de change"
+              "label": "季度净利润"
+            },
+            {
+              "id": "m3",
+              "label": "季度净签约住宅数量"
+            },
+            {
+              "id": "m4",
+              "label": "季度披露的住宅销售毛利率"
+            },
+            {
+              "id": "m5",
+              "label": "全财年经营现金流（四舍五入后）"
             }
           ]
+        },
+        {
+          "id": "f4",
+          "title": "中国明确扩大内需和稳定市场的政策方向",
+          "summary": "中国领导层提出实施更加积极的财政政策和适度宽松的货币政策，并健全稳定资本市场的机制。",
+          "impact": "这套政策组合可能提振需求、改善融资条件，但国内企业仍需了解哪些对象能获得支持，以及支持将如何落实。",
+          "what": "中央政治局会议通报将内需和就业列为经济工作的重点，提出扩大消费、扭转投资疲弱态势、稳定房地产市场，并健全维护资本市场平稳运行的机制。通报说明的是政策方向，并不意味着预算已经获批、利率已经作出调整决定，或已经推出新的股票购买计划。",
+          "why": "财政支持可以通过政府支出或向家庭提供帮助来提振需求。货币环境放宽可能降低借新还旧或新增贷款的成本，但只有贷款机构愿意放贷、借款人也愿意借款，才会带动新增支出。房地产市场能否企稳也很重要：信心不足时，考虑买房的家庭和努力完成项目的开发商都可能减少支出。稳定资本市场有助于减少市场动荡，但不会直接改善上市公司盈利。",
+          "uncertainty": "通报没有说明资金规模、支持对象需满足的条件或实施时间。面向已有债务的借款人提供支持，与直接增强家庭购买力的措施，对支出的影响可能不同。",
+          "watch": "关注公布的预算措施、央行操作以及房地产或证券市场的具体规定，再对照观察零售销售、信贷需求和住房成交的变化。",
+          "metricLabels": []
         }
       ]
     },
     "es": {
-      "status": "Esta edición repasa novedades de Estados Unidos y China. Consulta la fecha de cada publicación: los informes empresariales recientes se presentan para explicar el contexto.",
+      "status": "Esta edición cubre novedades de Estados Unidos y China. Consulta la fecha de cada publicación: los informes empresariales recientes se presentan para explicar el contexto.",
       "marketSummary": {
-        "us": "Los índices que seguimos bajaron en sus últimas sesiones verificadas. Los valores de cierre corresponden a las fechas indicadas y no reflejan la negociación actual.",
-        "cn": "No se pudieron verificar algunos datos de cierre. Cada índice con datos disponibles conserva su propia fecha de negociación."
+        "us": "Los índices que seguimos bajaron en sus últimas sesiones verificadas. Los cierres corresponden a las fechas indicadas y no reflejan la negociación actual.",
+        "cn": "Los índices que seguimos subieron en sus últimas sesiones verificadas. Los cierres corresponden a las fechas indicadas y no reflejan la negociación actual."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Una constructora de viviendas de lujo aumenta sus ventas, pero gana menos",
-          "summary": "Los ingresos trimestrales subieron, pero el beneficio cayó porque se redujo el margen de las ventas de viviendas y aumentaron las pérdidas por deterioro del inventario.",
-          "impact": "La caída de los nuevos contratos sugiere que hay menos ingresos comprometidos para futuras entregas, aunque las ventas ya cerradas se mantuvieron firmes.",
-          "what": "Toll Brothers construye y vende viviendas de lujo y desarrolla urbanizaciones residenciales. Los resultados del trimestre fiscal mostraron un contraste entre las viviendas que entregó y las compras que los clientes estuvieron dispuestos a firmar. Los ingresos por ventas de viviendas subieron frente al trimestre comparable, mientras que el valor neto de los contratos firmados bajó. El margen de las ventas de viviendas se redujo incluso según la medida ajustada de la empresa, que excluye los intereses y las pérdidas por deterioro del inventario. El comunicado da el flujo de efectivo de las actividades operativas del ejercicio fiscal, no del trimestre.",
-          "why": "Una vivienda que se entrega ahora puede haberse encargado mucho antes de los cambios recientes en los tipos hipotecarios o en la confianza de los compradores. Por eso, los nuevos contratos dan una señal más temprana de las ventas que podrían cerrarse más adelante, aunque algunos compradores pueden cancelar. El deterioro del inventario reduce su valor contable y el beneficio, pero registrarlo no supone por sí mismo un pago en ese momento. Es posible que el dinero ya se haya gastado en terrenos o en la construcción.",
-          "uncertainty": "La dirección señaló la subida de los tipos hipotecarios y otras presiones sobre la demanda, pero el informe no distingue el efecto de cada factor. Los compradores de viviendas de lujo no representan a todo el mercado inmobiliario.",
-          "watch": "Sigue los pedidos netos, las cancelaciones, los incentivos y el estado de flujos de efectivo para ver si la caída de las firmas se refleja en los cierres de ventas y en la generación de efectivo.",
+          "title": "La productividad de Estados Unidos creció más de lo estimado inicialmente",
+          "summary": "La oficina de estadísticas laborales de Estados Unidos revisó al alza la productividad de las empresas no agrícolas e informó de una caída trimestral de los costes laborales por unidad producida.",
+          "impact": "Un mayor crecimiento de la productividad puede ayudar a las empresas a pagar salarios más altos sin subir los precios, pero los datos de la industria manufacturera apuntan en la dirección contraria.",
+          "what": "La Oficina de Estadísticas Laborales revisó su estimación de cuánto producían las empresas no agrícolas por hora trabajada, descontando el efecto de la inflación. El mejor resultado se debió sobre todo a una revisión al alza de la producción, no a un aumento de las horas trabajadas. La remuneración por hora subió, pero la producción por hora creció más deprisa, por lo que los costes laborales por unidad producida bajaron frente al trimestre anterior. Aun así, seguían por encima de los del mismo trimestre del año anterior, y en la industria manufacturera subieron frente al trimestre anterior.",
+          "why": "Si la plantilla produce más en el mismo tiempo, la empresa puede pagar más por hora sin gastar necesariamente más en mano de obra por cada producto o servicio que vende. Eso le da margen para proteger su rentabilidad, contener los precios o mejorar los salarios. Lo que noten los hogares dependerá de la competencia y de la demanda. Los datos de la industria manufacturera importan porque, si sus costes laborales suben, las empresas del sector quizá no tengan el mismo margen de maniobra que el conjunto de las empresas.",
+          "uncertainty": "Las tasas trimestrales están anualizadas: indican a qué ritmo evolucionaría la economía si se mantuviera el ritmo del trimestre. El informe no demuestra que ese ritmo vaya a mantenerse ni mide lo que realmente pagan los hogares.",
+          "watch": "Conviene seguir los próximos datos de productividad y remuneración y observar si los precios al consumidor y los costes de la industria manufacturera se mueven en la misma dirección.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ingresos totales del trimestre fiscal"
+              "label": "Crecimiento revisado de la productividad no agrícola, anualizado"
             },
             {
               "id": "m2",
-              "label": "Beneficio neto del trimestre fiscal"
+              "label": "Crecimiento preliminar de la productividad no agrícola, anualizado"
             },
             {
               "id": "m3",
-              "label": "Valor neto de los contratos firmados en el trimestre fiscal"
+              "label": "Variación anualizada de los costes laborales unitarios no agrícolas"
             },
             {
               "id": "m4",
-              "label": "Pérdidas por deterioro del inventario de viviendas antes de impuestos en el trimestre fiscal"
+              "label": "Variación interanual de los costes laborales unitarios no agrícolas"
             },
             {
               "id": "m5",
-              "label": "Flujo de efectivo de las actividades operativas del ejercicio fiscal completo"
+              "label": "Variación anualizada de los costes laborales unitarios en la industria manufacturera"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "Una constructora de viviendas de lujo factura más, pero firma menos contratos",
+          "summary": "Toll Brothers registró más ingresos trimestrales, pero menos beneficio y menos contratos nuevos de venta de viviendas que en el mismo trimestre del año anterior.",
+          "impact": "La diferencia entre las ventas ya cerradas y los nuevos contratos sugiere que la constructora podría contar con menos demanda en los próximos trimestres.",
+          "what": "Toll Brothers construye y vende viviendas, sobre todo de lujo. Sus ingresos crecieron aunque entregó ligeramente menos viviendas. El margen bruto de la venta de viviendas se redujo y aumentaron las pérdidas por deterioro de inventarios, lo que ayuda a explicar por qué el aumento de ingresos no se tradujo en un mayor beneficio. Se firmaron menos contratos nuevos y bajó el valor de las viviendas pendientes de entrega. La dirección publicó el flujo de caja operativo del ejercicio fiscal completo: esa cifra no representa el efectivo generado en el trimestre del informe.",
+          "why": "Por lo general, una constructora contabiliza la venta de una vivienda cuando se cierra la operación, por lo que sus ingresos pueden reflejar decisiones que los compradores tomaron meses antes. Los nuevos contratos firmados dan una señal más actual de la demanda, aunque no garantizan que las viviendas se entreguen. Si suben los tipos hipotecarios, las cuotas mensuales aumentan aunque el precio de la vivienda no cambie. Si los compradores dudan, las constructoras pueden ofrecer incentivos de financiación o ralentizar las obras, lo que puede afectar a sus márgenes y al volumen de trabajo de los subcontratistas.",
+          "uncertainty": "Los tipos de vivienda que se entregan pueden hacer variar los precios de venta y los márgenes aunque la demanda de fondo no cambie. Además, como esta constructora se centra en el segmento de lujo, sus resultados dicen poco sobre los compradores de viviendas más asequibles o sobre el mercado inmobiliario del país en su conjunto.",
+          "watch": "Conviene seguir los nuevos contratos, las cancelaciones, los incentivos y los márgenes brutos junto con los tipos hipotecarios para ver si se estabiliza la cartera de pedidos.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Ingresos totales trimestrales"
+            },
+            {
+              "id": "m2",
+              "label": "Beneficio neto trimestral"
+            },
+            {
+              "id": "m3",
+              "label": "Contratos netos de venta de viviendas del trimestre"
+            },
+            {
+              "id": "m4",
+              "label": "Margen bruto trimestral de la venta de viviendas, según lo publicado"
+            },
+            {
+              "id": "m5",
+              "label": "Flujo de caja operativo del ejercicio fiscal completo, redondeado"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "China sitúa el consumo de los hogares y el empleo en el centro de su agenda económica",
-          "summary": "El Politburó pidió una política fiscal más activa y una política monetaria moderadamente expansiva, con prioridad para la demanda interna y el empleo.",
-          "impact": "Para las empresas que cotizan en China continental, lo importante ahora es si esta orientación se traduce en más gasto de sus clientes o en un acceso más fácil a la financiación.",
-          "what": "El comunicado oficial pide impulsar el consumo, estabilizar la inversión y el sector inmobiliario, y mejorar el mecanismo para mantener la estabilidad de los mercados de capitales. Expone prioridades: no es una asignación presupuestaria, una decisión sobre préstamos ni un registro de fondos desembolsados. Los detalles importan porque las medidas que aumentan la capacidad de gasto de los hogares funcionan de manera distinta a las que buscan principalmente facilitar el crédito a las empresas.",
-          "why": "El apoyo al empleo y a los ingresos puede dar a los hogares más confianza para gastar, algo importante para los comercios minoristas y sus proveedores. Un acceso más fácil al crédito puede ayudar a las empresas a refinanciarse o invertir, pero no les traerá clientes por sí solo. En el sector de la vivienda, unas transacciones más estables podrían mejorar los cobros de las promotoras y la demanda de sus proveedores. Un mecanismo de estabilización bursátil aborda otro problema: puede influir en la facilidad para comprar o vender en bolsa sin mejorar de inmediato los beneficios de las empresas cotizadas.",
-          "uncertainty": "El comunicado no especifica los importes de financiación, quién podría recibirla ni los plazos de aplicación. Por eso, es pronto para saber quién se beneficiaría más.",
-          "watch": "Sigue los anuncios presupuestarios y del banco central. Después, contrasta sus efectos con los datos de ventas minoristas, contratación, uso del crédito y transacciones de vivienda.",
+          "title": "China marca el rumbo de su política para la demanda interna y los mercados",
+          "summary": "Los dirigentes chinos pidieron una política fiscal más activa, una política monetaria moderadamente expansiva y mecanismos más sólidos para estabilizar los mercados de capitales.",
+          "impact": "La combinación de políticas podría impulsar la demanda y facilitar la financiación, pero las empresas chinas necesitan saber quién recibirá el apoyo y cómo se concederá.",
+          "what": "El comunicado del Politburó situó la demanda interna y el empleo entre las prioridades económicas. Planteó impulsar el consumo, frenar el debilitamiento de la inversión y estabilizar el mercado inmobiliario. También pidió mejorar los mecanismos que ayudan a que los mercados de capitales funcionen de forma ordenada. El comunicado indica el rumbo que se quiere seguir: no anuncia un presupuesto aprobado, una decisión sobre los tipos de interés ni un nuevo programa de compra de acciones.",
+          "why": "El apoyo fiscal puede impulsar la demanda allí donde el Gobierno gasta o donde los hogares reciben ayuda. Una política monetaria más expansiva puede abaratar la refinanciación de deudas o la solicitud de un nuevo préstamo, pero eso solo se traduce en más gasto si las entidades están dispuestas a prestar y los clientes quieren endeudarse. La estabilidad del mercado inmobiliario importa porque, cuando hay poca confianza, tanto los hogares que se plantean comprar una vivienda como las promotoras que intentan terminar sus proyectos pueden contener el gasto. Estabilizar los mercados puede reducir las perturbaciones sin mejorar directamente los beneficios de las empresas cotizadas.",
+          "uncertainty": "El comunicado no especifica los importes de financiación, los requisitos para acceder al apoyo ni las fechas de aplicación. Las ayudas a quienes ya tienen deudas podrían afectar al gasto de forma distinta a las medidas que aumentan el poder adquisitivo de los hogares.",
+          "watch": "Conviene seguir las medidas presupuestarias que se publiquen, las operaciones del banco central y las normas concretas sobre el sector inmobiliario o los mercados de valores. Después se podrán contrastar esas medidas con las ventas minoristas, la demanda de crédito y las compraventas de viviendas.",
           "metricLabels": []
-        },
-        {
-          "id": "f5",
-          "title": "El crédito al consumo en Estados Unidos crece más despacio al caer el saldo del crédito renovable",
-          "summary": "El crédito al consumo creció más despacio: aumentó el saldo de los préstamos a plazos, mientras que disminuyó el del crédito renovable.",
-          "impact": "El desglose por tipo de crédito les dice más a los comercios minoristas y a los prestamistas que el dato general, porque los saldos se movieron en direcciones opuestas.",
-          "what": "El informe de la Reserva Federal abarca la mayor parte del crédito concedido a particulares, pero excluye los préstamos con garantía inmobiliaria. El crédito renovable incluye los saldos de productos como las tarjetas de crédito, mientras que el no renovable incluye los préstamos para vehículos y estudios. Las tasas de crecimiento publicadas se ajustan por efectos estacionales y se anualizan: muestran el ritmo que implica la variación mensual, no lo que ocurrió realmente durante todo un año.",
-          "why": "Los saldos de las tarjetas reflejan cuánto cargan los hogares a ellas y cuánto devuelven. Una caída puede deberse a que los hogares pagan más de lo que deben, usan menos las tarjetas o tienen un acceso distinto al crédito; no implica necesariamente que gasten menos. El saldo de los préstamos a plazos puede subir a la vez que cae el de las tarjetas porque las compras financiadas a plazos y sus calendarios de pago siguen patrones distintos. Para los prestamistas, los saldos influyen en el volumen de préstamos que puede generar intereses, pero por sí solos dicen poco sobre la capacidad de los hogares para mantenerse al día con los pagos.",
-          "uncertainty": "El dato más reciente es preliminar. La cifra principal del informe no distingue entre el crédito nuevo y los pagos de deuda, ni permite saber si los bancos endurecieron sus criterios para conceder préstamos.",
-          "watch": "Consulta la próxima publicación para ver si hay revisiones y compara cómo evolucionan los saldos de crédito con los datos de gasto, concesión de nuevos préstamos y morosidad.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Variación mensual anualizada del crédito total al consumo"
-            },
-            {
-              "id": "m2",
-              "label": "Variación mensual anualizada del crédito renovable"
-            },
-            {
-              "id": "m3",
-              "label": "Variación mensual anualizada del crédito no renovable"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "China informa de una caída del valor en dólares de sus reservas de divisas",
-          "summary": "Las reservas de divisas de China bajaron en dólares. El regulador cambiario señaló el efecto de la conversión entre monedas y los cambios en los precios de los activos.",
-          "impact": "Un saldo más bajo no demuestra por sí solo que haya habido fuga de capitales ni que las autoridades hayan vendido divisas para sostener el yuan.",
-          "what": "La Administración Estatal de Divisas informó de que el saldo de las reservas bajó al cierre del mes. Señaló que el dólar se fortaleció frente a una cesta de monedas y que los precios de los principales activos financieros se movieron en distintas direcciones. La cifra de reservas refleja el valor en dólares de los activos que se mantienen, no cuánto dinero entró o salió del país durante el mes.",
-          "why": "Si un activo está denominado en otra moneda, un dólar más fuerte puede reducir su valor en dólares en la fecha del informe sin que se haya vendido. Los cambios en el valor de mercado de los activos también pueden alterar el total. La distinción importa para los importadores que pagan a sus proveedores en moneda extranjera y para los exportadores que convierten lo que cobran del exterior: sus costes y márgenes dependen de los tipos de cambio, pero la cifra de reservas por sí sola no explica por qué se movieron esos tipos ni cómo respondieron las autoridades.",
-          "uncertainty": "El comunicado no indica qué parte de la variación se debió a cambios de valoración y qué parte a transacciones. Por eso, no permite determinar si hubo intervención oficial ni de qué magnitud habría sido.",
-          "watch": "Antes de sacar conclusiones sobre los flujos de dinero, compara el próximo dato de reservas con los movimientos de los tipos de cambio y con los datos publicados sobre pagos o liquidaciones transfronterizos.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Reservas de divisas al cierre del mes"
-            },
-            {
-              "id": "m2",
-              "label": "Variación mensual de las reservas de divisas"
-            }
-          ]
         }
       ]
     },
     "ja": {
-      "status": "今号では米国と中国の動きを取り上げます。それぞれの公表日をご確認ください。最近の企業決算は、背景を理解するための解説として紹介しています。",
+      "status": "今回は米国と中国の動きを取り上げます。各記事の公表日をご確認ください。最近の企業決算は、背景を理解するための解説として掲載しています。",
       "marketSummary": {
-        "us": "対象の株価指数はいずれも、直近で確認できた取引日に下落しました。日付付きの終値は、その日の取引結果を示すもので、現在の値動きではありません。",
-        "cn": "終値を確認できなかったものもあります。確認できた指数には、それぞれの取引日を記載しています。"
+        "us": "対象の株価指数は、確認できた直近の取引日にはいずれも下落しました。日付付きの終値は、その日の取引結果であり、現在の値動きを示すものではありません。",
+        "cn": "対象の株価指数は、確認できた直近の取引日にはいずれも上昇しました。日付付きの終値は、その日の取引結果であり、現在の値動きを示すものではありません。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "高級住宅のトール・ブラザーズ、増収も利益は減少",
-          "summary": "四半期の売上高は増えましたが、住宅販売の利益率が低下し、在庫の評価損も増えたため、利益は減りました。",
-          "impact": "引き渡し済みの住宅の売上は堅調でしたが、新規契約の弱さは、今後の引き渡しで売上につながる契約が減っていることを示唆します。",
-          "what": "トール・ブラザーズは高級住宅の建設・販売や住宅地の開発を手がけています。今回の四半期決算では、引き渡しの実績と、買い手が新たに契約した金額の動きが対照的でした。住宅販売の売上高は前年同期を上回りましたが、解約分を差し引いた新規契約額は減りました。住宅販売の利益率は、金利負担や在庫の評価損を除いた会社独自の調整後指標でも低下しました。決算発表に記載された営業キャッシュフローは通期のもので、四半期のものではありません。",
-          "why": "いま引き渡される住宅は、住宅ローン金利や買い手の心理が最近変化するよりもずっと前に契約されていた可能性があります。そのため、新規契約は今後どの程度の引き渡しが見込めるかを早めに知る手がかりになりますが、買い手が解約することもあります。在庫の評価損は帳簿上の在庫価値を引き下げ、利益を減らします。ただし、評価損を計上した時点で現金の支払いが発生するわけではありません。土地の取得や建設にかかる支払いは、すでに済んでいる可能性があります。",
-          "uncertainty": "経営陣は住宅ローン金利の上昇などが需要の重しになったと説明しましたが、決算資料では要因ごとの影響は示されていません。高級住宅の買い手の動きが、住宅市場全体を代表するわけでもありません。",
-          "watch": "解約を差し引いた受注件数、解約の動向、購入を促す優遇策、キャッシュフロー計算書に注目です。新規契約の弱さが、引き渡しや現金を生み出す力に波及しているかが焦点です。",
+          "title": "米国の労働生産性の伸び、速報値を上回る",
+          "summary": "米国の労働統計局は、非農業部門の労働生産性の伸びを上方修正し、生産量当たりの労働コストが前期比で低下したと発表しました。",
+          "impact": "生産性の伸びが高まると、企業は賃金が上がっても値上げせずに対応しやすくなります。ただし、製造業では生産量当たりの労働コストが逆に上昇しました。",
+          "what": "米労働統計局は、農業を除く企業部門で、労働時間当たりにどれだけの生産があったかを示す推計値を改定しました。生産量は物価の変動を除いて計算しています。生産性の伸びが上方修正された主な理由は、労働時間の増加ではなく、生産量の上方修正でした。時間当たりの労働報酬は増えましたが、時間当たりの生産量の伸びがそれを上回ったため、単位労働コストは前期比で低下しました。ただし、前年同期よりは高く、製造業では前期比でも上昇しました。",
+          "why": "従業員が同じ時間でより多く生産できれば、企業は時間当たりの賃金を引き上げても、商品やサービス当たりの人件費を増やさずに済む場合があります。その分、利益率を維持したり、値上げを抑えたり、賃金を引き上げたりする余地が生まれます。家計がどのような形で影響を受けるかは、競争や需要の状況によります。製造業の数字が重要なのは、労働コストが上がっているメーカーには、企業部門全体と同じような余裕がない可能性があるためです。",
+          "uncertainty": "四半期の変化率は年率換算されています。これは、その四半期と同じペースが続くと仮定した場合の伸び率や低下率を表したものです。この発表は、そのペースが続くことを示すものでも、家計が実際に支払う価格を測ったものでもありません。",
+          "watch": "次回の労働生産性と労働報酬の発表に加え、消費者物価と製造業の労働コストが同じ方向に動くかが注目点です。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "四半期売上高"
+              "label": "非農業部門の労働生産性上昇率（改定値、年率換算）"
             },
             {
               "id": "m2",
-              "label": "四半期純利益"
+              "label": "非農業部門の労働生産性上昇率（速報値、年率換算）"
             },
             {
               "id": "m3",
-              "label": "四半期の純新規契約額"
+              "label": "非農業部門の単位労働コスト変化率（年率換算）"
             },
             {
               "id": "m4",
-              "label": "四半期の住宅在庫評価損（税引前）"
+              "label": "非農業部門の単位労働コスト変化率（前年同期比）"
             },
             {
               "id": "m5",
-              "label": "通期の営業キャッシュフロー"
+              "label": "製造業の単位労働コスト変化率（年率換算）"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "高級住宅メーカー、売上高は増加も新規契約は減少",
+          "summary": "トール・ブラザーズの四半期決算では、前年同期に比べて売上高が増えた一方、純利益と住宅の新規契約件数は減りました。",
+          "impact": "引き渡し済みの住宅による売上高が増える一方で、新規契約は減っています。今後の四半期に同社が見込める需要は弱まる可能性があります。",
+          "what": "トール・ブラザーズは、高級住宅を中心に建設・販売する企業です。引き渡した住宅の件数はやや減りましたが、売上高は増えました。住宅販売の売上総利益率が低下し、棚卸資産の評価損が増えたことが、増収でも利益が増えなかった理由の一部です。新規契約は減り、引き渡しを控える住宅の契約総額も減少しました。経営陣は通期の営業キャッシュフローを公表しましたが、これは今回の決算対象となった四半期だけの数字ではありません。",
+          "why": "住宅メーカーは通常、売買の決済が済んだ時点で売上を計上します。そのため、売上高には、買い手が契約を決めてから時間がたった取引も反映されます。新規契約は足元の需要をより早く映しますが、引き渡しまで進むとは限りません。住宅価格が変わらなくても、住宅ローン金利が上がれば、毎月の返済額は増えます。買い手が購入をためらうと、住宅メーカーはローンの負担を軽くする優遇策を設けたり、建設のペースを落としたりすることがあり、利益率や下請け業者の仕事量にも影響します。",
+          "uncertainty": "引き渡した住宅の内訳が変わるだけでも、需要そのものに変化がなくても、販売価格や利益率は動きます。また、同社は高級住宅が中心なので、この決算だけでは、手頃な価格帯の住宅を買う層や全米の住宅市場の動きは判断しにくいです。",
+          "watch": "受注状況が安定するかを見るうえでは、住宅ローン金利に加え、新規契約、契約のキャンセル、購入優遇策、売上総利益率が注目点です。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "四半期の総売上高"
+            },
+            {
+              "id": "m2",
+              "label": "四半期の純利益"
+            },
+            {
+              "id": "m3",
+              "label": "四半期の住宅新規契約件数（キャンセル差し引き後）"
+            },
+            {
+              "id": "m4",
+              "label": "四半期の住宅販売売上総利益率（公表値）"
+            },
+            {
+              "id": "m5",
+              "label": "通期の営業キャッシュフロー（丸め後）"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "中国、家計の需要と雇用を政策の柱に",
-          "summary": "中国共産党の政治局は、内需と雇用を優先し、より積極的な財政政策と適度に緩和的な金融政策を進める方針を示しました。",
-          "impact": "中国本土の上場企業にとって今後の焦点は、この方針が消費の拡大や資金調達のしやすさにつながるかどうかです。",
-          "what": "公式発表では、消費の拡大、投資と不動産市場の安定、資本市場の安定を保つ仕組みの改善を求めています。これは政策の優先事項を示したもので、予算の配分や融資を決めたわけでも、資金の支出実績を示したわけでもありません。家計が使えるお金を増やす政策と、主に企業がお金を借りやすくする政策とでは効果の出方が異なるため、具体策が重要です。",
-          "why": "雇用や所得を支える政策は、家計が安心してお金を使いやすくなることにつながり、小売企業やその取引先にも影響します。融資を受けやすくなれば、企業は借り換えや投資をしやすくなりますが、それだけで顧客が増えるわけではありません。住宅取引が安定すれば、不動産開発会社の代金回収が進み、資材やサービスを供給する企業への需要も改善する可能性があります。株式市場を安定させる仕組みは、これらとは別の課題に対応するものです。株式の売買のしやすさに影響しても、上場企業の利益がすぐに改善するとは限りません。",
-          "uncertainty": "公式発表には、資金の規模、支援の対象、実施時期が示されていません。どこが最も恩恵を受けるかを判断するにはまだ早い段階です。",
-          "watch": "予算や中央銀行の発表に続き、小売売上高、採用、融資の利用状況、住宅取引にどのような変化が表れるかが焦点です。",
+          "title": "中国、内需と市場を支える政策の方向性を示す",
+          "summary": "中国指導部は、より積極的な財政政策、適度に緩和的な金融政策、資本市場を安定させる仕組みの強化を打ち出しました。",
+          "impact": "これらの政策は需要を支え、資金調達をしやすくする可能性があります。ただし、国内企業にとっては、誰がどのような形で支援を受けられるのかが重要です。",
+          "what": "中国共産党中央政治局の会議後の発表では、内需と雇用が経済政策の優先課題に挙げられました。消費を拡大し、投資の低迷に歯止めをかけ、不動産市場を安定させる方針が示されました。資本市場の安定を支える仕組みの改善も盛り込まれました。この発表は政策の方向性を示すもので、成立した予算や政策金利の決定、新たな株式買い入れ策を発表したものではありません。",
+          "why": "財政支援は、政府が支出する分野や、支援を受けた家計の消費を通じて、需要を押し上げる可能性があります。金融緩和で借り換えや新規借り入れの負担が軽くなっても、新たな支出につながるには、金融機関に貸す意欲があり、借り手にも借りる意欲があることが必要です。不動産市場の安定が重要なのは、先行きへの不安が強いと、住宅購入を検討する家計や、工事の完了を目指す不動産開発会社が支出を控えることがあるためです。資本市場の安定策は市場の混乱を抑えられますが、上場企業の利益を直接改善するものではありません。",
+          "uncertainty": "発表では、支援に充てる金額や対象となる条件、実施時期は示されていません。すでに借り入れがある人や企業への支援は、家計が新たに使えるお金を増やす施策とは、支出への影響が異なる可能性があります。",
+          "watch": "今後公表される予算措置、中央銀行の資金供給などのオペレーション、不動産や証券に関する具体的な規則と、それらの施策に対する小売売上高、借り入れ需要、住宅取引の動きが注目点です。",
           "metricLabels": []
-        },
-        {
-          "id": "f5",
-          "title": "米国の消費者信用、リボルビング残高が減り伸び鈍化",
-          "summary": "分割返済型の借り入れは増えましたが、リボルビング信用の残高は減少し、消費者信用全体の伸びは鈍りました。",
-          "impact": "借り入れの種類によって増減の方向が異なるため、小売企業や金融機関にとっては、全体の伸び率だけでは見えない動きがわかります。",
-          "what": "米連邦準備制度理事会の発表は、個人向け信用の大半を対象としていますが、不動産を担保にした融資は含みません。リボルビング信用には、クレジットカードなど、利用枠の範囲で繰り返し借りられる商品の残高が含まれます。非リボルビング信用には、自動車ローンや教育ローンなどが含まれます。公表された伸び率は季節調整済みの年率換算値です。月ごとの動きが続いたと仮定した場合のペースを示すもので、実際の年間の変化を示すものではありません。",
-          "why": "カード残高は、家計がカードで支払った額と返済した額で変わります。残高の減少は、支出が減ったことだけでなく、返済が増えたこと、カード利用が減ったこと、信用を利用できる条件が変わったことなどを反映している可能性があります。分割ローンを使った購入や返済はカードとは異なる動きをするため、カード残高が減っていても、分割返済型の借り入れ残高は増え得ます。金融機関にとって残高は利息収入を生む貸し出しの規模に関わりますが、それだけでは家計が返済を続けられるかどうかはほとんどわかりません。",
-          "uncertainty": "直近の数値は速報値です。発表の主要指標では、新規の借り入れと返済の動きは分けて示されておらず、銀行が融資基準を厳しくしたかどうかもわかりません。",
-          "watch": "次回の発表で数値が改定されるか、また、信用残高の増減が消費支出や新規融資、返済延滞の動きとどう重なるかが焦点です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "消費者信用残高全体の前月比（年率換算）"
-            },
-            {
-              "id": "m2",
-              "label": "リボルビング信用残高の前月比（年率換算）"
-            },
-            {
-              "id": "m3",
-              "label": "非リボルビング信用残高の前月比（年率換算）"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "中国の外貨準備、ドル換算で減少",
-          "summary": "中国の外貨準備高はドル換算で減少しました。外国為替当局は、為替レートによる換算額の変化と、資産価格の変動を要因に挙げました。",
-          "impact": "公表残高が減っただけでは、資本逃避が起きたとも、当局が人民元を下支えするために外貨を売ったとも判断できません。",
-          "what": "中国国家外貨管理局は、月末の外貨準備高が減少したと発表しました。同局によると、ドルは複数の通貨をまとめた指標に対して上昇し、主要な金融資産の価格はまちまちでした。外貨準備高は保有資産の残高をドルで表したもので、その月に国境を越えて移動した資金の額を示すものではありません。",
-          "why": "ドル以外の通貨で保有する資産は、ドルが上昇すると、売却していなくても報告日時点のドル換算額が減ることがあります。資産そのものの市場価格が変わっても、残高の合計は動きます。この違いは、取引先に外貨で支払う輸入企業や、海外で受け取った代金を換金する輸出企業にとって重要です。為替レートはこうした企業のコストや利益率に影響しますが、外貨準備高の増減だけでは、為替がなぜ動いたのか、当局がどう対応したのかは説明できません。",
-          "uncertainty": "今回の変動のうち、資産の評価額の変化と実際の取引がそれぞれどの程度を占めたかは公表されていません。そのため、当局による為替介入の有無や規模は判断できません。",
-          "watch": "資金の流れを判断するうえでは、次回の外貨準備高と、為替レートの動きや公表される国境を越えた支払い・決済のデータとの比較が焦点です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "月末の外貨準備高"
-            },
-            {
-              "id": "m2",
-              "label": "外貨準備高の前月からの増減"
-            }
-          ]
-        }
-      ]
-    },
-    "pt": {
-      "status": "Esta edição aborda acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação: os relatórios recentes de empresas são apresentados para ajudar a entender o contexto.",
-      "marketSummary": {
-        "us": "Os índices acompanhados caíram em seus pregões mais recentes com dados verificados. As cotações de fechamento se referem às datas indicadas, não às negociações atuais.",
-        "cn": "Não foi possível verificar alguns dados de fechamento. Cada índice com dados disponíveis mantém a data do pregão a que eles se referem."
-      },
-      "stories": [
-        {
-          "id": "f1",
-          "title": "Construtora de imóveis de luxo registra aumento nas vendas, mas queda no lucro",
-          "summary": "A receita trimestral cresceu, mas o lucro caiu com a redução da margem nas vendas de imóveis e o aumento das baixas no valor dos estoques.",
-          "impact": "A queda nos novos contratos sugere que há menos receita encaminhada para entregas futuras, embora as vendas já concluídas tenham se mantido firmes.",
-          "what": "A Toll Brothers constrói e vende imóveis de luxo e desenvolve empreendimentos residenciais. No trimestre fiscal, houve um contraste entre os imóveis entregues e os novos contratos que os compradores se dispuseram a assinar. A receita com a venda de imóveis cresceu em relação ao trimestre comparável, mas o valor líquido dos contratos assinados caiu. A margem nas vendas de imóveis diminuiu até na medida ajustada da empresa, que exclui juros e baixas no valor dos estoques. O relatório divulga o fluxo de caixa operacional do exercício fiscal, não o do trimestre.",
-          "why": "Um imóvel entregue agora pode ter sido encomendado bem antes das mudanças recentes nos juros do financiamento imobiliário ou na confiança dos compradores. Por isso, os novos contratos dão um sinal mais antecipado das vendas que podem ser concluídas adiante, embora alguns compradores possam cancelar. Uma baixa reduz o valor contábil do estoque e diminui o lucro, mas não representa, por si só, uma saída de caixa no momento em que é registrada. O dinheiro pode ter sido gasto antes, na compra de terrenos ou na construção.",
-          "uncertainty": "A administração citou juros mais altos no financiamento imobiliário e outras pressões sobre a demanda, mas o relatório não separa o efeito de cada fator. Os compradores de imóveis de luxo não representam todo o mercado imobiliário.",
-          "watch": "Acompanhe os pedidos líquidos, os cancelamentos, os incentivos oferecidos aos compradores e a demonstração dos fluxos de caixa para ver se a queda nos novos contratos começa a afetar as vendas concluídas e a geração de caixa.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Receita total do trimestre fiscal"
-            },
-            {
-              "id": "m2",
-              "label": "Lucro líquido do trimestre fiscal"
-            },
-            {
-              "id": "m3",
-              "label": "Valor líquido dos contratos assinados no trimestre fiscal"
-            },
-            {
-              "id": "m4",
-              "label": "Baixas no valor dos estoques de imóveis antes dos impostos no trimestre fiscal"
-            },
-            {
-              "id": "m5",
-              "label": "Fluxo de caixa operacional do exercício fiscal completo"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "China coloca o consumo das famílias e o emprego no centro da agenda econômica",
-          "summary": "O Politburo defendeu uma política fiscal mais ativa e uma política monetária moderadamente expansionista, com prioridade para a demanda interna e o emprego.",
-          "impact": "Para as empresas listadas na China continental, o que importa agora é saber se essa orientação vai se traduzir em mais gastos dos clientes ou em maior facilidade de financiamento.",
-          "what": "O comunicado oficial defende o fortalecimento do consumo, a estabilização dos investimentos e do setor imobiliário e o aperfeiçoamento do mecanismo para manter a estabilidade dos mercados de capitais. O texto apresenta prioridades: não define verbas no orçamento, não decide sobre a concessão de crédito nem informa que houve liberação de recursos. Os detalhes importam porque medidas que aumentam o poder de compra das famílias funcionam de modo diferente das que buscam principalmente facilitar o acesso das empresas ao crédito.",
-          "why": "O apoio ao emprego e à renda pode deixar as famílias mais seguras para gastar, o que importa para o varejo e seus fornecedores. O acesso mais fácil ao crédito pode ajudar as empresas a refinanciar dívidas ou a investir, mas não gera clientes por si só. No setor imobiliário, transações mais estáveis podem ajudar as incorporadoras a receber pagamentos e sustentar a demanda por produtos e serviços de seus fornecedores. Um mecanismo de estabilização da bolsa trata de outro problema: pode afetar a facilidade de comprar e vender ações sem melhorar de imediato os lucros das empresas listadas.",
-          "uncertainty": "O comunicado não especifica o volume de recursos, quem poderá recebê-los nem o cronograma de implementação. Por isso, ainda é cedo para avaliar quem mais se beneficiaria.",
-          "watch": "Acompanhe os anúncios sobre o orçamento e os comunicados do banco central. Depois, compare as medidas anunciadas com os dados de vendas no varejo, contratações, uso do crédito e transações imobiliárias para avaliar seus efeitos.",
-          "metricLabels": []
-        },
-        {
-          "id": "f5",
-          "title": "Crédito ao consumidor nos Estados Unidos cresce mais devagar com queda no saldo do crédito rotativo",
-          "summary": "O crédito ao consumidor cresceu em ritmo mais lento: o saldo dos empréstimos parcelados subiu, enquanto o do crédito rotativo caiu.",
-          "impact": "Para varejistas e instituições financeiras, o dado geral não conta toda a história, pois as modalidades de crédito seguiram direções opostas.",
-          "what": "O relatório do Federal Reserve abrange a maior parte do crédito concedido a pessoas físicas, mas exclui empréstimos com garantia imobiliária. O crédito rotativo inclui saldos de produtos como cartões de crédito, enquanto o crédito não rotativo inclui financiamentos de veículos e empréstimos estudantis. As taxas de crescimento divulgadas têm ajuste sazonal e são anualizadas: mostram a que ritmo o saldo mudaria se a variação mensal se mantivesse, e não o que de fato ocorreu ao longo do ano.",
-          "why": "O saldo dos cartões reflete tanto o que as famílias gastam no cartão quanto o que pagam da dívida. Uma queda pode refletir mais pagamentos, menor uso dos cartões ou mudanças na oferta de crédito, e não necessariamente uma redução dos gastos. O saldo do crédito parcelado pode subir ao mesmo tempo, pois as compras financiadas nessa modalidade e os calendários de pagamento seguem padrões diferentes. Para quem concede crédito, os saldos afetam o volume de empréstimos que pode gerar juros, mas, por si só, dizem pouco sobre a capacidade das famílias de manter os pagamentos em dia.",
-          "uncertainty": "O dado mais recente é preliminar. O dado principal do relatório não distingue as novas concessões de crédito dos pagamentos feitos pelos consumidores, nem permite concluir se os bancos tornaram mais rigorosos os critérios de concessão.",
-          "watch": "Confira se o próximo relatório traz revisões e compare a evolução dos saldos de crédito com os dados de gastos, novas concessões de crédito e inadimplência.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Variação mensal anualizada do crédito total ao consumidor"
-            },
-            {
-              "id": "m2",
-              "label": "Variação mensal anualizada do crédito rotativo"
-            },
-            {
-              "id": "m3",
-              "label": "Variação mensal anualizada do crédito não rotativo"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "China informa queda no valor das reservas internacionais em dólares",
-          "summary": "As reservas internacionais da China caíram em dólares. A autoridade cambial citou os efeitos da conversão de moedas e das oscilações nos preços dos ativos.",
-          "impact": "Um saldo menor, por si só, não comprova fuga de capitais nem vendas de reservas pelas autoridades para sustentar o yuan.",
-          "what": "A Administração Estatal de Câmbio informou que o saldo das reservas caiu no fechamento do mês. O órgão observou que o dólar se valorizou em relação a uma cesta de moedas e que os preços dos principais ativos financeiros seguiram direções diferentes. O saldo das reservas representa o valor dos ativos mantidos, expresso em dólares, e não o volume de dinheiro que entrou ou saiu do país durante o mês.",
-          "why": "Quando um ativo é mantido em outra moeda, um dólar mais forte pode fazer com que ele valha menos em dólares na data de referência, mesmo sem que seja vendido. Mudanças no valor de mercado dos ativos também podem alterar o total. Essa diferença importa para importadores que pagam fornecedores em moeda estrangeira e para exportadores que convertem receitas obtidas no exterior. Seus custos e margens reagem às taxas de câmbio, mas o saldo divulgado das reservas, por si só, não explica por que essas taxas mudaram nem como as autoridades reagiram.",
-          "uncertainty": "O comunicado não informa quanto da mudança veio de variações no valor dos ativos e quanto veio de transações. Por isso, não permite concluir se houve intervenção oficial nem qual teria sido seu tamanho.",
-          "watch": "Compare a próxima divulgação das reservas com os movimentos do câmbio e com os dados publicados sobre pagamentos ou liquidações internacionais antes de tirar conclusões sobre os fluxos de dinheiro.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Reservas internacionais no fim do mês"
-            },
-            {
-              "id": "m2",
-              "label": "Variação mensal das reservas internacionais"
-            }
-          ]
         }
       ]
     },
     "zh-TW": {
-      "status": "本期涵蓋美國與中國的財經動態。請留意各篇的發布日期；近期公司財報用於解說背景。",
+      "status": "本期涵蓋美國與中國的最新發展。請留意各篇的發布日期；近期公司財報在本期用作背景解說。",
       "marketSummary": {
-        "us": "追蹤的指數在各自最近可核實的交易日均收跌。標有日期的收盤資料只反映當日交易，不代表目前行情。",
-        "cn": "部分收盤資料無法核實。可提供收盤資料的指數均保留各自的交易日期。"
+        "us": "追蹤的指數在各自最新確認的交易日均收跌。標示日期的收盤數據反映的是當日行情，而非即時走勢。",
+        "cn": "追蹤的指數在各自最新確認的交易日均收漲。標示日期的收盤數據反映的是當日行情，而非即時走勢。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "豪宅建商營收上升，獲利下滑",
-          "summary": "單季營收增加，但房屋銷售利潤率下滑，房屋存貨跌價損失增加，導致獲利下降。",
-          "impact": "已完成交屋的銷售表現仍有支撐，但新簽約走弱，顯示未來交屋可望認列的營收減少。",
-          "what": "Toll Brothers 興建及銷售豪宅，也開發住宅社區。這個會計季度，已交屋的銷售表現與買家新簽約的情況呈現反差。房屋銷售營收較去年同期增加，但淨簽約金額下滑。即使按公司排除利息及存貨跌價損失後的調整口徑計算，房屋銷售利潤率仍然下滑。財報公布的是整個會計年度的營業活動現金流量，而非當季數據。",
-          "why": "現在交屋的房子，可能早在近期房貸利率或買家信心變動之前就已簽約。因此，新簽約更能提早反映未來可能完成的交易，不過部分買家仍可能解約。認列存貨跌價損失會降低存貨的帳面價值與獲利，但認列當下不會因此付出現金。相關現金可能早已用來購地或施工。",
-          "uncertainty": "管理層提到房貸利率上升及其他因素抑制需求，但財報未拆解各項因素的影響。豪宅買家也不能代表整體住宅市場。",
-          "watch": "關注淨訂單、解約情況、促銷優惠與現金流量表，看看新簽約走弱是否已影響交屋及公司創造現金的能力。",
+          "title": "美國勞動生產力成長優於初估",
+          "summary": "美國勞工統計局上修非農企業的勞動生產力成長率，並公布當季單位勞動成本下降。",
+          "impact": "生產力成長加快，有助於雇主在不漲價的情況下消化薪酬上升的壓力，但製造業的單位勞動成本卻逆勢上升。",
+          "what": "美國勞工統計局修正了非農企業每工時實質產出的估計；實質產出已扣除物價變動的影響。生產力上修主要是因為產出估計調高，而非工時增加。每工時薪酬雖然上升，但每工時產出成長更快，因此當季單位勞動成本較前季下降。不過，這項成本仍高於去年同期，製造業的單位勞動成本也較前季上升。",
+          "why": "如果員工能在相同時間內提高產出，企業就算提高每工時薪酬，賣出的每件商品或每項服務也不一定要負擔更高的勞動成本。企業因此有空間維持利潤率、抑制漲價或提高薪酬。家庭實際感受到哪種變化，要看市場競爭和需求。製造業的數據值得留意，因為勞動成本上升的製造商，可能不像整體企業部門那樣有調整空間。",
+          "uncertainty": "季度變動率已換算成年率，也就是用當季的變動速度推算，若這個速度持續下去，全年會有多大變化。這份報告並未證明這個速度會持續，也沒有衡量家庭實際支付的價格。",
+          "watch": "留意下次公布的生產力與薪酬數據，以及消費者物價和製造業成本是否朝相同方向變動。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "會計季度總營收"
+              "label": "非農勞動生產力成長率（修正值，年化）"
             },
             {
               "id": "m2",
-              "label": "會計季度淨利"
+              "label": "非農勞動生產力成長率（初估值，年化）"
             },
             {
               "id": "m3",
-              "label": "會計季度淨簽約金額"
+              "label": "非農單位勞動成本變動率（年化）"
             },
             {
               "id": "m4",
-              "label": "會計季度稅前房屋存貨跌價損失"
+              "label": "非農單位勞動成本年增率"
             },
             {
               "id": "m5",
-              "label": "全會計年度營業活動現金流量"
+              "label": "製造業單位勞動成本變動率（年化）"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "title": "高端住宅建商營收上升，新簽約減少",
+          "summary": "Toll Brothers 公布的季度營收高於去年同期，但淨利和新簽住宅合約數均低於去年同期。",
+          "impact": "已完成的交易與新簽約呈現不同走勢，顯示未來幾季可望轉為交屋的訂單可能減少。",
+          "what": "Toll Brothers 興建並銷售住宅，主攻高端市場。公司交屋戶數略減，營收卻上升。住宅銷售毛利率下滑，存貨跌價損失增加，部分解釋了為何營收增加卻未帶動淨利上升。新簽約表現轉弱，待交屋住宅的合約金額也下降。管理層公布的是全會計年度的營業活動現金流量，並非財報所涵蓋季度產生的現金流量。",
+          "why": "建商通常在完成房屋交易時認列營收，因此當季營收可能反映買家數月前做的決定。新簽合約更能即時反映需求，但簽約不代表最後一定會交屋。即使房價不變，房貸利率上升也會增加每月還款金額。如果買家觀望，建商可能提供貸款優惠或放慢施工進度，進而影響利潤率和分包商能接到的工程量。",
+          "uncertainty": "即使實際需求沒有改變，交屋的房型與價位組合也可能影響售價和利潤率。這家建商以高端市場為主，因此其業績能反映的入門住宅買家或全國房市情況有限。",
+          "watch": "把新簽約、解約、促銷優惠和毛利率與房貸利率放在一起觀察，看看待交屋訂單是否回穩。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "季度總營收"
+            },
+            {
+              "id": "m2",
+              "label": "季度淨利"
+            },
+            {
+              "id": "m3",
+              "label": "季度住宅淨簽約戶數"
+            },
+            {
+              "id": "m4",
+              "label": "季度住宅銷售毛利率（公司公布值）"
+            },
+            {
+              "id": "m5",
+              "label": "全會計年度營業活動現金流量（約數）"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "中國將家庭消費需求與就業列為政策重點",
-          "summary": "中共中央政治局提出採取更積極的財政政策與適度寬鬆的貨幣政策，並優先擴大內需、穩定就業。",
-          "impact": "對在中國大陸上市的企業來說，接下來的重點是這些政策方向能否帶動顧客增加支出，或讓企業更容易取得資金。",
-          "what": "官方會議通稿提出提振消費、穩定投資與房地產市場，並完善維持資本市場穩定的機制。通稿說明的是政策重點，不是預算分配、放款決定或資金已撥付的紀錄。具體做法很重要：直接提高家庭可用於消費的金額，與主要讓企業更容易取得貸款，會透過不同方式影響經濟。",
-          "why": "支持就業與所得，有助於家庭更有餘裕消費，這對零售商與供應商都很重要。放寬信貸有助於企業再融資或投資，但不會因此就有更多顧客。房市交易若更穩定，建商可能更容易收回款項，建商供應商也可能接到更多需求。股市穩定機制要處理的則是不同的問題：它可能影響市場流動性，卻不會立刻改善上市公司的獲利。",
-          "uncertainty": "通稿未交代資金規模、適用對象或實施時程，目前還太早判斷誰最可能受益。",
-          "watch": "留意預算與央行公告，再對照零售銷售、企業招募、信貸使用情況及房市交易，觀察政策是否見效。",
+          "title": "中國確立擴大內需與穩定市場的政策方向",
+          "summary": "中國領導層提出採取更積極的財政政策和適度寬鬆的貨幣政策，並強化穩定資本市場的機制。",
+          "impact": "這些政策搭配起來，可能支撐需求並改善融資條件，但中國境內企業仍需要知道誰能獲得支持，以及支持會以什麼方式提供。",
+          "what": "中共中央政治局的會議通稿將內需和就業列為經濟工作的重點，提出擴大消費、扭轉投資疲弱的情況，並穩定房地產市場。通稿也提出完善維持資本市場平穩運作的機制。這些內容說明的是政策方向，並非已通過的預算、利率決策或新的股票收購計畫。",
+          "why": "政府支出或對家庭提供援助，可以帶動相關需求。貨幣環境較寬鬆時，轉貸或申辦新貸款的成本可能降低，但放款方願意放款、借款方也有意願借款，才會帶動新增支出。房市穩定之所以重要，是因為信心不足時，考慮買房的家庭和設法完工的開發商都可能縮減支出。穩定市場可以減少市場失序，但不會直接改善上市公司的獲利。",
+          "uncertainty": "通稿未說明資金規模、適用資格或實施日期。針對已有債務的借款人提供支持，與直接增加家庭購買力的措施，對支出的影響可能不同。",
+          "watch": "留意後續公布的預算措施、央行操作，以及房地產或證券市場的具體規定，再對照零售銷售、信貸需求和住宅交易的變化。",
           "metricLabels": []
-        },
+        }
+      ]
+    },
+    "pt": {
+      "status": "Esta edição cobre acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação: os resultados recentes das empresas são apresentados para ajudar a entender o contexto.",
+      "marketSummary": {
+        "us": "Os índices acompanhados nos Estados Unidos caíram nos pregões mais recentes com dados verificados. As cotações de fechamento se referem às datas indicadas e não mostram como o mercado está agora.",
+        "cn": "Os índices acompanhados na China subiram nos pregões mais recentes com dados verificados. As cotações de fechamento se referem às datas indicadas e não mostram como o mercado está agora."
+      },
+      "stories": [
         {
-          "id": "f5",
-          "title": "美國消費信貸成長放緩，循環信貸餘額下降",
-          "summary": "消費信貸成長放緩，分期型借款增加，循環信貸則下降。",
-          "impact": "各類借款走勢相反，對零售商與放款機構來說，分開看比只看整體數據更能掌握變化。",
-          "what": "美國聯準會公布的資料涵蓋大部分提供給個人的信貸，但不包括以不動產作為擔保的貸款。循環信貸包含信用卡等產品的未償餘額，非循環信貸則包含車貸與就學貸款。公布的成長率已經過季節調整並換算為年率，反映的是當月變動所代表的速度，而不是全年實際發生的變動。",
-          "why": "信用卡餘額同時受家庭刷卡金額與還款金額影響。餘額下降可能是因為還款增加、刷卡減少，或取得信貸的難易程度有所變化，不能只用消費下滑來解釋。分期借款餘額仍可能上升，因為透過分期貸款購物的情況與還款時程，都和循環信貸不同。對放款機構來說，餘額影響能帶來利息收入的貸款規模，但光看餘額，很難判斷家庭能否按時還款。",
-          "uncertainty": "最新數據是初值。公布的整體數據未區分新增借款與還款行為的影響，也無法確認銀行是否收緊放款標準。",
-          "watch": "留意下次公布時有無修正，並將信貸餘額走勢與消費支出、新增放款及逾期還款報告對照。",
+          "id": "f1",
+          "title": "Produtividade nos Estados Unidos cresceu mais do que indicava a estimativa inicial",
+          "summary": "O órgão de estatísticas do trabalho dos Estados Unidos revisou para cima a produtividade das empresas fora do setor agrícola e informou que o custo da mão de obra por unidade produzida caiu no trimestre.",
+          "impact": "O crescimento mais rápido da produtividade pode ajudar as empresas a absorver aumentos salariais sem subir os preços, mas os dados da indústria apontam na direção oposta.",
+          "what": "O órgão de estatísticas do trabalho dos Estados Unidos revisou sua estimativa de quanto as empresas fora do setor agrícola produziram por hora trabalhada, descontada a inflação. O resultado melhor veio principalmente de uma revisão para cima da produção, não de um aumento das horas trabalhadas. A remuneração por hora subiu, mas a produção por hora cresceu mais depressa, o que reduziu o custo da mão de obra por unidade produzida no trimestre. Esse custo ainda estava acima do registrado no mesmo trimestre do ano anterior e, na indústria de transformação, subiu no trimestre.",
+          "why": "Se os funcionários produzem mais no mesmo tempo, a empresa pode pagar mais por hora sem necessariamente gastar mais com mão de obra por produto ou serviço vendido. Isso dá às empresas margem para preservar a rentabilidade, conter os preços ou aumentar os salários. O efeito que chega às famílias depende da concorrência e da demanda. Os dados da indústria importam porque uma fábrica com custos de mão de obra em alta pode ter menos margem de manobra do que as empresas em geral.",
+          "uncertainty": "As taxas trimestrais são anualizadas: mostram qual seria o ritmo anual se o ritmo do trimestre se mantivesse. O relatório não confirma que esse ritmo vai continuar nem mede os preços que as famílias de fato pagam.",
+          "watch": "Acompanhe os próximos dados de produtividade e remuneração e observe se os preços ao consumidor e os custos da indústria seguem na mesma direção.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "消費信貸總額月變動率（年率）"
+              "label": "Crescimento revisado da produtividade fora do setor agrícola, em taxa anualizada"
             },
             {
               "id": "m2",
-              "label": "循環信貸月變動率（年率）"
+              "label": "Crescimento preliminar da produtividade fora do setor agrícola, em taxa anualizada"
             },
             {
               "id": "m3",
-              "label": "非循環信貸月變動率（年率）"
+              "label": "Variação do custo unitário da mão de obra fora do setor agrícola, em taxa anualizada"
+            },
+            {
+              "id": "m4",
+              "label": "Variação do custo unitário da mão de obra fora do setor agrícola ante o mesmo trimestre do ano anterior"
+            },
+            {
+              "id": "m5",
+              "label": "Variação do custo unitário da mão de obra na indústria de transformação, em taxa anualizada"
             }
           ]
         },
         {
-          "id": "f6",
-          "title": "中國公布的外匯存底以美元計價下滑",
-          "summary": "中國外匯存底以美元計價下降，外匯主管機關提到匯率換算與資產價格變動。",
-          "impact": "光看公布的餘額下降，無法確認有資金外逃，也不能認定官方曾賣出外匯以支撐人民幣。",
-          "what": "中國國家外匯管理局公布的月底外匯存底餘額下降。該局指出，美元相對於一籃子貨幣走強，主要金融資產的價格則漲跌互見。外匯存底是以美元表示的資產總額，不是當月跨境資金流動的金額。",
-          "why": "如果資產以其他貨幣持有，美元走強時，即使沒有賣出資產，在統計日換算成美元的價值也可能下降。資產本身市價變動也會影響總額。對以外幣支付貨款的進口商，以及需要兌換海外收入的出口商來說，這個差別很重要：匯率會影響成本與利潤率，但光看外匯存底總額，無法解釋匯率為何變動，也無法得知主管機關如何因應。",
-          "uncertainty": "公告未說明餘額變動有多少來自資產估值、有多少來自交易，因此無法確認官方是否干預，也無法判斷可能的干預規模。",
-          "watch": "判斷資金流向前，可把下次公布的外匯存底與匯率走勢，以及已公布的跨境收付或結算資料對照。",
+          "id": "f3",
+          "title": "Receita de construtora de imóveis de luxo sobe, mas novos contratos perdem ritmo",
+          "summary": "A Toll Brothers informou que a receita do trimestre cresceu, mas o lucro caiu e houve menos contratos de compra de imóveis novos do que no mesmo trimestre do ano anterior.",
+          "impact": "A diferença entre as vendas concluídas e os novos contratos sugere que a construtora pode ter menos demanda nos próximos trimestres.",
+          "what": "A Toll Brothers constrói e vende imóveis residenciais, com foco no mercado de luxo. A receita subiu mesmo com a entrega de um volume ligeiramente menor de imóveis. A margem bruta das vendas de imóveis caiu, e as perdas contábeis por redução do valor dos estoques aumentaram. Isso ajuda a explicar por que o aumento da receita não se traduziu em mais lucro. Os novos contratos perderam força, e o valor dos imóveis ainda não entregues caiu. A direção divulgou o fluxo de caixa operacional do exercício fiscal completo, e não o caixa gerado no trimestre em questão.",
+          "why": "Em geral, a construtora registra a venda quando a compra é concluída. Por isso, a receita pode refletir decisões que os compradores tomaram meses antes. Os contratos recém-assinados dão um sinal mais atual da demanda, mas não garantem que o imóvel será entregue. Juros mais altos no financiamento habitacional elevam as prestações mensais mesmo quando o preço do imóvel não muda. Se os compradores hesitarem, as construtoras podem oferecer condições de financiamento mais vantajosas ou reduzir o ritmo das obras. Isso pode afetar tanto as margens quanto o volume de trabalho das empresas subcontratadas.",
+          "uncertainty": "O perfil dos imóveis entregues pode alterar os preços de venda e as margens mesmo sem mudança na demanda. Como a construtora atua principalmente no segmento de luxo, seus resultados dizem pouco sobre quem procura imóveis mais acessíveis ou sobre o mercado imobiliário do país como um todo.",
+          "watch": "Acompanhe os novos contratos, os cancelamentos, os incentivos e as margens brutas, além dos juros do financiamento habitacional, para ver se a carteira de pedidos se estabiliza.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "月底外匯存底"
+              "label": "Receita total do trimestre"
             },
             {
               "id": "m2",
-              "label": "外匯存底月變動"
+              "label": "Lucro líquido do trimestre"
+            },
+            {
+              "id": "m3",
+              "label": "Contratos líquidos de venda de imóveis no trimestre"
+            },
+            {
+              "id": "m4",
+              "label": "Margem bruta divulgada das vendas de imóveis no trimestre"
+            },
+            {
+              "id": "m5",
+              "label": "Fluxo de caixa operacional do exercício fiscal completo, valor arredondado"
             }
           ]
+        },
+        {
+          "id": "f4",
+          "title": "China traça diretrizes para a demanda interna e os mercados",
+          "summary": "A liderança chinesa defendeu uma política fiscal mais ativa, uma política monetária moderadamente expansionista e mecanismos mais fortes para estabilizar os mercados de capitais.",
+          "impact": "A combinação de políticas pode sustentar a demanda e facilitar o financiamento, mas as empresas que atuam no país precisam saber quem receberá apoio e como ele será oferecido.",
+          "what": "O comunicado do Politburo colocou a demanda interna e o emprego entre as prioridades econômicas. Defendeu ampliar o consumo, frear a fraqueza dos investimentos e estabilizar o mercado imobiliário. Também propôs aperfeiçoar os mecanismos que ajudam a manter o funcionamento ordenado dos mercados de capitais. O comunicado indica a direção pretendida para a política econômica: não é um orçamento aprovado, uma decisão sobre juros nem um novo programa de compra de ações.",
+          "why": "Medidas fiscais podem estimular a demanda nos setores em que o governo gasta ou entre as famílias que recebem ajuda. Condições monetárias mais flexíveis podem baratear novos empréstimos ou o refinanciamento de dívidas. Isso só incentiva novos gastos se houver instituições dispostas a emprestar e pessoas ou empresas interessadas em tomar crédito. A estabilidade do mercado imobiliário importa porque, quando a confiança está baixa, tanto as famílias que avaliam a compra de um imóvel quanto as incorporadoras que tentam concluir seus projetos podem adiar gastos. Estabilizar os mercados pode reduzir turbulências sem melhorar diretamente os lucros das empresas listadas em bolsa.",
+          "uncertainty": "O comunicado não informa o volume de recursos, os critérios para receber apoio nem as datas de implementação. A ajuda voltada a quem já tem dívidas pode afetar os gastos de forma diferente de medidas que aumentem o poder de compra das famílias.",
+          "watch": "Observe as medidas orçamentárias publicadas, as operações do banco central e as regras específicas para o mercado imobiliário ou de valores mobiliários. Depois, compare essas ações com as vendas no varejo, a procura por crédito e as transações de imóveis residenciais.",
+          "metricLabels": []
         }
       ]
     }
