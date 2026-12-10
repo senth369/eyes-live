@@ -1,1122 +1,489 @@
 {
   "schemaVersion": 1,
-  "cutoffAt": "2026-12-10T05:04:02.664Z",
-  "generatedAt": "2026-12-10T05:08:42.434Z",
+  "cutoffAt": "2026-12-10T16:51:19.421Z",
+  "generatedAt": "2026-12-10T17:00:00.177Z",
   "model": "gpt-6.2-sol",
   "sources": [
     {
       "id": "src1",
-      "label": "Associated Press daily US index closes",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca"
-    },
-    {
-      "id": "src2",
-      "label": "FRED broad US equity index closing data",
+      "label": "FRED — broad US equity benchmark daily closes",
       "url": "https://fred.stlouisfed.org/series/SP500"
     },
     {
+      "id": "src2",
+      "label": "FRED — Nasdaq Composite daily closes",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
       "id": "src3",
-      "label": "FRED Nasdaq Composite daily closing data",
-      "url": "https://fred.stlouisfed.org/data/NASDAQCOM"
+      "label": "Investing.com — Shanghai Composite daily closes",
+      "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
     },
     {
       "id": "src4",
-      "label": "Investing.com Shanghai Composite daily closes",
-      "url": "https://cn.investing.com/indices/shanghai-composite-historical-data"
+      "label": "Investing.com — Shanghai–Shenzhen large-cap benchmark daily closes",
+      "url": "https://www.investing.com/indices/csi300-historical-data"
     },
     {
       "id": "src5",
-      "label": "Investing.com mainland large-cap index daily closes",
-      "url": "https://cn.investing.com/indices/csi300-historical-data"
+      "label": "Bureau of Labor Statistics — archived consumer price release",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
     },
     {
       "id": "src6",
-      "label": "Federal Reserve monetary policy statement",
+      "label": "Federal Reserve — policy decision",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
       "id": "src7",
-      "label": "Federal Reserve economic projection tables",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+      "label": "Bank — registered prospectus for targeted share issuance",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717518.PDF"
     },
     {
       "id": "src8",
-      "label": "Quarterly software earnings release filed with the SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+      "label": "Bank — quarterly report and regulatory capital disclosures",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648464.PDF"
     },
     {
       "id": "src9",
-      "label": "Chipmaker quarterly SEC report and contingency disclosures",
+      "label": "Chipmaker — quarterly filing and control disclosures",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     },
     {
       "id": "src10",
-      "label": "Earlier chipmaker earnings release and quarterly cash flow statement",
+      "label": "Chipmaker — earnings release and quarterly cash flow statement",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
     },
     {
       "id": "src11",
-      "label": "National Bureau of Statistics consumer price release",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+      "label": "Software issuer — earnings release and financial statements",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
     },
     {
       "id": "src12",
-      "label": "National Bureau of Statistics industrial price release",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+      "label": "Software issuer — current report furnishing earnings",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
     },
     {
       "id": "src13",
-      "label": "National Bureau of Statistics consumer and industrial price commentary",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html"
+      "label": "Brokerage — notice of securities regulator approval",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225715505.PDF"
     },
     {
       "id": "src14",
-      "label": "CNINFO filing on proposed battery materials stake purchase",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714775.PDF"
+      "label": "Brokerage — quarterly report and cash flow statement",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649370.PDF"
     },
     {
       "id": "src15",
-      "label": "CNINFO filing on signed brokerage parent share transfers",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225716554.PDF"
+      "label": "National Bureau of Statistics — consumer price release",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html"
+    },
+    {
+      "id": "src16",
+      "label": "National Bureau of Statistics — industrial producer price release",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
+    },
+    {
+      "id": "src17",
+      "label": "National Bureau of Statistics — consumer and producer price commentary",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261209_1966047.html"
+    },
+    {
+      "id": "src18",
+      "label": "Chipmaker — late-filing notice with original controls disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+      "id": "src19",
+      "label": "Software issuer — prior-year preceding quarterly filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000107/adbe-20250829.htm"
+    },
+    {
+      "id": "src20",
+      "label": "Bank — issuer notice confirming registration approval",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-10/692B3AD95E-C8101C1CAEB2E1419875C0D536B37417.PDF"
+    },
+    {
+      "id": "src21",
+      "label": "Federal Reserve — personal consumption expenditures inflation",
+      "url": "https://www.federalreserve.gov/economy-at-a-glance-inflation-pce.htm"
+    },
+    {
+      "id": "src22",
+      "label": "Software issuer — current-year preceding quarterly filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm"
     }
   ],
   "markets": [
     {
       "id": "sp500",
-      "sessionDate": null,
-      "close": null,
-      "previousClose": null,
-      "changePercent": null,
-      "sourceIds": []
+      "sessionDate": "2026-12-09",
+      "close": 7258.07,
+      "previousClose": 7257.08,
+      "changePercent": 0.01,
+      "sourceIds": [
+        "src1"
+      ]
     },
     {
       "id": "nasdaq",
-      "sessionDate": null,
-      "close": null,
-      "previousClose": null,
-      "changePercent": null,
-      "sourceIds": []
+      "sessionDate": "2026-12-09",
+      "close": 24063.38,
+      "previousClose": 24026.1,
+      "changePercent": 0.16,
+      "sourceIds": [
+        "src2"
+      ]
     },
     {
       "id": "sse",
-      "sessionDate": "2026-12-09",
-      "close": 3635.07,
-      "previousClose": 3639.59,
-      "changePercent": -0.12,
+      "sessionDate": "2026-12-10",
+      "close": 3652.71,
+      "previousClose": 3635.07,
+      "changePercent": 0.49,
       "sourceIds": [
-        "src4"
+        "src3"
       ]
     },
     {
       "id": "csi300",
-      "sessionDate": "2026-12-09",
-      "close": 3995.85,
-      "previousClose": 4013.84,
-      "changePercent": -0.45,
+      "sessionDate": "2026-12-10",
+      "close": 4016.95,
+      "previousClose": 3995.85,
+      "changePercent": 0.53,
       "sourceIds": [
-        "src5"
+        "src4"
       ]
     }
   ],
   "stories": [
     {
-      "id": "f3",
-      "market": "us",
-      "category": "earnings",
-      "publishedOn": "2026-12-09",
-      "company": {
-        "name": "Adobe Inc.",
-        "ticker": "ADBE",
-        "exchange": "Nasdaq"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 6866000000,
-          "unit": "USD",
-          "periodStart": "2026-08-29",
-          "periodEnd": "2026-11-27",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "The quarterly consolidated income statement gives total revenue."
-        },
-        {
-          "id": "m2",
-          "value": 11,
-          "unit": "percent",
-          "periodStart": "2026-08-29",
-          "periodEnd": "2026-11-27",
-          "comparison": "yoy",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "The quarterly highlights report revenue growth before adjusting for currency movements."
-        },
-        {
-          "id": "m3",
-          "value": 6675000000,
-          "unit": "USD",
-          "periodStart": "2026-08-29",
-          "periodEnd": "2026-11-27",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "The quarterly consolidated income statement lists subscription revenue separately from product and service revenue."
-        },
-        {
-          "id": "m4",
-          "value": 1865000000,
-          "unit": "USD",
-          "periodStart": "2026-08-29",
-          "periodEnd": "2026-11-27",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "The quarterly consolidated income statement gives GAAP net income after taxes."
-        },
-        {
-          "id": "m5",
-          "value": 2802000000,
-          "unit": "USD",
-          "periodStart": "2026-08-29",
-          "periodEnd": "2026-11-27",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "The quarterly consolidated cash flow statement gives net cash provided by operating activities."
-        }
-      ],
-      "sourceIds": [
-        "src8"
-      ],
-      "evidence": "The release's quarterly highlights and consolidated statements show record revenue, a modest increase in GAAP net income and lower operating cash flow than in the comparable quarter. The cash flow table shows a smaller contribution from changes in deferred revenue."
-    },
-    {
       "id": "f4",
-      "market": "us",
-      "category": "company",
-      "publishedOn": "2026-12-09",
-      "company": {
-        "name": "NVIDIA Corporation",
-        "ticker": "NVDA",
-        "exchange": "Nasdaq"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 115844000000,
-          "unit": "USD",
-          "periodStart": "2026-07-27",
-          "periodEnd": "2026-10-25",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src9"
-          ],
-          "evidence": "The consolidated income statement gives revenue in the current fiscal-quarter column."
-        },
-        {
-          "id": "m2",
-          "value": 65287000000,
-          "unit": "USD",
-          "periodStart": "2026-07-27",
-          "periodEnd": "2026-10-25",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src9"
-          ],
-          "evidence": "The consolidated income statement gives GAAP net income in the current fiscal-quarter column."
-        },
-        {
-          "id": "m3",
-          "value": 48253000000,
-          "unit": "USD",
-          "periodStart": "2026-07-27",
-          "periodEnd": "2026-10-25",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "The earlier earnings release provides operating cash flow in its standalone quarterly cash flow column."
-        }
-      ],
-      "sourceIds": [
-        "src9",
-        "src10"
-      ],
-      "evidence": "The quarterly filing's contingencies note describes a review of shipments to Taiwan and says potential penalties could be material but cannot be estimated. The financial statements and earlier earnings release supply the fiscal-quarter operating context."
-    },
-    {
-      "id": "f5",
       "market": "cn",
       "category": "company",
       "publishedOn": "2026-12-10",
       "company": {
-        "name": "Shanghai Chinafortune Co., Ltd.",
-        "ticker": "600621",
+        "name": "Soochow Securities Co., Ltd.",
+        "ticker": "601555",
         "exchange": "Shanghai Stock Exchange"
       },
       "metrics": [
         {
           "id": "m1",
-          "value": 3966349150,
-          "unit": "CNY",
-          "periodStart": "2026-12-08",
-          "periodEnd": "2026-12-08",
+          "value": 83.68,
+          "unit": "percent",
+          "periodStart": "2026-12-10",
+          "periodEnd": "2026-12-10",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src15"
+            "src13"
           ],
-          "evidence": "The agreement signing section gives the combined consideration payable by the buyers to the selling shareholder under the signed agreements."
+          "evidence": "Opening transaction description and approval terms: target stake covered by the proposed acquisition, not a holding already acquired."
         },
         {
           "id": "m2",
-          "value": 286379000,
-          "unit": "count",
-          "periodStart": "2026-12-08",
-          "periodEnd": "2026-12-08",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src15"
-          ],
-          "evidence": "The agreement signing section gives the total number of existing shares covered by the signed transfers."
-        }
-      ],
-      "sourceIds": [
-        "src15"
-      ],
-      "evidence": "The key points and signing section say definitive agreements were signed after the earlier framework. They would change the controlling shareholder of the listed parent and its securities subsidiary but leave Shanghai's state assets regulator as ultimate controller. The risk section lists outstanding approvals and registration."
-    },
-    {
-      "id": "f6",
-      "market": "cn",
-      "category": "company",
-      "publishedOn": "2026-12-09",
-      "company": {
-        "name": "China Baoan Group Co., Ltd.",
-        "ticker": "000009",
-        "exchange": "Shenzhen Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 312480000,
-          "unit": "CNY",
-          "periodStart": "2026-12-09",
-          "periodEnd": "2026-12-09",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "The transaction overview and payment terms state the proposed purchase consideration, not cash paid."
-        },
-        {
-          "id": "m2",
-          "value": 1395696200,
+          "value": 6974493362.75,
           "unit": "CNY",
           "periodStart": "2026-01-01",
-          "periodEnd": "2026-08-31",
+          "periodEnd": "2026-09-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
             "src14"
           ],
-          "evidence": "The target-company financial table gives audited revenue for the current interim reporting period."
+          "evidence": "Consolidated income statement, year-to-date column: operating revenue before the proposed combination."
         },
         {
           "id": "m3",
-          "value": 74179800,
+          "value": 2708122673.19,
           "unit": "CNY",
           "periodStart": "2026-01-01",
-          "periodEnd": "2026-08-31",
+          "periodEnd": "2026-09-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
             "src14"
           ],
-          "evidence": "The target-company financial table gives audited net profit for the current interim reporting period."
+          "evidence": "Key financial data, year-to-date column: net profit attributable to listed-company shareholders."
+        },
+        {
+          "id": "m4",
+          "value": -14818095330.84,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-09-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src14"
+          ],
+          "evidence": "Consolidated cash flow statement: year-to-date net cash from operating activities, including the net outflow from repurchase financing."
         }
       ],
       "sourceIds": [
+        "src13",
         "src14"
       ],
-      "evidence": "The transaction overview and impact section describe a proposed purchase of the outside stake in an already consolidated battery materials company. The filing includes an audited interim revenue and profit table for the target but no corresponding operating cash flow figure."
+      "evidence": "The approval notice describes a stock-and-cash acquisition of control and reproduces the regulator's risk separation and integration requirements. The prior quarterly report gives the acquiring group's pre-deal financial context."
     }
   ],
   "locales": {
     "en": {
-      "status": "This edition covers US and China developments. Check each publication date; recent company reports are presented as background explainers.",
+      "status": "Limited verified coverage in this edition. Some markets have no verified new story; dated reports remain clearly identified.",
       "marketSummary": {
-        "us": "Some closing observations could not be verified. Each available index retains its own trading date.",
-        "cn": "Both tracked indexes fell in their latest verified sessions. The dated closes describe those sessions, not current trading."
+        "us": "Both tracked indexes rose in their latest verified sessions. The dated closes describe those sessions, not current trading.",
+        "cn": "Both tracked indexes rose in their latest verified sessions. The dated closes describe those sessions, not current trading."
       },
       "stories": [
         {
-          "id": "f3",
-          "title": "Adobe posts record quarterly sales as operating cash flow falls",
-          "summary": "Adobe reported record quarterly revenue and slightly higher accounting profit, but generated less operating cash than a year earlier.",
-          "impact": "The gap shows why growing subscriptions are not the same as collecting more cash in the same quarter.",
-          "what": "Adobe sells software for creative work, documents and marketing, with subscriptions accounting for most of its revenue. Its latest quarterly release shows higher subscription sales and an increase in GAAP net income. Operating cash flow moved in the opposite direction. The cash flow statement shows that changes in deferred revenue contributed less cash than in the comparable quarter.",
-          "why": "A software company can collect a subscription payment upfront and recognize the revenue gradually as it provides the service. Deferred revenue is the portion billed or collected for service the company still owes. That timing can make cash receipts and recognized sales move differently. For creative agencies and marketing teams, the commercial question is whether new tools save enough time or improve enough work to justify paying for them. For Adobe, the question is whether that demand translates into renewals, paid upgrades and cash collections.",
-          "uncertainty": "The release does not show how much of the quarter's cash-flow decline will recur, or how much profitability can be attributed to artificial intelligence features on their own.",
-          "watch": "Compare subscription growth with deferred revenue and operating cash flow in the next release, and look for evidence of paid adoption rather than usage alone.",
+          "id": "f4",
+          "title": "Chinese brokerage takeover wins securities regulator clearance",
+          "summary": "A mainland broker disclosed regulatory approval for a stock-and-cash deal to acquire control of Donghai Securities.",
+          "impact": "The approval removes an important obstacle to consolidation, but it does not establish when customers, systems or earnings will be combined.",
+          "what": "The acquiring group earns money from activities including brokerage, underwriting and investing. The approval covers the issue of shares to purchase assets and related changes in ownership. It also directs the firms to keep risks separate, manage conflicts and submit a specific integration plan. The notice describes steps still to be taken, rather than declaring the deal closed.",
+          "why": "A larger platform could spread technology and compliance costs across more customers and offer a wider range of services. Getting there can involve moving accounts, reconciling systems and keeping advisers and clients from leaving. The acquirer's prior accounts also illustrate why cash flow is not the same as profit: the group reported positive attributable profit but used operating cash. A large outflow from repurchase financing, in which securities are used to obtain short-term funding, was classified as operating cash flow. That is pre-deal context, not a forecast for the combined firm.",
+          "uncertainty": "The approval gives no evidence of realized cost savings, client retention or combined earnings. The cash component and integration expenses could affect financial flexibility before any savings arrive.",
+          "watch": "Look for the share registration and asset transfer notices, followed by a timetable for integrating client accounts, operations and the futures businesses.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Quarterly revenue"
+              "label": "Target stake covered by the approval"
             },
             {
               "id": "m2",
-              "label": "Quarterly revenue growth from a year earlier"
+              "label": "Year-to-date operating revenue before the deal"
             },
             {
               "id": "m3",
-              "label": "Quarterly subscription revenue"
+              "label": "Year-to-date net profit attributable to listed-company shareholders"
             },
             {
               "id": "m4",
-              "label": "Quarterly GAAP net income"
-            },
-            {
-              "id": "m5",
-              "label": "Quarterly operating cash flow"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "Nvidia filing flags potentially material export penalties",
-          "summary": "Nvidia said in its quarterly filing that a review of certain shipments to Taiwan could lead to material fines or penalties.",
-          "impact": "The disclosure adds a financial risk that cannot yet be measured from reported earnings or cash flow.",
-          "what": "Nvidia designs processors and networking systems used to run artificial intelligence workloads in data centers. Its quarterly filing says it is reviewing certain deliveries of controlled products to determine whether they complied with US export rules. The company says it would report a violation if it finds one. The new development is the contingency disclosure in the filing, not a fresh earnings announcement.",
-          "why": "An accounting charge and a cash payment need not happen at the same time. If a loss becomes probable and can be estimated, a company may recognize an expense before paying it. The operating cash flow shown for the reported fiscal quarter measures cash generated by the business during that period; it does not quantify the cost of resolving this review. A separate business risk is that changes in compliance procedures could affect delivery timing for data-center buyers and hardware partners.",
-          "uncertainty": "The company said it could not estimate a loss or range. The filing does not establish that the shipments violated export rules, that penalties will be imposed or that ordinary product deliveries have been disrupted.",
-          "watch": "Look for an updated contingency note, a disclosed loss estimate, a formal enforcement action or a company update on shipment timing.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Quarterly revenue"
-            },
-            {
-              "id": "m2",
-              "label": "Quarterly GAAP net income"
-            },
-            {
-              "id": "m3",
-              "label": "Quarterly operating cash flow from the earlier earnings release"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "Shanghai brokerage parent moves closer to a change in controlling shareholder",
-          "summary": "Shanghai Chinafortune disclosed signed share-transfer agreements that would put Shanghai Guosheng in control while leaving ultimate municipal oversight unchanged.",
-          "impact": "The agreements clarify who would control the brokerage parent without bringing new operating cash into the listed company.",
-          "what": "Shanghai Chinafortune owns a securities brokerage. Its current controlling shareholder signed definitive agreements to sell existing shares after an earlier framework agreement. If the transfers close, Shanghai Guosheng and an affiliated shareholder acting with it would have the voting stake that makes Guosheng the controlling shareholder. Shanghai's municipal state assets regulator would remain the ultimate controller.",
-          "why": "A direct controlling shareholder can influence board appointments and how a business deploys capital, even when the ultimate public owner stays the same. But the payment in this transaction is for existing shares. It goes to the selling shareholder, not to the listed company, so it is neither brokerage revenue nor fresh funding for the brokerage. Clients and employees should distinguish a change in who oversees the business from an actual change in its services or operating strategy.",
-          "uncertainty": "The agreements are signed, but the transaction still needs state assets procedures, securities regulator approval of the incoming controller's brokerage qualifications, exchange confirmation and share registration. The filing does not announce a merger or a change in client services.",
-          "watch": "Look for the securities regulator's approval, registration of the share transfer and any subsequent governance or board announcements.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Combined consideration payable to the selling shareholder"
-            },
-            {
-              "id": "m2",
-              "label": "Existing shares covered by the signed agreements"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "China Baoan proposes buying the remaining stake in a battery materials business",
-          "summary": "China Baoan disclosed a proposed purchase that would give its battery materials group full ownership of Sichuan Ruian.",
-          "impact": "The deal would use cash to acquire the outside owners' stake, not add a new business to the group's reported revenue.",
-          "what": "China Baoan participates in the battery supply chain through BTR, whose subsidiary would buy the remaining interest in Sichuan Ruian. The target makes materials for battery anodes, the part of the battery that stores lithium during charging. The filing includes audited interim revenue and net profit for the target and says the purchase would not change which businesses the parent includes in its consolidated accounts.",
-          "why": "The listed group already counts the target's sales and expenses in its consolidated statements because it controls the business. Buying the remaining interest could change how much of the target's future profit stays within the buying group rather than going to outside shareholders. It could also simplify decisions about production and investment. The proposed purchase payment is distinct from cash generated by selling materials, just as the target's accounting profit is not proof that customers have paid their bills.",
-          "uncertainty": "The announcement does not confirm payment or closing. It also does not give the target's operating cash flow for the reported interim period, so the disclosed profit cannot show how much cash the target generated.",
-          "watch": "Watch for required approvals, payment and registration of the ownership change, then look for disclosures that show whether tighter operational control improves cash generation.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Proposed purchase consideration"
-            },
-            {
-              "id": "m2",
-              "label": "Target's audited interim revenue"
-            },
-            {
-              "id": "m3",
-              "label": "Target's audited interim net profit"
+              "label": "Year-to-date operating cash flow before the deal"
             }
           ]
         }
       ]
     },
     "zh-CN": {
-      "status": "本期涵盖美国和中国的最新动态。请留意各条内容的发布日期；近期公司报告用于帮助理解相关背景。",
+      "status": "本期经核实的报道有限。部分市场没有经核实的新消息；以往的报道仍明确标注日期。",
       "marketSummary": {
-        "us": "部分收盘数据未能核实。已核实的指数收盘数据均保留各自对应的交易日期。",
-        "cn": "本期跟踪的指数在各自最近可核实的交易日均收跌。标注日期的收盘数据反映的是当日行情，不代表当前走势。"
+        "us": "所跟踪的指数在各自最近经核实的交易日均上涨。标注日期的收盘数据反映的是当日行情，并非当前走势。",
+        "cn": "所跟踪的指数在各自最近经核实的交易日均上涨。标注日期的收盘数据反映的是当日行情，并非当前走势。"
       },
       "stories": [
         {
-          "id": "f3",
-          "title": "Adobe季度营收创纪录，经营现金流下滑",
-          "summary": "Adobe公布的季度营收创下纪录，按会计准则计算的净利润小幅增长，但经营现金流低于上年同期。",
-          "impact": "这说明，订阅营收增长，并不意味着公司在同一季度收到的现金也会增加。",
-          "what": "Adobe销售用于创意制作、文档处理和市场营销的软件，订阅业务贡献了大部分营收。最新季度财报显示，订阅营收和按美国通用会计准则计算的净利润均有增长，经营现金流却出现下滑。现金流量表显示，递延收入变动对现金流的贡献小于上年同期。",
-          "why": "软件公司可以预收订阅费，再随着服务的提供逐步确认营收。递延收入是指已经开账单或收到款项、但仍未提供相应服务的部分。收款和确认营收的时间不同，两者的走势也可能不同。对创意机构和营销团队来说，关键是新工具能否节省足够的时间，或明显改善工作成果，让付费物有所值。对Adobe来说，关键是这种需求能否带来续订、付费升级和实际回款。",
-          "uncertainty": "财报没有说明，本季度经营现金流的降幅有多少可能在以后重现，也没有说明人工智能功能本身对盈利能力贡献了多少。",
-          "watch": "关注下一份财报中订阅业务增长、递延收入和经营现金流的变化，并留意是否有证据显示用户不只是使用相关功能，还愿意为其付费。",
+          "id": "f4",
+          "title": "券商收购东海证券控制权获证券监管部门批准",
+          "summary": "中国内地券商披露，其以股份和现金收购东海证券控制权的交易已获监管批准。",
+          "impact": "获批扫清了业务整合的重要障碍，但客户账户、业务系统和业绩何时合并，仍未确定。",
+          "what": "收购方集团的收入来自证券经纪、承销和投资等业务。批复涵盖发行股份购买资产及相关股权变动，并要求相关公司做好风险隔离、管理利益冲突，以及提交具体的整合方案。公告列出的是尚待完成的步骤，并不意味着交易已经交割。",
+          "why": "业务规模扩大后，技术和合规成本有望由更大的客户群分摊，客户也可能获得更多种类的服务。不过，整合可能涉及迁移客户账户、协调不同系统，以及留住投资顾问和客户。收购方此前的财报也说明，现金流和利润并不是一回事：集团录得归母净利润，但经营活动的现金流出超过了流入。回购融资是指利用证券获得短期资金，相关的大额现金流出被计入经营现金流。这是交易前的财务情况，不是对合并后公司的预测。",
+          "uncertainty": "这份批复无法说明成本实际节省了多少、客户能否留住，或合并后的盈利表现。在成本节省兑现之前，现金对价和整合费用可能影响资金调度的灵活性。",
+          "watch": "后续值得关注的是股份登记和资产交割公告，以及之后公布的客户账户、运营和期货业务整合时间表。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "季度营收"
+              "label": "获批收购的目标公司股权比例"
             },
             {
               "id": "m2",
-              "label": "季度营收同比增幅"
+              "label": "交易前年初至今累计营收"
             },
             {
               "id": "m3",
-              "label": "季度订阅营收"
+              "label": "年初至今累计归属于上市公司股东的净利润"
             },
             {
               "id": "m4",
-              "label": "季度净利润（按美国通用会计准则）"
-            },
-            {
-              "id": "m5",
-              "label": "季度经营现金流"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "英伟达在季度申报文件中提示可能面临重大出口处罚",
-          "summary": "英伟达在季度申报文件中表示，正在审查发往中国台湾地区的部分货物，审查可能导致重大罚款或其他处罚。",
-          "impact": "这项披露揭示了新增的财务风险，目前还无法根据已公布的利润或现金流数据衡量其大小。",
-          "what": "英伟达设计用于在数据中心运行人工智能任务的处理器和网络系统。公司在季度申报文件中表示，正在审查部分受管制产品的交付是否符合美国出口规定。如果发现违规，公司将予以报告。此次的新进展是申报文件披露了这项潜在风险，而不是公司发布了新的业绩公告。",
-          "why": "在账面上确认费用和实际支付现金，不一定发生在同一时间。如果损失很可能发生且金额可以估算，公司可能在付款前确认费用。已披露财季的经营现金流反映的是该期间业务产生的现金，并不能说明处理此次审查最终会花多少钱。此外，如果合规流程发生变化，数据中心客户和硬件合作伙伴的交货时间也可能受到影响。",
-          "uncertainty": "公司表示，目前无法估算损失金额或范围。申报文件并未证实相关货物违反了出口规定，也未确定会受到处罚，或表明正常交付已受到影响。",
-          "watch": "关注公司是否更新相关或有事项的披露、公布预计损失，监管部门是否采取正式执法行动，以及公司是否更新发货时间安排。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "季度营收"
-            },
-            {
-              "id": "m2",
-              "label": "季度净利润（按美国通用会计准则）"
-            },
-            {
-              "id": "m3",
-              "label": "季度经营现金流（此前业绩公告披露）"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "券商母公司华鑫股份的控股股东变更再进一步",
-          "summary": "华鑫股份披露，相关方已签署股份转让协议。若交易完成，上海国盛将成为控股股东，最终仍由上海市国资监管部门控制。",
-          "impact": "协议明确了谁将控制这家券商的母公司，但不会给上市公司带来新的经营现金流入。",
-          "what": "华鑫股份旗下拥有证券公司。继此前签署框架协议后，现控股股东已签署转让现有股份的正式协议。若转让完成，上海国盛及其关联的一致行动人合计持有的表决权将使上海国盛成为控股股东。上海市国资委仍将是实际控制人。",
-          "why": "即使最终控制权仍归同一国资监管机构，直接控股股东也能影响董事会人选和公司的资金安排。不过，这笔交易买卖的是现有股份，转让款归出售股份的股东，而不是上市公司，因此既不是券商的营收，也不会为券商带来新增资金。对客户和员工来说，公司的管理监督方发生变化，并不等于服务或经营策略实际发生了变化。",
-          "uncertainty": "协议已经签署，但交易仍需履行国资管理程序，由证券监管部门核准拟接手方作为券商控股股东的资格，并完成交易所确认和股份过户登记。公告没有宣布合并，也没有宣布客户服务将发生变化。",
-          "watch": "关注证券监管部门是否核准、股份是否完成过户登记，以及后续是否有公司治理或董事会方面的公告。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "应付转让方的总对价"
-            },
-            {
-              "id": "m2",
-              "label": "已签协议涉及的存量股份数量"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "中国宝安拟收购电池材料企业的剩余股权",
-          "summary": "中国宝安披露了一项拟议收购。若交易完成，旗下电池材料集团将全资持有四川瑞鞍。",
-          "impact": "这笔交易将以现金买下外部股东持有的股权，不会给集团的合并营收新增业务来源。",
-          "what": "中国宝安通过贝特瑞参与电池供应链，贝特瑞旗下的子公司拟收购四川瑞鞍的剩余股权。四川瑞鞍生产电池负极材料，负极在充电时储存锂。公告披露了标的公司经审计的中期营收和净利润，并表示这笔收购不会改变母公司的合并报表范围。",
-          "why": "由于上市集团已经控制四川瑞鞍，后者的营收和费用已经纳入集团的合并报表。买下剩余股权后，四川瑞鞍未来的利润中，归收购方集团而非外部股东的部分可能增加。生产和投资决策也可能因此简化。拟支付的收购款和销售材料带来的现金是两回事；同样，标的公司账面上有利润，也不代表客户已经付款。",
-          "uncertainty": "公告没有确认交易已付款或完成交割，也没有披露标的公司在所述中期报告期内的经营现金流，因此不能仅凭已披露的利润判断它实际产生了多少经营现金。",
-          "watch": "关注必要的审批、付款和股权变更登记进展，再留意后续披露是否显示，更直接的经营管理带来了更多经营现金流。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "拟议收购对价"
-            },
-            {
-              "id": "m2",
-              "label": "标的公司经审计的中期营收"
-            },
-            {
-              "id": "m3",
-              "label": "标的公司经审计的中期净利润"
+              "label": "交易前年初至今累计经营现金流"
             }
           ]
         }
       ]
     },
     "fr": {
-      "status": "Cette édition couvre l’actualité des États-Unis et de la Chine. Vérifiez la date de chaque publication : les rapports récents des entreprises servent à expliquer le contexte.",
+      "status": "Cette édition couvre un nombre limité d’informations vérifiées. Pour certains marchés, aucune nouvelle information n’a pu être vérifiée. Les articles datés restent clairement signalés.",
       "marketSummary": {
-        "us": "Certaines données de clôture n’ont pas pu être vérifiées. Pour chaque indice dont la clôture est disponible, la date de la séance correspondante est conservée.",
-        "cn": "Les indices suivis ont tous reculé lors de leur dernière séance vérifiée. Les clôtures datées correspondent à ces séances et ne reflètent pas les échanges en cours."
+        "us": "Les indices suivis ont progressé lors de leurs dernières séances vérifiées. Les cours de clôture datés se rapportent à ces séances et ne reflètent pas les échanges en cours.",
+        "cn": "Les indices suivis ont progressé lors de leurs dernières séances vérifiées. Les cours de clôture datés se rapportent à ces séances et ne reflètent pas les échanges en cours."
       },
       "stories": [
         {
-          "id": "f3",
-          "title": "Adobe affiche un chiffre d’affaires trimestriel record, mais son flux de trésorerie d’exploitation recule",
-          "summary": "Adobe a publié un chiffre d’affaires trimestriel record et un bénéfice comptable en légère hausse, mais ses activités ont généré moins de trésorerie qu’à la même période de l’exercice précédent.",
-          "impact": "Cet écart montre pourquoi la hausse des revenus d’abonnement ne se traduit pas forcément par davantage d’encaissements sur le même trimestre.",
-          "what": "Adobe vend des logiciels de création, de gestion de documents et de marketing. Les abonnements représentent l’essentiel de son chiffre d’affaires. Sa dernière publication trimestrielle fait état d’une hausse des revenus d’abonnement et du résultat net selon les normes comptables américaines. Le flux de trésorerie d’exploitation a évolué en sens inverse. Le tableau des flux de trésorerie montre que la variation des produits constatés d’avance a moins contribué à la trésorerie que sur le trimestre comparable.",
-          "why": "Un éditeur de logiciels peut encaisser le prix d’un abonnement à l’avance, puis comptabiliser le chiffre d’affaires au fur et à mesure qu’il fournit le service. Les produits constatés d’avance correspondent aux montants déjà facturés ou encaissés pour un service qui reste à fournir. Ce décalage explique pourquoi les encaissements et le chiffre d’affaires comptabilisé peuvent évoluer différemment. Pour les agences de création et les équipes marketing, la question est de savoir si les nouveaux outils leur font gagner assez de temps ou améliorent suffisamment leur travail pour justifier leur prix. Pour Adobe, il s’agit de savoir si cette demande se traduit par des renouvellements, des passages à des offres payantes plus complètes et des encaissements.",
-          "uncertainty": "La publication ne permet pas de savoir dans quelle mesure le recul du flux de trésorerie d’exploitation se reproduira, ni quelle part de la rentabilité revient aux seules fonctionnalités d’intelligence artificielle.",
-          "watch": "Dans la prochaine publication, comparer la progression des revenus d’abonnement à l’évolution des produits constatés d’avance et du flux de trésorerie d’exploitation. Chercher des signes que les clients paient pour ces outils, au-delà de leur simple utilisation.",
+          "id": "f4",
+          "title": "Le régulateur boursier chinois autorise la prise de contrôle de Donghai Securities",
+          "summary": "Une société de courtage de Chine continentale a annoncé avoir obtenu le feu vert du régulateur pour prendre le contrôle de Donghai Securities en contrepartie d’actions et d’un paiement en espèces.",
+          "impact": "L’autorisation lève un obstacle important au rapprochement, mais ne précise pas quand les clientèles, les systèmes ou les résultats seront regroupés.",
+          "what": "Le groupe acquéreur tire notamment ses revenus du courtage, de la garantie de placement de titres et de l’investissement. L’autorisation porte sur l’émission d’actions pour acquérir des actifs et sur les changements d’actionnariat qui en découlent. Le régulateur demande aussi aux entreprises de maintenir leurs risques séparés, de gérer les conflits d’intérêts et de soumettre un plan d’intégration précis. L’avis décrit les étapes qui restent à franchir, sans annoncer la finalisation de l’opération.",
+          "why": "Un groupe plus important pourrait répartir ses coûts informatiques et de conformité réglementaire sur une clientèle plus large et proposer davantage de services. Pour y parvenir, il pourrait devoir transférer des comptes, rendre les systèmes compatibles et retenir les conseillers et les clients. Les comptes antérieurs de l’acquéreur montrent aussi pourquoi le bénéfice et les flux de trésorerie ne se confondent pas : le groupe a dégagé un bénéfice net attribuable à ses actionnaires, mais ses activités ont consommé de la trésorerie. Une importante sortie de trésorerie liée aux pensions sur titres, qui permettent d’obtenir un financement à court terme en utilisant des titres, a été comptabilisée dans les flux de trésorerie d’exploitation. Ces éléments décrivent la situation avant l’opération et ne constituent pas une prévision pour le groupe issu du rapprochement.",
+          "uncertainty": "L’autorisation ne montre pas que des économies ont été réalisées ni que les clients ont été fidélisés. Elle ne renseigne pas non plus sur les résultats du groupe réuni. Le paiement en espèces et les frais d’intégration pourraient réduire la marge de manœuvre financière avant que d’éventuelles économies ne se concrétisent.",
+          "watch": "Les prochaines étapes à suivre sont les avis d’enregistrement des actions et de transfert des actifs, puis le calendrier d’intégration des comptes clients, des opérations et des activités sur contrats à terme.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Chiffre d’affaires trimestriel"
+              "label": "Part du capital de la société cible visée par l’autorisation"
             },
             {
               "id": "m2",
-              "label": "Croissance du chiffre d’affaires trimestriel en glissement annuel"
+              "label": "Produits d’exploitation cumulés depuis le début de l’année, avant l’opération"
             },
             {
               "id": "m3",
-              "label": "Revenus trimestriels d’abonnement"
+              "label": "Résultat net attribuable aux actionnaires de la société cotée, cumulé depuis le début de l’année"
             },
             {
               "id": "m4",
-              "label": "Résultat net trimestriel selon les normes comptables américaines"
-            },
-            {
-              "id": "m5",
-              "label": "Flux de trésorerie d’exploitation trimestriel"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "Nvidia signale un risque de sanctions financières importantes liées aux exportations",
-          "summary": "Dans son rapport trimestriel, Nvidia indique que l’examen de certaines expéditions vers Taïwan pourrait déboucher sur des amendes ou d’autres pénalités importantes.",
-          "impact": "Cette information révèle un risque financier que les résultats et les flux de trésorerie publiés ne permettent pas encore de chiffrer.",
-          "what": "Nvidia conçoit des processeurs et des équipements réseau utilisés pour faire fonctionner des applications d’intelligence artificielle dans les centres de données. Dans son rapport trimestriel, l’entreprise indique qu’elle examine certaines livraisons de produits soumis à des restrictions pour vérifier si elles respectaient les règles américaines d’exportation. Elle dit qu’elle signalerait toute infraction qu’elle constaterait. La nouveauté est la mention de ce risque dans le rapport, et non la publication de nouveaux résultats.",
-          "why": "Une charge comptable et un décaissement ne surviennent pas forcément au même moment. Si une perte devient probable et peut être estimée, une entreprise peut comptabiliser la charge avant de payer. Le flux de trésorerie d’exploitation publié pour le trimestre fiscal mesure la trésorerie générée par l’activité sur cette période. Il ne chiffre pas ce que pourrait coûter l’issue de cet examen. Il existe aussi un risque distinct pour l’activité : des changements dans les procédures de conformité pourraient modifier les délais de livraison pour les acheteurs des centres de données et les partenaires du secteur du matériel informatique.",
-          "uncertainty": "Nvidia dit ne pouvoir fournir ni estimation ni fourchette de perte. Le rapport n’établit pas que les expéditions ont enfreint les règles d’exportation, que des sanctions seront imposées ou que les livraisons habituelles ont été perturbées.",
-          "watch": "Surveiller une mise à jour de la note sur ce risque, la publication d’une estimation de perte, l’engagement d’une procédure officielle ou une communication de Nvidia sur les délais d’expédition.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Chiffre d’affaires trimestriel"
-            },
-            {
-              "id": "m2",
-              "label": "Résultat net trimestriel selon les normes comptables américaines"
-            },
-            {
-              "id": "m3",
-              "label": "Flux de trésorerie d’exploitation trimestriel publié avec les résultats précédents"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "La maison mère d’un courtier de Shanghai se rapproche d’un changement d’actionnaire de contrôle",
-          "summary": "Shanghai Chinafortune a annoncé la signature d’accords de cession d’actions qui donneraient le contrôle à Shanghai Guosheng, sans changer l’autorité municipale qui exerce le contrôle en dernier ressort.",
-          "impact": "Les accords précisent qui contrôlerait la maison mère du courtier, sans apporter de trésorerie nouvelle pour financer l’activité de la société cotée.",
-          "what": "Shanghai Chinafortune détient une société de courtage en valeurs mobilières. Après un accord-cadre, son actionnaire de contrôle actuel a signé des accords définitifs pour céder des actions existantes. Si les cessions aboutissent, Shanghai Guosheng et un actionnaire lié agissant de concert détiendraient ensemble suffisamment de droits de vote pour que Guosheng devienne l’actionnaire de contrôle. L’autorité municipale chargée des actifs publics de Shanghai conserverait le contrôle en dernier ressort.",
-          "why": "Un actionnaire de contrôle direct peut peser sur la nomination des membres du conseil d’administration et sur l’utilisation des capitaux de l’entreprise, même si le propriétaire public en dernier ressort reste le même. Dans cette opération, le paiement porte sur des actions existantes. Il revient à l’actionnaire vendeur, et non à la société cotée : il ne constitue donc ni un revenu de courtage ni un nouveau financement pour le courtier. Pour les clients et les salariés, un changement dans le contrôle de l’entreprise ne signifie pas en soi que ses services ou sa stratégie opérationnelle changent.",
-          "uncertainty": "Les accords sont signés, mais l’opération reste soumise aux formalités relatives aux actifs publics, à l’approbation par le régulateur des marchés financiers de l’aptitude du futur actionnaire de contrôle à détenir un courtier, à la confirmation de la Bourse et à l’inscription du transfert des actions. Le document n’annonce ni fusion ni changement dans les services aux clients.",
-          "watch": "Surveiller l’autorisation du régulateur des marchés financiers, l’inscription du transfert des actions et toute annonce ultérieure sur la gouvernance ou le conseil d’administration.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Prix total à verser à l’actionnaire vendeur"
-            },
-            {
-              "id": "m2",
-              "label": "Actions existantes visées par les accords signés"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "China Baoan propose de racheter le solde du capital d’un fabricant de matériaux pour batteries",
-          "summary": "China Baoan a annoncé un projet de rachat qui permettrait à son groupe spécialisé dans les matériaux pour batteries de détenir la totalité du capital de Sichuan Ruian.",
-          "impact": "L’opération mobiliserait de la trésorerie pour racheter la participation des actionnaires extérieurs au groupe, sans ajouter de nouvelle activité à son chiffre d’affaires publié.",
-          "what": "China Baoan est présent dans la chaîne d’approvisionnement des batteries par l’intermédiaire de BTR, dont une filiale rachèterait le solde du capital de Sichuan Ruian. L’entreprise visée fabrique des matériaux pour les anodes, la partie des batteries où le lithium est stocké pendant la recharge. Le document présente le chiffre d’affaires et le résultat net audités de l’entreprise pour la période intermédiaire. Il précise que le rachat ne changerait pas la liste des entreprises incluses dans les comptes consolidés de la maison mère.",
-          "why": "Le groupe coté intègre déjà les ventes et les charges de Sichuan Ruian dans ses comptes consolidés, puisqu’il contrôle l’entreprise. Le rachat du solde du capital pourrait modifier la part des bénéfices futurs qui revient au groupe acquéreur plutôt qu’aux actionnaires extérieurs. Il pourrait aussi simplifier les décisions de production et d’investissement. Le paiement prévu pour le rachat est distinct des encaissements liés aux ventes de matériaux. De même, le bénéfice comptable de Sichuan Ruian ne prouve pas que ses clients ont réglé leurs factures.",
-          "uncertainty": "L’annonce ne confirme ni le paiement ni la finalisation de l’opération. Elle ne donne pas non plus le flux de trésorerie d’exploitation de Sichuan Ruian pour la période intermédiaire. Le bénéfice publié ne permet donc pas de savoir combien de trésorerie l’entreprise a généré.",
-          "watch": "Surveiller les autorisations nécessaires, le paiement et l’enregistrement du changement d’actionnariat, puis les publications qui pourraient montrer si un contrôle plus étroit des activités permet de générer davantage de trésorerie.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Prix d’acquisition proposé"
-            },
-            {
-              "id": "m2",
-              "label": "Chiffre d’affaires audité de la cible pour la période intermédiaire"
-            },
-            {
-              "id": "m3",
-              "label": "Résultat net audité de la cible pour la période intermédiaire"
+              "label": "Flux de trésorerie d’exploitation cumulés depuis le début de l’année, avant l’opération"
             }
           ]
         }
       ]
     },
     "es": {
-      "status": "Esta edición repasa novedades de Estados Unidos y China. Consulta la fecha de cada publicación: los informes empresariales recientes se presentan como material de contexto.",
+      "status": "Esta edición ofrece una cobertura verificada limitada. En algunos mercados no hay noticias nuevas verificadas; los informes de fechas anteriores siguen claramente identificados.",
       "marketSummary": {
-        "us": "No se pudieron verificar algunos datos de cierre. Cada índice con datos disponibles conserva su propia fecha de negociación.",
-        "cn": "Los índices que seguimos bajaron en sus últimas sesiones verificadas. Los cierres corresponden a las fechas indicadas, no a la sesión en curso."
+        "us": "Los índices que seguimos subieron en sus respectivas últimas sesiones verificadas. Los cierres corresponden a las fechas indicadas y no reflejan la negociación actual.",
+        "cn": "Los índices que seguimos subieron en sus respectivas últimas sesiones verificadas. Los cierres corresponden a las fechas indicadas y no reflejan la negociación actual."
       },
       "stories": [
         {
-          "id": "f3",
-          "title": "Adobe registra ingresos trimestrales récord, pero cae su flujo de caja operativo",
-          "summary": "Adobe registró ingresos trimestrales récord y un ligero aumento del beneficio contable, pero generó menos efectivo con sus operaciones que en el mismo trimestre del ejercicio anterior.",
-          "impact": "La diferencia muestra por qué aumentar los ingresos por suscripciones no equivale a cobrar más en el mismo trimestre.",
-          "what": "Adobe vende programas para el trabajo creativo, la gestión de documentos y el marketing. La mayor parte de sus ingresos procede de las suscripciones. Su último informe trimestral muestra un aumento de los ingresos por suscripciones y del beneficio neto según los principios contables estadounidenses (GAAP). En cambio, el flujo de caja operativo cayó. El estado de flujos de efectivo muestra que la variación de los ingresos diferidos aportó menos efectivo que en el trimestre comparable.",
-          "why": "Una empresa de software puede cobrar una suscripción por adelantado y reconocer los ingresos a medida que presta el servicio. Los ingresos diferidos son importes ya facturados o cobrados por servicios que la empresa aún debe prestar. Esa diferencia de fechas explica por qué los cobros y los ingresos registrados pueden evolucionar de forma distinta. Para las agencias creativas y los equipos de marketing, la cuestión es si las nuevas herramientas ahorran suficiente tiempo o mejoran lo bastante el trabajo como para justificar su coste. Para Adobe, la cuestión es si esa demanda se traduce en renovaciones, mejoras de pago y cobros efectivos.",
-          "uncertainty": "El informe no aclara qué parte de la caída del flujo de caja podría repetirse ni qué parte de la rentabilidad se puede atribuir por separado a las funciones de inteligencia artificial.",
-          "watch": "En el próximo informe, compara el crecimiento de los ingresos por suscripciones con la evolución de los ingresos diferidos y del flujo de caja operativo. Busca indicios de que los clientes pagan por las herramientas y no se limitan a usarlas.",
+          "id": "f4",
+          "title": "El regulador bursátil autoriza la toma de control de una firma de corretaje china",
+          "summary": "Una firma de corretaje de China continental anunció que recibió la autorización regulatoria para tomar el control de Donghai Securities mediante una operación en acciones y efectivo.",
+          "impact": "La autorización elimina un obstáculo importante para la consolidación, pero no fija cuándo se integrarán las bases de clientes, los sistemas ni los resultados financieros.",
+          "what": "El grupo comprador obtiene ingresos de actividades como la intermediación bursátil, el aseguramiento de emisiones y la inversión. La autorización abarca la emisión de acciones para adquirir activos y los cambios de propiedad relacionados. También exige a las firmas que mantengan separados sus riesgos, gestionen los conflictos de interés y presenten un plan concreto de integración. El aviso describe los pasos pendientes, sin dar la operación por cerrada.",
+          "why": "Una plataforma más grande podría repartir los costes de tecnología y de cumplimiento normativo entre más clientes y ofrecer una gama más amplia de servicios. Para llegar a ese punto, podría ser necesario trasladar cuentas, compatibilizar sistemas y evitar que se marchen asesores y clientes. Las cuentas anteriores del comprador también muestran por qué el flujo de efectivo no es lo mismo que el beneficio: el grupo declaró un beneficio atribuible positivo, pero sus actividades operativas consumieron efectivo. Una salida importante de efectivo ligada a operaciones de recompra se contabilizó dentro del flujo de efectivo operativo. En esas operaciones se utilizan valores para obtener financiación a corto plazo. Estos datos corresponden al periodo anterior a la operación y no son una previsión para la empresa resultante.",
+          "uncertainty": "La autorización no demuestra que ya se hayan logrado ahorros, que los clientes se hayan mantenido ni cuáles serán los resultados conjuntos. El pago en efectivo y los gastos de integración podrían afectar al margen de maniobra financiero antes de que se materialice algún ahorro.",
+          "watch": "Queda por ver cuándo se publicarán los avisos de registro de acciones y transferencia de activos y, después, el calendario para integrar las cuentas de clientes, las operaciones y los negocios de futuros.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ingresos trimestrales"
+              "label": "Participación autorizada en la empresa objetivo"
             },
             {
               "id": "m2",
-              "label": "Crecimiento interanual de los ingresos trimestrales"
+              "label": "Ingresos operativos acumulados en el año antes de la operación"
             },
             {
               "id": "m3",
-              "label": "Ingresos trimestrales por suscripciones"
+              "label": "Beneficio neto acumulado en el año atribuible a los accionistas de la empresa cotizada"
             },
             {
               "id": "m4",
-              "label": "Beneficio neto trimestral según GAAP"
-            },
-            {
-              "id": "m5",
-              "label": "Flujo de caja operativo trimestral"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "Nvidia advierte en su informe de posibles sanciones importantes en materia de exportación",
-          "summary": "Nvidia indicó en su informe trimestral que la revisión de ciertos envíos a Taiwán podría dar lugar a multas o sanciones de importancia financiera.",
-          "impact": "El informe revela un riesgo financiero que aún no se puede cuantificar a partir de los resultados ni del flujo de caja publicados.",
-          "what": "Nvidia diseña procesadores y sistemas de redes que se usan para ejecutar tareas de inteligencia artificial en centros de datos. En su informe trimestral, la empresa señala que está revisando ciertas entregas de productos sujetos a controles para determinar si cumplieron las normas de exportación de Estados Unidos. Afirma que, si detecta una infracción, la notificará. La novedad es que el informe revela este posible riesgo, no que se hayan publicado nuevos resultados.",
-          "why": "Registrar un gasto contable y hacer un pago no tienen por qué ocurrir al mismo tiempo. Si una pérdida pasa a ser probable y se puede estimar, la empresa puede registrar el gasto antes de pagarlo. El flujo de caja operativo del trimestre fiscal sobre el que se informa mide el efectivo generado por el negocio durante ese periodo, no el coste de resolver esta revisión. Por separado, un cambio en los procedimientos para cumplir las normas podría afectar a los plazos de entrega para los compradores de centros de datos y los socios de hardware.",
-          "uncertainty": "La empresa dijo que no podía estimar la pérdida ni dar un rango. El informe no confirma que los envíos incumplieran las normas de exportación, que se vayan a imponer sanciones ni que se hayan interrumpido las entregas habituales.",
-          "watch": "Los próximos indicios serían una actualización de la nota sobre contingencias, una estimación pública de la pérdida, una actuación formal de las autoridades o novedades de la empresa sobre los plazos de envío.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Ingresos trimestrales"
-            },
-            {
-              "id": "m2",
-              "label": "Beneficio neto trimestral según GAAP"
-            },
-            {
-              "id": "m3",
-              "label": "Flujo de caja operativo trimestral del comunicado de resultados anterior"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "La matriz de una firma de valores de Shanghái se acerca a un cambio de accionista de control",
-          "summary": "Shanghai Chinafortune anunció la firma de acuerdos de transferencia de acciones que darían el control a Shanghai Guosheng sin cambiar quién ejerce la supervisión municipal en última instancia.",
-          "impact": "Los acuerdos aclaran quién controlaría la matriz de la firma de valores, sin aportar nuevo efectivo a las operaciones de la empresa cotizada.",
-          "what": "Shanghai Chinafortune es propietaria de una firma de intermediación bursátil. Su actual accionista de control firmó acuerdos definitivos para vender acciones ya existentes, tras un acuerdo marco previo. Si se completan las transferencias, Shanghai Guosheng y un accionista vinculado que actúa de forma concertada con ella reunirían los derechos de voto necesarios para que Guosheng se convierta en el accionista de control. El organismo municipal de Shanghái encargado de los activos estatales conservaría el control último.",
-          "why": "El accionista que ejerce el control directo puede influir en los nombramientos del consejo de administración y en cómo se utiliza el capital, aunque el propietario público último no cambie. Pero en esta operación se paga por acciones ya existentes. El dinero va al accionista vendedor, no a la empresa cotizada, por lo que no supone ingresos ni financiación nueva para la firma de valores. Para clientes y empleados, conviene distinguir un cambio en quién supervisa el negocio de un cambio real en sus servicios o en su estrategia operativa.",
-          "uncertainty": "Los acuerdos están firmados, pero aún quedan trámites relativos a los activos estatales, la aprobación del regulador de valores sobre la idoneidad del nuevo accionista para controlar la firma de valores, la confirmación de la bolsa y el registro de las acciones. El comunicado no anuncia una fusión ni cambios en los servicios a los clientes.",
-          "watch": "Queda por ver si el regulador de valores da su aprobación, si se registra la transferencia y si después se anuncian cambios en el gobierno corporativo o en el consejo de administración.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Importe total que se pagaría al accionista vendedor"
-            },
-            {
-              "id": "m2",
-              "label": "Acciones existentes incluidas en los acuerdos firmados"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "China Baoan propone comprar la participación restante en una empresa de materiales para baterías",
-          "summary": "China Baoan anunció una propuesta de compra que daría a su grupo de materiales para baterías la propiedad plena de Sichuan Ruian.",
-          "impact": "La operación usaría efectivo para comprar la participación de los accionistas externos, sin añadir un negocio nuevo a los ingresos que declara el grupo.",
-          "what": "China Baoan participa en la cadena de suministro de baterías a través de BTR. Una filial de BTR compraría la participación restante en Sichuan Ruian, que fabrica materiales para los ánodos, la parte de la batería que almacena litio durante la carga. El comunicado incluye los ingresos y el beneficio neto auditados de Sichuan Ruian para un periodo intermedio. También indica que la compra no cambiaría qué empresas incluye la matriz en sus cuentas consolidadas.",
-          "why": "El grupo cotizado ya incluye las ventas y los gastos de Sichuan Ruian en sus cuentas consolidadas porque controla la empresa. Comprar la participación restante podría cambiar qué parte del beneficio futuro de Sichuan Ruian se queda en el grupo comprador en vez de corresponder a los accionistas externos. También podría simplificar las decisiones de producción e inversión. El pago propuesto por la compra es distinto del efectivo que genera la venta de materiales, del mismo modo que el beneficio contable de Sichuan Ruian no demuestra que sus clientes hayan pagado las facturas.",
-          "uncertainty": "El anuncio no confirma que se haya efectuado el pago ni que se haya cerrado la operación. Tampoco indica el flujo de caja operativo de Sichuan Ruian en el periodo intermedio del que informa, por lo que el beneficio publicado no permite saber cuánto efectivo generó la empresa.",
-          "watch": "Los próximos pasos son las autorizaciones necesarias, el pago y el registro del cambio de propiedad. Después, los informes podrían aclarar si un control más directo de las operaciones mejora la generación de efectivo.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Importe propuesto de la compra"
-            },
-            {
-              "id": "m2",
-              "label": "Ingresos auditados de Sichuan Ruian en el periodo intermedio"
-            },
-            {
-              "id": "m3",
-              "label": "Beneficio neto auditado de Sichuan Ruian en el periodo intermedio"
+              "label": "Flujo de efectivo operativo acumulado en el año antes de la operación"
             }
           ]
         }
       ]
     },
     "ja": {
-      "status": "この号では、米国と中国の動きを取り上げます。各記事の掲載日をご確認ください。最近の企業発表は、背景を理解するための解説として紹介しています。",
+      "status": "今号では、事実を確認できた情報が限られています。新たに確認できたニュースがない市場もあります。過去の情報には、いつのものか分かるように日付を明記しています。",
       "marketSummary": {
-        "us": "終値を確認できなかった指数もあります。確認できた指数には、それぞれの取引日を示しています。",
-        "cn": "対象の株価指数はいずれも、終値を確認できた直近の取引日に下落しました。日付付きの終値はその日の取引結果であり、現在の値動きを示すものではありません。"
+        "us": "対象の株価指数はいずれも、直近で確認できた取引日に上昇しました。日付付きの終値は、その取引日のものであり、現在の取引状況を示すものではありません。",
+        "cn": "対象の株価指数はいずれも、直近で確認できた取引日に上昇しました。日付付きの終値は、その取引日のものであり、現在の取引状況を示すものではありません。"
       },
       "stories": [
         {
-          "id": "f3",
-          "title": "アドビ、四半期売上高が過去最高に　営業キャッシュフローは減少",
-          "summary": "アドビの四半期売上高は過去最高となり、会計上の純利益も小幅に増えました。一方、営業キャッシュフローは前年同期を下回りました。",
-          "impact": "サブスクリプションの売上高が伸びても、その四半期に受け取る現金が増えるとは限りません。",
-          "what": "アドビは、制作、文書管理、マーケティング向けのソフトウェアを販売しており、売上高の大半をサブスクリプションが占めます。直近の四半期決算では、サブスクリプション売上高と米国会計基準に基づく純利益が増加した一方、営業キャッシュフローは減少しました。キャッシュフロー計算書によると、繰延収益の増減による現金収支の押し上げは、前年同期より小さくなりました。",
-          "why": "ソフトウェア会社は、サブスクリプション料金を先に受け取り、サービスを提供するにつれて売上に計上することがあります。繰延収益とは、すでに請求または受領した料金のうち、まだ提供していないサービスに対応する分です。このタイミングのずれにより、現金の受け取りと会計上の売上は異なる動きをすることがあります。制作会社やマーケティング部門にとっては、新しいツールで作業時間を短縮したり、成果物の質を高めたりできる度合いが、料金に見合うかが重要です。アドビにとっては、その需要が契約更新や有料アップグレード、代金の回収につながるかが焦点です。",
-          "uncertainty": "今回の発表からは、営業キャッシュフローの減少が今後どの程度繰り返されるかや、人工知能機能そのものが収益性にどの程度貢献しているかは分かりません。",
-          "watch": "次回の発表では、サブスクリプションの伸びと繰延収益、営業キャッシュフローを見比べることが焦点です。単に使われているだけでなく、料金を払って導入されていることを示す情報も注目点です。",
+          "id": "f4",
+          "title": "中国の証券会社による買収、証券監督当局が承認",
+          "summary": "中国本土の証券会社は、株式と現金を使って東海証券の経営権を取得する取引が、監督当局の承認を得たと発表しました。",
+          "impact": "承認により、経営統合に向けた重要なハードルは解消されました。ただし、顧客基盤やシステム、業績がいつ統合されるかは、今回の承認では分かりません。",
+          "what": "買い手のグループは、証券売買の仲介や証券の引き受け、投資などで収益を得ています。承認の対象は、資産の取得に向けた株式の発行と、それに伴う所有関係の変更です。当局はまた、両社のリスクを切り分け、利益相反を管理し、具体的な統合計画を提出するよう求めています。通知は今後必要な手続きを示したもので、取引の完了を伝えるものではありません。",
+          "why": "事業規模が大きくなれば、システムや法令順守にかかる費用をより多くの顧客で分担し、サービスの幅を広げられる可能性があります。ただし、統合には、口座の移管やシステム間の調整、担当アドバイザーや顧客の離脱を防ぐ取り組みが必要になることがあります。買い手の過去の決算からは、利益とキャッシュフローが同じではないことも分かります。グループは親会社株主に帰属する純利益を計上したものの、営業活動では現金が流出しました。証券を使って短期資金を調達するレポ取引に伴う大きな資金流出は、営業キャッシュフローに分類されました。これは買収前の状況を示すもので、統合後の業績を予測するものではありません。",
+          "uncertainty": "今回の承認からは、実際にどれだけ費用が減ったか、顧客がどの程度とどまったか、統合後の利益がどうなるかは分かりません。買収代金のうち現金で支払う部分や統合費用は、費用削減の効果が出る前に、資金面の余裕に影響する可能性があります。",
+          "watch": "今後の注目点は、株式の登録と資産の移転に関する公表、その後の顧客口座、業務運営、先物事業の統合スケジュールです。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "四半期売上高"
+              "label": "承認対象となった買収先の株式取得比率"
             },
             {
               "id": "m2",
-              "label": "四半期売上高の前年同期比増減率"
+              "label": "買収前の年初来累計営業収益"
             },
             {
               "id": "m3",
-              "label": "四半期サブスクリプション売上高"
+              "label": "上場会社の株主に帰属する年初来累計純利益"
             },
             {
               "id": "m4",
-              "label": "四半期純利益（米国会計基準）"
-            },
-            {
-              "id": "m5",
-              "label": "四半期営業キャッシュフロー"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "エヌビディア、輸出を巡り財務に重大な影響を及ぼし得る制裁リスクを開示",
-          "summary": "エヌビディアは四半期報告書で、台湾向けの一部の出荷を調査しており、結果によっては財務に重大な影響を及ぼす罰金などの制裁を受ける可能性があると明らかにしました。",
-          "impact": "新たに明らかになった財務リスクの大きさは、公表済みの利益やキャッシュフローからはまだ測れません。",
-          "what": "エヌビディアは、データセンターで人工知能の処理を行うためのプロセッサーやネットワーク機器を設計しています。四半期報告書によると、輸出規制の対象製品の一部の出荷が米国の輸出規則に沿っていたかを調べています。同社は、違反が見つかれば報告するとしています。今回新たに出たのは、調査の結果次第で損失が生じる可能性についての開示であり、新たな決算発表ではありません。",
-          "why": "会計上の費用計上と、実際の現金の支払いは、同じ時期に起こるとは限りません。損失が生じる可能性が高まり、金額を見積もれるようになれば、支払いより先に費用を計上することがあります。公表済みの四半期の営業キャッシュフローは、その期間に事業が生み出した現金を示すもので、今回の調査に決着をつけるためにかかる費用を示すものではありません。これとは別に、法令順守の手続きが変われば、データセンター向けの購入企業やハードウェアの提携先への納入時期に影響する可能性があります。",
-          "uncertainty": "同社は、損失額もその範囲も見積もれないとしています。今回の報告書は、出荷が輸出規則に違反したことも、制裁が科されることも、通常の製品納入に支障が出ていることも示していません。",
-          "watch": "今後の注目点は、損失が生じる可能性についての注記の更新、損失見積額の開示、当局による正式な措置、出荷時期に関する会社の説明です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "四半期売上高"
-            },
-            {
-              "id": "m2",
-              "label": "四半期純利益（米国会計基準）"
-            },
-            {
-              "id": "m3",
-              "label": "四半期営業キャッシュフロー（先に公表された決算資料）"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "上海の証券会社の親会社、支配株主の交代に向け前進",
-          "summary": "上海華鑫股份は、株式譲渡契約が締結されたと発表しました。譲渡が完了すれば、上海国盛集団が支配株主となりますが、上海市による最終的な監督は変わりません。",
-          "impact": "契約により証券会社の親会社を誰が支配することになるかが明確になりました。ただし、上場会社の事業に新たな資金が入るわけではありません。",
-          "what": "上海華鑫股份は証券会社を傘下に持っています。現在の支配株主は、先に結んだ枠組み合意に続き、既存株式を売却する正式契約を締結しました。譲渡が完了すれば、上海国盛集団は、足並みをそろえて行動する関係株主と合わせて、支配株主となるのに必要な議決権を持つことになります。最終的な支配者は引き続き、上海市の国有資産監督当局です。",
-          "why": "最終的な公的所有者が変わらなくても、直接の支配株主は、取締役の選任や事業資金の使い道に影響を及ぼすことがあります。ただし、今回の支払いは既存株式の売買に対するものです。代金は売り手の株主に渡り、上場会社には入らないため、証券会社の売上にも、新たな資金調達にもなりません。顧客や従業員にとっては、経営を監督する主体が変わることと、サービスや事業戦略が実際に変わることは別です。",
-          "uncertainty": "契約は締結済みですが、取引を完了するには、国有資産に関する手続き、新たな支配株主が証券会社の支配株主としての適格性を満たすことについての証券監督当局の承認、取引所の確認、株式の移転登録が必要です。今回の開示では、合併や顧客向けサービスの変更は発表されていません。",
-          "watch": "今後の注目点は、証券監督当局の承認、株式の移転登録、その後の企業統治や取締役会に関する発表です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "売却株主に支払う対価の総額"
-            },
-            {
-              "id": "m2",
-              "label": "締結済みの契約の対象となる既存株式数"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "中国宝安、電池材料会社の残りの持分取得を提案",
-          "summary": "中国宝安は、傘下の電池材料グループが四川瑞鞍を完全子会社化する買収案を公表しました。",
-          "impact": "この取引は、外部株主の持分を現金で買い取るもので、グループの連結売上高に新たな事業の売上が加わるわけではありません。",
-          "what": "中国宝安は貝特瑞を通じて電池のサプライチェーンに関わっており、貝特瑞の子会社が四川瑞鞍の残りの持分を取得する計画です。四川瑞鞍は、充電時にリチウムを蓄える電池の負極に使う材料を製造しています。開示資料には、四川瑞鞍の監査済みの中間期売上高と純利益が記載されています。また、買収が実現しても、親会社の連結対象は変わらないとしています。",
-          "why": "上場グループはすでに四川瑞鞍を支配しているため、同社の売上や費用を連結財務諸表に含めています。残りの持分を取得すれば、四川瑞鞍の将来の利益のうち、外部株主ではなく買い手側のグループに帰属する分が変わる可能性があります。生産や投資に関する意思決定がしやすくなる可能性もあります。買収代金の支払いは、材料の販売で得る現金とは別のものです。同様に、四川瑞鞍が会計上の利益を計上していても、顧客から代金を回収できたことにはなりません。",
-          "uncertainty": "発表では、支払いや取引の完了は確認されていません。また、四川瑞鞍の対象中間期の営業キャッシュフローは開示されていないため、公表された利益から、同社がどれだけ現金を生み出したかは分かりません。",
-          "watch": "まずは必要な承認、代金の支払い、持分変更の登録が注目点です。その後は、事業運営に対する管理が強まることで、現金を生み出す力が改善するかを示す開示が焦点です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "取得予定対価"
-            },
-            {
-              "id": "m2",
-              "label": "買収対象会社の中間期売上高（監査済み）"
-            },
-            {
-              "id": "m3",
-              "label": "買収対象会社の中間期純利益（監査済み）"
-            }
-          ]
-        }
-      ]
-    },
-    "pt": {
-      "status": "Esta edição aborda acontecimentos nos Estados Unidos e na China. Confira a data de publicação de cada notícia: os relatórios recentes das empresas são apresentados para ajudar a entender o contexto.",
-      "marketSummary": {
-        "us": "Não foi possível verificar alguns dados de fechamento. Cada índice com dados disponíveis mantém a data do seu próprio pregão.",
-        "cn": "Os índices acompanhados caíram em seus últimos pregões com dados verificados. Os dados de fechamento se referem às datas indicadas, não às negociações atuais."
-      },
-      "stories": [
-        {
-          "id": "f3",
-          "title": "Adobe registra receita trimestral recorde, mas fluxo de caixa operacional cai",
-          "summary": "A Adobe registrou receita trimestral recorde e lucro contábil ligeiramente maior, mas gerou menos caixa com suas operações do que no mesmo trimestre do ano anterior.",
-          "impact": "Essa diferença mostra por que o aumento da receita com assinaturas não significa que mais dinheiro entrou no caixa no mesmo trimestre.",
-          "what": "A Adobe vende software para criação, gestão de documentos e marketing. As assinaturas respondem pela maior parte de sua receita. O balanço trimestral mais recente mostra aumento na receita de assinaturas e no lucro líquido apurado segundo as normas contábeis dos Estados Unidos. O fluxo de caixa operacional, por sua vez, caiu. A demonstração dos fluxos de caixa mostra que a variação da receita diferida contribuiu menos para o caixa do que no trimestre comparável.",
-          "why": "Uma empresa de software pode receber antecipadamente por uma assinatura e reconhecer a receita aos poucos, à medida que presta o serviço. Receita diferida é a parte já cobrada ou recebida por serviços que a empresa ainda precisa prestar. Essa diferença de timing pode fazer com que os recebimentos e a receita registrada na contabilidade sigam direções diferentes. Para agências de criação e equipes de marketing, a questão é se as novas ferramentas poupam tempo ou melhoram a qualidade do trabalho o suficiente para justificar o custo. Para a Adobe, a questão é se essa demanda se traduz em renovações, migrações pagas para planos superiores e recebimentos em caixa.",
-          "uncertainty": "O balanço não mostra quanto da queda do fluxo de caixa do trimestre pode se repetir nem que parcela da lucratividade pode ser atribuída apenas aos recursos de inteligência artificial.",
-          "watch": "No próximo balanço, vale comparar o crescimento da receita de assinaturas com a evolução da receita diferida e do fluxo de caixa operacional, além de buscar sinais de que os clientes estão pagando pelos recursos, e não apenas usando-os.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Receita trimestral"
-            },
-            {
-              "id": "m2",
-              "label": "Crescimento da receita trimestral ante o mesmo trimestre do ano anterior"
-            },
-            {
-              "id": "m3",
-              "label": "Receita trimestral de assinaturas"
-            },
-            {
-              "id": "m4",
-              "label": "Lucro líquido trimestral segundo as normas contábeis dos Estados Unidos"
-            },
-            {
-              "id": "m5",
-              "label": "Fluxo de caixa operacional trimestral"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "Nvidia aponta risco de penalidades relevantes ligadas a exportações",
-          "summary": "A Nvidia informou em seu relatório trimestral que a análise de determinadas remessas para Taiwan pode resultar em multas ou outras penalidades de impacto relevante.",
-          "impact": "O relatório revela um risco financeiro que ainda não pode ser medido pelos resultados ou pelo fluxo de caixa já divulgados.",
-          "what": "A Nvidia projeta processadores e sistemas de rede usados para executar tarefas de inteligência artificial em centros de dados. Em seu relatório trimestral, a empresa diz que está analisando certas entregas de produtos sujeitos a controle para verificar se elas respeitaram as regras de exportação dos Estados Unidos. A empresa afirma que comunicará qualquer infração que identificar. A novidade é a divulgação desse risco no relatório, e não a publicação de novos resultados.",
-          "why": "O registro de uma despesa na contabilidade e o pagamento correspondente não precisam ocorrer ao mesmo tempo. Se uma perda se tornar provável e puder ser estimada, a empresa pode registrar a despesa antes de pagá-la. O fluxo de caixa operacional divulgado para o trimestre fiscal mede quanto dinheiro as atividades da empresa geraram naquele período. Ele não indica quanto custaria resolver essa questão. Há também um risco operacional distinto: mudanças nos procedimentos para cumprir as regras de exportação podem afetar os prazos de entrega para compradores de centros de dados e parceiros de hardware.",
-          "uncertainty": "A empresa disse que não conseguiu estimar o valor da possível perda nem uma faixa de valores. O relatório não confirma que as remessas tenham violado as regras de exportação, que haverá penalidades ou que as entregas habituais de produtos tenham sido afetadas.",
-          "watch": "Os pontos a acompanhar são uma atualização da nota sobre o risco de perda, a divulgação de uma estimativa de perda, uma medida formal das autoridades ou um comunicado da empresa sobre os prazos de entrega.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Receita trimestral"
-            },
-            {
-              "id": "m2",
-              "label": "Lucro líquido trimestral segundo as normas contábeis dos Estados Unidos"
-            },
-            {
-              "id": "m3",
-              "label": "Fluxo de caixa operacional trimestral divulgado no comunicado de resultados anterior"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "Dona de corretora em Xangai avança rumo à troca de acionista controlador",
-          "summary": "A Shanghai Chinafortune anunciou a assinatura de acordos de transferência de ações que dariam o controle à Shanghai Guosheng, sem alterar o controle final do município.",
-          "impact": "Os acordos esclarecem quem passaria a controlar a dona da corretora, sem gerar entrada de caixa operacional para a companhia listada.",
-          "what": "A Shanghai Chinafortune é dona de uma corretora de valores. Após um acordo preliminar, seu atual acionista controlador assinou acordos definitivos para vender ações já existentes. Se as transferências forem concluídas, a Shanghai Guosheng e um acionista ligado a ela, que atua em conjunto com o grupo, terão uma participação com direito a voto que tornará a Guosheng a acionista controladora. O órgão municipal de Xangai responsável pelos ativos estatais manterá o controle final.",
-          "why": "O acionista controlador direto pode influenciar as nomeações para o conselho de administração e a forma como a empresa aplica seu capital, mesmo quando o controle público final não muda. Mas o pagamento nessa transação é por ações já existentes. O dinheiro vai para o acionista vendedor, não para a companhia listada. Portanto, não é receita da corretora nem representa novos recursos para ela. Para clientes e funcionários, a mudança de quem controla o negócio não significa, por si só, uma mudança nos serviços ou na estratégia operacional.",
-          "uncertainty": "Os acordos foram assinados, mas a transação ainda depende dos trâmites relativos aos ativos estatais, do aval do regulador do mercado de valores mobiliários de que o futuro controlador atende aos requisitos para controlar uma corretora, da confirmação da bolsa e do registro da transferência das ações. O comunicado não anuncia fusão nem mudança nos serviços aos clientes.",
-          "watch": "Os pontos a acompanhar são o aval do regulador do mercado de valores mobiliários, o registro da transferência das ações e eventuais comunicados posteriores sobre governança ou sobre o conselho de administração.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Valor total a pagar ao acionista vendedor"
-            },
-            {
-              "id": "m2",
-              "label": "Ações existentes abrangidas pelos acordos assinados"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "China Baoan propõe comprar participação restante em fabricante de materiais para baterias",
-          "summary": "A China Baoan divulgou uma proposta de compra que daria ao seu grupo de materiais para baterias a propriedade integral da Sichuan Ruian.",
-          "impact": "A operação usaria caixa para comprar a participação dos demais sócios, sem acrescentar um novo negócio à receita divulgada pelo grupo.",
-          "what": "A China Baoan atua na cadeia de fornecimento de baterias por meio da BTR. Uma subsidiária da BTR compraria a participação restante na Sichuan Ruian, que fabrica materiais para ânodos, a parte da bateria que armazena lítio durante a recarga. O comunicado apresenta a receita e o lucro líquido auditados da Sichuan Ruian no período intermediário e informa que a compra não mudaria quais empresas a controladora inclui em suas demonstrações financeiras consolidadas.",
-          "why": "O grupo de capital aberto já inclui as receitas e despesas da Sichuan Ruian em suas demonstrações consolidadas porque controla a empresa. A compra da participação restante poderia mudar a parcela dos lucros futuros da Sichuan Ruian que fica com o grupo comprador, em vez de caber aos demais sócios. Também poderia simplificar as decisões sobre produção e investimento. O pagamento proposto pela compra é diferente do dinheiro gerado pela venda de materiais, assim como o lucro contábil da Sichuan Ruian não prova que seus clientes pagaram as contas.",
-          "uncertainty": "O comunicado não confirma o pagamento nem a conclusão da compra. Também não informa o fluxo de caixa operacional da Sichuan Ruian no período intermediário divulgado. Por isso, o lucro informado não mostra quanto caixa a empresa gerou.",
-          "watch": "Os próximos pontos são as aprovações necessárias, o pagamento e o registro da mudança na composição societária. Depois, os comunicados podem ajudar a avaliar se o maior controle sobre as operações melhora a geração de caixa.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Valor proposto para a compra"
-            },
-            {
-              "id": "m2",
-              "label": "Receita auditada da empresa-alvo no período intermediário"
-            },
-            {
-              "id": "m3",
-              "label": "Lucro líquido auditado da empresa-alvo no período intermediário"
+              "label": "買収前の年初来累計営業キャッシュフロー"
             }
           ]
         }
       ]
     },
     "zh-TW": {
-      "status": "本期涵蓋美國與中國的最新動態。請留意各則消息的發布日期；近期的公司報告在此用來說明背景。",
+      "status": "本期經查證的報導有限。部分市場沒有經查證的新消息；較早的報導仍會清楚標註日期。",
       "marketSummary": {
-        "us": "部分收盤資料未能核實。可核實的指數收盤資料均保留各自的交易日期。",
-        "cn": "追蹤的指數在各自最近經核實的交易日均下跌。標有日期的收盤資料反映的是當日行情，而非目前的交易情況。"
+        "us": "追蹤的指數在最近經查證的交易日均收漲。標註日期的收盤行情只反映當天的表現，不代表目前的交易情況。",
+        "cn": "追蹤的指數在最近經查證的交易日均收漲。標註日期的收盤行情只反映當天的表現，不代表目前的交易情況。"
       },
       "stories": [
         {
-          "id": "f3",
-          "title": "Adobe 單季營收創新高，營業現金流下滑",
-          "summary": "Adobe 公布的單季營收創新高，帳面淨利小幅增加，但營業現金流低於去年同期。",
-          "impact": "這項落差顯示，訂閱業務成長，不代表公司在同一季收到更多現金。",
-          "what": "Adobe 銷售用於創作、文件處理和行銷的軟體，營收主要來自訂閱。最新財報顯示，訂閱營收增加，依一般公認會計原則（GAAP）計算的淨利也上升，營業現金流卻下滑。現金流量表顯示，遞延收入變動帶來的現金流入比上年同期少。",
-          "why": "軟體公司可以先收取訂閱費，再隨著服務的提供逐步認列營收。遞延收入是指公司已開立帳單或已收款、但尚未提供相關服務的款項。由於收款和認列營收的時間不同，現金收入和帳上營收不一定會朝同一方向變動。對創意代理商和行銷團隊來說，關鍵在於新工具能否省下足夠的時間，或充分提升工作成果，讓付費值得。對 Adobe 而言，則要看這些需求能否帶來續訂、付費升級和實際收款。",
-          "uncertainty": "財報並未說明本季現金流下滑有多少可能再次出現，也未說明有多少獲利可單獨歸因於人工智慧功能。",
-          "watch": "可在下次財報中對照訂閱成長、遞延收入和營業現金流，並留意是否有客戶實際付費採用的證據，而不只是使用紀錄。",
+          "id": "f4",
+          "title": "中國大陸券商收購案獲證券監管機關核准",
+          "summary": "中國大陸有券商公告，已獲監管機關核准以股票加現金的方式取得東海證券的控制權。",
+          "impact": "這項核准排除了券商整合的重要障礙，但並未確定客戶帳戶、系統或獲利何時會合併。",
+          "what": "收購方集團的收入來源包括經紀、承銷和投資業務。核准範圍涵蓋發行股份以購買資產，以及相關的股權變動。監管機關也要求相關公司隔離風險、管理利益衝突，並提交具體的整合計畫。公告說明的是接下來仍須完成的程序，並未宣告交易已完成交割。",
+          "why": "擴大營運規模後，科技和法規遵循的成本有機會分攤到更多客戶，也能提供更多元的服務。不過，整合可能涉及移轉客戶帳戶、讓不同系統順利接軌，以及留住顧問和客戶。收購方先前的財報也說明了為什麼現金流不等於獲利：集團的歸屬淨利為正，但營業活動的現金流量為淨流出。其中，附買回融資是一種以證券取得短期資金的方式，這類融資造成的大筆現金流出被列入營業活動現金流量。這是交易前的財務背景，不是對合併後公司的預測。",
+          "uncertainty": "這項核准並未顯示實際能省下多少成本、能留住多少客戶，或合併後的獲利表現。在節省成本的效益出現之前，現金支付部分和整合費用可能影響財務調度的彈性。",
+          "watch": "接下來可留意股份登記與資產移轉的公告，以及後續公布的客戶帳戶、營運和期貨業務整合時程。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "單季營收"
+              "label": "核准收購的標的公司持股比例"
             },
             {
               "id": "m2",
-              "label": "單季營收年增率"
+              "label": "交易前年初至今累計營收"
             },
             {
               "id": "m3",
-              "label": "單季訂閱營收"
+              "label": "年初至今累計歸屬上市公司股東的淨利"
             },
             {
               "id": "m4",
-              "label": "單季 GAAP 淨利"
-            },
-            {
-              "id": "m5",
-              "label": "單季營業現金流"
+              "label": "交易前年初至今累計營業活動現金流量"
             }
           ]
-        },
+        }
+      ]
+    },
+    "pt": {
+      "status": "A cobertura verificada desta edição é limitada. Alguns mercados não têm notícias novas verificadas, e as reportagens de datas anteriores continuam claramente identificadas.",
+      "marketSummary": {
+        "us": "Os índices acompanhados subiram nos pregões mais recentes com dados verificados. Os fechamentos datados se referem a esses pregões, não às negociações de agora.",
+        "cn": "Os índices acompanhados subiram nos pregões mais recentes com dados verificados. Os fechamentos datados se referem a esses pregões, não às negociações de agora."
+      },
+      "stories": [
         {
           "id": "f4",
-          "title": "輝達申報文件揭露可能面臨重大的出口相關處罰",
-          "summary": "輝達在季度申報文件中表示，對部分運往台灣的貨品進行審查，可能導致重大罰款或其他處罰。",
-          "impact": "這項揭露增加了財務風險，但目前還無法從已公布的獲利或現金流估算其影響。",
-          "what": "輝達設計處理器和網路系統，供資料中心執行人工智慧運算。季度申報文件指出，公司正在審查部分受管制產品的交付情況，以確認是否符合美國出口規定。公司表示，如發現違規，就會通報。這次的新消息是申報文件中對或有事項的揭露，而非新公布的財報。",
-          "why": "會計上認列費用的時間，不一定和實際付款的時間相同。如果損失很可能發生，且金額可以估計，公司可能在付款前就認列費用。已公布的該財季營業現金流，反映的是公司在該期間透過營業活動產生的現金，並未衡量處理這項審查的成本。另一項營運風險是，若法規遵循程序有所調整，可能影響資料中心客戶及硬體合作夥伴的交貨時程。",
-          "uncertainty": "公司表示，目前無法估計損失金額或範圍。申報文件並未確認這些出貨違反出口規定、公司會受到處罰，或正常交貨已受到影響。",
-          "watch": "可留意或有事項附註是否更新、公司是否揭露損失估計、主管機關是否採取正式執法行動，以及公司是否更新出貨時程。",
+          "title": "Regulador do mercado de valores mobiliários aprova aquisição de corretora chinesa",
+          "summary": "Uma corretora da China continental informou que recebeu autorização regulatória para adquirir o controle da Donghai Securities em uma operação com pagamento em ações e dinheiro.",
+          "impact": "A aprovação elimina um obstáculo importante à consolidação, mas não define quando as carteiras de clientes, os sistemas ou os resultados financeiros serão unificados.",
+          "what": "O grupo comprador obtém receita com atividades como corretagem, colocação de títulos e investimentos. A autorização abrange a emissão de ações para comprar ativos e as mudanças de participação acionária ligadas à operação. O regulador também orienta as empresas a manter seus riscos separados, administrar conflitos de interesse e apresentar um plano específico de integração. O comunicado descreve etapas que ainda precisam ser cumpridas, sem declarar que a operação foi concluída.",
+          "why": "Uma estrutura maior poderia repartir os custos de tecnologia e de cumprimento das regras entre mais clientes e oferecer uma variedade maior de serviços. Para chegar lá, pode ser necessário transferir contas, compatibilizar sistemas e evitar a saída de assessores e clientes. Os demonstrativos anteriores da compradora também mostram por que fluxo de caixa não é o mesmo que lucro: o grupo registrou lucro atribuível aos acionistas, mas consumiu caixa nas operações. Uma saída expressiva de recursos ligada a operações compromissadas, nas quais títulos são usados para obter financiamento de curto prazo, foi classificada no fluxo de caixa operacional. Isso descreve a situação anterior ao negócio, não é uma previsão para a empresa resultante da operação.",
+          "uncertainty": "A aprovação não mostra se já houve redução de custos, se os clientes permaneceram ou quais serão os resultados das empresas juntas. A parcela paga em dinheiro e as despesas de integração podem reduzir a flexibilidade financeira antes que surjam eventuais economias.",
+          "watch": "Os próximos marcos a acompanhar são os comunicados sobre o registro das ações e a transferência dos ativos, seguidos pelo cronograma de integração das contas de clientes, das operações e das atividades no mercado de futuros.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "單季營收"
+              "label": "Participação na empresa-alvo abrangida pela aprovação"
             },
             {
               "id": "m2",
-              "label": "單季 GAAP 淨利"
+              "label": "Receita operacional acumulada no ano antes da operação"
             },
             {
               "id": "m3",
-              "label": "先前財報公布的單季營業現金流"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "上海券商母公司控股股東變更再有進展",
-          "summary": "上海中期期貨母公司上海華鑫股份已揭露簽署股份轉讓協議；若交易完成，上海國盛將取得控制權，上海市的最終監管權則不變。",
-          "impact": "協議釐清了未來由誰控制券商母公司，但不會為上市公司帶來新的營業現金。",
-          "what": "上海華鑫股份旗下擁有證券經紀業務。現任控股股東先前簽署框架協議，如今已簽署正式協議，出售既有股份。若轉讓完成，上海國盛及與其一致行動的關聯股東將持有足以使上海國盛成為控股股東的表決權。上海市國有資產監管機關仍將是最終控制方。",
-          "why": "即使最終的公部門所有者不變，直接控股股東仍可影響董事任命及企業如何運用資金。不過，這筆交易是買賣既有股份，款項會付給出售股份的股東，而不是上市公司，因此既不是券商營收，也不會為券商帶來新資金。對客戶和員工而言，誰負責監督公司，和公司的服務或營運策略是否真的改變，是不同的事。",
-          "uncertainty": "協議雖已簽署，但交易仍須完成國有資產管理程序，由證券主管機關核准新控股股東的券商股東資格，並取得交易所確認及辦理股份過戶登記。公告並未宣布合併或變更客戶服務。",
-          "watch": "可留意證券主管機關是否核准、股份轉讓是否完成登記，以及後續是否發布公司治理或董事會相關公告。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "應付出售股東的轉讓總價款"
+              "label": "Lucro líquido atribuível aos acionistas da companhia listada, acumulado no ano"
             },
             {
-              "id": "m2",
-              "label": "已簽署協議涵蓋的既有股數"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "中國寶安擬收購電池材料業務的剩餘股權",
-          "summary": "中國寶安揭露擬議交易，若完成，旗下電池材料集團將持有四川瑞鞍的全部股權。",
-          "impact": "這筆交易會動用現金買下外部股東持有的股權，不會讓集團的營收多計入一項新業務。",
-          "what": "中國寶安透過貝特瑞參與電池供應鏈，擬由貝特瑞的子公司買下四川瑞鞍的剩餘股權。四川瑞鞍生產電池負極材料；負極是電池充電時儲存鋰的部位。公告列出四川瑞鞍經查核的期中營收及淨利，並指出這項收購不會改變母公司合併財報的範圍。",
-          "why": "上市集團已控制四川瑞鞍，因此合併財報早已納入這家公司的營收和費用。買下剩餘股權後，四川瑞鞍未來的獲利可能有更多歸收購方集團，而非分給外部股東。這也可能讓生產和投資決策更簡單。擬支付的收購款與銷售材料所產生的現金是兩回事；同樣地，四川瑞鞍有帳面淨利，也不代表客戶已經付款。",
-          "uncertainty": "公告未確認是否已付款或完成交割，也未提供四川瑞鞍該期的營業現金流，因此無法從已揭露的淨利判斷公司實際產生了多少現金。",
-          "watch": "可留意必要的核准、付款及股權變更登記是否完成，再從後續揭露觀察，營運掌控加強後是否有助於產生更多現金。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "擬議收購價款"
-            },
-            {
-              "id": "m2",
-              "label": "收購標的經查核的期中營收"
-            },
-            {
-              "id": "m3",
-              "label": "收購標的經查核的期中淨利"
+              "id": "m4",
+              "label": "Fluxo de caixa operacional acumulado no ano antes da operação"
             }
           ]
         }
