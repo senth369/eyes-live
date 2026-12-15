@@ -1,88 +1,33 @@
 {
   "schemaVersion": 1,
-  "cutoffAt": "2026-12-15T10:38:25.203Z",
-  "generatedAt": "2026-12-15T10:50:46.810Z",
-  "model": "gpt-6.2-sol",
+  "cutoffAt": "2026-12-15T11:28:51.617Z",
+  "generatedAt": "2026-12-15T11:32:29.187Z",
+  "model": "gpt-6.3-astra",
   "sources": [
     {
       "id": "src1",
-      "label": "Associated Press — dated US closing report",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e"
+      "label": "Xinhua Finance — New York closing report",
+      "url": "https://www.cnfin.com/gs-lb/detail/20261215/4508943_1.html"
     },
     {
       "id": "src2",
-      "label": "FRED — US large-cap benchmark daily closing table",
-      "url": "https://fred.stlouisfed.org/data/SP500"
-    },
-    {
-      "id": "src3",
-      "label": "FRED — Nasdaq Composite daily closing table",
-      "url": "https://fred.stlouisfed.org/data/NASDAQCOM"
-    },
-    {
-      "id": "src4",
-      "label": "Xinhua Finance — latest mainland closing report",
+      "label": "Xinhua Finance — Mainland equity closing report",
       "url": "https://www.cnfin.com/gs-lb/detail/20261215/4509235_1.html"
     },
     {
+      "id": "src3",
+      "label": "Investing — CSI historical closing table",
+      "url": "https://es.investing.com/indices/csi300-historical-data"
+    },
+    {
+      "id": "src4",
+      "label": "Oracle — Quarterly earnings and consolidated financial statements",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+    },
+    {
       "id": "src5",
-      "label": "Xinhua Finance — preceding mainland closing report",
-      "url": "https://www.cnfin.com/gs-lb/detail/20261214/4508609_1.html"
-    },
-    {
-      "id": "src6",
-      "label": "Investing.com — mainland large-cap benchmark dated closing table",
-      "url": "https://cn.investing.com/indices/csi300-historical-data"
-    },
-    {
-      "id": "src7",
-      "label": "SEC — cloud and software issuer earnings release and financial tables",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
-    },
-    {
-      "id": "src8",
-      "label": "National Bureau of Statistics — monthly economic activity release",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html"
-    },
-    {
-      "id": "src9",
-      "label": "National Bureau of Statistics — retail sales release",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966080.html"
-    },
-    {
-      "id": "src10",
-      "label": "Battery materials issuer — full investment proposal filing",
-      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80563706&gather=1&id=12760508"
-    },
-    {
-      "id": "src11",
-      "label": "CNINFO — battery materials issuer quarterly financial report",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225610325.PDF"
-    },
-    {
-      "id": "src12",
-      "label": "Business Roundtable — quarterly CEO economic outlook survey",
-      "url": "https://www.businessroundtable.org/media/ceo-economic-outlook-index/ceo-economic-outlook-index-q4-2026"
-    },
-    {
-      "id": "src13",
-      "label": "Hydropower issuer — full proposed related-party acquisition filing",
-      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000481&gather=1&id=12761486"
-    },
-    {
-      "id": "src14",
-      "label": "Hydropower acquisition target — audited financial statements",
-      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12761488&stockid=600674"
-    },
-    {
-      "id": "src15",
-      "label": "Aircraft manufacturer — Vietnamese widebody order announcement",
-      "url": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-and-Sun-PhuQuoc-Airways-Announce-Order-for-up-to-20-777X-Jets/default.aspx"
-    },
-    {
-      "id": "src16",
-      "label": "Aircraft manufacturer — quarterly earnings release",
-      "url": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/default.aspx"
+      "label": "National Bureau of Statistics of China — November economic activity report",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html"
     }
   ],
   "markets": [
@@ -93,8 +38,7 @@
       "previousClose": 7066.17,
       "changePercent": -1.15,
       "sourceIds": [
-        "src1",
-        "src2"
+        "src1"
       ]
     },
     {
@@ -104,18 +48,17 @@
       "previousClose": 23587.96,
       "changePercent": -1.18,
       "sourceIds": [
-        "src3"
+        "src1"
       ]
     },
     {
       "id": "sse",
       "sessionDate": "2026-12-15",
       "close": 3627.56,
-      "previousClose": 3632.59,
+      "previousClose": null,
       "changePercent": -0.14,
       "sourceIds": [
-        "src4",
-        "src5"
+        "src2"
       ]
     },
     {
@@ -125,7 +68,7 @@
       "previousClose": 3998.25,
       "changePercent": -0.17,
       "sourceIds": [
-        "src6"
+        "src3"
       ]
     }
   ],
@@ -150,12 +93,25 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src4"
           ],
-          "evidence": "Current fiscal quarter total revenue in the condensed consolidated statement of operations."
+          "evidence": "Quarterly consolidated statement of operations, total revenues row."
         },
         {
           "id": "m2",
+          "value": 38,
+          "unit": "percent",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "Quarterly operations statement, total revenue change in dollars."
+        },
+        {
+          "id": "m3",
           "value": 14328000000,
           "unit": "USD",
           "periodStart": "2026-09-01",
@@ -163,12 +119,25 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src4"
           ],
-          "evidence": "Current fiscal quarter cloud revenue in the condensed consolidated statement of operations."
+          "evidence": "Quarterly operations statement, cloud revenue row."
         },
         {
-          "id": "m3",
+          "id": "m4",
+          "value": 80,
+          "unit": "percent",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "Quarterly operations statement, cloud revenue growth in dollars."
+        },
+        {
+          "id": "m5",
           "value": 7430000000,
           "unit": "USD",
           "periodStart": "2026-09-01",
@@ -176,12 +145,12 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src4"
           ],
-          "evidence": "GAAP operating income in the current fiscal quarter column of the statement of operations."
+          "evidence": "Quarterly consolidated operations statement, operating income row."
         },
         {
-          "id": "m4",
+          "id": "m6",
           "value": 4958000000,
           "unit": "USD",
           "periodStart": "2026-09-01",
@@ -189,355 +158,301 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src4"
           ],
-          "evidence": "Consolidated GAAP net income before preferred dividends in the current fiscal quarter column."
-        },
-        {
-          "id": "m5",
-          "value": 6407000000,
-          "unit": "USD",
-          "periodStart": "2026-09-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "Quarterly GAAP operating cash flow in the free cash flow reconciliation, not the fiscal year-to-date total."
-        },
-        {
-          "id": "m6",
-          "value": 30825000000,
-          "unit": "USD",
-          "periodStart": "2026-09-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "Quarterly gross capital spending in the net cash outlay for capital expenditures table."
+          "evidence": "Quarterly consolidated operations statement, net income before preferred dividends."
         },
         {
           "id": "m7",
-          "value": -24418000000,
+          "value": -19,
+          "unit": "percent",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "Quarterly operations statement, reported net income change."
+        },
+        {
+          "id": "m8",
+          "value": 6400000000,
           "unit": "USD",
           "periodStart": "2026-09-01",
           "periodEnd": "2026-11-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src4"
           ],
-          "evidence": "Quarterly non-GAAP free cash flow in the reconciliation, after deducting capital expenditures."
-        },
-        {
-          "id": "m8",
-          "value": -5000000000,
-          "unit": "USD",
-          "periodStart": "2026-12-01",
-          "periodEnd": "2027-05-31",
-          "comparison": "level",
-          "basis": "guidance",
-          "sourceIds": [
-            "src7"
-          ],
-          "evidence": "The opening discussion gives an approximate free cash flow outlook for the second half of the fiscal year."
+          "evidence": "Opening earnings commentary, rounded quarterly operating cash flow."
         }
       ],
       "sourceIds": [
-        "src7"
+        "src4"
       ],
-      "evidence": "The filed earnings exhibit attributes cloud growth partly to early infrastructure deliveries. The quarterly operations statement shows higher operating income and lower net income year over year. The cash reconciliation shows that capital spending exceeded operating cash flow; the opening discussion separately gives management's outlook."
+      "evidence": "Earnings commentary and consolidated operations statement document cloud expansion, lower net income and substantial infrastructure spending."
     },
     {
-      "id": "f3",
+      "id": "f2",
       "market": "cn",
-      "category": "company",
-      "publishedOn": "2026-12-15",
-      "company": {
-        "name": "Shanghai Putailai New Energy Technology Group Co., Ltd.",
-        "ticker": "603659",
-        "exchange": "Shanghai Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 15858252168.03,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src11"
-          ],
-          "evidence": "Cumulative revenue in the quarterly report's key financial data table."
-        },
-        {
-          "id": "m2",
-          "value": 2275534439.46,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src11"
-          ],
-          "evidence": "Cumulative net profit attributable to listed-company shareholders in the key financial data table."
-        },
-        {
-          "id": "m3",
-          "value": 2399548605.22,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src11"
-          ],
-          "evidence": "Cumulative net cash from operations in the consolidated cash flow statement."
-        }
-      ],
-      "sourceIds": [
-        "src10",
-        "src11"
-      ],
-      "evidence": "The investment filing's project overview proposes base film, coated separator and related materials capacity. Its approval and risk sections identify a pending shareholder vote and project clearances. The previously filed quarterly report provides historical financial context, not project results."
-    },
-    {
-      "id": "f4",
-      "market": "us",
       "category": "economy",
-      "publishedOn": "2026-12-14",
+      "publishedOn": "2026-12-15",
       "company": null,
       "metrics": [
         {
           "id": "m1",
-          "value": 93,
-          "unit": "index",
-          "periodStart": "2026-11-23",
-          "periodEnd": "2026-12-09",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src12"
-          ],
-          "evidence": "Overall CEO Economic Outlook Index in the survey release; the interval is the stated fieldwork window."
-        },
-        {
-          "id": "m2",
-          "value": 127,
-          "unit": "index",
-          "periodStart": "2026-11-23",
-          "periodEnd": "2026-12-09",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src12"
-          ],
-          "evidence": "Current survey subindex in the sales expectations table."
-        },
-        {
-          "id": "m3",
-          "value": 96,
-          "unit": "index",
-          "periodStart": "2026-11-23",
-          "periodEnd": "2026-12-09",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src12"
-          ],
-          "evidence": "Current survey subindex in the US capital spending plans table."
-        },
-        {
-          "id": "m4",
-          "value": 56,
-          "unit": "index",
-          "periodStart": "2026-11-23",
-          "periodEnd": "2026-12-09",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src12"
-          ],
-          "evidence": "Current survey subindex in the US hiring plans table."
-        },
-        {
-          "id": "m5",
-          "value": 173,
-          "unit": "count",
-          "periodStart": "2026-11-23",
-          "periodEnd": "2026-12-09",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src12"
-          ],
-          "evidence": "Respondent count in the release's fieldwork description."
-        }
-      ],
-      "sourceIds": [
-        "src12"
-      ],
-      "evidence": "The Business Roundtable release shows a slight decline in its composite and hiring indexes, unchanged capital spending plans and still-positive sales expectations. The methodology defines these as survey readings about intentions, not realized spending, sales or employment."
-    },
-    {
-      "id": "f5",
-      "market": "cn",
-      "category": "company",
-      "publishedOn": "2026-12-15",
-      "company": {
-        "name": "Sichuan Chuantou Energy Co., Ltd.",
-        "ticker": "600674",
-        "exchange": "Shanghai Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 60,
-          "unit": "percent",
-          "periodStart": "2026-12-15",
-          "periodEnd": "2026-12-15",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src13"
-          ],
-          "evidence": "Stake specified in the proposed transaction terms as disclosed, not ownership already acquired."
-        },
-        {
-          "id": "m2",
-          "value": 1032864300,
+          "value": 4409600000000,
           "unit": "CNY",
-          "periodStart": "2026-12-15",
-          "periodEnd": "2026-12-15",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src13"
-          ],
-          "evidence": "Indicative cash consideration disclosed in the transaction summary, subject to the final filed valuation and not cash paid."
-        },
-        {
-          "id": "m3",
-          "value": 269620580.84,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Target company revenue from the current cumulative period in the audited income statement and revenue note."
-        },
-        {
-          "id": "m4",
-          "value": 8304022.08,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Target company net profit for the current cumulative period in the audited income statement."
-        },
-        {
-          "id": "m5",
-          "value": 328324995.68,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Target company net operating cash flow in the current cumulative column of the audited cash flow statement."
-        }
-      ],
-      "sourceIds": [
-        "src13",
-        "src14"
-      ],
-      "evidence": "The acquisition filing identifies the sellers as affiliates of the controlling shareholder, describes the operating Jinsha hydropower station and makes clear that shareholder approval remains outstanding. The target audit separately reports income and cash flow."
-    },
-    {
-      "id": "f6",
-      "market": "us",
-      "category": "company",
-      "publishedOn": "2026-12-13",
-      "company": {
-        "name": "The Boeing Company",
-        "ticker": "BA",
-        "exchange": "NYSE"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 20,
-          "unit": "count",
           "periodStart": "2026-11-01",
           "periodEnd": "2026-11-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src15"
+            "src5"
           ],
-          "evidence": "Maximum aircraft covered by the order announced in the release; the release says it was booked in November."
+          "evidence": "Market sales section, monthly total retail sales of consumer goods."
         },
         {
           "id": "m2",
-          "value": 24188000000,
-          "unit": "USD",
-          "periodStart": "2026-07-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
+          "value": 0.5,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src16"
+            "src5"
           ],
-          "evidence": "Consolidated revenue in the current quarter column of the summary financial results table."
+          "evidence": "Market sales section, monthly headline retail growth."
         },
         {
           "id": "m3",
-          "value": -116000000,
-          "unit": "USD",
-          "periodStart": "2026-07-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
+          "value": 0.4,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src16"
+            "src5"
           ],
-          "evidence": "Consolidated GAAP net loss in the current quarter column of the summary financial results table."
+          "evidence": "Market sales section, merchandise retail growth by consumption type."
         },
         {
           "id": "m4",
-          "value": 1496000000,
-          "unit": "USD",
-          "periodStart": "2026-07-01",
-          "periodEnd": "2026-09-30",
+          "value": 0.8,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Market sales section, monthly catering revenue growth."
+        },
+        {
+          "id": "m5",
+          "value": 5.1,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src16"
+            "src5"
           ],
-          "evidence": "Current quarter operating cash flow in the cash flow table."
+          "evidence": "Employment section, nationwide surveyed urban unemployment rate."
         }
       ],
       "sourceIds": [
-        "src15",
-        "src16"
+        "src5"
       ],
-      "evidence": "The order announcement identifies the Vietnamese customer, the maximum order size and the earlier booking month. The previously released earnings report provides historical financial context and discusses certification testing in its commercial airplanes section."
+      "evidence": "Market sales and employment sections show modest nominal retail growth alongside unchanged surveyed urban unemployment."
+    },
+    {
+      "id": "f3",
+      "market": "cn",
+      "category": "economy",
+      "publishedOn": "2026-12-15",
+      "company": null,
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 4.6,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Industrial production section, real value added at industrial enterprises above the reporting threshold."
+        },
+        {
+          "id": "m2",
+          "value": 4.8,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Industrial production section, manufacturing value added."
+        },
+        {
+          "id": "m3",
+          "value": 18.3,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Industrial production section, high technology manufacturing value added."
+        },
+        {
+          "id": "m4",
+          "value": 10.2,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Industrial production section, equipment manufacturing value added."
+        },
+        {
+          "id": "m5",
+          "value": 23.4,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Foreign trade section, monthly merchandise export value growth."
+        },
+        {
+          "id": "m6",
+          "value": 34.3,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Foreign trade section, monthly merchandise import value growth."
+        }
+      ],
+      "sourceIds": [
+        "src5"
+      ],
+      "evidence": "Industrial production and merchandise trade sections document particularly strong advanced manufacturing activity and rising trade values."
+    },
+    {
+      "id": "f4",
+      "market": "cn",
+      "category": "economy",
+      "publishedOn": "2026-12-15",
+      "company": null,
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 39510700000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Fixed investment section, cumulative nationwide investment excluding rural households."
+        },
+        {
+          "id": "m2",
+          "value": -8.9,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Fixed investment section, cumulative headline investment change."
+        },
+        {
+          "id": "m3",
+          "value": -22.1,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Fixed investment section, cumulative real estate development investment change."
+        },
+        {
+          "id": "m4",
+          "value": -6,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Fixed investment section, cumulative investment excluding property development."
+        },
+        {
+          "id": "m5",
+          "value": -14.7,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Fixed investment section, cumulative new commercial property sales by value."
+        },
+        {
+          "id": "m6",
+          "value": -3.7,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Fixed investment section, cumulative manufacturing investment change."
+        }
+      ],
+      "sourceIds": [
+        "src5"
+      ],
+      "evidence": "Fixed investment section records declining property development, new property sales and investment outside real estate."
     }
   ],
   "locales": {
@@ -550,689 +465,641 @@
       "stories": [
         {
           "id": "f1",
-          "title": "Oracle's cloud growth comes with heavy cash spending",
-          "summary": "Oracle's cloud business drove strong revenue growth, but accelerated data center spending left free cash flow deeply negative.",
-          "impact": "The key financial test is whether new capacity starts earning enough cash to narrow the gap between operating inflows and construction bills.",
-          "what": "Oracle sells database software, business applications and cloud computing capacity. It said early delivery of infrastructure helped lift revenue in the latest fiscal quarter. Operating profit rose from a year earlier, while reported net income fell against a prior quarter that benefited from an investment sale. Cash from operations was positive, but spending on long-lived assets was larger, leaving negative free cash flow.",
-          "why": "A cloud provider often pays for buildings and computing equipment before it can bill customers for using them. Accounting profit spreads some of those costs over time, while the cash leaves when bills are paid. Customers may gain earlier access to computing power, and equipment suppliers can get orders sooner, but neither tells investors how quickly the provider recovers its outlay.",
-          "uncertainty": "Management expects a smaller cash shortfall over the coming fiscal half, but that outlook depends on construction payments, customer prepayments and financing arrangements. Contracted demand does not tell readers when the related cash will arrive.",
-          "watch": "Check the next cash flow reconciliation for capital spending and customer prepayments, and compare that with cloud revenue as newly delivered capacity comes into use.",
+          "title": "Oracle’s cloud expansion lifts revenue but consumes cash",
+          "summary": "Oracle reported rapid cloud growth and stronger operating earnings, while net income declined and infrastructure spending pushed free cash flow into negative territory.",
+          "impact": "The results highlight the financing demands behind the expansion of artificial intelligence computing capacity.",
+          "what": "Oracle sells enterprise software, cloud applications and computing infrastructure that businesses use to store information and run digital services. Its latest quarterly report shows that cloud infrastructure has become a powerful source of revenue growth. Management attributed part of that growth to delivering computing capacity earlier than planned, including at its Abilene data center campus in Texas. Traditional software and hardware revenue declined as customers continued shifting toward cloud services. Operating income increased, but reported net income fell as interest expense rose, nonoperating income declined and the tax provision increased. The comparison also reflects an investment disposal gain in the prior reporting period.",
+          "why": "The distinction between earnings and cash matters particularly for a company building data centers. Oracle can record revenue when it delivers services and spread the accounting cost of equipment over its useful life. Paying for that equipment can require substantial cash much earlier. Operating cash flow remained positive, but capital spending exceeded the cash generated by operations. For businesses renting computing capacity, earlier delivery could make additional infrastructure available sooner. For shareholders and lenders, the question is whether customer payments eventually cover construction, equipment and financing costs. Oracle described arrangements involving customer prepayments, customer-provided hardware and supplier financing that are intended to reduce immediate funding needs.",
+          "uncertainty": "Signed contracts are not the same as collected cash. The eventual return on new facilities depends on customer usage, delivery schedules, equipment costs and financing terms. Management’s expectations for a return to positive free cash flow remain forward-looking. Financing can postpone a payment without eliminating the underlying economic cost, and issuing shares can dilute existing ownership.",
+          "watch": "Compare future operating cash flow with capital expenditures and actual customer prepayments. Look for evidence that completed facilities are generating recurring revenue, that cloud operating costs are stabilizing and that interest expense is not absorbing a growing share of operating earnings.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Fiscal quarter revenue"
+              "label": "Quarterly revenue"
             },
             {
               "id": "m2",
-              "label": "Fiscal quarter cloud revenue"
+              "label": "Revenue growth"
             },
             {
               "id": "m3",
-              "label": "Fiscal quarter GAAP operating income"
+              "label": "Cloud revenue"
             },
             {
               "id": "m4",
-              "label": "Fiscal quarter GAAP net income"
+              "label": "Cloud revenue growth"
             },
             {
               "id": "m5",
-              "label": "Fiscal quarter operating cash flow"
+              "label": "GAAP operating income"
             },
             {
               "id": "m6",
-              "label": "Fiscal quarter capital expenditures"
+              "label": "GAAP net income"
             },
             {
               "id": "m7",
-              "label": "Fiscal quarter free cash flow"
+              "label": "Net income change"
             },
             {
               "id": "m8",
-              "label": "Fiscal second-half free cash flow guidance"
+              "label": "Operating cash flow, rounded"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "Chinese retail spending grows slowly despite stable employment",
+          "summary": "Official figures show modest growth in consumer goods sales and restaurant receipts alongside an unchanged urban unemployment rate.",
+          "impact": "Retailers and consumer brands face a difficult environment for increasing sales without relying on discounts.",
+          "what": "China’s latest economic release shows that the value of consumer goods sold increased only modestly from a year earlier. Merchandise purchases grew more slowly than catering receipts, and rural retail sales expanded faster than urban sales. The statistical bureau also reported that the nationwide surveyed urban unemployment rate was unchanged from the preceding month. These measures describe different aspects of household finances: employment indicates whether people are finding work, while retail receipts show how much money is being spent through covered businesses. Neither directly measures disposable income or household confidence.",
+          "why": "A stable employment reading does not automatically translate into stronger spending. Households may remain cautious about future earnings, housing expenses or unexpected bills even when they have work. For listed retailers, weak growth can make it harder to cover rent, distribution and staffing costs through expanding sales. Companies may respond with promotions, but cheaper products can reduce the profit earned on each sale. Suppliers may also feel the effects if retailers delay replenishing inventories or negotiate lower wholesale prices. Restaurants provide another useful perspective because their receipts reflect spending on meals outside the home rather than purchases of physical merchandise.",
+          "uncertainty": "The retail figures are measured in current prices, so changes in prices and changes in quantities are combined. The headline consumer goods measure also does not capture the full range of household services. A modest increase in receipts cannot establish whether households bought more products, switched to cheaper alternatives or redirected spending toward activities outside the survey.",
+          "watch": "Look for changes in merchandise sales, restaurant receipts, household income and employment conditions. Company disclosures on comparable store sales, inventory levels and gross margins can help distinguish genuine demand recovery from sales supported by aggressive discounting.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Monthly consumer goods retail sales"
+            },
+            {
+              "id": "m2",
+              "label": "Retail sales growth"
+            },
+            {
+              "id": "m3",
+              "label": "Merchandise sales growth"
+            },
+            {
+              "id": "m4",
+              "label": "Catering revenue growth"
+            },
+            {
+              "id": "m5",
+              "label": "Surveyed urban unemployment rate"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Putailai plans to expand battery separator production",
-          "summary": "Putailai's board backed new battery materials projects that would expand separator film, coating and related chemical production.",
-          "impact": "Making more inputs in-house could give customers a more dependable supply, but construction would use cash before the new lines start selling output.",
-          "what": "Putailai supplies battery manufacturers with materials and production equipment. A separator is a thin film that keeps the electrodes in a battery apart while allowing the battery to work. The proposal would expand production of the underlying film, the coated separator and inputs used in coating. The filing says the board approved the plan, but shareholders still have to vote. The financial figures shown are from the previously filed year-to-date results, not from the proposed projects.",
-          "why": "Making the film and coating materials in-house can make it easier to coordinate quality, delivery and production volumes for battery customers serving vehicle and energy storage markets. The trade-off is that a factory costs money before it can generate revenue. Positive operating cash flow shows that the existing business generated cash during the reporting period; it does not mean that cash is available to fund the entire expansion.",
-          "uncertainty": "The filing flags permitting, financing and production ramp-up risks. If competitors add capacity faster than customers need it, prices and factory utilization could disappoint even if construction goes to plan.",
-          "watch": "Look for the shareholder vote, project clearances and disclosures on financing, equipment installation and customer qualification.",
+          "title": "Advanced manufacturing stands out in China’s industrial recovery",
+          "summary": "High technology and equipment manufacturing expanded faster than overall industrial production as merchandise trade values climbed.",
+          "impact": "The figures point to stronger activity for industrial suppliers, but higher production does not guarantee healthier profits.",
+          "what": "China’s statistical bureau reported continued growth in industrial value added among enterprises covered by its large-industry survey. High technology manufacturing and equipment manufacturing were particularly strong. The release also identified rising production of lithium-ion batteries and industrial robots. Separately, the value of merchandise exports and imports increased substantially from a year earlier. These developments provide evidence of activity across factories and international supply chains, although the statistics do not establish how much of the industrial expansion came from overseas customers.",
+          "why": "Industrial value added measures the contribution made during production rather than simply adding together the selling prices of every component. Stronger activity can support demand for machinery, electronic parts, factory automation and logistics. Mainland-listed companies supplying those markets may benefit when customers expand production schedules. Workers and businesses in manufacturing regions can also gain from more consistent factory orders. The financial outcome nevertheless depends on the price manufacturers receive relative to their costs. A factory can ship more products while earning less on each item if competition forces it to cut prices or if imported materials become more expensive.",
+          "uncertainty": "The industrial growth figures are adjusted for price changes, while trade values are reported in current prices. They should not be compared as though they were equivalent measures of physical output. The industrial survey also excludes smaller enterprises below its reporting threshold. Neither the production figures nor the trade release reveals individual manufacturers’ contract terms, inventory accumulation or cash collection performance.",
+          "watch": "Monitor industrial profits, export orders, inventories and producer prices. For listed manufacturers, compare shipment growth with gross margins and customer receivables. Rising sales accompanied by slower payment collection would suggest that stronger production is not yet translating fully into cash.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Previously reported year-to-date revenue"
+              "label": "Real industrial value added growth"
             },
             {
               "id": "m2",
-              "label": "Previously reported year-to-date attributable net profit"
+              "label": "Manufacturing growth"
             },
             {
               "id": "m3",
-              "label": "Previously reported year-to-date operating cash flow"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "US executives are more upbeat about spending than hiring",
-          "summary": "The Business Roundtable survey showed resilient sales and investment expectations but more subdued hiring plans among member chief executives.",
-          "impact": "Equipment and technology suppliers may see a firmer pipeline than job seekers if companies follow through on those plans.",
-          "what": "The Business Roundtable asked member executives about future sales, US capital spending and US hiring. The overall index edged lower, capital spending plans held steady and hiring slipped closer to the survey's neutral mark. A weaker hiring reading does not by itself mean employers plan to cut payrolls. These figures record the answers given during the survey, not changes in actual investment or employment.",
-          "why": "A company can install new equipment or buy software without hiring at the same pace. It may be increasing capacity, replacing worn equipment or trying to produce more with its existing staff. That distinction matters: suppliers can see new business without households seeing a comparable improvement in job prospects. Actual hiring also depends on whether managers remain confident enough to turn intentions into commitments.",
-          "uncertainty": "The respondents are member-company executives, not a representative sample of all US employers. Their answers do not establish how much money will be spent or how many jobs will be created.",
-          "watch": "Compare the survey with upcoming payroll and job openings releases and with reported capital spending in company filings.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "CEO economic outlook index"
-            },
-            {
-              "id": "m2",
-              "label": "Sales expectations index"
-            },
-            {
-              "id": "m3",
-              "label": "US capital spending plans index"
+              "label": "High technology manufacturing growth"
             },
             {
               "id": "m4",
-              "label": "US hiring plans index"
+              "label": "Equipment manufacturing growth"
             },
             {
               "id": "m5",
-              "label": "Survey respondents"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "Sichuan Chuantou Energy seeks control of a hydropower operator",
-          "summary": "Sichuan Chuantou Energy proposed a cash purchase from affiliated sellers that would give it control of the company operating the Jinsha hydropower station.",
-          "impact": "The transaction would bring an operating plant into the listed utility's accounts, making the price, debt and reliability of future cash generation important to shareholders.",
-          "what": "Sichuan Chuantou Energy is a power producer focused on hydropower. Its board backed a purchase from companies controlled by its parent group, with the interested directors abstaining. The target's main asset is already in operation, so the proposal is to acquire an existing business rather than build a new station. The audited results shown belong to the target, not to the listed buyer.",
-          "why": "An operating plant can sell electricity without waiting through a construction cycle, but buying control also brings the target's debt into the buyer's consolidated accounts. The target generated more operating cash than it recorded in net profit. Its audit shows that noncash depreciation and collections of receivables helped explain the gap. Operating cash also excludes debt principal repayments, so it should not be read as cash available for distribution.",
-          "uncertainty": "Shareholders have not yet approved the deal, and the announced price is subject to the final filed valuation. Future cash generation can vary with water flows, electricity sale terms and collection timing.",
-          "watch": "Look for the shareholder decision and final transaction terms, then track generation, power sales and debt service if the deal closes.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Proposed ownership stake"
-            },
-            {
-              "id": "m2",
-              "label": "Indicative cash consideration"
-            },
-            {
-              "id": "m3",
-              "label": "Target year-to-date revenue"
-            },
-            {
-              "id": "m4",
-              "label": "Target year-to-date net profit"
-            },
-            {
-              "id": "m5",
-              "label": "Target year-to-date operating cash flow"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "Boeing names a Vietnamese customer for its widebody order",
-          "summary": "Boeing disclosed that Sun PhuQuoc Airways placed an order for widebody jets for its planned international expansion.",
-          "impact": "The order signals demand for the aircraft program, but it does not establish when jets will be delivered, revenue recognized or cash collected.",
-          "what": "Boeing makes commercial aircraft and also operates defense and services businesses. It said the order was booked before the public announcement and stated a maximum aircraft count, not a delivery total. The airline plans to use the jets on routes linking Vietnam with Europe and other parts of Asia. Boeing's earlier quarterly report showed positive operating cash flow alongside a consolidated net loss; neither figure reflects this order.",
-          "why": "An aircraft order can help a manufacturer plan factory capacity and give suppliers a clearer view of potential work. But an order is not a delivered plane. Production, certification and customer acceptance matter for the delivery schedule, and the timing of advance payments can differ from the timing of revenue. For travelers, the order supports the airline's expansion plans but does not create a bookable route or guarantee more seats.",
-          "uncertainty": "The announcement does not give a firm delivery schedule or a payment breakdown. The published aircraft count is a ceiling, not a guarantee.",
-          "watch": "Follow certification milestones, the manufacturer's orders and deliveries updates, and any route announcements from the airline.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Maximum aircraft covered by the announced order"
-            },
-            {
-              "id": "m2",
-              "label": "Previously reported quarterly revenue"
-            },
-            {
-              "id": "m3",
-              "label": "Previously reported quarterly GAAP net loss"
-            },
-            {
-              "id": "m4",
-              "label": "Previously reported quarterly operating cash flow"
-            }
-          ]
-        }
-      ]
-    },
-    "fr": {
-      "status": "Cette édition couvre l’actualité des États-Unis et de la Chine. Vérifiez la date de chaque publication : les rapports récents des entreprises sont présentés pour éclairer le contexte.",
-      "marketSummary": {
-        "us": "Les indices suivis ont tous reculé lors de leur dernière séance vérifiée. Les niveaux de clôture indiqués se rapportent à ces séances, et non aux échanges en cours.",
-        "cn": "Les indices suivis ont tous reculé lors de leur dernière séance vérifiée. Les niveaux de clôture indiqués se rapportent à ces séances, et non aux échanges en cours."
-      },
-      "stories": [
-        {
-          "id": "f1",
-          "title": "La croissance du cloud d’Oracle s’accompagne de lourdes dépenses",
-          "summary": "L’activité cloud d’Oracle a fortement tiré le chiffre d’affaires vers le haut, mais l’accélération des dépenses dans les centres de données a rendu le flux de trésorerie disponible nettement négatif.",
-          "impact": "La question financière clé est de savoir si les nouvelles capacités généreront assez de liquidités pour réduire l’écart entre les flux de trésorerie d’exploitation et les dépenses de construction.",
-          "what": "Oracle vend des logiciels de gestion de bases de données, des applications pour les entreprises et des capacités de calcul dans le cloud. Selon Oracle, la mise à disposition d’infrastructures plus tôt que prévu a soutenu le chiffre d’affaires du dernier trimestre de l’exercice. Le résultat d’exploitation a progressé par rapport à la même période de l’exercice précédent, tandis que le résultat net publié a reculé par rapport à un trimestre antérieur où la vente d’un placement avait soutenu le résultat. L’exploitation a généré des liquidités, mais les investissements dans des actifs durables ont coûté davantage, d’où un flux de trésorerie disponible négatif.",
-          "why": "Un fournisseur de services cloud paie souvent les bâtiments et le matériel informatique avant de pouvoir en facturer l’utilisation à ses clients. En comptabilité, une partie de ces coûts est étalée dans le temps, alors que l’argent sort au moment où les factures sont réglées. Les clients peuvent accéder plus tôt à la puissance de calcul et les fournisseurs de matériel recevoir leurs commandes plus vite. Cela ne dit toutefois pas aux investisseurs à quelle vitesse le fournisseur de services cloud récupérera sa mise.",
-          "uncertainty": "La direction prévoit un déficit de trésorerie moins marqué au semestre à venir, mais cela dépend des paiements liés à la construction, des avances des clients et des modalités de financement. Les contrats signés ne disent pas quand les paiements correspondants seront encaissés.",
-          "watch": "Dans le prochain tableau de rapprochement des flux de trésorerie, repérer les dépenses d’investissement et les avances des clients, puis les comparer au chiffre d’affaires du cloud à mesure que les nouvelles capacités entrent en service.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Chiffre d’affaires du trimestre de l’exercice"
-            },
-            {
-              "id": "m2",
-              "label": "Chiffre d’affaires du cloud du trimestre de l’exercice"
-            },
-            {
-              "id": "m3",
-              "label": "Résultat d’exploitation du trimestre de l’exercice selon les normes GAAP"
-            },
-            {
-              "id": "m4",
-              "label": "Résultat net du trimestre de l’exercice selon les normes GAAP"
-            },
-            {
-              "id": "m5",
-              "label": "Flux de trésorerie d’exploitation du trimestre de l’exercice"
+              "label": "Merchandise export value growth"
             },
             {
               "id": "m6",
-              "label": "Dépenses d’investissement du trimestre de l’exercice"
-            },
-            {
-              "id": "m7",
-              "label": "Flux de trésorerie disponible du trimestre de l’exercice"
-            },
-            {
-              "id": "m8",
-              "label": "Prévisions de flux de trésorerie disponible pour le semestre de clôture de l’exercice"
-            }
-          ]
-        },
-        {
-          "id": "f3",
-          "title": "Putailai prévoit d’accroître sa production de séparateurs de batteries",
-          "summary": "Le conseil d’administration de Putailai a approuvé de nouveaux projets dans les matériaux pour batteries qui augmenteraient la production de films séparateurs, de séparateurs enduits et de produits chimiques associés.",
-          "impact": "Fabriquer davantage de composants en interne pourrait rendre l’approvisionnement plus fiable pour les clients, mais la construction mobiliserait des liquidités avant que les nouvelles lignes ne commencent à produire pour la vente.",
-          "what": "Putailai fournit des matériaux et des équipements de production aux fabricants de batteries. Un séparateur est un film mince qui isole les électrodes l’une de l’autre tout en permettant à la batterie de fonctionner. Le projet augmenterait la production du film de base, des séparateurs enduits et des matériaux utilisés pour l’enduction. D’après le document publié, le conseil d’administration a approuvé le projet, mais les actionnaires doivent encore se prononcer. Les chiffres présentés proviennent des résultats cumulés depuis le début de l’exercice et déjà publiés. Ils ne concernent pas les projets envisagés.",
-          "why": "Fabriquer en interne le film et les matériaux d’enduction peut aider Putailai à mieux gérer la qualité, les livraisons et les volumes de production pour ses clients qui fabriquent des batteries destinées aux véhicules et au stockage d’énergie. En contrepartie, une usine coûte de l’argent avant de générer du chiffre d’affaires. Un flux de trésorerie d’exploitation positif montre que l’activité existante a généré des liquidités pendant la période. Cela ne signifie pas que ces liquidités sont disponibles pour financer toute l’expansion.",
-          "uncertainty": "Le document signale des risques liés aux autorisations, au financement et à la montée en cadence de la production. Si les concurrents augmentent leurs capacités plus vite que la demande ne progresse, les prix et le taux d’utilisation des usines pourraient être inférieurs aux attentes, même si les travaux se déroulent comme prévu.",
-          "watch": "Suivre le vote des actionnaires, les autorisations du projet et les informations publiées sur le financement, l’installation des équipements et la validation des produits par les clients.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Chiffre d’affaires cumulé depuis le début de l’exercice, déjà publié"
-            },
-            {
-              "id": "m2",
-              "label": "Bénéfice net part du groupe cumulé depuis le début de l’exercice, déjà publié"
-            },
-            {
-              "id": "m3",
-              "label": "Flux de trésorerie d’exploitation cumulé depuis le début de l’exercice, déjà publié"
+              "label": "Merchandise import value growth"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "Les dirigeants américains sont plus optimistes pour l’investissement que pour l’embauche",
-          "summary": "L’enquête du Business Roundtable montre que les attentes des dirigeants des entreprises membres restent solides pour les ventes et l’investissement, mais que leurs intentions d’embauche sont plus réservées.",
-          "impact": "Si les entreprises concrétisent leurs projets, les perspectives pourraient être meilleures pour les fournisseurs d’équipements et de technologies que pour les personnes en recherche d’emploi.",
-          "what": "Le Business Roundtable a interrogé les dirigeants de ses entreprises membres sur leurs ventes à venir, leurs dépenses d’investissement et leurs projets d’embauche aux États-Unis. L’indice global a légèrement reculé, les intentions d’investissement sont restées stables et l’indice des intentions d’embauche a baissé, se rapprochant du seuil neutre de l’enquête. Un recul de cet indice ne signifie pas à lui seul que les employeurs prévoient de réduire leurs effectifs. Les chiffres reflètent les réponses données lors de l’enquête, pas l’évolution réelle de l’investissement ou de l’emploi.",
-          "why": "Une entreprise peut installer du matériel ou acheter des logiciels sans embaucher au même rythme. Elle peut vouloir accroître ses capacités, remplacer du matériel usé ou produire davantage avec les mêmes équipes. La distinction compte : les fournisseurs peuvent décrocher de nouvelles commandes sans que les perspectives d’emploi des ménages s’améliorent dans la même mesure. Les embauches effectives dépendent aussi de la confiance des dirigeants au moment de passer des intentions aux engagements.",
-          "uncertainty": "Les répondants dirigent des entreprises membres de l’organisation. Ils ne constituent pas un échantillon représentatif de l’ensemble des employeurs américains. Leurs réponses ne permettent pas de savoir quels montants seront investis ni combien d’emplois seront créés.",
-          "watch": "Comparer l’enquête aux prochaines publications sur l’emploi salarié et les postes vacants, ainsi qu’aux dépenses d’investissement déclarées par les entreprises.",
+          "title": "China’s investment slowdown extends beyond property",
+          "summary": "Cumulative fixed investment declined as property development contracted sharply and investment outside real estate also weakened.",
+          "impact": "The slowdown raises questions about future orders for construction suppliers, equipment makers and companies financing expansion.",
+          "what": "China’s official investment figures show lower fixed asset spending compared with the equivalent period last year. Real estate development recorded a particularly pronounced contraction, accompanied by falling sales of newly built commercial property. The weakness was not confined to housing and commercial construction: investment excluding property development also declined, as did manufacturing investment. The release nevertheless showed expansion in selected technology-related investment categories, illustrating how differently industries are responding to current conditions. These are cumulative results through the latest reporting month rather than an isolated measure of recent monthly spending.",
+          "why": "Fixed investment covers spending on assets intended to support future activity, such as buildings, equipment and infrastructure. When developers reduce construction plans, suppliers of cement, glass, machinery and interior materials can face fewer orders. Lower new property sales can also restrict the cash available to developers for completing projects and paying contractors. The consequences can reach households through construction employment and confidence in housing purchases. For banks, slower investment may affect demand for new loans, while financially stretched borrowers can require closer attention. Weak spending outside property matters because it suggests that a housing recovery alone would not necessarily restore broad investment growth.",
+          "uncertainty": "Cumulative investment figures can remain weak even if current conditions begin to improve. They are also measured in current prices and should not be interpreted as a direct measure of physical construction volumes. National property sales do not establish the financial position of individual developers, and declining investment does not automatically imply that existing bank loans will become impaired.",
+          "watch": "Follow new property sales, construction completions, investment outside real estate and manufacturing capital spending. Developer cash collections and supplier payment disclosures can indicate whether reported sales are providing usable funds. Bank reports on overdue loans and credit provisions can help reveal whether investment weakness is spreading into financing conditions.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Indice des perspectives économiques des dirigeants d’entreprise"
+              "label": "Cumulative fixed asset investment"
             },
             {
               "id": "m2",
-              "label": "Indice des perspectives de ventes"
+              "label": "Fixed investment change"
             },
             {
               "id": "m3",
-              "label": "Indice des intentions d’investissement aux États-Unis"
+              "label": "Property development investment change"
             },
             {
               "id": "m4",
-              "label": "Indice des intentions d’embauche aux États-Unis"
+              "label": "Investment change excluding property development"
             },
             {
               "id": "m5",
-              "label": "Nombre de répondants à l’enquête"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "Sichuan Chuantou Energy veut prendre le contrôle d’un exploitant hydroélectrique",
-          "summary": "Sichuan Chuantou Energy a proposé un rachat en numéraire auprès de sociétés liées, qui lui donnerait le contrôle de l’exploitant de la centrale hydroélectrique de Jinsha.",
-          "impact": "L’opération ferait entrer une centrale déjà en service dans les comptes du producteur d’électricité coté. Pour les actionnaires, les enjeux sont le prix, la dette et la régularité des flux de trésorerie futurs.",
-          "what": "Sichuan Chuantou Energy est un producteur d’électricité spécialisé dans l’hydroélectricité. Son conseil d’administration a approuvé un achat auprès de sociétés contrôlées par sa maison mère. Les administrateurs concernés par l’opération se sont abstenus. Le principal actif de la société visée est déjà en service : il s’agit donc de racheter une activité existante, et non de construire une centrale. Les résultats audités présentés sont ceux de la société visée, pas ceux de l’acheteur coté.",
-          "why": "Une centrale en service peut vendre de l’électricité sans attendre la fin d’un chantier. Mais en prenant le contrôle de l’exploitant, l’acheteur intègre aussi sa dette à ses comptes consolidés. L’exploitation de la société visée a généré plus de liquidités que ne l’indique son bénéfice net. D’après l’audit, les amortissements, qui n’entraînent pas de sortie d’argent, et l’encaissement de créances expliquent en partie cet écart. Le flux de trésorerie d’exploitation ne tient pas compte non plus des remboursements du principal de la dette : il ne correspond donc pas au montant disponible pour une distribution.",
-          "uncertainty": "Les actionnaires n’ont pas encore approuvé l’opération, et le prix annoncé dépend de l’évaluation finale qui sera déposée. Les flux de trésorerie futurs peuvent varier selon le débit de l’eau, les conditions de vente de l’électricité et le calendrier des encaissements.",
-          "watch": "Suivre la décision des actionnaires et les conditions définitives de l’opération. Si elle aboutit, suivre ensuite la production, les ventes d’électricité et le service de la dette.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Part du capital visée par l’acquisition"
+              "label": "New commercial property sales value change"
             },
             {
-              "id": "m2",
-              "label": "Prix indicatif à payer en numéraire"
-            },
-            {
-              "id": "m3",
-              "label": "Chiffre d’affaires de la société visée cumulé depuis le début de l’exercice"
-            },
-            {
-              "id": "m4",
-              "label": "Bénéfice net de la société visée cumulé depuis le début de l’exercice"
-            },
-            {
-              "id": "m5",
-              "label": "Flux de trésorerie d’exploitation de la société visée cumulé depuis le début de l’exercice"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "Boeing dévoile le nom du client vietnamien qui a commandé des gros-porteurs",
-          "summary": "Boeing a annoncé que Sun PhuQuoc Airways avait commandé des gros-porteurs pour accompagner son projet de développement à l’international.",
-          "impact": "La commande témoigne d’une demande pour ce programme d’avions, mais elle ne dit pas quand les appareils seront livrés, quand le chiffre d’affaires sera comptabilisé ni quand les paiements seront encaissés.",
-          "what": "Boeing fabrique des avions commerciaux et exerce aussi des activités dans la défense et les services. Le constructeur a indiqué avoir enregistré la commande avant l’annonce publique. Il a communiqué un nombre maximal d’appareils, et non un total de livraisons. La compagnie prévoit d’utiliser ces avions pour relier le Vietnam à l’Europe et à d’autres régions d’Asie. Le rapport trimestriel publié précédemment par Boeing faisait état d’un flux de trésorerie d’exploitation positif et d’une perte nette consolidée. Ces résultats ne tiennent pas compte de la commande.",
-          "why": "Une commande d’avions peut aider le constructeur à planifier la capacité de ses usines et donner à ses fournisseurs une idée plus précise du travail à venir. Mais une commande ne vaut pas livraison. Le calendrier des livraisons dépend de la production, de la certification et de l’acceptation des appareils par le client. Les acomptes peuvent aussi être encaissés à un autre moment que celui où le chiffre d’affaires est comptabilisé. Pour les voyageurs, la commande appuie le projet d’expansion de la compagnie, mais elle ne rend pas de nouvelles liaisons réservables et ne garantit pas davantage de places.",
-          "uncertainty": "L’annonce ne précise ni calendrier ferme de livraison ni détail des paiements. Le nombre d’appareils annoncé est un plafond, pas une garantie.",
-          "watch": "Suivre les étapes de certification, les mises à jour du constructeur sur les commandes et les livraisons, ainsi que les éventuelles annonces de liaisons par la compagnie.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Nombre maximal d’appareils couverts par la commande annoncée"
-            },
-            {
-              "id": "m2",
-              "label": "Chiffre d’affaires trimestriel déjà publié"
-            },
-            {
-              "id": "m3",
-              "label": "Perte nette trimestrielle selon les normes GAAP, déjà publiée"
-            },
-            {
-              "id": "m4",
-              "label": "Flux de trésorerie d’exploitation trimestriel déjà publié"
+              "id": "m6",
+              "label": "Manufacturing investment change"
             }
           ]
         }
       ]
     },
     "zh-CN": {
-      "status": "本期关注美国和中国的动态。请留意各条内容的发布日期；近期发布的公司报告用于提供背景解读。",
+      "status": "本期涵盖美国和中国的财经动态。请留意各篇内容的发布日期；近期公司财报用于解读相关背景。",
       "marketSummary": {
-        "us": "所跟踪的指数在最近经核实的交易日均收跌。标注日期的收盘数据反映的是对应交易日的表现，并非当前行情。",
-        "cn": "所跟踪的指数在最近经核实的交易日均收跌。标注日期的收盘数据反映的是对应交易日的表现，并非当前行情。"
+        "us": "所跟踪的指数在各自最近经核实的交易日均收跌。标注日期的收盘数据反映的是相应交易日的行情，并非当前行情。",
+        "cn": "所跟踪的指数在各自最近经核实的交易日均收跌。标注日期的收盘数据反映的是相应交易日的行情，并非当前行情。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "甲骨文云业务增长，数据中心建设消耗大量现金",
-          "summary": "甲骨文的云业务带动营收强劲增长，但数据中心支出加快，使自由现金流大幅为负。",
-          "impact": "关键在于新增算力能否带来足够的现金收入，缩小经营现金流入与建设支出之间的差距。",
-          "what": "甲骨文销售数据库软件和企业应用软件，也提供云计算服务。公司表示，基础设施提前交付，带动了最近财季的营收增长。营业利润同比上升，但披露的净利润低于此前因出售投资而受益的财季。经营现金流为正，但购建长期资产花掉的现金更多，因此自由现金流为负。",
-          "why": "云服务商往往要先为机房和计算设备付钱，等客户使用后才能收费。计算会计利润时，部分成本会分摊到以后各期，但账单付清时，现金就已经流出了。客户可能更早用上算力，设备供应商也可能更早拿到订单，但这些都不能说明云服务商多快能收回投入。",
-          "uncertainty": "管理层预计财年下半年的现金缺口将收窄，但这取决于建设款支付、客户预付款和融资安排。已有客户签约，并不意味着相关款项何时到账已经明确。",
-          "watch": "关注下次披露的现金流调节明细，查看资本开支和客户预付款，并对照新交付的算力投入使用后的云业务营收表现。",
+          "title": "甲骨文扩张云业务推高营收，但耗费大量现金",
+          "summary": "甲骨文财报显示，云业务快速增长，营业利润上升，但净利润下滑，基础设施支出使自由现金流转负。",
+          "impact": "财报凸显了扩充人工智能算力所需的资金规模。",
+          "what": "甲骨文提供企业软件、云应用和计算基础设施，供企业存储信息和运行数字服务。最新季报显示，云基础设施已成为推动营收增长的重要动力。管理层表示，部分增长得益于提前交付算力，其中包括位于得克萨斯州阿比林的数据中心园区提前交付的算力。随着客户继续转向云服务，传统软件和硬件营收下滑。营业利润有所增长，但由于利息支出增加、营业外收入下降以及计提的所得税费用增加，财报列示的净利润有所下降。上个报告期处置投资获得的收益也影响了本期业绩的对比结果。",
+          "why": "对于正在建设数据中心的企业来说，利润与现金之间的区别尤其重要。甲骨文可以在提供服务时确认营收，并在设备使用年限内分摊设备成本，但购买设备可能需要提前很久支付大笔现金。经营现金流仍为正，但资本支出超过了经营活动产生的现金。对于租用算力的企业，提前交付可能意味着能更早使用新增基础设施。股东和贷款方关心的是，客户付款最终能否覆盖建设、设备和融资成本。甲骨文介绍了涉及客户预付款、客户提供硬件以及供应商融资的安排，目的是减少眼前的资金需求。",
+          "uncertainty": "签订合同并不等于收到现金。新设施最终能带来多少回报，取决于客户使用情况、交付进度、设备成本和融资条件。管理层对自由现金流恢复为正的预期仍属于对未来的判断。融资可以推迟付款，却不能消除实际经济成本；发行新股还可能稀释现有股东的持股比例。",
+          "watch": "关注后续经营现金流与资本支出、实际收到的客户预付款之间的关系。留意已建成的设施是否开始持续带来营收、云业务运营成本是否趋于稳定，以及利息支出占营业利润的比重是否仍在上升。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "财季营收"
+              "label": "季度营收"
             },
             {
               "id": "m2",
-              "label": "财季云业务营收"
+              "label": "营收增速"
             },
             {
               "id": "m3",
-              "label": "财季营业利润（按通用会计准则）"
+              "label": "云业务营收"
             },
             {
               "id": "m4",
-              "label": "财季净利润（按通用会计准则）"
+              "label": "云业务营收增速"
             },
             {
               "id": "m5",
-              "label": "财季经营现金流"
+              "label": "美国通用会计准则下的营业利润"
             },
             {
               "id": "m6",
-              "label": "财季资本开支"
+              "label": "美国通用会计准则下的净利润"
             },
             {
               "id": "m7",
-              "label": "财季自由现金流"
+              "label": "净利润变动幅度"
             },
             {
               "id": "m8",
-              "label": "财年下半年自由现金流指引"
+              "label": "经营现金流（约数）"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "中国就业保持稳定，零售消费增长仍较缓慢",
+          "summary": "官方数据显示，消费品零售额和餐饮收入温和增长，城镇失业率保持不变。",
+          "impact": "零售商和消费品牌要在不依赖打折促销的情况下增加销售额，面临较大困难。",
+          "what": "中国最新公布的经济数据显示，社会消费品零售总额同比仅小幅增长。商品零售额增速低于餐饮收入增速，乡村消费品零售额增速高于城镇。国家统计局还公布，全国城镇调查失业率与上月持平。这些指标反映了家庭财务状况的不同侧面：就业数据反映人们能否找到工作，零售额则反映消费者在统计范围内的商家花了多少钱。这些指标都不能直接衡量居民可支配收入或消费信心。",
+          "why": "就业数据稳定并不意味着消费自然会走强。即使有工作，家庭也可能因为担心未来收入、住房开支或突发费用而谨慎消费。对上市零售企业而言，销售增长乏力可能使企业更难靠扩大销售来覆盖租金、配送和用工成本。企业可能通过促销来应对，但降价可能减少每笔销售带来的利润。如果零售商推迟补货或要求降低批发价，供应商也可能受到影响。餐饮收入提供了不同的观察角度，因为它反映的是外出就餐支出，而非购买实体商品的支出。",
+          "uncertainty": "零售数据按现价统计，因此同时包含价格和销量变化的影响。社会消费品零售总额也未涵盖居民消费的全部服务。仅凭零售额小幅增长，无法判断家庭是购买了更多商品、改买更便宜的替代品，还是把支出转向了调查范围以外的活动。",
+          "watch": "关注商品零售额、餐饮收入、居民收入和就业状况的变化。企业披露的同店销售额、库存水平和毛利率，有助于判断销售增长是来自需求真正回暖，还是主要靠大幅打折支撑。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "当月社会消费品零售总额"
+            },
+            {
+              "id": "m2",
+              "label": "社会消费品零售总额增速"
+            },
+            {
+              "id": "m3",
+              "label": "商品零售额增速"
+            },
+            {
+              "id": "m4",
+              "label": "餐饮收入增速"
+            },
+            {
+              "id": "m5",
+              "label": "城镇调查失业率"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "璞泰来拟扩大电池隔膜产能",
-          "summary": "璞泰来董事会同意推进新的电池材料项目，拟扩大隔膜基膜、涂覆隔膜及相关化学品的生产。",
-          "impact": "自行生产更多原材料，可能让客户获得更稳定的供应，但新产线在开始销售产品之前，建设就会消耗现金。",
-          "what": "璞泰来为电池制造商提供材料和生产设备。隔膜是电池里的薄膜，能把电极隔开，同时让电池正常工作。拟议项目将扩大基膜、涂覆隔膜及涂覆所用材料的生产。公告显示，董事会已批准该计划，但仍需股东表决。所列财务数据来自此前披露的年初至报告期末的业绩，并非拟议项目的数据。",
-          "why": "自行生产基膜和涂覆材料，有助于公司更好地把控质量、安排交付和产量，服务面向汽车和储能市场的电池客户。代价是工厂在产生营收之前就需要投入资金。经营现金流为正，说明现有业务在报告期内带来了现金，但不代表这些现金都能用于扩产，也不代表足以覆盖全部扩产支出。",
-          "uncertainty": "公告提示了项目审批、融资和产能爬坡方面的风险。如果同行扩产快于客户需求增长，即使建设按计划推进，售价和产能利用率也可能低于预期。",
-          "watch": "关注股东表决、项目审批进展，以及融资、设备安装和客户认证方面的披露。",
+          "title": "中国工业复苏中，先进制造业表现突出",
+          "summary": "高技术制造业和装备制造业增速高于工业整体增速，货物进出口额也有所上升。",
+          "impact": "数据显示，工业供应商的业务活动更加活跃，但增产并不保证盈利状况改善。",
+          "what": "中国国家统计局公布，规模以上工业企业增加值持续增长，高技术制造业和装备制造业表现尤其强劲。数据显示，锂离子电池和工业机器人产量也有所上升。另据公布的贸易数据，货物出口额和进口额同比均大幅增长。这些变化反映出工厂和国际供应链的业务活跃情况，但现有统计数据无法确定海外客户对工业增长的贡献有多大。",
+          "why": "工业增加值衡量的是生产过程中新增的价值，而不是把所有零部件的售价简单相加。生产活动走强可以带动机械设备、电子零部件、工厂自动化和物流需求。当客户扩大生产计划时，为这些市场供货的中国内地上市公司可能受益。工厂订单更加稳定，也可能让制造业集中地区的劳动者和企业受益。不过，最终能否获利仍取决于制造商的产品售价与成本之间的关系。如果竞争迫使工厂降价，或进口原材料涨价，工厂即使出货量增加，每件产品赚到的利润也可能减少。",
+          "uncertainty": "工业增速已剔除价格变化的影响，而贸易额按现价统计，不能把它们当作同样衡量实物产量的指标来比较。工业调查也不包括未达到统计规模标准的小型企业。生产和贸易数据都无法反映具体制造商的合同条款、库存积压情况或销售回款表现。",
+          "watch": "关注工业企业利润、出口订单、库存和工业生产者价格。对于上市制造企业，可对照出货量增速、毛利率和应收账款的变化。如果销售额上升而回款变慢，可能说明生产走强尚未充分转化为现金流入。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "此前披露的年初至报告期末营收"
+              "label": "工业增加值实际增速"
             },
             {
               "id": "m2",
-              "label": "此前披露的年初至报告期末归母净利润"
+              "label": "制造业增加值增速"
             },
             {
               "id": "m3",
-              "label": "此前披露的年初至报告期末经营现金流"
+              "label": "高技术制造业增加值增速"
+            },
+            {
+              "id": "m4",
+              "label": "装备制造业增加值增速"
+            },
+            {
+              "id": "m5",
+              "label": "货物出口额增速"
+            },
+            {
+              "id": "m6",
+              "label": "货物进口额增速"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "美国企业高管对投资比对招聘更乐观",
-          "summary": "美国商业圆桌会议的调查显示，会员企业的首席执行官对销售和投资的预期仍较稳健，但招聘计划相对谨慎。",
-          "impact": "如果企业落实这些计划，设备和技术供应商获得新业务的前景，可能比求职者找到工作的前景更明朗。",
-          "what": "美国商业圆桌会议向会员企业高管询问了未来销售预期、在美国的资本开支和招聘计划。总体指数小幅下降，资本开支计划指数持平，招聘计划指数回落，更接近调查设定的中性水平。招聘指标走弱本身并不意味着雇主打算缩减员工规模。这些数据记录的是受访者在调查时的回答，并非实际投资或就业的变化。",
-          "why": "企业可以添置设备或购买软件，而不必以同样的速度增加人手。企业可能是为了扩大产能、更换老旧设备，或让现有员工提高产量。这个区别很重要：供应商可能获得新业务，但求职前景未必会有同等程度的改善。企业是否真的会招人，还取决于管理层能否保持足够的信心，把招聘意向变成实际承诺。",
-          "uncertainty": "受访者是会员企业的高管，不能代表所有美国雇主。调查回答无法确定企业实际会花多少钱，也无法确定会新增多少岗位。",
-          "watch": "将调查结果与即将发布的非农就业人数和职位空缺数据，以及公司公告披露的实际资本开支进行对照。",
+          "title": "中国投资放缓并不限于房地产领域",
+          "summary": "固定资产投资累计下降，房地产开发投资大幅收缩，房地产以外的投资也走弱。",
+          "impact": "投资放缓使建筑材料供应商、设备制造商以及为企业扩张提供融资的公司面临未来业务需求的不确定性。",
+          "what": "中国官方投资数据显示，固定资产投资低于去年同期。房地产开发投资降幅尤其明显，新建商品房销售额也有所下降。投资疲软并不限于住宅和商业建筑领域：扣除房地产开发投资后，固定资产投资仍然下降，制造业投资也有所减少。不过，部分技术相关领域的投资仍在增长，显示不同行业对当前形势的反应差异明显。这些数据反映的是截至最新报告月份的累计情况，而非最近单月的投资支出。",
+          "why": "固定资产投资包括用于支持未来生产经营活动的建筑物、设备和基础设施等方面的支出。开发商缩减建设计划时，水泥、玻璃、机械设备和装修材料供应商的订单可能减少。新建商品房销售下滑，也可能使开发商用于完成项目和支付承包商款项的现金减少。建筑业就业和购房信心的变化还可能让家庭感受到影响。对银行而言，投资放缓可能影响新增贷款需求，财务吃紧的借款人也可能需要更多关注。房地产以外的投资疲软值得注意，因为这意味着仅靠楼市回暖，未必能让整体投资恢复增长。",
+          "uncertainty": "即使当前状况开始改善，累计投资数据仍可能偏弱。这些数据也按现价统计，不能直接用来衡量实际施工量。全国商品房销售数据无法说明具体开发商的财务状况，投资下降也不意味着银行现有贷款必然发生减值。",
+          "watch": "关注新建商品房销售、工程竣工情况、房地产以外的投资以及制造业资本支出。开发商的销售回款和向供应商付款的披露信息，有助于判断账面销售额是否已转化为可用资金。银行披露的逾期贷款和信用减值准备情况，有助于判断投资疲软是否正影响融资环境。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "首席执行官经济展望指数"
+              "label": "固定资产投资累计额"
             },
             {
               "id": "m2",
-              "label": "销售预期指数"
+              "label": "固定资产投资变动幅度"
             },
             {
               "id": "m3",
-              "label": "美国资本开支计划指数"
+              "label": "房地产开发投资变动幅度"
             },
             {
               "id": "m4",
-              "label": "美国招聘计划指数"
+              "label": "扣除房地产开发投资后的固定资产投资变动幅度"
             },
             {
               "id": "m5",
-              "label": "调查受访人数"
+              "label": "新建商品房销售额变动幅度"
+            },
+            {
+              "id": "m6",
+              "label": "制造业投资变动幅度"
+            }
+          ]
+        }
+      ]
+    },
+    "fr": {
+      "status": "Cette édition couvre l’actualité économique et financière des États-Unis et de la Chine. Vérifiez les dates de publication : les rapports récents des entreprises sont présentés pour éclairer le contexte.",
+      "marketSummary": {
+        "us": "Les indices suivis ont reculé lors des dernières séances vérifiées. Les cours de clôture indiqués correspondent aux séances datées et ne reflètent pas les échanges en cours.",
+        "cn": "Les indices suivis ont reculé lors des dernières séances vérifiées. Les cours de clôture indiqués correspondent aux séances datées et ne reflètent pas les échanges en cours."
+      },
+      "stories": [
+        {
+          "id": "f1",
+          "title": "L’expansion du cloud d’Oracle stimule son chiffre d’affaires mais consomme beaucoup de trésorerie",
+          "summary": "Oracle a annoncé une croissance rapide du cloud et une hausse de son résultat d’exploitation. Son bénéfice net a toutefois diminué et ses dépenses d’infrastructure ont fait passer son flux de trésorerie disponible en territoire négatif.",
+          "impact": "Ces résultats mettent en évidence les besoins de financement liés au développement des capacités de calcul destinées à l’intelligence artificielle.",
+          "what": "Oracle commercialise des logiciels d’entreprise, des applications cloud et des infrastructures informatiques qui permettent aux entreprises de stocker des informations et de faire fonctionner des services numériques. Son dernier rapport trimestriel montre que les infrastructures cloud sont devenues un puissant moteur de croissance du chiffre d’affaires. La direction attribue en partie cette croissance à la mise à disposition de capacités de calcul plus tôt que prévu, notamment sur son site de centres de données d’Abilene, au Texas. Le chiffre d’affaires des logiciels et du matériel informatiques traditionnels a diminué, les clients continuant à se tourner vers les services cloud. Le résultat d’exploitation a progressé, mais le bénéfice net publié a reculé sous l’effet de la hausse des charges d’intérêts, de la baisse des produits hors exploitation et de l’augmentation de la charge fiscale. La comparaison tient également compte d’une plus-value réalisée lors de la cession d’un placement au cours de la période précédente.",
+          "why": "La distinction entre bénéfices et trésorerie est particulièrement importante pour une entreprise qui construit des centres de données. Oracle peut comptabiliser son chiffre d’affaires à mesure qu’elle fournit ses services et répartir le coût comptable des équipements sur leur durée d’utilisation. En revanche, leur achat peut nécessiter de décaisser des sommes importantes bien plus tôt. Le flux de trésorerie d’exploitation est resté positif, mais les dépenses d’investissement ont dépassé les liquidités générées par l’activité. Les entreprises qui louent des capacités de calcul pourraient bénéficier plus tôt d’infrastructures supplémentaires grâce à ces livraisons anticipées. Pour les actionnaires et les prêteurs, la question est de savoir si les paiements des clients finiront par couvrir les coûts de construction, d’équipement et de financement. Oracle a décrit des dispositifs qui visent à réduire ses besoins de financement immédiats grâce à des paiements anticipés des clients, à du matériel fourni par ces derniers et à des financements accordés par les fournisseurs.",
+          "uncertainty": "Les contrats signés ne correspondent pas à des sommes déjà encaissées. La rentabilité à terme des nouvelles installations dépend de leur utilisation par les clients, des calendriers de livraison, du coût des équipements et des conditions de financement. Le retour à un flux de trésorerie disponible positif attendu par la direction reste une prévision. Un financement peut reporter un paiement sans supprimer le coût économique sous-jacent, et l’émission d’actions peut réduire la part du capital détenue par les actionnaires actuels.",
+          "watch": "Comparez les prochains flux de trésorerie d’exploitation aux dépenses d’investissement et aux avances effectivement versées par les clients. Vérifiez si les installations achevées génèrent des revenus récurrents, si les coûts d’exploitation du cloud se stabilisent et si les charges d’intérêts n’absorbent pas une part croissante du résultat d’exploitation.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Chiffre d’affaires trimestriel"
+            },
+            {
+              "id": "m2",
+              "label": "Croissance du chiffre d’affaires"
+            },
+            {
+              "id": "m3",
+              "label": "Chiffre d’affaires du cloud"
+            },
+            {
+              "id": "m4",
+              "label": "Croissance du chiffre d’affaires du cloud"
+            },
+            {
+              "id": "m5",
+              "label": "Résultat d’exploitation selon les normes comptables américaines (GAAP)"
+            },
+            {
+              "id": "m6",
+              "label": "Bénéfice net selon les normes comptables américaines (GAAP)"
+            },
+            {
+              "id": "m7",
+              "label": "Variation du bénéfice net"
+            },
+            {
+              "id": "m8",
+              "label": "Flux de trésorerie d’exploitation, montant arrondi"
             }
           ]
         },
         {
-          "id": "f5",
-          "title": "川投能源拟取得水电运营商控制权",
-          "summary": "川投能源拟以现金向关联方收购股权，从而取得金沙水电站运营公司的控制权。",
-          "impact": "如果交易完成，这座已投运电站将纳入上市公司的合并报表。收购价格、标的公司的债务，以及今后能否稳定产生现金，都是股东关心的问题。",
-          "what": "川投能源是以水力发电为主的电力生产商。董事会同意向母集团控制的企业收购股权，关联董事回避表决。标的公司的主要资产已投入运营，因此这笔交易是收购现有业务，而不是新建电站。所列经审计的业绩属于标的公司，不是上市收购方的业绩。",
-          "why": "已投运的电站不必等到建设完工就能售电，但取得控制权后，标的公司的债务也会纳入收购方的合并报表。标的公司的经营现金流高于净利润。审计结果显示，不涉及现金支出的折旧和应收款回收，在一定程度上解释了这项差异。经营现金流不扣除偿还债务本金的支出，因此不能把它当作可供分配的现金。",
-          "uncertainty": "交易尚未获得股东批准，公布的价格仍以最终备案的评估结果为准。未来产生的现金可能因来水情况、售电条款和回款时间而变化。",
-          "watch": "关注股东表决结果和最终交易条款；如果交易完成，再跟踪发电量、售电情况和债务偿付情况。",
+          "id": "f2",
+          "title": "En Chine, les ventes au détail progressent lentement malgré la stabilité de l’emploi",
+          "summary": "Les chiffres officiels montrent une progression modeste des ventes de biens de consommation et des recettes de la restauration, tandis que le taux de chômage urbain reste inchangé.",
+          "impact": "Les détaillants et les marques de biens de consommation peinent à accroître leurs ventes sans recourir aux remises.",
+          "what": "Les dernières statistiques économiques chinoises montrent que la valeur des biens de consommation vendus n’a que modestement augmenté par rapport à la même période de l’année précédente. Les ventes de marchandises ont progressé moins vite que les recettes de la restauration, et les ventes au détail ont augmenté plus rapidement dans les zones rurales que dans les villes. Le bureau des statistiques a également indiqué que le taux de chômage urbain mesuré par enquête à l’échelle nationale était inchangé par rapport au mois précédent. Ces indicateurs éclairent différents aspects des finances des ménages : l’emploi renseigne sur la capacité des personnes à trouver du travail, tandis que les recettes du commerce de détail indiquent les sommes dépensées auprès des entreprises couvertes par les statistiques. Aucun de ces indicateurs ne mesure directement le revenu disponible ou la confiance des ménages.",
+          "why": "La stabilité de l’emploi ne se traduit pas automatiquement par une hausse plus soutenue des dépenses. Même lorsqu’ils ont du travail, les ménages peuvent rester prudents face aux incertitudes concernant leurs revenus futurs, leurs frais de logement ou les dépenses imprévues. Pour les détaillants cotés en Bourse, une faible croissance des ventes peut rendre plus difficile la couverture des loyers et des frais de distribution et de personnel. Les entreprises peuvent réagir en proposant des promotions, mais la baisse des prix peut réduire le bénéfice réalisé sur chaque vente. Les fournisseurs peuvent aussi en subir les conséquences si les détaillants retardent le renouvellement de leurs stocks ou négocient des prix de gros plus bas. Les restaurants offrent un éclairage complémentaire, car leurs recettes reflètent les dépenses consacrées aux repas pris hors du domicile plutôt qu’à l’achat de biens matériels.",
+          "uncertainty": "Les ventes au détail sont mesurées aux prix courants : les variations de prix et de quantités se confondent donc dans les chiffres. L’indicateur global des ventes de biens de consommation ne couvre pas non plus l’ensemble des services destinés aux ménages. Une progression modeste des recettes ne permet pas de savoir si les ménages ont acheté davantage de produits, choisi des articles moins chers ou réorienté leurs dépenses vers des activités non couvertes par l’enquête.",
+          "watch": "Suivez l’évolution des ventes de marchandises, des recettes de la restauration, des revenus des ménages et de la situation de l’emploi. Les données publiées par les entreprises sur les ventes à magasins comparables, les stocks et les marges brutes peuvent aider à distinguer une véritable reprise de la demande de ventes soutenues par de fortes remises.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "拟收购股权比例"
+              "label": "Ventes mensuelles au détail de biens de consommation"
             },
             {
               "id": "m2",
-              "label": "暂定现金交易对价"
+              "label": "Croissance des ventes au détail"
             },
             {
               "id": "m3",
-              "label": "标的公司年初至报告期末营收"
+              "label": "Croissance des ventes de marchandises"
             },
             {
               "id": "m4",
-              "label": "标的公司年初至报告期末净利润"
+              "label": "Croissance du chiffre d’affaires de la restauration"
             },
             {
               "id": "m5",
-              "label": "标的公司年初至报告期末经营现金流"
+              "label": "Taux de chômage urbain mesuré par enquête"
             }
           ]
         },
         {
-          "id": "f6",
-          "title": "波音披露宽体客机订单的越南客户",
-          "summary": "波音披露，越南太阳富国航空订购了宽体客机，用于拓展国际航线。",
-          "impact": "这笔订单表明该机型有市场需求，但不能据此确定何时交付飞机、确认营收或收到款项。",
-          "what": "波音制造民用飞机，也经营防务和服务业务。波音表示，这笔订单在公开宣布前就已登记，公布的是订单涉及的飞机数量上限，而非交付总数。该航空公司计划用这些飞机执飞连接越南与欧洲及亚洲其他地区的航线。波音此前的季度报告显示，经营现金流为正，但合并口径下出现净亏损；这两项数据均未反映本次订单。",
-          "why": "飞机订单有助于制造商安排工厂产能，也让供应商更清楚未来可能有哪些业务。但接到订单不等于飞机已经交付。生产、认证和客户验收都会影响交付进度，收到预付款的时间也可能不同于确认营收的时间。对旅客来说，这笔订单有助于航空公司拓展航线，但并不意味着现在就有新航线可订，也不保证座位会增加。",
-          "uncertainty": "公告没有给出确定的交付时间表，也没有披露付款明细。公布的飞机数量只是上限，并非承诺。",
-          "watch": "关注认证进展、波音发布的订单和交付更新，以及航空公司的航线公告。",
+          "id": "f3",
+          "title": "Les industries de pointe se démarquent dans la reprise industrielle chinoise",
+          "summary": "La fabrication de produits de haute technologie et d’équipements a progressé plus vite que l’ensemble de la production industrielle, tandis que la valeur des échanges de marchandises a augmenté.",
+          "impact": "Les chiffres indiquent une activité plus soutenue pour les fournisseurs de l’industrie, mais une hausse de la production ne garantit pas une amélioration des bénéfices.",
+          "what": "Le bureau chinois des statistiques a fait état d’une croissance continue de la valeur ajoutée industrielle des entreprises couvertes par son enquête sur les grandes entreprises industrielles. La fabrication de produits de haute technologie et celle d’équipements se sont montrées particulièrement dynamiques. La publication signale également une hausse de la production de batteries lithium-ion et de robots industriels. Par ailleurs, la valeur des exportations et des importations de marchandises a nettement augmenté par rapport à la même période de l’année précédente. Ces évolutions témoignent de l’activité des usines et des chaînes d’approvisionnement internationales, sans toutefois permettre de déterminer la part de la croissance industrielle attribuable aux clients étrangers.",
+          "why": "La valeur ajoutée industrielle mesure la contribution apportée au cours de la production, au lieu de simplement additionner les prix de vente de tous les composants. Une activité plus soutenue peut stimuler la demande de machines, de composants électroniques, de systèmes d’automatisation des usines et de services logistiques. Les entreprises cotées en Chine continentale qui approvisionnent ces marchés peuvent en profiter lorsque leurs clients augmentent leurs programmes de production. Les travailleurs et les entreprises des régions industrielles peuvent également bénéficier de commandes plus régulières dans les usines. Les résultats financiers dépendent néanmoins des prix obtenus par les fabricants par rapport à leurs coûts. Une usine peut livrer davantage de produits tout en gagnant moins sur chaque article si la concurrence l’oblige à baisser ses prix ou si les matières importées deviennent plus chères.",
+          "uncertainty": "Les chiffres de la croissance industrielle sont corrigés des variations de prix, tandis que la valeur des échanges commerciaux est exprimée aux prix courants. Il ne faut donc pas les comparer comme s’il s’agissait de mesures équivalentes des volumes produits. L’enquête industrielle exclut également les petites entreprises qui se situent sous le seuil de déclaration. Ni les chiffres de la production ni les statistiques commerciales ne renseignent sur les conditions contractuelles propres à chaque fabricant, l’accumulation de ses stocks ou sa capacité à encaisser les sommes dues par ses clients.",
+          "watch": "Suivez les bénéfices industriels, les commandes à l’exportation, les stocks et les prix à la production. Pour les fabricants cotés en Bourse, comparez la croissance des livraisons à l’évolution des marges brutes et des créances clients. Une hausse des ventes accompagnée d’un allongement des délais d’encaissement laisserait penser que la progression de la production ne se traduit pas encore pleinement par des rentrées de trésorerie.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "已公布订单涉及的飞机数量上限"
+              "label": "Croissance de la valeur ajoutée industrielle en volume"
             },
             {
               "id": "m2",
-              "label": "此前披露的季度营收"
+              "label": "Croissance de la production manufacturière"
             },
             {
               "id": "m3",
-              "label": "此前披露的季度净亏损（按通用会计准则）"
+              "label": "Croissance de la production manufacturière de haute technologie"
             },
             {
               "id": "m4",
-              "label": "此前披露的季度经营现金流"
+              "label": "Croissance de la fabrication d’équipements"
+            },
+            {
+              "id": "m5",
+              "label": "Croissance des exportations de marchandises en valeur"
+            },
+            {
+              "id": "m6",
+              "label": "Croissance des importations de marchandises en valeur"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "title": "En Chine, le ralentissement de l’investissement s’étend au-delà de l’immobilier",
+          "summary": "Les investissements cumulés en actifs fixes ont diminué, avec une forte contraction de la promotion immobilière et un recul des investissements hors immobilier.",
+          "impact": "Ce ralentissement soulève des questions sur les futures commandes des fournisseurs du bâtiment et des fabricants d’équipements, ainsi que sur les perspectives des entreprises qui financent les projets d’expansion.",
+          "what": "Les chiffres officiels chinois font apparaître une baisse des dépenses d’investissement en actifs fixes par rapport à la période correspondante de l’année précédente. La promotion immobilière a connu une contraction particulièrement marquée, accompagnée d’un recul des ventes de biens immobiliers neufs destinés à la commercialisation. La faiblesse de l’investissement ne se limitait pas à la construction de logements et de locaux commerciaux : les investissements hors promotion immobilière ont également diminué, tout comme ceux de l’industrie manufacturière. La publication fait néanmoins état d’une progression de certaines catégories d’investissements liés aux technologies, ce qui illustre la diversité des réactions des secteurs à la conjoncture actuelle. Ces résultats sont cumulés jusqu’au dernier mois couvert par les statistiques et ne mesurent pas uniquement les dépenses de ce mois.",
+          "why": "L’investissement en actifs fixes couvre les dépenses consacrées à des biens destinés à soutenir l’activité future, comme les bâtiments, les équipements et les infrastructures. Lorsque les promoteurs réduisent leurs projets de construction, les fournisseurs de ciment, de verre, de machines et de matériaux d’aménagement intérieur peuvent recevoir moins de commandes. Le recul des ventes de biens immobiliers neufs peut également limiter les liquidités dont disposent les promoteurs pour achever leurs projets et payer les entreprises chargées des travaux. Les ménages peuvent en ressentir les conséquences sur l’emploi dans le bâtiment et sur leur confiance à l’idée d’acheter un logement. Pour les banques, le ralentissement de l’investissement peut peser sur la demande de nouveaux prêts, tandis que les emprunteurs en difficulté financière peuvent nécessiter un suivi plus attentif. La faiblesse des dépenses hors immobilier est importante, car elle suggère qu’une reprise du marché du logement ne suffirait pas nécessairement à relancer l’investissement dans l’ensemble de l’économie.",
+          "uncertainty": "Les chiffres cumulés de l’investissement peuvent rester faibles même si la conjoncture commence à s’améliorer. Ils sont également exprimés aux prix courants et ne doivent pas être interprétés comme une mesure directe du volume des travaux de construction. Les ventes immobilières nationales ne permettent pas d’établir la situation financière de chaque promoteur, et la baisse de l’investissement ne signifie pas automatiquement que les prêts bancaires en cours subiront une perte de valeur.",
+          "watch": "Suivez les ventes de biens immobiliers neufs, les chantiers achevés, les investissements hors immobilier et les dépenses d’investissement de l’industrie manufacturière. Les données sur les encaissements des promoteurs et les informations publiées sur les paiements aux fournisseurs peuvent indiquer si les ventes déclarées procurent des liquidités utilisables. Les rapports des banques sur les prêts en retard de paiement et les provisions pour risque de crédit peuvent aider à déterminer si la faiblesse de l’investissement se répercute sur les conditions de financement.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Investissements cumulés en actifs fixes"
+            },
+            {
+              "id": "m2",
+              "label": "Variation des investissements en actifs fixes"
+            },
+            {
+              "id": "m3",
+              "label": "Variation des investissements dans la promotion immobilière"
+            },
+            {
+              "id": "m4",
+              "label": "Variation des investissements hors promotion immobilière"
+            },
+            {
+              "id": "m5",
+              "label": "Variation de la valeur des ventes de biens immobiliers neufs destinés à la commercialisation"
+            },
+            {
+              "id": "m6",
+              "label": "Variation des investissements dans l’industrie manufacturière"
             }
           ]
         }
       ]
     },
     "es": {
-      "status": "Esta edición recoge novedades de EE. UU. y China. Fíjate en la fecha de cada publicación: los informes recientes de las empresas se incluyen para explicar el contexto.",
+      "status": "Esta edición cubre novedades de Estados Unidos y China. Consulta la fecha de cada publicación. Los informes empresariales recientes se presentan para explicar el contexto.",
       "marketSummary": {
-        "us": "Los índices que seguimos bajaron en sus respectivas sesiones más recientes con datos verificados. Los cierres corresponden a las fechas indicadas y no reflejan la negociación actual.",
-        "cn": "Los índices que seguimos bajaron en sus respectivas sesiones más recientes con datos verificados. Los cierres corresponden a las fechas indicadas y no reflejan la negociación actual."
+        "us": "Los índices analizados bajaron en sus últimas sesiones verificadas. Los cierres corresponden a las fechas indicadas y no reflejan las cotizaciones actuales.",
+        "cn": "Los índices analizados bajaron en sus últimas sesiones verificadas. Los cierres corresponden a las fechas indicadas y no reflejan las cotizaciones actuales."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "El crecimiento de la nube de Oracle exige grandes desembolsos",
-          "summary": "El negocio de la nube de Oracle impulsó un fuerte crecimiento de los ingresos, pero el mayor ritmo de gasto en centros de datos dejó el flujo de caja libre muy por debajo de cero.",
-          "impact": "La cuestión financiera clave es si la nueva capacidad empieza a generar suficiente efectivo para reducir la brecha entre lo que entra por la actividad del negocio y lo que se paga por la construcción.",
-          "what": "Oracle vende software de bases de datos, aplicaciones empresariales y capacidad de computación en la nube. Según la empresa, la entrega anticipada de infraestructura ayudó a elevar los ingresos del último trimestre fiscal. El beneficio operativo subió respecto al mismo trimestre del año anterior, mientras que el beneficio neto declarado bajó frente a un trimestre anterior en el que la venta de una inversión favoreció el resultado. La actividad del negocio generó efectivo, pero el gasto en activos de larga duración fue mayor, por lo que el flujo de caja libre quedó en negativo.",
-          "why": "Un proveedor de servicios en la nube suele pagar los edificios y los equipos informáticos antes de poder cobrar a sus clientes por usarlos. Al calcular el beneficio contable, parte de esos costes se reparte a lo largo del tiempo, pero el dinero sale cuando se pagan las facturas. Los clientes pueden acceder antes a la capacidad de computación y los proveedores de equipos pueden recibir pedidos antes, pero eso no indica a los inversores con qué rapidez recuperará Oracle lo invertido.",
-          "uncertainty": "La dirección espera que el déficit de efectivo sea menor en el próximo semestre fiscal, pero esa previsión depende de los pagos por la construcción, los anticipos de clientes y los acuerdos de financiación. Que la demanda esté respaldada por contratos no indica cuándo se cobrará.",
-          "watch": "En la próxima conciliación del flujo de caja, fíjate en los gastos de capital y los anticipos de clientes. Compáralos con los ingresos de la nube a medida que se utilice la capacidad recién entregada.",
+          "title": "La expansión de Oracle en la nube impulsa los ingresos, pero consume efectivo",
+          "summary": "Oracle registró un rápido crecimiento de sus servicios en la nube y un aumento del beneficio operativo, mientras que el beneficio neto disminuyó y el gasto en infraestructura llevó el flujo de caja libre a terreno negativo.",
+          "impact": "Los resultados ponen de relieve las necesidades de financiación que conlleva ampliar la capacidad de procesamiento para la inteligencia artificial.",
+          "what": "Oracle vende software empresarial, aplicaciones en la nube e infraestructura informática que las empresas utilizan para almacenar información y prestar servicios digitales. Su último informe trimestral muestra que la infraestructura en la nube se ha convertido en un importante motor del crecimiento de los ingresos. La dirección atribuyó parte de ese crecimiento a que puso capacidad de procesamiento a disposición de los clientes antes de lo previsto, incluso en su complejo de centros de datos de Abilene, en Texas. Los ingresos del software tradicional y del hardware disminuyeron a medida que los clientes siguieron migrando hacia los servicios en la nube. El beneficio operativo aumentó, pero el beneficio neto declarado cayó debido al aumento de los gastos por intereses, la disminución de los ingresos no operativos y el incremento de la provisión para impuestos. En la comparación también influye la ganancia obtenida por la venta de una inversión en el período anterior.",
+          "why": "La diferencia entre beneficios y efectivo es especialmente importante para una empresa que construye centros de datos. Oracle puede contabilizar los ingresos cuando presta los servicios y distribuir el coste contable de los equipos a lo largo de su vida útil. Sin embargo, pagar esos equipos puede exigir grandes desembolsos de efectivo mucho antes. El flujo de caja operativo siguió siendo positivo, pero las inversiones de capital superaron el efectivo generado por las operaciones. Para las empresas que alquilan capacidad de procesamiento, la entrega anticipada podría permitirles disponer antes de infraestructura adicional. Para los accionistas y prestamistas, la cuestión es si los pagos de los clientes acabarán cubriendo los costes de construcción, equipamiento y financiación. Oracle describió acuerdos que incluyen anticipos de clientes, equipos aportados por los propios clientes y financiación de proveedores, con el objetivo de reducir las necesidades inmediatas de financiación.",
+          "uncertainty": "Los contratos firmados no equivalen a efectivo cobrado. La rentabilidad final de las nuevas instalaciones depende del uso que hagan de ellas los clientes, los plazos de entrega, los costes de los equipos y las condiciones de financiación. Las expectativas de la dirección de que el flujo de caja libre vuelva a ser positivo siguen siendo proyecciones. La financiación puede aplazar un pago sin eliminar su coste económico, y la emisión de acciones puede reducir la participación relativa de los accionistas actuales.",
+          "watch": "Compara el flujo de caja operativo futuro con las inversiones de capital y los anticipos efectivamente recibidos de los clientes. Busca indicios de que las instalaciones terminadas generan ingresos recurrentes, los costes operativos de la nube se estabilizan y los gastos por intereses no absorben una proporción creciente del beneficio operativo.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ingresos del trimestre fiscal"
+              "label": "Ingresos trimestrales"
             },
             {
               "id": "m2",
-              "label": "Ingresos de la nube del trimestre fiscal"
+              "label": "Crecimiento de los ingresos"
             },
             {
               "id": "m3",
-              "label": "Beneficio operativo del trimestre fiscal según GAAP"
+              "label": "Ingresos de servicios en la nube"
             },
             {
               "id": "m4",
-              "label": "Beneficio neto del trimestre fiscal según GAAP"
+              "label": "Crecimiento de los ingresos de servicios en la nube"
             },
             {
               "id": "m5",
-              "label": "Flujo de caja operativo del trimestre fiscal"
+              "label": "Beneficio operativo según los principios contables estadounidenses (GAAP)"
             },
             {
               "id": "m6",
-              "label": "Gastos de capital del trimestre fiscal"
+              "label": "Beneficio neto según los principios contables estadounidenses (GAAP)"
             },
             {
               "id": "m7",
-              "label": "Flujo de caja libre del trimestre fiscal"
+              "label": "Variación del beneficio neto"
             },
             {
               "id": "m8",
-              "label": "Previsión de flujo de caja libre para el semestre final del ejercicio"
+              "label": "Flujo de caja operativo, redondeado"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "El gasto minorista en China crece lentamente pese a la estabilidad del empleo",
+          "summary": "Las cifras oficiales muestran un crecimiento modesto de las ventas de bienes de consumo y de los ingresos de la restauración, mientras que la tasa de desempleo urbano se mantuvo sin cambios.",
+          "impact": "Los minoristas y las marcas de productos de consumo afrontan dificultades para aumentar las ventas sin recurrir a descuentos.",
+          "what": "Los últimos datos económicos de China muestran que el valor de las ventas de bienes de consumo apenas aumentó en términos interanuales. Las compras de mercancías crecieron más lentamente que los ingresos de la restauración, y las ventas minoristas rurales aumentaron más rápido que las urbanas. La oficina de estadística también informó de que la tasa nacional de desempleo urbano medida por encuesta se mantuvo sin cambios respecto al mes anterior. Estos indicadores describen aspectos distintos de las finanzas de los hogares: el empleo indica si las personas encuentran trabajo, mientras que los ingresos del comercio minorista muestran cuánto dinero se gasta en los establecimientos incluidos en la estadística. Ninguno mide directamente la renta disponible ni la confianza de los hogares.",
+          "why": "La estabilidad del empleo no se traduce automáticamente en un mayor gasto. Incluso cuando tienen trabajo, los hogares pueden mantener la cautela ante la incertidumbre sobre sus ingresos futuros, los gastos de vivienda o las facturas imprevistas. Para los minoristas que cotizan en bolsa, un crecimiento débil puede dificultar que el aumento de las ventas permita cubrir los costes de alquiler, distribución y personal. Las empresas pueden responder con promociones, pero bajar los precios puede reducir el beneficio que obtienen por cada venta. Los proveedores también pueden verse afectados si los minoristas retrasan la reposición de existencias o negocian precios mayoristas más bajos. Los restaurantes ofrecen otra perspectiva útil porque sus ingresos reflejan el gasto en comidas fuera de casa, en lugar de las compras de bienes físicos.",
+          "uncertainty": "Las cifras minoristas se calculan a precios corrientes, por lo que combinan los cambios en los precios y en las cantidades vendidas. El indicador general de bienes de consumo tampoco abarca todos los servicios que utilizan los hogares. Un aumento modesto de los ingresos por ventas no permite determinar si los hogares compraron más productos, eligieron alternativas más baratas o desviaron su gasto hacia actividades no incluidas en la encuesta.",
+          "watch": "Observa la evolución de las ventas de mercancías, los ingresos de la restauración, la renta de los hogares y las condiciones del empleo. Los datos empresariales sobre ventas en tiendas comparables, niveles de existencias y márgenes brutos pueden ayudar a distinguir una recuperación real de la demanda de un aumento de las ventas sostenido por fuertes descuentos.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Ventas minoristas mensuales de bienes de consumo"
+            },
+            {
+              "id": "m2",
+              "label": "Crecimiento de las ventas minoristas"
+            },
+            {
+              "id": "m3",
+              "label": "Crecimiento de las ventas de mercancías"
+            },
+            {
+              "id": "m4",
+              "label": "Crecimiento de los ingresos de la restauración"
+            },
+            {
+              "id": "m5",
+              "label": "Tasa de desempleo urbano medida por encuesta"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Putailai planea ampliar la producción de separadores para baterías",
-          "summary": "El consejo de administración de Putailai respaldó nuevos proyectos de materiales para baterías que ampliarían la producción de láminas separadoras, recubrimientos y productos químicos relacionados.",
-          "impact": "Fabricar internamente más insumos podría dar a los clientes un suministro más fiable, pero la construcción requeriría desembolsos antes de que empiece a venderse lo que produzcan las nuevas líneas.",
-          "what": "Putailai suministra materiales y equipos de producción a fabricantes de baterías. Un separador es una lámina fina que mantiene separados los electrodos sin impedir que la batería funcione. La propuesta ampliaría la fabricación de la lámina base, del separador recubierto y de los materiales que se usan para aplicar el recubrimiento. Según el documento presentado por la empresa, el consejo aprobó el plan, pero los accionistas aún tienen que votar. Las cifras financieras que se muestran corresponden a los resultados acumulados del año que ya se publicaron, no a los proyectos propuestos.",
-          "why": "Fabricar internamente la lámina y los materiales de recubrimiento puede facilitar la coordinación de la calidad, las entregas y el volumen de producción para los clientes que suministran baterías a los mercados de vehículos y almacenamiento de energía. La contrapartida es que una fábrica cuesta dinero antes de generar ingresos. El flujo de caja operativo positivo indica que el negocio actual generó efectivo durante el periodo del informe, pero no que ese efectivo esté disponible para financiar toda la ampliación.",
-          "uncertainty": "El documento señala riesgos relacionados con los permisos, la financiación y el aumento gradual de la producción. Si los competidores amplían su capacidad más rápido de lo que crece la demanda de los clientes, los precios y el uso de las fábricas podrían quedar por debajo de lo esperado, incluso si la construcción va según lo previsto.",
-          "watch": "Fíjate en la votación de los accionistas, las autorizaciones de los proyectos y lo que se publique sobre la financiación, la instalación de equipos y la validación de los productos por parte de los clientes.",
+          "title": "La fabricación avanzada destaca en la recuperación industrial de China",
+          "summary": "La fabricación de productos de alta tecnología y de equipos creció más rápido que la producción industrial en su conjunto, mientras aumentaba el valor del comercio de mercancías.",
+          "impact": "Las cifras apuntan a una mayor actividad para los proveedores industriales, pero producir más no garantiza mayores beneficios.",
+          "what": "La oficina de estadística de China informó de que el valor añadido industrial siguió creciendo entre las empresas incluidas en su encuesta de grandes empresas industriales. Destacó especialmente la fabricación de productos de alta tecnología y de equipos. El informe también señaló un aumento de la producción de baterías de iones de litio y robots industriales. Por otra parte, el valor de las exportaciones e importaciones de mercancías aumentó considerablemente en términos interanuales. Estos datos reflejan actividad en las fábricas y las cadenas internacionales de suministro, aunque las estadísticas no permiten determinar qué parte de la expansión industrial se debió a los clientes extranjeros.",
+          "why": "El valor añadido industrial mide la contribución que se genera durante la producción, en lugar de limitarse a sumar los precios de venta de todos los componentes. Una mayor actividad puede impulsar la demanda de maquinaria, componentes electrónicos, automatización de fábricas y servicios logísticos. Las empresas que cotizan en las bolsas de China continental y abastecen a esos mercados pueden beneficiarse cuando sus clientes amplían sus planes de producción. Los trabajadores y las empresas de las regiones manufactureras también pueden beneficiarse de una mayor regularidad en los pedidos a las fábricas. Sin embargo, el resultado financiero depende del precio que reciben los fabricantes en relación con sus costes. Una fábrica puede enviar más productos y ganar menos por artículo si la competencia la obliga a bajar los precios o si se encarecen los materiales importados.",
+          "uncertainty": "Las cifras de crecimiento industrial están ajustadas por las variaciones de precios, mientras que los valores del comercio se expresan a precios corrientes. No deben compararse como si fueran medidas equivalentes del volumen físico de producción. La encuesta industrial también excluye a las empresas pequeñas que no alcanzan el umbral establecido para informar de sus resultados. Ni las cifras de producción ni los datos comerciales revelan las condiciones contractuales de cada fabricante, la acumulación de existencias o su capacidad para cobrar los pagos pendientes.",
+          "watch": "Sigue la evolución de los beneficios industriales, los pedidos de exportación, las existencias y los precios de producción. En el caso de los fabricantes que cotizan en bolsa, compara el crecimiento de los envíos con los márgenes brutos y las cuentas por cobrar a clientes. Un aumento de las ventas acompañado de un cobro más lento indicaría que el crecimiento de la producción aún no se traduce plenamente en efectivo.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ingresos acumulados en el año, publicados anteriormente"
+              "label": "Crecimiento real del valor añadido industrial"
             },
             {
               "id": "m2",
-              "label": "Beneficio neto atribuible acumulado en el año, publicado anteriormente"
+              "label": "Crecimiento de la industria manufacturera"
             },
             {
               "id": "m3",
-              "label": "Flujo de caja operativo acumulado en el año, publicado anteriormente"
+              "label": "Crecimiento de la fabricación de productos de alta tecnología"
+            },
+            {
+              "id": "m4",
+              "label": "Crecimiento de la fabricación de equipos"
+            },
+            {
+              "id": "m5",
+              "label": "Crecimiento del valor de las exportaciones de mercancías"
+            },
+            {
+              "id": "m6",
+              "label": "Crecimiento del valor de las importaciones de mercancías"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "Los directivos de EE. UU. muestran más optimismo sobre la inversión que sobre la contratación",
-          "summary": "La encuesta de Business Roundtable mostró que las expectativas de ventas e inversión de los directores ejecutivos de sus empresas miembro se mantuvieron firmes, mientras que sus planes de contratación fueron más moderados.",
-          "impact": "Si las empresas llevan a cabo esos planes, las perspectivas podrían ser más favorables para los proveedores de equipos y tecnología que para quienes buscan empleo.",
-          "what": "Business Roundtable preguntó a los directivos de sus empresas miembro por las ventas futuras y por sus planes de inversión en activos fijos y de contratación en EE. UU. El índice general bajó ligeramente, los planes de inversión se mantuvieron estables y el indicador de contratación bajó hasta acercarse al nivel neutral de la encuesta. Una lectura más débil de la contratación no significa por sí sola que las empresas planeen reducir sus plantillas. Las cifras recogen las respuestas dadas durante la encuesta, no cambios reales en la inversión o el empleo.",
-          "why": "Una empresa puede instalar equipos nuevos o comprar software sin contratar personal al mismo ritmo. Puede hacerlo para ampliar su capacidad, sustituir equipos desgastados o intentar producir más con la plantilla actual. Por eso, los proveedores pueden conseguir nuevos pedidos sin que las perspectivas laborales de los hogares mejoren en la misma medida. La contratación efectiva también depende de que los directivos mantengan la confianza necesaria para llevar sus planes a la práctica.",
-          "uncertainty": "La encuesta recoge las respuestas de los directivos de las empresas miembro, no de una muestra representativa de todos los empleadores de EE. UU. Sus respuestas no permiten saber cuánto se gastará ni cuántos puestos de trabajo se crearán.",
-          "watch": "Compara la encuesta con los próximos datos de empleo en nómina y de puestos vacantes, y con los gastos de capital que las empresas declaren en sus informes.",
+          "title": "La desaceleración de la inversión en China va más allá del sector inmobiliario",
+          "summary": "La inversión acumulada en activos fijos disminuyó ante la fuerte contracción de la promoción inmobiliaria y el debilitamiento de la inversión fuera de ese sector.",
+          "impact": "La desaceleración plantea dudas sobre los futuros pedidos para los proveedores de la construcción, los fabricantes de equipos y las empresas que financian proyectos de expansión.",
+          "what": "Las cifras oficiales de inversión de China muestran una disminución del gasto en activos fijos respecto al mismo período del año anterior. La inversión en promoción inmobiliaria registró una contracción especialmente pronunciada, acompañada de una caída de las ventas de inmuebles de nueva construcción destinados a la venta. La debilidad no se limitó a la construcción residencial y comercial: también disminuyeron la inversión que excluye la promoción inmobiliaria y la inversión manufacturera. Pese a ello, el informe mostró un crecimiento en determinadas categorías de inversión relacionadas con la tecnología, lo que ilustra las diferencias en la respuesta de los sectores a las condiciones actuales. Los resultados son acumulados hasta el último mes del que se dispone de datos y no reflejan de forma aislada el gasto mensual más reciente.",
+          "why": "La inversión en activos fijos incluye el gasto en bienes destinados a sostener la actividad futura, como edificios, equipos e infraestructura. Cuando los promotores reducen sus planes de construcción, los proveedores de cemento, vidrio, maquinaria y materiales para interiores pueden recibir menos pedidos. La caída de las ventas de inmuebles nuevos también puede limitar el efectivo del que disponen los promotores para terminar proyectos y pagar a los contratistas. Las consecuencias pueden llegar a los hogares a través del empleo en la construcción y de la confianza a la hora de comprar vivienda. Para los bancos, la desaceleración de la inversión puede afectar a la demanda de nuevos préstamos, mientras que los prestatarios con dificultades financieras pueden requerir un seguimiento más estrecho. La debilidad del gasto fuera del sector inmobiliario es importante porque sugiere que la recuperación de la vivienda por sí sola no bastaría necesariamente para reactivar el crecimiento general de la inversión.",
+          "uncertainty": "Las cifras acumuladas de inversión pueden seguir siendo débiles aunque las condiciones actuales empiecen a mejorar. Además, se calculan a precios corrientes y no deben interpretarse como una medida directa del volumen físico de construcción. Las ventas inmobiliarias nacionales no permiten determinar la situación financiera de cada promotor, y una caída de la inversión no implica automáticamente que los préstamos bancarios vigentes vayan a sufrir un deterioro crediticio.",
+          "watch": "Sigue la evolución de las ventas de inmuebles nuevos, las obras terminadas, la inversión fuera del sector inmobiliario y las inversiones de capital de la industria manufacturera. Los datos sobre los cobros de los promotores y los pagos a proveedores pueden indicar si las ventas declaradas generan fondos disponibles. Los informes bancarios sobre préstamos vencidos y provisiones por riesgo de crédito pueden ayudar a determinar si la debilidad de la inversión se está trasladando a las condiciones de financiación.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Índice de perspectivas económicas de los directores ejecutivos"
+              "label": "Inversión acumulada en activos fijos"
             },
             {
               "id": "m2",
-              "label": "Índice de expectativas de ventas"
+              "label": "Variación de la inversión en activos fijos"
             },
             {
               "id": "m3",
-              "label": "Índice de planes de inversión en activos fijos en EE. UU."
+              "label": "Variación de la inversión en promoción inmobiliaria"
             },
             {
               "id": "m4",
-              "label": "Índice de planes de contratación en EE. UU."
+              "label": "Variación de la inversión excluida la promoción inmobiliaria"
             },
             {
               "id": "m5",
-              "label": "Participantes en la encuesta"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "Sichuan Chuantou Energy busca tomar el control de una operadora hidroeléctrica",
-          "summary": "Sichuan Chuantou Energy propuso una compra en efectivo a empresas vinculadas que le daría el control de la compañía que opera la central hidroeléctrica de Jinsha.",
-          "impact": "La operación incorporaría una central en funcionamiento a las cuentas de la eléctrica cotizada. Por eso, a los accionistas les importan el precio, la deuda y la regularidad con que la central pueda generar efectivo en el futuro.",
-          "what": "Sichuan Chuantou Energy es una productora de electricidad centrada en la energía hidroeléctrica. Su consejo de administración respaldó la compra a empresas controladas por su grupo matriz, y los consejeros con intereses en la operación se abstuvieron. El principal activo de la empresa que se quiere adquirir ya está en funcionamiento. La propuesta consiste en comprar un negocio en marcha, no en construir una central nueva. Los resultados auditados que se muestran son los de la empresa que se quiere adquirir, no los de la compradora cotizada.",
-          "why": "Una central en funcionamiento puede vender electricidad sin esperar a que termine una obra, pero al tomar el control de la empresa, la compradora también incorpora su deuda a las cuentas consolidadas. La empresa que se quiere adquirir generó más efectivo con su actividad que el beneficio neto que registró. Según la auditoría, la depreciación, que no supone una salida de efectivo, y el cobro de importes pendientes explican parte de esa diferencia. El flujo de caja operativo tampoco descuenta la devolución del principal de la deuda, así que no debe interpretarse como efectivo disponible para repartir.",
-          "uncertainty": "Los accionistas aún no han aprobado la operación y el precio anunciado está sujeto a la valoración definitiva que se presente. El efectivo que se genere en el futuro puede variar según el caudal de agua, las condiciones de venta de la electricidad y el momento en que se cobren las ventas.",
-          "watch": "Fíjate en la decisión de los accionistas y en las condiciones definitivas de la operación. Si se cierra, sigue la generación eléctrica, las ventas de electricidad y los pagos de la deuda.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Participación que se propone adquirir"
+              "label": "Variación del valor de las ventas de inmuebles nuevos destinados a la venta"
             },
             {
-              "id": "m2",
-              "label": "Importe orientativo del pago en efectivo"
-            },
-            {
-              "id": "m3",
-              "label": "Ingresos de la empresa objetivo acumulados en el año"
-            },
-            {
-              "id": "m4",
-              "label": "Beneficio neto de la empresa objetivo acumulado en el año"
-            },
-            {
-              "id": "m5",
-              "label": "Flujo de caja operativo de la empresa objetivo acumulado en el año"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "Boeing revela qué aerolínea vietnamita encargó los aviones de fuselaje ancho",
-          "summary": "Boeing anunció que Sun PhuQuoc Airways hizo un pedido de aviones de fuselaje ancho para su expansión internacional prevista.",
-          "impact": "El pedido indica que hay demanda para el programa de aviones, pero no establece cuándo se entregarán los aparatos, cuándo se registrarán los ingresos ni cuándo se cobrará el dinero.",
-          "what": "Boeing fabrica aviones comerciales y también tiene negocios de defensa y servicios. Dijo que el pedido se había registrado antes del anuncio público y que la cifra comunicada era el máximo de aviones que abarcaba el pedido, no el total que se entregará. La aerolínea prevé usar los aviones en rutas que conecten Vietnam con Europa y con otras partes de Asia. En su informe trimestral anterior, Boeing registró un flujo de caja operativo positivo y una pérdida neta consolidada. Esos resultados no reflejan el pedido.",
-          "why": "Un pedido de aviones puede ayudar al fabricante a planificar la capacidad de sus fábricas y dar a los proveedores una idea más clara del trabajo que podrían recibir. Pero hacer un pedido no equivale a recibir un avión. La producción, la certificación y la aceptación por parte del cliente influyen en el calendario de entregas. Además, los anticipos pueden cobrarse en un momento distinto de aquel en que se registran los ingresos. Para los viajeros, el pedido respalda los planes de expansión de la aerolínea, pero no significa que ya se puedan reservar vuelos en nuevas rutas ni garantiza más plazas.",
-          "uncertainty": "El anuncio no detalla un calendario firme de entregas ni cómo se repartirán los pagos. La cifra de aviones publicada es un límite máximo, no una garantía.",
-          "watch": "Sigue los avances de la certificación, las actualizaciones del fabricante sobre pedidos y entregas, y los anuncios de rutas que haga la aerolínea.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Cantidad máxima de aviones incluidos en el pedido anunciado"
-            },
-            {
-              "id": "m2",
-              "label": "Ingresos trimestrales publicados anteriormente"
-            },
-            {
-              "id": "m3",
-              "label": "Pérdida neta trimestral según GAAP, publicada anteriormente"
-            },
-            {
-              "id": "m4",
-              "label": "Flujo de caja operativo trimestral publicado anteriormente"
+              "id": "m6",
+              "label": "Variación de la inversión manufacturera"
             }
           ]
         }
       ]
     },
     "ja": {
-      "status": "今回は米国と中国の動きを取り上げます。各記事の公表日をご確認ください。最近の企業発表は、背景を理解するための解説として掲載しています。",
+      "status": "今号では米国と中国の動向を取り上げます。各記事の公表日をご確認ください。最近の企業決算は、背景を理解するための解説として紹介しています。",
       "marketSummary": {
-        "us": "対象の株価指数はいずれも、確認できた直近の取引で下落しました。日付付きの終値は、その日の取引結果であり、現在の相場を示すものではありません。",
-        "cn": "対象の株価指数はいずれも、確認できた直近の取引で下落しました。日付付きの終値は、その日の取引結果であり、現在の相場を示すものではありません。"
+        "us": "対象の株価指数はいずれも、直近で確認できた取引日に下落しました。日付付きの終値はその取引日のもので、現在の取引状況を示すものではありません。",
+        "cn": "対象の株価指数はいずれも、直近で確認できた取引日に下落しました。日付付きの終値はその取引日のもので、現在の取引状況を示すものではありません。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "オラクル、クラウド事業の成長に伴い現金支出が膨らむ",
-          "summary": "オラクルはクラウド事業がけん引し、売上高が大きく伸びました。ただ、データセンターへの支出が加速し、フリーキャッシュフローは大幅なマイナスとなりました。",
-          "impact": "財務面での焦点は、新しい設備が稼働して現金を生み出し、本業で得る現金と建設費の支払いとの差を縮められるかどうかです。",
-          "what": "オラクルはデータベースソフト、業務用アプリ、クラウドで使えるコンピューティング能力を提供しています。同社によると、インフラを予定より早く提供できたことが、直近の四半期の増収に寄与しました。営業利益は前年同期を上回りましたが、公表された純利益は、投資資産の売却が利益を押し上げた比較対象の四半期を下回りました。営業キャッシュフローはプラスでしたが、長期にわたって使う設備などへの支出がそれを上回り、フリーキャッシュフローはマイナスとなりました。",
-          "why": "クラウド事業者は、顧客に利用料を請求できるようになる前に、建物やコンピューター機器の代金を支払うことがよくあります。会計上は時間をかけて費用に計上するものでも、現金は代金を支払った時点で出ていきます。顧客は早く設備を使えるようになり、機器メーカーも早く受注できる可能性があります。ただ、どちらも、クラウド事業者がどれだけ早く投資を回収できるかを示すものではありません。",
-          "uncertainty": "経営陣は今後の半期に現金の不足幅が縮むと見込んでいますが、建設費の支払い、顧客からの前受金、資金調達の条件に左右されます。契約で需要が確保されていても、代金がいつ入るかは分かりません。",
-          "watch": "次回公表されるキャッシュフローの内訳で設備投資額と顧客からの前受金を確認し、新しい設備が使われ始めるなかでクラウド売上高がどう推移するかと照らし合わせます。",
+          "title": "オラクル、クラウド事業の拡大で売上高が伸びる一方、資金負担が増大",
+          "summary": "オラクルはクラウド事業が急成長し、営業利益も増加したと発表しました。ただ、純利益は減少し、インフラ投資の負担でフリーキャッシュフローはマイナスになりました。",
+          "impact": "今回の決算は、人工知能向けの計算能力を拡大するために、どれほど資金調達が必要になるかを浮き彫りにしています。",
+          "what": "オラクルは、企業が情報の保存やデジタルサービスの運営に使う業務用ソフトウェア、クラウドアプリケーション、コンピューターの基盤設備を提供しています。最新の四半期決算では、クラウドインフラが売上高の伸びを強く支えていることが分かります。経営陣によると、成長の背景には、テキサス州アビリーンのデータセンター群などで、計画より早く計算能力を顧客に提供できたことがあります。顧客のクラウドサービスへの移行が続き、従来型のソフトウェアとハードウェアの売上高は減少しました。営業利益は増加しましたが、支払利息の増加、営業外収益の減少、法人税等の費用の増加により、決算上の純利益は減少しました。比較対象の決算期に投資資産の売却益を計上していたことも影響しています。",
+          "why": "データセンターを建設する企業では、利益と現金の動きの違いが特に重要です。オラクルはサービスを提供した時点で売上高を計上でき、設備の取得費用は会計上、使用できる期間にわたって分けて計上できます。ところが、設備代金の支払いには、それよりもずっと早い段階で多額の現金が必要になることがあります。本業で得た現金の流れを示す営業キャッシュフローはプラスを維持しましたが、設備投資額は本業で得た現金を上回りました。計算能力を借りる企業にとっては、提供の前倒しによって追加のインフラを早く利用できる可能性があります。株主や融資元にとっての焦点は、顧客から受け取る代金で、最終的に建設費、設備費、資金調達費用をまかなえるかどうかです。オラクルは、当面の資金調達の必要性を抑えるため、顧客からの前受金、顧客によるハードウェアの提供、仕入れ先による資金供給を活用する仕組みを説明しました。",
+          "uncertainty": "契約を結んでも、代金を回収したことにはなりません。新しい施設への投資が最終的にどれだけの収益をもたらすかは、顧客の利用状況、提供日程、設備費、資金調達条件によって変わります。フリーキャッシュフローがプラスに戻るという経営陣の見通しは、あくまで将来の予想です。資金調達で支払いを先送りできても、実質的な費用負担がなくなるわけではありません。また、新株を発行すると、既存株主の持ち分の比率が低下することがあります。",
+          "watch": "今後の営業キャッシュフローを、設備投資額や顧客から実際に受け取った前受金と比較します。完成した施設が継続的な売上を生んでいるか、クラウドの運営費が安定してきているか、営業利益に占める支払利息の割合が上昇していないかが注目点です。",
           "metricLabels": [
             {
               "id": "m1",
@@ -1240,485 +1107,449 @@
             },
             {
               "id": "m2",
-              "label": "四半期クラウド売上高"
+              "label": "売上高成長率"
             },
             {
               "id": "m3",
-              "label": "四半期営業利益（米国会計基準）"
+              "label": "クラウド売上高"
             },
             {
               "id": "m4",
-              "label": "四半期純利益（米国会計基準）"
+              "label": "クラウド売上高成長率"
             },
             {
               "id": "m5",
-              "label": "四半期営業キャッシュフロー"
+              "label": "米国会計基準による営業利益"
             },
             {
               "id": "m6",
-              "label": "四半期設備投資額"
+              "label": "米国会計基準による純利益"
             },
             {
               "id": "m7",
-              "label": "四半期フリーキャッシュフロー"
+              "label": "純利益増減率"
             },
             {
               "id": "m8",
-              "label": "年度下期のフリーキャッシュフロー見通し"
+              "label": "営業キャッシュフロー（概数）"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "中国、雇用は安定も小売消費の伸びは緩やか",
+          "summary": "公式統計によると、消費財の販売額と飲食店の売上高は小幅に増加し、都市部の失業率は横ばいでした。",
+          "impact": "小売企業や消費者向けブランドにとって、値引きに頼らず売上を伸ばすのが難しい環境です。",
+          "what": "中国の最新の経済統計によると、消費財の販売額は前年同月から小幅な増加にとどまりました。物品の販売額の伸びは飲食店の売上高の伸びを下回り、農村部の小売売上高は都市部より速いペースで増加しました。統計局は、全国の都市部を対象とした調査失業率が前月から変わらなかったことも発表しました。これらの指標は家計の異なる側面を示しています。雇用統計は人々が仕事に就けているかを示し、小売売上高は調査対象の事業者を通じてどれだけのお金が使われたかを示します。いずれも、家計が自由に使える所得や消費者の景況感を直接測るものではありません。",
+          "why": "雇用が安定していても、消費が活発になるとは限りません。仕事があっても、将来の収入や住居費、予期しない出費への不安から、家計が支出に慎重なままでいることがあります。上場小売企業にとっては、売上の伸びが鈍いと、増収によって家賃や配送費、人件費をまかなうことが難しくなります。企業は販売促進策を打ち出すことがありますが、値下げすると商品を売るたびに得られる利益が減る可能性があります。小売企業が在庫の補充を遅らせたり、卸売価格の引き下げを交渉したりすれば、仕入れ先にも影響が及ぶことがあります。飲食店の売上高は、物品の購入ではなく外食への支出を反映するため、消費を別の角度から捉えるのに役立ちます。",
+          "uncertainty": "小売統計はその時点の価格で集計されるため、価格の変化と販売数量の変化が混在しています。また、代表的な消費財の販売指標は、家計が利用するサービス全般を網羅していません。売上高が小幅に増えたというだけでは、家計が購入数量を増やしたのか、より安い商品に切り替えたのか、調査対象外の活動に支出を振り向けたのかは分かりません。",
+          "watch": "物品の販売額、飲食店の売上高、家計所得、雇用情勢の変化が注目点です。企業が開示する既存店売上高、在庫水準、売上総利益率は、需要が実際に回復しているのか、大幅な値引きが売上を支えているのかを見分ける手がかりになります。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "月間社会消費品小売総額"
+            },
+            {
+              "id": "m2",
+              "label": "小売売上高伸び率"
+            },
+            {
+              "id": "m3",
+              "label": "商品販売額伸び率"
+            },
+            {
+              "id": "m4",
+              "label": "飲食業売上高伸び率"
+            },
+            {
+              "id": "m5",
+              "label": "都市部調査失業率"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "璞泰来、電池用セパレーターの増産を計画",
-          "summary": "璞泰来の取締役会は、セパレーター用フィルムやコーティング加工、関連する化学材料の生産を拡大する新たな電池材料事業の計画を承認しました。",
-          "impact": "材料の内製を増やせば、顧客への供給が安定する可能性があります。ただし、新しい生産ラインで作った製品が売れ始める前に、建設費の支払いが発生します。",
-          "what": "璞泰来は電池メーカーに材料や製造設備を供給しています。セパレーターは、電池の働きを妨げずに電極同士の接触を防ぐ薄い膜です。計画では、土台となるフィルム、コーティング済みのセパレーター、コーティングに使う材料の生産を拡大します。開示資料によると、取締役会は承認しましたが、株主の採決はまだです。掲載されている財務数値は、すでに開示された年初からの累計業績であり、計画中の事業の数値ではありません。",
-          "why": "フィルムとコーティング材料を自社で作ると、車両向けや蓄電向けの電池を手がける顧客のニーズに合わせて、品質や納期、生産量を調整しやすくなります。ただし、工場は売上を生む前に建設費がかかります。営業キャッシュフローがプラスだったことは、報告対象期間に既存事業が現金を生んだことを示しますが、その現金で増産計画の費用をすべて賄えるという意味ではありません。",
-          "uncertainty": "開示資料は、許認可の取得、資金調達、生産の立ち上げにリスクがあるとしています。競合他社が需要の伸びを上回るペースで生産能力を増やせば、建設が計画どおり進んでも、販売価格や工場の稼働率が期待を下回る可能性があります。",
-          "watch": "株主の採決結果や事業に必要な許認可に加え、資金調達、設備の設置、顧客による製品認定についての開示が注目点です。",
+          "title": "中国の鉱工業生産の回復で先端製造業の伸びが際立つ",
+          "summary": "物品の貿易額が増加するなか、ハイテク製造業と機械設備製造業は鉱工業生産全体を上回るペースで成長しました。",
+          "impact": "統計は製造業向けの供給企業の活動が活発になっていることを示唆していますが、生産の増加が利益の改善につながるとは限りません。",
+          "what": "中国の統計局によると、規模が基準以上の鉱工業企業を対象とした調査で、鉱工業付加価値の増加が続きました。特に好調だったのはハイテク製造業と機械設備製造業です。リチウムイオン電池や産業用ロボットの生産増加も報告されました。また、物品の輸出額と輸入額は前年同月から大幅に増加しました。こうした動きは、工場や国際的な供給網での活動の活発さを示しています。ただし、鉱工業生産の拡大に海外顧客の需要がどの程度寄与したかは、統計からは分かりません。",
+          "why": "鉱工業付加価値は、部品の販売価格をすべて足し合わせるのではなく、生産過程で新たに生み出された価値を測る指標です。生産活動が活発になると、機械、電子部品、工場の自動化設備、物流への需要が支えられる可能性があります。こうした市場に製品やサービスを供給する中国本土の上場企業は、顧客が生産計画を拡大すると恩恵を受けることがあります。工場の受注が安定すれば、製造業が盛んな地域の労働者や企業にもプラスになり得ます。ただし、業績を左右するのは、メーカーの販売価格と費用の関係です。競争で値下げを迫られたり、輸入原材料が値上がりしたりすると、工場の出荷量が増えても、製品当たりの利益が減ることがあります。",
+          "uncertainty": "鉱工業の成長率は価格変動の影響を除いていますが、貿易額はその時点の価格で集計されています。実際の生産量を同じように測った指標として比較することはできません。また、鉱工業調査には、報告基準を下回る小規模企業は含まれていません。生産統計からも貿易統計からも、個々のメーカーの契約条件、在庫の積み上がり、代金の回収状況は分かりません。",
+          "watch": "鉱工業企業の利益、輸出受注、在庫、生産者価格が注目点です。上場メーカーについては、出荷量の伸びを売上総利益率や売掛金と比較します。売上が増えても代金の回収が遅くなっていれば、生産の拡大がまだ十分に現金収入につながっていないことが示唆されます。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "開示済みの年初来累計売上高"
+              "label": "実質鉱工業付加価値伸び率"
             },
             {
               "id": "m2",
-              "label": "開示済みの年初来累計純利益（親会社株主に帰属）"
+              "label": "製造業付加価値伸び率"
             },
             {
               "id": "m3",
-              "label": "開示済みの年初来累計営業キャッシュフロー"
+              "label": "ハイテク製造業付加価値伸び率"
+            },
+            {
+              "id": "m4",
+              "label": "機械設備製造業付加価値伸び率"
+            },
+            {
+              "id": "m5",
+              "label": "物品輸出額伸び率"
+            },
+            {
+              "id": "m6",
+              "label": "物品輸入額伸び率"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "米企業の経営者、採用より設備投資に前向き",
-          "summary": "ビジネス・ラウンドテーブルの調査では、加盟企業の最高経営責任者の売上と投資の見通しは底堅いものの、採用計画はより慎重でした。",
-          "impact": "企業が計画を実行すれば、求職者の雇用機会よりも、機器や技術を提供する企業の受注のほうが堅調になる可能性があります。",
-          "what": "ビジネス・ラウンドテーブルは、加盟企業の経営者に今後の売上、米国内での設備投資、米国内での採用について尋ねました。総合指数はわずかに低下し、設備投資計画は横ばいでした。採用計画の指数は下がり、調査の中立水準に近づきました。採用の指数が下がっただけで、企業が人員削減を計画しているとは言えません。この調査が示すのは回答時点の経営者の意向であり、実際の投資や雇用の変化ではありません。",
-          "why": "企業は設備を導入したりソフトウェアを購入したりしても、同じペースで採用を増やすとは限りません。生産能力を増やすためかもしれませんし、古くなった設備の更新や、今の人員で生産量を増やすことが目的かもしれません。つまり、供給企業が新たな受注を得ても、働く人にとって仕事を得る見通しが同じように改善するとは限りません。実際に採用が増えるかどうかは、経営者が計画を実行に移せるだけの自信を保てるかにも左右されます。",
-          "uncertainty": "回答者は加盟企業の経営者であり、米国の雇用主全体を代表するわけではありません。回答からは、実際にどれだけ投資が行われ、どれだけ雇用が生まれるかは分かりません。",
-          "watch": "今後発表される雇用者数や求人件数、企業の開示資料に記載される設備投資額が、調査結果とどう対応するかが注目点です。",
+          "title": "中国の投資減速、不動産以外にも広がる",
+          "summary": "不動産開発投資が大幅に落ち込み、不動産以外の投資も弱まったことで、累計の固定資産投資額が減少しました。",
+          "impact": "投資の減速を受け、建設資材の供給企業や設備メーカー、事業拡大に資金を提供する企業の今後の受注動向に不透明感が生じています。",
+          "what": "中国の公式投資統計によると、固定資産への支出は前年同期を下回りました。特に不動産開発投資の落ち込みが大きく、新築の分譲用不動産の販売額も減少しました。低迷は住宅や商業施設の建設にとどまらず、不動産開発を除く投資も製造業の投資も減少しました。ただし、技術関連の投資には増加した分野もあり、足元の環境に対する各業種の反応の違いが表れています。これらは最新の報告月までの累計値であり、直近の月だけの支出を示すものではありません。",
+          "why": "固定資産投資とは、建物や設備、インフラなど、将来の事業活動を支えるための資産への支出です。不動産開発会社が建設計画を縮小すると、セメント、ガラス、機械、内装材などの供給企業は受注が減ることがあります。新築不動産の販売が減ると、開発会社が工事の完成や請負業者への支払いに使える現金も限られる可能性があります。建設業の雇用や住宅購入への安心感を通じて、家計にも影響が及ぶことがあります。銀行にとっては、投資の減速が新規融資の需要に影響する可能性があり、資金繰りが厳しい借り手にはより注意を払う必要が生じることがあります。不動産以外の投資の弱さが重要なのは、住宅市場が回復しても、それだけでは投資全体が再び伸び始めるとは限らないことを示唆しているためです。",
+          "uncertainty": "足元の状況が改善し始めても、累計の投資額は低迷したままのことがあります。また、投資額はその時点の価格で集計されており、実際の工事量を直接示すものではありません。全国の不動産販売統計から個々の開発会社の財務状況は判断できず、投資が減ったからといって、銀行の既存融資が直ちに不良債権になるわけでもありません。",
+          "watch": "新築不動産の販売、工事の完成状況、不動産以外の投資、製造業の設備投資が注目点です。開発会社の代金回収状況や仕入れ先への支払いに関する開示は、計上された売上が実際に使える資金になっているかを判断する手がかりになります。銀行が公表する延滞融資や貸倒引当金の情報は、投資の弱さが資金調達環境にも波及しているかを把握するのに役立ちます。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "最高経営責任者の景気見通し指数"
+              "label": "固定資産投資額（累計）"
             },
             {
               "id": "m2",
-              "label": "売上見通し指数"
+              "label": "固定資産投資増減率"
             },
             {
               "id": "m3",
-              "label": "米国内の設備投資計画指数"
+              "label": "不動産開発投資増減率"
             },
             {
               "id": "m4",
-              "label": "米国内の採用計画指数"
+              "label": "不動産開発を除く投資増減率"
             },
             {
               "id": "m5",
-              "label": "調査回答者数"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "四川川投能源、水力発電所の運営会社の経営権取得を目指す",
-          "summary": "四川川投能源は、金沙水力発電所の運営会社の経営権を得るため、グループ内の企業から株式を現金で取得する案を公表しました。",
-          "impact": "取引が成立すれば、稼働中の発電所の業績が上場電力会社の連結決算に加わります。買収価格や引き継ぐ債務、今後も安定して現金を生み出せるかどうかが、株主にとって重要になります。",
-          "what": "四川川投能源は水力発電を主力とする電力会社です。取締役会は、親会社グループの傘下企業から株式を取得する案を承認しました。取引に利害関係のある取締役は採決に加わりませんでした。買収対象の主な資産はすでに稼働しているため、新しい発電所を建設するのではなく、既存の事業を取得する計画です。掲載されている監査済みの業績は買収対象会社のもので、上場している買い手のものではありません。",
-          "why": "稼働中の発電所なら、完成を待たずに電力を販売できます。ただし、経営権を取得すると、買収対象会社の債務も買い手の連結決算に計上されます。買収対象会社の営業キャッシュフローは純利益を上回りました。監査資料によると、現金支出を伴わない減価償却費や、売上代金などの回収がその差の要因でした。営業キャッシュフローには借入金の元本返済が含まれないため、その全額を株主への分配に回せるわけではありません。",
-          "uncertainty": "取引はまだ株主の承認を得ておらず、公表された価格は最終的に届け出る評価額によって変わる可能性があります。今後得られる現金は、河川の流量、売電条件、代金の回収時期によって変動する可能性があります。",
-          "watch": "株主の判断と最終的な取引条件が注目点です。取引が成立した場合は、発電量、売電状況、債務の元利払いも確認点になります。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "取得予定の持株比率"
+              "label": "新築分譲用不動産販売額増減率"
             },
             {
-              "id": "m2",
-              "label": "現金で支払う買収対価の目安"
-            },
-            {
-              "id": "m3",
-              "label": "買収対象会社の年初来累計売上高"
-            },
-            {
-              "id": "m4",
-              "label": "買収対象会社の年初来累計純利益"
-            },
-            {
-              "id": "m5",
-              "label": "買収対象会社の年初来累計営業キャッシュフロー"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "ボーイング、ワイドボディー機の発注元はベトナムの航空会社と公表",
-          "summary": "ボーイングは、サン・フーコック・エアウェイズが国際線の拡大計画に向けてワイドボディー機を発注したと明らかにしました。",
-          "impact": "この受注は対象機種への需要を示しますが、機体の引き渡し、売上計上、代金の受け取りがいつになるかは分かりません。",
-          "what": "ボーイングは民間航空機を製造し、防衛事業やサービス事業も手がけています。同社によると、受注は公表前に記録されており、発表された機数は引き渡しの総数ではなく、発注の上限です。航空会社は、ベトナムと欧州やアジアのほかの地域を結ぶ路線でこれらの機体を使う計画です。ボーイングが以前に公表した四半期決算では、営業キャッシュフローはプラスでしたが、連結では純損失でした。いずれの数値にも今回の受注は反映されていません。",
-          "why": "航空機の受注は、メーカーが工場の生産能力を計画する助けになり、部品などの供給企業にとっても今後の仕事を見通しやすくなります。ただし、受注しただけで機体が引き渡されたわけではありません。引き渡しの時期は、生産の進み具合や機体の認証、顧客による受け入れ確認に左右されます。前受金を受け取る時期と売上を計上する時期が異なることもあります。利用者にとって、この発注は航空会社の路線拡大計画を後押しするものですが、予約できる路線ができたわけでも、座席が増えると決まったわけでもありません。",
-          "uncertainty": "発表では、確定した引き渡し日程や支払いの内訳は示されていません。公表された機数は上限であり、その数の引き渡しが保証されているわけではありません。",
-          "watch": "機体の認証手続きの進み具合、ボーイングが公表する受注と引き渡しの最新状況、航空会社からの路線発表が注目点です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "公表された発注の上限機数"
-            },
-            {
-              "id": "m2",
-              "label": "公表済みの四半期売上高"
-            },
-            {
-              "id": "m3",
-              "label": "公表済みの四半期純損失（米国会計基準）"
-            },
-            {
-              "id": "m4",
-              "label": "公表済みの四半期営業キャッシュフロー"
+              "id": "m6",
+              "label": "製造業投資増減率"
             }
           ]
         }
       ]
     },
     "pt": {
-      "status": "Esta edição cobre acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação: os relatórios recentes das empresas são apresentados para explicar o contexto.",
+      "status": "Esta edição aborda acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação. Os relatórios empresariais recentes são apresentados para ajudar a entender o contexto.",
       "marketSummary": {
-        "us": "Os índices acompanhados caíram nos pregões mais recentes com dados verificados. Os valores de fechamento se referem aos pregões das datas indicadas, não às negociações atuais.",
-        "cn": "Os índices acompanhados caíram nos pregões mais recentes com dados verificados. Os valores de fechamento se referem aos pregões das datas indicadas, não às negociações atuais."
+        "us": "Os índices acompanhados caíram nos respectivos pregões mais recentes com dados verificados. Os valores de fechamento correspondem às datas indicadas e não refletem as negociações atuais.",
+        "cn": "Os índices acompanhados caíram nos respectivos pregões mais recentes com dados verificados. Os valores de fechamento correspondem às datas indicadas e não refletem as negociações atuais."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Crescimento da Oracle na nuvem vem com gastos elevados",
-          "summary": "O negócio de computação em nuvem da Oracle impulsionou o forte crescimento da receita, mas a aceleração dos gastos com centros de dados deixou o fluxo de caixa livre muito negativo.",
-          "impact": "A questão financeira é se a nova capacidade vai gerar caixa suficiente para reduzir a diferença entre o dinheiro que entra pelas operações e o que sai para pagar as obras.",
-          "what": "A Oracle vende software de banco de dados, aplicativos empresariais e capacidade de computação em nuvem. Segundo a empresa, a entrega antecipada de infraestrutura ajudou a elevar a receita no trimestre fiscal mais recente. O lucro operacional cresceu em relação ao mesmo período do ano anterior, mas o lucro líquido divulgado caiu na comparação com um trimestre anterior que se beneficiou da venda de um investimento. O fluxo de caixa operacional foi positivo, mas os gastos com bens de longa duração superaram esse valor, deixando o fluxo de caixa livre negativo.",
-          "why": "Uma empresa de computação em nuvem costuma pagar por instalações e equipamentos antes de poder cobrar dos clientes pelo uso. No cálculo do lucro contábil, parte desses custos é distribuída ao longo do tempo, mas o dinheiro sai do caixa quando as contas são pagas. Os clientes podem ter acesso mais cedo à capacidade de processamento, e os fornecedores de equipamentos podem receber pedidos antes. Nada disso, porém, indica aos investidores quanto tempo a empresa levará para recuperar o dinheiro investido.",
-          "uncertainty": "A administração espera que o déficit de caixa diminua no próximo semestre fiscal, mas essa previsão depende dos pagamentos das obras, dos adiantamentos dos clientes e das condições de financiamento. A demanda já contratada não indica quando o dinheiro vai entrar.",
-          "watch": "Na próxima conciliação do fluxo de caixa, confira os investimentos em bens de capital e os adiantamentos de clientes. Compare esses valores com a receita de nuvem à medida que a capacidade recém-entregue entrar em uso.",
+          "title": "Expansão dos serviços de nuvem da Oracle aumenta a receita, mas consome caixa",
+          "summary": "A Oracle registrou rápido crescimento nos serviços de nuvem e aumento do lucro operacional, mas o lucro líquido caiu e os gastos com infraestrutura deixaram o fluxo de caixa livre negativo.",
+          "impact": "Os resultados mostram a necessidade de financiamento para ampliar a capacidade de processamento de dados voltada à inteligência artificial.",
+          "what": "A Oracle vende software empresarial, aplicativos em nuvem e infraestrutura de computação que as empresas usam para armazenar informações e operar serviços digitais. Seu relatório trimestral mais recente mostra que a infraestrutura em nuvem se tornou um importante motor de crescimento da receita. A administração atribuiu parte desse crescimento à entrega de capacidade de computação antes do previsto, inclusive no complexo de centros de dados de Abilene, no Texas. A receita com software tradicional e equipamentos caiu à medida que os clientes continuaram migrando para serviços de nuvem. O lucro operacional aumentou, mas o lucro líquido divulgado caiu devido ao aumento das despesas com juros, à queda das receitas não operacionais e ao aumento da provisão para impostos. A comparação também reflete um ganho com a venda de um investimento no período anterior.",
+          "why": "A diferença entre lucro e caixa é especialmente importante para empresas que constroem centros de dados. A Oracle pode reconhecer a receita quando presta os serviços e distribuir o custo contábil dos equipamentos ao longo da vida útil deles. Já o pagamento desses equipamentos pode exigir um grande desembolso muito antes disso. O fluxo de caixa operacional continuou positivo, mas os investimentos em ativos superaram o caixa gerado pelas operações. Para as empresas que alugam capacidade de computação, a entrega antecipada pode disponibilizar infraestrutura adicional mais cedo. Para acionistas e credores, a questão é se os pagamentos dos clientes acabarão cobrindo os custos de construção, equipamentos e financiamento. A Oracle descreveu acordos que envolvem pagamentos antecipados de clientes, equipamentos fornecidos pelos próprios clientes e financiamento de fornecedores, com o objetivo de reduzir a necessidade imediata de recursos.",
+          "uncertainty": "Contratos assinados não equivalem a dinheiro recebido. O retorno das novas instalações dependerá do uso pelos clientes, dos prazos de entrega, dos custos dos equipamentos e das condições de financiamento. A expectativa da administração de que o fluxo de caixa livre volte a ser positivo ainda é uma projeção. O financiamento pode adiar um pagamento sem eliminar o custo econômico correspondente, e a emissão de ações pode reduzir a participação relativa dos atuais acionistas.",
+          "watch": "Compare o fluxo de caixa operacional dos próximos períodos com os investimentos em ativos e os adiantamentos efetivamente recebidos dos clientes. Observe se as instalações concluídas estão gerando receita recorrente, se os custos operacionais dos serviços de nuvem estão se estabilizando e se as despesas com juros não estão consumindo uma parcela crescente do lucro operacional.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Receita do trimestre fiscal"
+              "label": "Receita trimestral"
             },
             {
               "id": "m2",
-              "label": "Receita de computação em nuvem no trimestre fiscal"
+              "label": "Crescimento da receita"
             },
             {
               "id": "m3",
-              "label": "Lucro operacional do trimestre fiscal segundo o GAAP"
+              "label": "Receita com serviços de nuvem"
             },
             {
               "id": "m4",
-              "label": "Lucro líquido do trimestre fiscal segundo o GAAP"
+              "label": "Crescimento da receita com serviços de nuvem"
             },
             {
               "id": "m5",
-              "label": "Fluxo de caixa operacional do trimestre fiscal"
+              "label": "Lucro operacional segundo as normas contábeis americanas (GAAP)"
             },
             {
               "id": "m6",
-              "label": "Investimentos em bens de capital no trimestre fiscal"
+              "label": "Lucro líquido segundo as normas contábeis americanas (GAAP)"
             },
             {
               "id": "m7",
-              "label": "Fluxo de caixa livre do trimestre fiscal"
+              "label": "Variação do lucro líquido"
             },
             {
               "id": "m8",
-              "label": "Projeção de fluxo de caixa livre para o semestre final do exercício fiscal"
+              "label": "Fluxo de caixa operacional, valor arredondado"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "Gastos no varejo chinês crescem lentamente apesar da estabilidade do emprego",
+          "summary": "Dados oficiais mostram crescimento modesto nas vendas de bens de consumo e na receita dos restaurantes, enquanto a taxa de desemprego urbano permaneceu estável.",
+          "impact": "Varejistas e marcas de produtos de consumo enfrentam dificuldades para aumentar as vendas sem recorrer a descontos.",
+          "what": "Os dados econômicos mais recentes da China mostram que o valor das vendas de bens de consumo cresceu pouco em relação ao mesmo período do ano anterior. As compras de mercadorias cresceram mais devagar que a receita dos serviços de alimentação, e as vendas no varejo rural avançaram mais rapidamente que nas áreas urbanas. O órgão de estatísticas também informou que a taxa de desemprego urbano apurada por pesquisa em todo o país permaneceu estável em relação ao mês anterior. Esses indicadores retratam aspectos diferentes das finanças das famílias: os dados de emprego indicam se as pessoas estão conseguindo trabalho, enquanto a receita do varejo mostra quanto dinheiro é gasto nos estabelecimentos abrangidos pela pesquisa. Nenhum desses indicadores mede diretamente a renda disponível ou a confiança das famílias.",
+          "why": "A estabilidade do emprego não se traduz automaticamente em aumento dos gastos. Mesmo com trabalho, as famílias podem continuar cautelosas diante das perspectivas de renda, das despesas com moradia ou de contas inesperadas. Para os varejistas com ações negociadas em bolsa, o crescimento fraco pode dificultar a cobertura dos custos de aluguel, distribuição e pessoal por meio do aumento das vendas. As empresas podem recorrer a promoções, mas preços mais baixos podem reduzir o lucro por venda. Os fornecedores também podem sentir os efeitos se os varejistas adiarem a reposição dos estoques ou negociarem preços menores no atacado. Os restaurantes oferecem outra perspectiva útil, pois sua receita reflete gastos com refeições fora de casa, e não com a compra de mercadorias.",
+          "uncertainty": "Os dados do varejo são calculados a preços correntes, por isso combinam variações de preços e de quantidades. O indicador geral de bens de consumo também não abrange todos os serviços utilizados pelas famílias. Um aumento modesto da receita não permite determinar se as famílias compraram mais produtos, escolheram alternativas mais baratas ou redirecionaram gastos para atividades não abrangidas pela pesquisa.",
+          "watch": "Observe as mudanças nas vendas de mercadorias, na receita dos restaurantes, na renda das famílias e nas condições de emprego. Os dados divulgados pelas empresas sobre vendas em lojas comparáveis, níveis de estoque e margens brutas podem ajudar a distinguir uma recuperação efetiva da demanda de vendas sustentadas por descontos agressivos.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Vendas mensais de bens de consumo no varejo"
+            },
+            {
+              "id": "m2",
+              "label": "Crescimento das vendas no varejo"
+            },
+            {
+              "id": "m3",
+              "label": "Crescimento das vendas de mercadorias"
+            },
+            {
+              "id": "m4",
+              "label": "Crescimento da receita dos serviços de alimentação"
+            },
+            {
+              "id": "m5",
+              "label": "Taxa de desemprego urbano apurada por pesquisa"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Putailai planeja ampliar a produção de separadores para baterias",
-          "summary": "O conselho de administração da Putailai aprovou projetos de materiais para baterias que ampliariam a produção de filmes separadores, revestimentos e insumos químicos relacionados.",
-          "impact": "Produzir mais insumos internamente poderia tornar o fornecimento mais confiável para os clientes, mas as obras consumiriam caixa antes que as novas linhas começassem a vender o que produzirem.",
-          "what": "A Putailai fornece materiais e equipamentos de produção a fabricantes de baterias. O separador é um filme fino que mantém os eletrodos da bateria afastados sem impedir seu funcionamento. A proposta ampliaria a produção do filme que serve de base, do separador revestido e dos insumos usados no revestimento. Segundo o documento divulgado, o conselho aprovou o plano, mas os acionistas ainda precisam votar. Os dados financeiros apresentados vêm dos resultados já divulgados para o acumulado do ano, e não dos projetos propostos.",
-          "why": "Produzir internamente o filme e os materiais de revestimento pode facilitar o controle da qualidade e a coordenação das entregas e do volume de produção para clientes que fabricam baterias para veículos e sistemas de armazenamento de energia. Em contrapartida, uma fábrica custa dinheiro antes de gerar receita. O fluxo de caixa operacional positivo mostra que o negócio atual gerou caixa no período informado. Isso não significa que haja caixa disponível para financiar toda a expansão.",
-          "uncertainty": "O documento aponta riscos ligados às licenças, ao financiamento e ao aumento gradual da produção. Se os concorrentes ampliarem a capacidade mais rápido do que cresce a demanda dos clientes, os preços e o uso da capacidade das fábricas podem ficar abaixo do esperado, mesmo que as obras sigam o plano.",
-          "watch": "Acompanhe a votação dos acionistas, as autorizações para os projetos e as divulgações sobre financiamento, instalação de equipamentos e aprovação dos produtos pelos clientes.",
+          "title": "Manufatura avançada se destaca na recuperação industrial da China",
+          "summary": "A fabricação de produtos de alta tecnologia e de equipamentos cresceu mais rapidamente que a produção industrial geral, enquanto o valor do comércio exterior de mercadorias aumentou.",
+          "impact": "Os dados apontam para maior atividade entre os fornecedores industriais, mas o aumento da produção não garante melhores resultados financeiros.",
+          "what": "O órgão de estatísticas da China informou que o valor adicionado industrial continuou crescendo entre as empresas abrangidas pela pesquisa de grandes empresas industriais. A fabricação de produtos de alta tecnologia e de equipamentos teve desempenho particularmente forte. Os dados também apontaram aumento na produção de baterias de íons de lítio e robôs industriais. Em divulgação separada, o valor das exportações e importações de mercadorias apresentou crescimento expressivo em relação ao mesmo período do ano anterior. Esses dados evidenciam a atividade nas fábricas e nas cadeias internacionais de abastecimento, embora não permitam determinar quanto da expansão industrial veio da demanda de clientes estrangeiros.",
+          "why": "O valor adicionado industrial mede a contribuição gerada durante a produção, em vez de simplesmente somar os preços de venda de todos os componentes. O aumento da atividade pode impulsionar a demanda por máquinas, componentes eletrônicos, automação industrial e logística. Empresas listadas nas bolsas da China continental que atendem a esses mercados podem se beneficiar quando seus clientes ampliam os planos de produção. Trabalhadores e empresas das regiões industriais também podem ganhar com pedidos mais regulares às fábricas. O resultado financeiro, porém, depende dos preços recebidos pelos fabricantes em relação aos seus custos. Uma fábrica pode enviar mais produtos e ainda assim lucrar menos por item se a concorrência a obrigar a reduzir preços ou se os materiais importados ficarem mais caros.",
+          "uncertainty": "Os dados de crescimento industrial são ajustados pelas variações de preços, enquanto os valores do comércio exterior são divulgados a preços correntes. Não se deve compará-los como se fossem medidas equivalentes do volume físico de produção. A pesquisa industrial também exclui empresas menores que ficam abaixo do limite estabelecido para participação. Nem os dados de produção nem os de comércio exterior revelam as condições contratuais de cada fabricante, o acúmulo de estoques ou a eficiência na cobrança dos valores devidos pelos clientes.",
+          "watch": "Acompanhe os lucros industriais, os pedidos de exportação, os estoques e os preços ao produtor. Para fabricantes listados em bolsa, compare o crescimento do volume de produtos enviados com as margens brutas e as contas a receber de clientes. Vendas em alta acompanhadas de maior demora no recebimento dos pagamentos sugeririam que o aumento da produção ainda não está se convertendo plenamente em caixa.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Receita no acumulado do ano, já divulgada"
+              "label": "Crescimento real do valor adicionado industrial"
             },
             {
               "id": "m2",
-              "label": "Lucro líquido atribuível aos acionistas da controladora no acumulado do ano, já divulgado"
+              "label": "Crescimento da indústria de transformação"
             },
             {
               "id": "m3",
-              "label": "Fluxo de caixa operacional no acumulado do ano, já divulgado"
+              "label": "Crescimento da fabricação de produtos de alta tecnologia"
+            },
+            {
+              "id": "m4",
+              "label": "Crescimento da fabricação de equipamentos"
+            },
+            {
+              "id": "m5",
+              "label": "Crescimento do valor das exportações de mercadorias"
+            },
+            {
+              "id": "m6",
+              "label": "Crescimento do valor das importações de mercadorias"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "Executivos dos EUA estão mais otimistas com investimentos do que com contratações",
-          "summary": "A pesquisa da Business Roundtable mostrou que as expectativas de vendas e investimentos se mantiveram firmes, enquanto os planos de contratação dos presidentes das empresas associadas foram mais moderados.",
-          "impact": "Se as empresas colocarem esses planos em prática, as perspectivas podem ser mais firmes para fornecedores de equipamentos e tecnologia do que para quem procura emprego.",
-          "what": "A Business Roundtable perguntou aos executivos das empresas associadas sobre vendas futuras, investimentos em bens de capital nos EUA e contratações no país. O índice geral recuou ligeiramente, os planos de investimento ficaram estáveis e o indicador de contratação caiu, aproximando-se do nível neutro da pesquisa. Um indicador de contratação mais fraco não significa, por si só, que os empregadores planejem cortar postos de trabalho. Os dados registram as respostas dadas durante a pesquisa, não mudanças efetivas nos investimentos ou no emprego.",
-          "why": "Uma empresa pode instalar equipamentos ou comprar software sem contratar no mesmo ritmo. Ela pode estar ampliando a capacidade, substituindo equipamentos desgastados ou tentando produzir mais com a equipe atual. Essa diferença importa: os fornecedores podem fechar novos negócios sem que as famílias vejam uma melhora equivalente nas perspectivas de emprego. As contratações também dependem de os gestores continuarem confiantes o suficiente para colocar seus planos em prática.",
-          "uncertainty": "Os participantes são executivos de empresas associadas, não uma amostra representativa de todos os empregadores dos EUA. As respostas não determinam quanto será investido nem quantos empregos serão criados.",
-          "watch": "Compare a pesquisa com as próximas divulgações de dados de emprego e de vagas em aberto e com os investimentos em bens de capital informados nos documentos das empresas.",
+          "title": "Desaceleração dos investimentos na China vai além do setor imobiliário",
+          "summary": "O investimento acumulado em ativos fixos caiu, com forte retração da incorporação imobiliária e enfraquecimento dos investimentos também fora do setor imobiliário.",
+          "impact": "A desaceleração levanta dúvidas sobre as futuras encomendas para fornecedores da construção civil, fabricantes de equipamentos e empresas que financiam projetos de expansão.",
+          "what": "Os dados oficiais de investimento da China mostram queda nos gastos com ativos fixos em relação ao mesmo período do ano anterior. A incorporação imobiliária registrou retração especialmente acentuada, acompanhada de queda nas vendas de imóveis novos destinados à comercialização. A fraqueza não se limitou à construção residencial e comercial: os investimentos também caíram quando se exclui a incorporação imobiliária, assim como os investimentos na indústria de transformação. Ainda assim, os dados mostraram expansão em determinadas categorias de investimento ligadas à tecnologia, ilustrando como os setores estão reagindo de maneiras diferentes às condições atuais. Os resultados são acumulados até o mês mais recente da divulgação e não representam isoladamente os gastos desse mês.",
+          "why": "O investimento em ativos fixos abrange gastos com bens destinados a sustentar atividades futuras, como edifícios, equipamentos e infraestrutura. Quando as incorporadoras reduzem os planos de construção, fornecedores de cimento, vidro, máquinas e materiais de acabamento podem receber menos pedidos. A queda nas vendas de imóveis novos também pode limitar o caixa disponível para as incorporadoras concluírem projetos e pagarem empreiteiros. As consequências podem atingir as famílias por meio do emprego na construção civil e da confiança para comprar imóveis. Para os bancos, a desaceleração dos investimentos pode afetar a demanda por novos empréstimos, enquanto clientes com dificuldades financeiras podem exigir acompanhamento mais atento. A fraqueza dos gastos fora do setor imobiliário é importante porque sugere que a recuperação do mercado habitacional, por si só, não necessariamente restabeleceria o crescimento generalizado dos investimentos.",
+          "uncertainty": "Os dados acumulados de investimento podem continuar fracos mesmo que as condições atuais comecem a melhorar. Também são calculados a preços correntes e não devem ser interpretados como medida direta do volume físico de construção. As vendas nacionais de imóveis não permitem determinar a situação financeira de cada incorporadora, e a queda dos investimentos não significa automaticamente que os empréstimos bancários existentes sofrerão perdas de valor por risco de inadimplência.",
+          "watch": "Acompanhe as vendas de imóveis novos, a conclusão de obras, os investimentos fora do setor imobiliário e os gastos de capital da indústria de transformação. Os dados sobre valores recebidos pelas incorporadoras e pagamentos a fornecedores podem indicar se as vendas divulgadas estão gerando recursos disponíveis para uso. Os relatórios bancários sobre empréstimos em atraso e provisões para perdas de crédito podem ajudar a revelar se a fraqueza dos investimentos está afetando as condições de financiamento.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Índice de perspectiva econômica dos CEOs"
+              "label": "Investimento acumulado em ativos fixos"
             },
             {
               "id": "m2",
-              "label": "Índice de expectativas de vendas"
+              "label": "Variação do investimento em ativos fixos"
             },
             {
               "id": "m3",
-              "label": "Índice de planos de investimento em bens de capital nos EUA"
+              "label": "Variação do investimento em incorporação imobiliária"
             },
             {
               "id": "m4",
-              "label": "Índice de planos de contratação nos EUA"
+              "label": "Variação do investimento excluindo a incorporação imobiliária"
             },
             {
               "id": "m5",
-              "label": "Participantes da pesquisa"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "Sichuan Chuantou Energy busca assumir o controle de operadora hidrelétrica",
-          "summary": "A Sichuan Chuantou Energy propôs uma compra em dinheiro de empresas ligadas ao grupo que lhe daria o controle da operadora da usina hidrelétrica de Jinsha.",
-          "impact": "A operação incluiria uma usina em funcionamento nas contas da companhia de capital aberto. Para os acionistas, importam o preço, a dívida e a capacidade da usina de gerar caixa de forma confiável no futuro.",
-          "what": "A Sichuan Chuantou Energy é uma produtora de energia voltada à geração hidrelétrica. Seu conselho de administração aprovou a compra de uma participação de empresas controladas pelo mesmo grupo que controla a Sichuan Chuantou Energy. Os conselheiros com interesse na transação se abstiveram. O principal ativo da empresa a ser adquirida já funciona: a proposta é comprar um negócio existente, não construir uma usina. Os resultados auditados apresentados são da empresa a ser adquirida, não da compradora de capital aberto.",
-          "why": "Uma usina em funcionamento pode vender eletricidade sem esperar pelo fim de uma obra. Mas a compra do controle também inclui a dívida da empresa adquirida nas contas consolidadas da compradora. A empresa a ser adquirida gerou mais caixa com as operações do que registrou em lucro líquido. A auditoria mostra que a depreciação, que não representa saída de dinheiro, e os recebimentos de valores a receber ajudam a explicar a diferença. O fluxo de caixa operacional também não desconta os pagamentos do principal da dívida, por isso não deve ser interpretado como dinheiro disponível para distribuição.",
-          "uncertainty": "Os acionistas ainda não aprovaram a operação, e o preço anunciado depende da avaliação final a ser protocolada. A geração futura de caixa pode variar com o volume de água que passa pela usina, as condições de venda da eletricidade e os prazos de recebimento.",
-          "watch": "Acompanhe a decisão dos acionistas e os termos finais da operação. Se a compra for concluída, observe a geração de energia, as vendas de eletricidade e os pagamentos da dívida.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Participação societária proposta"
+              "label": "Variação do valor das vendas de imóveis novos destinados à comercialização"
             },
             {
-              "id": "m2",
-              "label": "Valor indicativo do pagamento em dinheiro"
-            },
-            {
-              "id": "m3",
-              "label": "Receita da empresa a ser adquirida no acumulado do ano"
-            },
-            {
-              "id": "m4",
-              "label": "Lucro líquido da empresa a ser adquirida no acumulado do ano"
-            },
-            {
-              "id": "m5",
-              "label": "Fluxo de caixa operacional da empresa a ser adquirida no acumulado do ano"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "Boeing revela cliente vietnamita de encomenda de jatos de fuselagem larga",
-          "summary": "A Boeing informou que a Sun PhuQuoc Airways encomendou jatos de fuselagem larga para seus planos de expansão internacional.",
-          "impact": "A encomenda indica demanda pelo programa de aeronaves, mas não define quando os jatos serão entregues, a receita será reconhecida ou o dinheiro será recebido.",
-          "what": "A Boeing fabrica aeronaves comerciais e também atua nos setores de defesa e serviços. A empresa disse que registrou a encomenda antes do anúncio público e informou o limite de aeronaves no pedido, não o total que será entregue. A companhia aérea planeja usar os jatos em rotas que ligam o Vietnã à Europa e a outras partes da Ásia. O relatório trimestral anterior da Boeing mostrou fluxo de caixa operacional positivo e prejuízo líquido consolidado. Esses resultados não refletem a encomenda.",
-          "why": "Uma encomenda de aeronaves pode ajudar a fabricante a planejar a capacidade de produção e dar aos fornecedores uma ideia mais clara do trabalho que poderá surgir. Mas encomendar um avião não é o mesmo que recebê-lo. O cronograma de entrega depende da produção, da certificação e da aceitação das aeronaves pelo cliente. Os adiantamentos podem entrar no caixa em momentos diferentes daqueles em que a receita é registrada. Para os passageiros, a encomenda dá respaldo aos planos de expansão, mas não abre rotas para reserva nem garante mais assentos.",
-          "uncertainty": "O anúncio não traz um cronograma firme de entregas nem detalha os pagamentos. A quantidade de aeronaves divulgada é um limite, não uma garantia.",
-          "watch": "Acompanhe as etapas da certificação, as atualizações da fabricante sobre pedidos e entregas e eventuais anúncios de rotas pela companhia aérea.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Quantidade máxima de aeronaves no pedido anunciado"
-            },
-            {
-              "id": "m2",
-              "label": "Receita trimestral já divulgada"
-            },
-            {
-              "id": "m3",
-              "label": "Prejuízo líquido trimestral segundo o GAAP, já divulgado"
-            },
-            {
-              "id": "m4",
-              "label": "Fluxo de caixa operacional trimestral já divulgado"
+              "id": "m6",
+              "label": "Variação do investimento na indústria de transformação"
             }
           ]
         }
       ]
     },
     "zh-TW": {
-      "status": "本期涵蓋美國與中國的財經動態。請留意各篇的發布日期；近期公布的公司報告在本期用來說明背景。",
+      "status": "本期涵蓋美國與中國的財經動態。請留意各篇的發布日期；近期企業財報以背景解說的形式呈現。",
       "marketSummary": {
-        "us": "本刊追蹤的指數，在各自最近經查證的交易日均下跌。標註日期的收盤數據反映的是當天的交易情況，並非即時行情。",
-        "cn": "本刊追蹤的指數，在各自最近經查證的交易日均下跌。標註日期的收盤數據反映的是當天的交易情況，並非即時行情。"
+        "us": "追蹤的指數在各自最近經查證的交易日均收跌。標明日期的收盤數據反映當日行情，並非即時市況。",
+        "cn": "追蹤的指數在各自最近經查證的交易日均收跌。標明日期的收盤數據反映當日行情，並非即時市況。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "甲骨文雲端業務成長，但也得投入大筆現金",
-          "summary": "甲骨文的雲端業務帶動營收強勁成長，但資料中心支出加快，使自由現金流出現大幅缺口。",
-          "impact": "財務上的關鍵，在於新增的運算資源能否帶來足夠的現金，縮小營業現金流入與建設款項之間的缺口。",
-          "what": "甲骨文銷售資料庫軟體、企業應用程式，也提供雲端運算資源。公司表示，基礎設施提前交付，帶動最近會計季度的營收成長。營業利益較去年同期增加，但公告的淨利低於先前因出售投資而受益的季度。營業活動帶來正現金流，但購置長期資產的支出更大，因此自由現金流為負。",
-          "why": "雲端服務商往往得先付錢興建設施、購買運算設備，才能向使用這些資源的客戶收費。計算會計利潤時，部分成本會分期認列，但現金在帳款付清時就已流出。客戶可能更早用到運算資源，設備供應商也可能更早接到訂單，但這些都無法讓投資人判斷服務商多久能收回投入的資金。",
-          "uncertainty": "管理層預期，接下來的會計年度下半年，現金缺口將縮小，但仍取決於工程款、客戶預付款及融資安排。已簽約的需求並不代表何時能收到相關款項。",
-          "watch": "留意下次公布的現金流量調節明細，查看資本支出與客戶預付款，再對照新增運算資源開始投入使用後的雲端營收。",
+          "title": "甲骨文擴張雲端業務，帶動營收卻耗費大量現金",
+          "summary": "甲骨文公布的財報顯示，雲端業務快速成長，營業利益增加，但淨利下滑，基礎設施支出也使自由現金流轉為負值。",
+          "impact": "財報凸顯了擴充人工智慧運算能力所需的龐大資金。",
+          "what": "甲骨文銷售企業軟體、雲端應用程式及運算基礎設施，供企業儲存資訊及運行數位服務。最新季報顯示，雲端基礎設施已成為推動營收成長的重要動力。管理層表示，部分成長來自提前交付運算資源，包括德州阿比林資料中心園區提供的運算資源。隨著客戶持續轉向雲端服務，傳統軟體與硬體營收下滑。雖然營業利益增加，但利息費用上升、營業外收入減少，加上所得稅費用增加，使財報列示的淨利下滑。比較結果也受到前期出售投資所得利益的影響。",
+          "why": "對正在興建資料中心的企業來說，獲利與現金的差別尤其重要。甲骨文可以在提供服務時認列營收，並在設備的使用年限內分攤帳面成本，但購置設備可能早得多就需要支付大筆現金。營業活動現金流仍為正值，但資本支出超過了營運所產生的現金。對租用運算資源的企業而言，提前交付可能讓它們更早使用新增的基礎設施。對股東與貸款機構而言，關鍵在於客戶支付的款項最終能否涵蓋建設、設備及融資成本。甲骨文說明了客戶預付款、客戶提供硬體及供應商融資等安排，目的是減少眼前的資金需求。",
+          "uncertainty": "簽訂合約不等於已收到現金。新設施最終能帶來多少回報，取決於客戶使用情況、交付時程、設備成本及融資條件。管理層預期自由現金流將恢復為正值，但這仍是對未來的看法。融資可以延後付款，卻無法消除實際的經濟成本，而發行新股則可能稀釋現有股東的持股比例。",
+          "watch": "比較後續的營業活動現金流、資本支出及實際收到的客戶預付款。留意是否有跡象顯示，已完工的設施正持續帶來營收、雲端業務的營運成本趨於穩定，以及利息費用占營業利益的比重未持續上升。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "會計季度營收"
+              "label": "季度營收"
             },
             {
               "id": "m2",
-              "label": "會計季度雲端營收"
+              "label": "營收成長率"
             },
             {
               "id": "m3",
-              "label": "會計季度營業利益（GAAP）"
+              "label": "雲端業務營收"
             },
             {
               "id": "m4",
-              "label": "會計季度淨利（GAAP）"
+              "label": "雲端業務營收成長率"
             },
             {
               "id": "m5",
-              "label": "會計季度營業活動現金流"
+              "label": "美國公認會計原則下的營業利益"
             },
             {
               "id": "m6",
-              "label": "會計季度資本支出"
+              "label": "美國公認會計原則下的淨利"
             },
             {
               "id": "m7",
-              "label": "會計季度自由現金流"
+              "label": "淨利變動率"
             },
             {
               "id": "m8",
-              "label": "會計年度下半年自由現金流財測"
+              "label": "營業活動現金流（約數）"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "中國就業情況穩定，零售消費仍成長緩慢",
+          "summary": "官方數據顯示，消費品銷售額與餐飲收入小幅成長，城鎮失業率則維持不變。",
+          "impact": "零售商與消費品牌面臨挑戰，若不靠折扣促銷，便難以提高銷售額。",
+          "what": "中國最新公布的經濟數據顯示，消費品銷售額較去年同期僅小幅增加。商品零售額的增速低於餐飲收入，鄉村零售額的增速則高於城鎮。國家統計局也公布，全國城鎮調查失業率與上月持平。這些指標反映家庭財務狀況的不同面向：就業數據顯示民眾能否找到工作，零售收入則反映民眾在統計涵蓋的商家花了多少錢。這些指標都無法直接衡量家庭可支配所得或消費信心。",
+          "why": "就業數據穩定，不代表消費就會增加。即使有工作，家庭仍可能因顧慮未來收入、住房開銷或突發帳單而謹慎消費。對上市零售商而言，銷售成長乏力，可能使它們更難靠增加銷售額來支應租金、配送及人事成本。企業可能透過促銷因應，但降價可能減少每筆銷售帶來的利潤。如果零售商延後補貨或要求降低批發價，供應商也可能受到影響。餐飲收入也值得參考，因為它反映的是民眾外出用餐的支出，而非購買實體商品的開銷。",
+          "uncertainty": "零售數據按當期價格計算，因此同時反映價格與銷售量的變化。主要的消費品零售指標也未涵蓋家庭使用的所有服務。僅憑銷售收入小幅增加，無法判斷家庭是購買了更多商品、改買較便宜的替代品，還是將支出轉向調查範圍以外的活動。",
+          "watch": "留意商品零售額、餐飲收入、家庭所得及就業情況的變化。企業公布的同店銷售額、庫存水準與毛利率，有助於分辨銷售表現究竟源自需求真正回升，還是靠大幅折扣支撐。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "當月社會消費品零售總額"
+            },
+            {
+              "id": "m2",
+              "label": "零售額成長率"
+            },
+            {
+              "id": "m3",
+              "label": "商品零售額成長率"
+            },
+            {
+              "id": "m4",
+              "label": "餐飲收入成長率"
+            },
+            {
+              "id": "m5",
+              "label": "城鎮調查失業率"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "璞泰來擬擴大電池隔膜產能",
-          "summary": "璞泰來董事會通過新的電池材料專案，計畫擴大隔膜基膜、塗覆隔膜與相關化學材料的生產。",
-          "impact": "自行生產更多所需材料，可能讓客戶的供貨更穩定，但在新產線開始銷售產品前，建廠就得先花錢。",
-          "what": "璞泰來向電池製造商供應材料與生產設備。隔膜是用來隔開電池電極的薄膜，同時讓電池能正常運作。這項計畫將擴大基膜、塗覆隔膜及塗覆用原料的產量。公告指出，董事會已通過計畫，但仍須交由股東表決。此處列出的財務數據來自先前申報的年初至今業績，並非擬議專案的數據。",
-          "why": "自行生產基膜與塗覆材料，有助於配合供應車用及儲能市場的電池客戶，在品質、交貨與產量上做好協調。代價是工廠還沒帶來營收，就得先投入資金。營業活動現金流為正，表示既有業務在報告期間帶來了現金，但不代表這筆現金可用來支應整項擴產計畫。",
-          "uncertainty": "公告指出，取得許可、籌措資金及逐步提高產量都存在風險。如果競爭對手擴產的速度超過客戶需求成長的速度，即使工程如期推進，價格與產能利用率仍可能不如預期。",
-          "watch": "留意股東表決、專案核准進度，以及有關融資、設備安裝與客戶認證的公告。",
+          "title": "中國工業復甦，先進製造業表現突出",
+          "summary": "高科技製造業與裝備製造業的增速超過整體工業生產，貨物貿易金額也有所上升。",
+          "impact": "數據顯示工業供應商的業務活動更加活躍，但產量增加並不保證獲利改善。",
+          "what": "中國國家統計局公布，納入規模以上工業統計的企業，其工業增加值持續成長，其中高科技製造業與裝備製造業表現尤其強勁。公布的數據也顯示，鋰離子電池與工業機器人的產量上升。此外，貨物出口額與進口額均較去年同期大幅增加。這些變化反映工廠與國際供應鏈的業務活動，但統計數據無法確定工業成長有多少來自海外客戶的需求。",
+          "why": "工業增加值衡量的是生產過程中新增的價值，而不是直接把所有零組件的售價加總。工業活動轉強，有助於支撐機械、電子零件、工廠自動化及物流方面的需求。當客戶擴大生產計畫時，在中國大陸上市、供應這些市場所需產品或服務的企業可能受惠。工廠訂單更穩定，也可能讓製造業集中地區的勞工與企業受益。不過，最終的財務表現仍取決於製造商的售價相對於成本有多高。如果競爭迫使工廠降價，或進口原料變貴，即使出貨量增加，每件產品賺取的利潤也可能減少。",
+          "uncertainty": "工業成長數據已扣除價格變動的影響，貿易金額則按當期價格計算，不能將它們視為同樣衡量實際產量的指標來比較。工業調查也未涵蓋規模低於統計門檻的小型企業。生產與貿易數據都無法反映個別製造商的合約條件、庫存累積情況或實際收款表現。",
+          "watch": "留意工業企業利潤、出口訂單、庫存及生產者價格。對上市製造商，可比較出貨量成長情況、毛利率及應收帳款。若銷售額上升，收款速度卻變慢，可能表示生產活動轉強尚未充分轉化為現金流入。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "先前公布的年初至今累計營收"
+              "label": "工業增加值實質成長率"
             },
             {
               "id": "m2",
-              "label": "先前公布的年初至今累計歸屬母公司股東淨利"
+              "label": "製造業增加值成長率"
             },
             {
               "id": "m3",
-              "label": "先前公布的年初至今累計營業活動現金流"
+              "label": "高科技製造業增加值成長率"
+            },
+            {
+              "id": "m4",
+              "label": "裝備製造業增加值成長率"
+            },
+            {
+              "id": "m5",
+              "label": "貨物出口額成長率"
+            },
+            {
+              "id": "m6",
+              "label": "貨物進口額成長率"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "美國企業執行長對投資支出比對招募更樂觀",
-          "summary": "美國商業圓桌會議的調查顯示，會員企業執行長對銷售和投資的預期仍然穩健，但招募計畫較為保守。",
-          "impact": "如果企業照計畫行動，設備與科技供應商的接單前景可能比求職者的就業前景更好。",
-          "what": "美國商業圓桌會議詢問會員企業高階主管，了解他們對未來銷售的預期，以及在美國的資本支出與招募計畫。整體指數小幅下滑，資本支出計畫持平，招募指數則下滑至更接近調查的中性水準。招募指數走弱，不等於雇主打算減少員工人數。這些數據記錄的是受訪者當時的回答，不是實際投資或就業的變化。",
-          "why": "企業可以增設設備或購買軟體，不必以同樣的速度增聘人手。這些支出可能是為了擴充產能、更換老舊設備，或讓現有員工提高產量。這項差別很重要：供應商可能接到新生意，求職者卻未必看到就業前景有同等改善。實際招募情況也取決於管理層是否仍有足夠信心，把意向化為具體承諾。",
-          "uncertainty": "受訪者是會員企業的高階主管，樣本不能代表全美雇主。他們的回答也無法確定企業實際會花多少錢，或創造多少工作機會。",
-          "watch": "將這份調查與接下來公布的受僱人數及職缺數據，以及公司申報的資本支出對照。",
+          "title": "中國投資放緩，影響不只限於房地產",
+          "summary": "房地產開發投資大幅萎縮，房地產以外的投資也轉弱，累計固定資產投資因而下滑。",
+          "impact": "投資放緩，讓建築業供應商、設備製造商及為企業擴張提供融資的公司面臨未來業務需求的不確定性。",
+          "what": "中國官方投資數據顯示，固定資產支出低於去年同期。房地產開發投資萎縮尤其明顯，新建商品房銷售額也下滑。投資疲弱並不限於住宅與商業建築：扣除房地產開發後的投資也有所下降，製造業投資同樣下滑。不過，公布的數據顯示，部分科技相關領域的投資仍在成長，反映各產業因應當前環境的情況差異很大。這些數據是截至最新報告月份的累計結果，並非僅反映最近當月的支出。",
+          "why": "固定資產投資是指用於購置或建造可支援未來業務活動的資產的支出，例如建築物、設備及基礎設施。當開發商縮減建設計畫時，水泥、玻璃、機械及室內裝修材料供應商的訂單可能減少。新建商品房銷售額下滑，也可能限制開發商能用來完成工程及支付承包商款項的現金。建築業就業情況與購屋信心也可能受到影響，進而波及家庭。對銀行而言，投資放緩可能影響新增貸款需求，財務吃緊的借款人也可能需要更密切的關注。房地產以外的投資疲弱值得留意，因為這意味著，即使房市復甦，也未必足以讓整體投資恢復成長。",
+          "uncertainty": "即使當前情況開始改善，累計投資數據仍可能偏弱。這些數據也按當期價格計算，不能直接用來衡量實際施工量。全國房地產銷售數據無法確定個別開發商的財務狀況，投資下滑也不代表銀行現有貸款必然會出現減損。",
+          "watch": "留意新建商品房銷售、工程完工情況、房地產以外的投資及製造業資本支出。開發商的實際收款情況與支付供應商款項的相關資訊，有助於判斷帳面銷售額是否已轉化為可動用的資金。銀行公布的逾期貸款及信用損失準備資料，則有助於了解投資疲弱是否正波及融資環境。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "執行長經濟展望指數"
+              "label": "累計固定資產投資額"
             },
             {
               "id": "m2",
-              "label": "銷售預期指數"
+              "label": "固定資產投資變動率"
             },
             {
               "id": "m3",
-              "label": "美國資本支出計畫指數"
+              "label": "房地產開發投資變動率"
             },
             {
               "id": "m4",
-              "label": "美國招募計畫指數"
+              "label": "扣除房地產開發後的投資變動率"
             },
             {
               "id": "m5",
-              "label": "調查受訪人數"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "四川川投能源擬取得水力發電業者的控制權",
-          "summary": "四川川投能源擬以現金向關係企業收購股權，藉此取得金沙水電站營運公司的控制權。",
-          "impact": "若交易完成，這家上市電力公司將把已營運的電廠納入合併財報，因此收購價格、債務及未來能否穩定帶來現金，都是股東關心的重點。",
-          "what": "四川川投能源是以水力發電為主的電力公司。董事會同意向母集團控制的公司收購股權，有利害關係的董事迴避表決。收購標的的主要資產已投入營運，因此這項計畫是收購現有業務，而非新建電廠。此處列出的查核後財務數據屬於收購標的，並非上市買方的業績。",
-          "why": "已營運的電廠可以直接售電，不必等候施工完畢；但取得控制權後，買方也得將收購標的的債務納入合併財報。收購標的的營業活動現金流高於帳面淨利。查核結果顯示，折舊不涉及現金支出，加上收回應收款項，解釋了部分差距。營業活動現金流也未扣除償還的債務本金，因此不能直接視為可分配的現金。",
-          "uncertainty": "股東尚未批准交易，已公布的價格仍須視最終申報的估值而定。未來能帶來多少現金，可能隨水流量、售電條件與收款時間而變動。",
-          "watch": "留意股東決議與最終交易條件；若交易完成，再追蹤發電量、售電情況與債務償付情形。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "擬收購股權比例"
+              "label": "新建商品房銷售額變動率"
             },
             {
-              "id": "m2",
-              "label": "暫定現金對價"
-            },
-            {
-              "id": "m3",
-              "label": "收購標的年初至今累計營收"
-            },
-            {
-              "id": "m4",
-              "label": "收購標的年初至今累計淨利"
-            },
-            {
-              "id": "m5",
-              "label": "收購標的年初至今累計營業活動現金流"
-            }
-          ]
-        },
-        {
-          "id": "f6",
-          "title": "波音公布廣體客機訂單的越南客戶",
-          "summary": "波音透露，Sun PhuQuoc Airways 已下訂廣體客機，為計畫中的國際業務擴張做準備。",
-          "impact": "這筆訂單顯示市場對該機型有需求，但無法確定何時交機、認列營收或收到款項。",
-          "what": "波音製造商用飛機，也經營國防與服務業務。公司表示，這筆訂單在公開宣布前就已登錄，公布的是訂單涵蓋的飛機架數上限，而非實際交付架數。這家航空公司計畫將飛機用於往返越南與歐洲及亞洲其他地區的航線。波音先前公布的季度財報顯示，營業活動現金流為正，但合併結果為淨損；這些數據都未反映這筆訂單。",
-          "why": "飛機訂單能協助製造商規劃工廠產能，也讓供應商更清楚未來可能接到哪些業務。但接到訂單不等於已經交機。生產、認證及客戶驗收都會影響交付時程，收到預付款的時間也可能與認列營收的時間不同。對旅客而言，這筆訂單有助於航空公司推動擴張計畫，但不代表已有航線開放訂位，也不保證座位會增加。",
-          "uncertainty": "公告未提供確定的交付時程，也未說明付款細節。公布的飛機架數是上限，不是保證。",
-          "watch": "追蹤飛機認證進度、波音更新的訂單與交付資訊，以及航空公司是否公布航線。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "公告訂單涵蓋的飛機架數上限"
-            },
-            {
-              "id": "m2",
-              "label": "先前公布的季度營收"
-            },
-            {
-              "id": "m3",
-              "label": "先前公布的季度淨損（GAAP）"
-            },
-            {
-              "id": "m4",
-              "label": "先前公布的季度營業活動現金流"
+              "id": "m6",
+              "label": "製造業投資變動率"
             }
           ]
         }
