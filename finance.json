@@ -1,83 +1,58 @@
 {
   "schemaVersion": 1,
-  "cutoffAt": "2026-12-17T03:15:55.084Z",
-  "generatedAt": "2026-12-17T03:25:35.360Z",
+  "cutoffAt": "2026-12-17T08:25:48.873Z",
+  "generatedAt": "2026-12-17T08:37:47.919Z",
   "model": "gpt-6.2-sol",
   "sources": [
     {
       "id": "src1",
-      "label": "FRED — S&P daily close table",
-      "url": "https://fred.stlouisfed.org/data/SP500"
+      "label": "Xinhua dated New York market close",
+      "url": "https://www.news.cn/world/20261217/67292d9b64f04d9f87f4e88f07e3bc42/c.html"
     },
     {
       "id": "src2",
-      "label": "Investing.com — Nasdaq Composite daily close table",
-      "url": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+      "label": "Mainland exchange close snapshot",
+      "url": "https://fearandgreed.cn/d/2026-12-17"
     },
     {
       "id": "src3",
-      "label": "Investing.com — Shanghai Composite daily close table",
-      "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
+      "label": "Mainland exchange prior close snapshot",
+      "url": "https://www.dapanbao.com/review/2026-12-16/"
     },
     {
       "id": "src4",
-      "label": "Investing.com — CSI large-cap index daily close table",
-      "url": "https://www.investing.com/indices/csi300-historical-data"
+      "label": "Homebuilder fiscal year-end earnings release filed with the SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
     },
     {
       "id": "src5",
-      "label": "US Census Bureau — advance retail sales release and tables",
-      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+      "label": "Full text of the issuer's related-party acquisition filing",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12765453&stockid=600795"
     },
     {
       "id": "src6",
-      "label": "US Census Bureau — November advance retail sales release",
-      "url": "https://www.census.gov/retail/sales.html?release=CB26-203"
+      "label": "Spin-off board approval release filed with the SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357615/000114036126048343/ef20087755_ex99-1.htm"
     },
     {
       "id": "src7",
-      "label": "Issuer release — Virginia memory partnership",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/"
+      "label": "Spin-off information statement and historical financials",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny20061458x14_ex99-1.htm"
     },
     {
       "id": "src8",
-      "label": "Issuer release — fiscal quarterly earnings and cash flow",
-      "url": "https://ir.worthingtonenterprises.com/news/news-details/2026/Worthington-Enterprises-Reports-Second-Quarter-Fiscal-2027-Results/default.aspx"
+      "label": "Full text of the issuer's acquisition implementation and share registration filing",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000338&gather=1&id=12766345"
     },
     {
       "id": "src9",
-      "label": "China National Bureau of Statistics — November economic activity",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html"
+      "label": "Census Bureau advance retail sales release and tables",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
     },
     {
       "id": "src10",
-      "label": "Issuer filing — property insurance proceeds",
-      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-17/9178ACBFF9-0011FBA7CB659A8274F0C1C9A892700E.PDF"
-    },
-    {
-      "id": "src11",
-      "label": "CFi — timestamped reproduction of the insurance filing",
-      "url": "https://www.cfi.net.cn/p20261216002252.html"
-    },
-    {
-      "id": "src12",
-      "label": "Issuer annual report — listing and tire business description",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225227803.PDF#page=6"
-    },
-    {
-      "id": "src13",
-      "label": "CNINFO issuer filing — proposed flexible circuit investment and acquisition",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225730640.PDF"
-    },
-    {
-      "id": "src14",
-      "label": "CFi — timestamped reproduction of the flexible circuit filing",
-      "url": "https://www.cfi.net.cn/p20261216001857.html"
-    },
-    {
-      "id": "src15",
-      "label": "Apple Newsroom — joint release on the Virginia memory partnership",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      "label": "National Bureau of Statistics monthly economic release and methodology notes",
+      "url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202612/t20261215_1966084.html"
     }
   ],
   "markets": [
@@ -98,33 +73,351 @@
       "previousClose": 23106.43,
       "changePercent": 1.48,
       "sourceIds": [
-        "src2"
+        "src1"
       ]
     },
     {
       "id": "sse",
-      "sessionDate": "2026-12-16",
-      "close": 3622.14,
-      "previousClose": 3627.56,
-      "changePercent": -0.15,
+      "sessionDate": "2026-12-17",
+      "close": 3616.04,
+      "previousClose": 3622.14,
+      "changePercent": -0.17,
       "sourceIds": [
+        "src2",
         "src3"
       ]
     },
     {
       "id": "csi300",
-      "sessionDate": "2026-12-16",
-      "close": 3995.2,
-      "previousClose": 3991.33,
-      "changePercent": 0.1,
+      "sessionDate": "2026-12-17",
+      "close": 3992.54,
+      "previousClose": 3995.2,
+      "changePercent": -0.07,
       "sourceIds": [
-        "src4"
+        "src2",
+        "src3"
       ]
     }
   ],
   "stories": [
     {
       "id": "f1",
+      "market": "us",
+      "category": "earnings",
+      "publishedOn": "2026-12-16",
+      "company": {
+        "name": "Lennar Corporation",
+        "ticker": "LEN",
+        "exchange": "New York Stock Exchange"
+      },
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 7646146000,
+          "unit": "USD",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "The quarterly operating results table gives consolidated total revenue."
+        },
+        {
+          "id": "m2",
+          "value": 13953000,
+          "unit": "USD",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "The quarterly operating results table gives net earnings attributable to the parent after noncontrolling interests."
+        },
+        {
+          "id": "m3",
+          "value": 15954,
+          "unit": "count",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "The quarterly highlights give the number of new home orders."
+        },
+        {
+          "id": "m4",
+          "value": -20,
+          "unit": "percent",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "The quarterly highlights give the decline in new orders from the same fiscal quarter a year earlier."
+        },
+        {
+          "id": "m5",
+          "value": 19448,
+          "unit": "count",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "The quarterly homebuilding discussion reports new homes delivered."
+        },
+        {
+          "id": "m6",
+          "value": 12.2,
+          "unit": "percent",
+          "periodStart": "2026-09-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "The quarterly highlights give the home-sales gross margin including inventory impairments."
+        },
+        {
+          "id": "m7",
+          "value": 1287295000,
+          "unit": "USD",
+          "periodStart": "2026-11-30",
+          "periodEnd": "2026-11-30",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "The year-end balance sheet gives homebuilding cash and cash equivalents separately from restricted cash."
+        },
+        {
+          "id": "m8",
+          "value": 11,
+          "unit": "percent",
+          "periodStart": "2026-12-01",
+          "periodEnd": "2027-02-28",
+          "comparison": "level",
+          "basis": "guidance",
+          "sourceIds": [
+            "src4"
+          ],
+          "evidence": "The fiscal outlook table gives management's approximate home-sales gross margin for the opening quarter of the new fiscal year."
+        }
+      ],
+      "sourceIds": [
+        "src4"
+      ],
+      "evidence": "The release's quarterly highlights and operating results show lower orders, deliveries, revenue and attributable profit. The homebuilding discussion describes inventory impairments, and the balance sheet and outlook separately identify cash on hand and management's margin guidance."
+    },
+    {
+      "id": "f2",
+      "market": "cn",
+      "category": "company",
+      "publishedOn": "2026-12-17",
+      "company": {
+        "name": "GD Power Development Co., Ltd.",
+        "ticker": "600795",
+        "exchange": "Shanghai Stock Exchange"
+      },
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 2470142600,
+          "unit": "CNY",
+          "periodStart": "2026-12-15",
+          "periodEnd": "2026-12-15",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "The transaction overview dates the board approval, and the adjusted pricing table gives the aggregate proposed cash consideration, not cash already paid."
+        },
+        {
+          "id": "m2",
+          "value": 1274340900,
+          "unit": "CNY",
+          "periodStart": "2026-12-15",
+          "periodEnd": "2026-12-15",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "The Xulong Hydropower row of the adjusted pricing table gives the proposed consideration for the controlling stake."
+        },
+        {
+          "id": "m3",
+          "value": 10700,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-08-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "The Xulong Hydropower table in the target financial information section gives audited operating revenue through the appraisal month."
+        },
+        {
+          "id": "m4",
+          "value": -5085600,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-08-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "The net profit row of the Xulong Hydropower target financial table shows a loss through the appraisal month."
+        }
+      ],
+      "sourceIds": [
+        "src5"
+      ],
+      "evidence": "The full-text issuer notice confirms board approval and lists the controlling stakes in the cash purchase plan. The agreement section says the transfer agreements had not all been signed. The transaction impact section says the projects were still under construction or had not started at appraisal, apart from some operating solar assets."
+    },
+    {
+      "id": "f3",
+      "market": "us",
+      "category": "company",
+      "publishedOn": "2026-12-16",
+      "company": {
+        "name": "KBR, Inc.",
+        "ticker": "KBR",
+        "exchange": "New York Stock Exchange"
+      },
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 80.1,
+          "unit": "percent",
+          "periodStart": "2026-12-16",
+          "periodEnd": "2026-12-16",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src6"
+          ],
+          "evidence": "The distribution details give the share of the spin-off's stock covered by the board's declared dividend; the shares had not been delivered."
+        },
+        {
+          "id": "m2",
+          "value": 3870000000,
+          "unit": "USD",
+          "periodStart": "2026-01-03",
+          "periodEnd": "2026-10-02",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "The historical column of the condensed combined operating statements gives revenue for the carve-out."
+        },
+        {
+          "id": "m3",
+          "value": 221000000,
+          "unit": "USD",
+          "periodStart": "2026-01-03",
+          "periodEnd": "2026-10-02",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "The historical condensed combined statements give net income from continuing operations before any attribution to owners."
+        },
+        {
+          "id": "m4",
+          "value": 340000000,
+          "unit": "USD",
+          "periodStart": "2026-01-03",
+          "periodEnd": "2026-10-02",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src7"
+          ],
+          "evidence": "The historical condensed combined cash-flow statement gives cash provided by operating activities from continuing operations."
+        }
+      ],
+      "sourceIds": [
+        "src6",
+        "src7"
+      ],
+      "evidence": "The board release announces the separation approval and stock dividend. The information statement identifies the carved-out operating results, financing arrangements, debt-funded payment to the parent and remaining conditions."
+    },
+    {
+      "id": "f4",
+      "market": "cn",
+      "category": "company",
+      "publishedOn": "2026-12-17",
+      "company": {
+        "name": "Sinochem International Corporation",
+        "ticker": "600500",
+        "exchange": "Shanghai Stock Exchange"
+      },
+      "metrics": [
+        {
+          "id": "m1",
+          "value": 2109916900,
+          "unit": "CNY",
+          "periodStart": "2026-12-14",
+          "periodEnd": "2026-12-14",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "The transaction consideration table allocates the entire price to shares, with no cash purchase payment; the implementation section confirms the registration date."
+        },
+        {
+          "id": "m2",
+          "value": 601115925,
+          "unit": "count",
+          "periodStart": "2026-12-14",
+          "periodEnd": "2026-12-14",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "The new-share registration subsection gives the number of ordinary shares actually registered, and the listing section identifies them as restricted."
+        },
+        {
+          "id": "m3",
+          "value": 14.35,
+          "unit": "percent",
+          "periodStart": "2026-12-14",
+          "periodEnd": "2026-12-14",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src8"
+          ],
+          "evidence": "The post-registration shareholder table gives the selling affiliate's direct stake as a share of total stock outstanding."
+        }
+      ],
+      "sourceIds": [
+        "src8"
+      ],
+      "evidence": "The full-text issuer filing distinguishes the completed target equity transfer from the subsequent registration of restricted consideration shares. The ownership and business-impact sections confirm unchanged ultimate control and describe the expanded engineering-plastics and resin operations. The follow-up section identifies the outstanding transition-period settlement."
+    },
+    {
+      "id": "f5",
       "market": "us",
       "category": "economy",
       "publishedOn": "2026-12-16",
@@ -139,9 +432,9 @@
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src5"
+            "src9"
           ],
-          "evidence": "Monthly sales levels table, adjusted advance column: total retail and food services receipts."
+          "evidence": "The estimated sales table gives the advance seasonally adjusted retail and food-service total."
         },
         {
           "id": "m2",
@@ -152,10 +445,9 @@
           "comparison": "mom",
           "basis": "reported",
           "sourceIds": [
-            "src5",
-            "src6"
+            "src9"
           ],
-          "evidence": "Monthly changes table, total row: the rounded estimate was flat, and the release flags the change as statistically inconclusive."
+          "evidence": "The front-page release box gives the rounded change from the revised prior month and flags that the estimate is not statistically distinguishable from no change."
         },
         {
           "id": "m3",
@@ -166,23 +458,22 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src5",
-            "src6"
+            "src9"
           ],
-          "evidence": "Monthly changes table, total row: advance sales increased from the same month a year earlier."
+          "evidence": "The advance estimates paragraph gives the sales increase from the same month of the prior year without adjusting for inflation."
         },
         {
           "id": "m4",
-          "value": 0.5,
+          "value": 0.7,
           "unit": "percent",
           "periodStart": "2026-11-01",
           "periodEnd": "2026-11-30",
           "comparison": "mom",
           "basis": "reported",
           "sourceIds": [
-            "src5"
+            "src9"
           ],
-          "evidence": "Monthly changes table, total excluding gasoline stations row: adjusted sales increased from the prior month."
+          "evidence": "The percent-change table gives the adjusted increase after excluding motor vehicle and parts dealers and gasoline stations."
         },
         {
           "id": "m5",
@@ -193,146 +484,31 @@
           "comparison": "mom",
           "basis": "reported",
           "sourceIds": [
-            "src5"
+            "src9"
           ],
-          "evidence": "Monthly changes table, gasoline stations row: adjusted receipts fell from the prior month."
-        }
-      ],
-      "sourceIds": [
-        "src5",
-        "src6"
-      ],
-      "evidence": "The Census advance release and monthly changes table show little movement in total retail and food services sales from October, a decline at gasoline stations, and an increase in the total excluding gasoline stations. Estimates are adjusted for seasonal and calendar effects, not prices."
-    },
-    {
-      "id": "f2",
-      "market": "us",
-      "category": "company",
-      "publishedOn": "2026-12-16",
-      "company": {
-        "name": "Micron Technology, Inc.",
-        "ticker": "MU",
-        "exchange": "Nasdaq"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 8500000000,
-          "unit": "USD",
-          "periodStart": "2026-12-16",
-          "periodEnd": "2026-12-16",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src7",
-            "src15"
-          ],
-          "evidence": "Opening deal description gives approximate direct financial commitments under the agreements as announced, not sales or cash received over a reporting period."
-        }
-      ],
-      "sourceIds": [
-        "src7",
-        "src15"
-      ],
-      "evidence": "The opening deal paragraphs describe agreements to develop low-power memory for Apple-designed cellular modems and commitments that provide for purchases from the Manassas plant. The production and investment paragraphs give an expected start and describe a planned expansion without specifying that expansion or product qualification is a prerequisite for the expected start."
-    },
-    {
-      "id": "f3",
-      "market": "us",
-      "category": "earnings",
-      "publishedOn": "2026-12-15",
-      "company": {
-        "name": "Worthington Enterprises, Inc.",
-        "ticker": "WOR",
-        "exchange": "New York Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 381061000,
-          "unit": "USD",
-          "periodStart": "2026-09-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Consolidated statements of earnings, current fiscal quarter column: net sales."
-        },
-        {
-          "id": "m2",
-          "value": 16.4,
-          "unit": "percent",
-          "periodStart": "2026-09-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "yoy",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Consolidated quarterly results narrative: reported sales growth, including acquired businesses, versus the same fiscal quarter a year earlier."
-        },
-        {
-          "id": "m3",
-          "value": 42563000,
-          "unit": "USD",
-          "periodStart": "2026-09-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Consolidated statements of earnings, current fiscal quarter column: GAAP net earnings."
-        },
-        {
-          "id": "m4",
-          "value": 41221000,
-          "unit": "USD",
-          "periodStart": "2026-09-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Cash flow reconciliation, current fiscal quarter column: net cash provided by operating activities."
-        },
-        {
-          "id": "m5",
-          "value": 51518000,
-          "unit": "USD",
-          "periodStart": "2025-09-01",
-          "periodEnd": "2025-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Cash flow reconciliation, comparable prior fiscal quarter column: net cash provided by operating activities."
+          "evidence": "The percent-change table shows a drop in gasoline station receipts from the previous month."
         },
         {
           "id": "m6",
-          "value": 38789000,
-          "unit": "USD",
-          "periodStart": "2026-09-01",
+          "value": 0.9,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
           "periodEnd": "2026-11-30",
-          "comparison": "level",
+          "comparison": "mom",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src9"
           ],
-          "evidence": "Consolidated statements of earnings, current fiscal quarter column: share of net earnings from unconsolidated affiliates."
+          "evidence": "The percent-change table shows an increase in nonstore retail receipts from the previous month."
         }
       ],
       "sourceIds": [
-        "src8"
+        "src9"
       ],
-      "evidence": "The issuer's quarterly release shows higher consolidated sales and net earnings, helped by acquisitions and stronger affiliate contributions, alongside lower operating cash flow versus the comparable fiscal quarter."
+      "evidence": "The Census release shows little monthly movement in total sales but a firmer reading excluding vehicle and gasoline sellers. The category table shows weaker gasoline station receipts and higher nonstore sales."
     },
     {
-      "id": "f4",
+      "id": "f6",
       "market": "cn",
       "category": "economy",
       "publishedOn": "2026-12-15",
@@ -347,9 +523,9 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src9"
+            "src10"
           ],
-          "evidence": "Industrial production section: comparable-price value added grew at industrial enterprises above the official size threshold."
+          "evidence": "The industrial production section gives the monthly year-over-year rise in value added for industrial firms above the designated size. The methodology note specifies comparable prices."
         },
         {
           "id": "m2",
@@ -360,25 +536,12 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src9"
+            "src10"
           ],
-          "evidence": "Industrial production section: high-tech manufacturing value added grew at comparable prices."
+          "evidence": "The industrial production section gives the monthly year-over-year gain in high-tech manufacturing value added, also measured at comparable prices."
         },
         {
           "id": "m3",
-          "value": 4409600000000,
-          "unit": "CNY",
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src9"
-          ],
-          "evidence": "Main indicators table, current-month retail row: total consumer goods retail sales, including catering."
-        },
-        {
-          "id": "m4",
           "value": 0.5,
           "unit": "percent",
           "periodStart": "2026-11-01",
@@ -386,12 +549,12 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src9"
+            "src10"
           ],
-          "evidence": "Main indicators table, current-month retail row: nominal growth in total retail sales from the same month a year earlier."
+          "evidence": "The retail section gives nominal year-over-year growth in the month's consumer-goods retail total and identifies catering receipts as part of that total."
         },
         {
-          "id": "m5",
+          "id": "m4",
           "value": 23.4,
           "unit": "percent",
           "periodStart": "2026-11-01",
@@ -399,59 +562,54 @@
           "comparison": "yoy",
           "basis": "reported",
           "sourceIds": [
-            "src9"
+            "src10"
           ],
-          "evidence": "Goods trade section: merchandise export value rose from the same month a year earlier; the main table attributes the trade data to customs."
-        }
-      ],
-      "sourceIds": [
-        "src9"
-      ],
-      "evidence": "The bureau's industrial, retail and trade sections show strong high-tech manufacturing growth and higher merchandise exports, while domestic retail receipts grew modestly. Industrial growth is measured at comparable prices; retail and trade figures are nominal."
-    },
-    {
-      "id": "f6",
-      "market": "cn",
-      "category": "company",
-      "publishedOn": "2026-12-16",
-      "company": {
-        "name": "Hunan Valin Wire & Cable Co., Ltd.",
-        "ticker": "001208",
-        "exchange": "Shenzhen Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 16270800,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src13"
-          ],
-          "evidence": "Target company profile, audited financial data subsection: revenue for the year to September, not the listed parent's revenue."
+          "evidence": "The goods trade section and the monthly export row of the main indicators table give nominal year-over-year growth in merchandise export value."
         },
         {
-          "id": "m2",
-          "value": 2038900,
-          "unit": "CNY",
+          "id": "m5",
+          "value": -8.9,
+          "unit": "percent",
           "periodStart": "2026-01-01",
-          "periodEnd": "2026-09-30",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src10"
+          ],
+          "evidence": "The investment section and cumulative column of the main indicators table show the year-over-year fall in fixed-asset investment excluding rural households."
+        },
+        {
+          "id": "m6",
+          "value": -22.1,
+          "unit": "percent",
+          "periodStart": "2026-01-01",
+          "periodEnd": "2026-11-30",
+          "comparison": "yoy",
+          "basis": "reported",
+          "sourceIds": [
+            "src10"
+          ],
+          "evidence": "The real estate development investment row of the main indicators table shows the cumulative year-over-year decline, not a change for the latest month alone."
+        },
+        {
+          "id": "m7",
+          "value": 5.1,
+          "unit": "percent",
+          "periodStart": "2026-11-01",
+          "periodEnd": "2026-11-30",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src13"
+            "src10"
           ],
-          "evidence": "Target company profile, audited financial data subsection: net profit for the year to September, not cash flow."
+          "evidence": "The employment section gives the monthly national surveyed urban unemployment rate and says it was unchanged from the previous month."
         }
       ],
       "sourceIds": [
-        "src13",
-        "src14"
+        "src10"
       ],
-      "evidence": "The filing's special notice says the board authorized proposed agreements for a flexible circuit project and a possible cash acquisition of control; neither agreement had been signed at disclosure. The target profile provides audited financial figures. The timestamped full-text reproduction establishes public availability before the printed dateline."
+      "evidence": "The accessible NBS press-conference release confirms the monthly industrial, retail, trade and employment readings and the cumulative investment figures. Its methodology note distinguishes industrial growth at comparable prices from nominal growth in retail receipts and export values. The figures describe different parts of the economy, not the order books of individual companies."
     }
   ],
   "locales": {
@@ -459,1012 +617,1460 @@
       "status": "This edition covers US and China developments. Check each publication date; recent company reports are presented as background explainers.",
       "marketSummary": {
         "us": "Both tracked indexes rose in their latest verified sessions. The dated closes describe those sessions, not current trading.",
-        "cn": "The tracked indexes showed mixed or unchanged moves. Each card identifies the completed session it describes."
+        "cn": "Both tracked indexes fell in their latest verified sessions. The dated closes describe those sessions, not current trading."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "US retail sales were broadly flat, but rose outside gas stations",
-          "summary": "The advance November report showed little change in total retail and food services receipts as a drop at gas stations offset gains elsewhere.",
-          "impact": "The headline is a weaker signal for retailers than the figures excluding gas stations, but neither tells businesses how much more shoppers actually bought.",
-          "what": "The Census Bureau's release shows sales above their level a year earlier, even though the headline barely moved from October. The monthly breakdown matters: removing gas stations changes the direction of the reported movement. Restaurants and clothing stores were among the categories with higher receipts, while motor vehicle and parts dealers were flat in the advance estimate.",
-          "why": "These are dollar receipts, not a count of items sold. A gas station can take in less money if pump prices fall even when drivers buy as much fuel. The same distinction works in reverse for other retailers: higher receipts do not necessarily mean more goods left the shelves. For a store deciding how much inventory to carry or how many staff to schedule, its own category matters more than the combined headline.",
-          "uncertainty": "The initial estimate does not establish a statistically clear rise or fall in total sales, and it can be revised. The report does not capture most services or separate changes in prices from changes in sales volumes.",
-          "watch": "Check the revised November estimate, the December breakdown, and inflation-adjusted consumer spending to see whether the gains outside gas stations persisted through the holiday season.",
+          "title": "Lennar profit sinks as home orders weaken",
+          "summary": "Lennar reported lower revenue and a sharp fall in quarterly profit as it delivered fewer homes and wrote down inventory.",
+          "impact": "The results show how weaker affordability can squeeze a builder before it leads to widespread cuts in advertised home prices.",
+          "what": "Lennar builds and sells homes and also offers mortgage and other financial services. Its fiscal year-end release showed weaker new orders, fewer deliveries and a lower average selling price on homes delivered than a year earlier. Homebuilding margins narrowed, and write-downs on housing communities and losses on technology investments depressed reported profit. The mortgage business also earned less as loan volume and profit per loan fell.",
+          "why": "A buyer shops against a monthly payment, not just a listing price. When financing strains budgets, a builder can offer incentives, trim prices or slow construction, but those responses affect earnings and cash differently. A write-down lowers accounting profit without showing a matching cash payment in that quarter. Cash on the balance sheet is a separate measure, and it does not show how much cash the business generated during the quarter.",
+          "uncertainty": "The release does not include a quarterly operating cash-flow statement. The company also gave limited guidance and made clear that the margin outlook depends on uncertain market conditions.",
+          "watch": "Compare new orders with deliveries in the next release, and use the annual cash-flow statement to see how inventory and land spending affected cash generation.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Retail and food services sales"
+              "label": "Quarterly revenue"
             },
             {
               "id": "m2",
-              "label": "Monthly total sales change"
+              "label": "Quarterly net earnings attributable to the company"
             },
             {
               "id": "m3",
-              "label": "Annual total sales change"
+              "label": "Quarterly new home orders"
             },
             {
               "id": "m4",
-              "label": "Monthly sales change excluding gas stations"
+              "label": "New home order growth from a year earlier"
             },
             {
               "id": "m5",
-              "label": "Monthly gas station sales change"
+              "label": "Quarterly home deliveries"
+            },
+            {
+              "id": "m6",
+              "label": "Reported home-sales gross margin"
+            },
+            {
+              "id": "m7",
+              "label": "Period-end homebuilding cash and equivalents"
+            },
+            {
+              "id": "m8",
+              "label": "Next fiscal quarter home-sales gross margin guidance"
             }
           ]
         },
         {
           "id": "f2",
-          "title": "Micron and Apple expand their Virginia memory partnership",
-          "summary": "Micron and Apple announced agreements to develop and source low-power memory for Apple-designed cellular modems from a Virginia plant.",
-          "impact": "The commitments give Micron a clearer reason to expand the plant and Apple a planned domestic source for a specialized component.",
-          "what": "Micron makes memory and storage chips; Apple designs devices and the modem that connects them to cellular networks. The companies plan to develop memory that works with that modem, with production at Micron's facility in Manassas. The announced commitments provide for purchases from that facility. They are the value disclosed for the agreements, not sales already recorded, cash already received, or a forecast for any particular quarter.",
-          "why": "Building or expanding chip capacity is expensive, and the time between preparing a plant and shipping qualified parts can be long. A customer commitment can make that investment easier to justify. Apple, in turn, can work with the supplier while the component is still being designed. That may make its supply chain more resilient, but it does not by itself make devices cheaper or establish that broad memory shortages will ease.",
-          "uncertainty": "The release does not detail purchase volumes, payment timing, product margins, or the conditions attached to the commitments. The production start is an expectation, not a firm date, and the companies did not say whether that timing depends on completing the expansion or qualifying the new chips.",
-          "watch": "Look for updates on the plant expansion and any disclosed qualification milestones, followed by commercial shipments or disclosures that explain when the agreements begin contributing to results.",
+          "title": "GD Power approves cash deal for parent-group energy projects",
+          "summary": "GD Power disclosed board approval to buy controlling stakes in power projects from its controlling shareholder's group.",
+          "impact": "The deal would expand the listed generator's project pipeline, but most of the assets were not yet producing power at the appraisal date.",
+          "what": "GD Power generates electricity and serves as a listed vehicle for consolidating some of its parent's generating assets. The proposed cash purchases cover hydroelectric, pumped-storage and thermal projects, as well as an energy holding company with some solar assets already operating. Xulong Hydropower is the largest line in the purchase-price table. Its audited accounts show little revenue and a net loss in the period covered by the appraisal.",
+          "why": "The purchase price is only part of the financial commitment. A company can pay to acquire a project well before it finishes construction or earns revenue from selling electricity. Pumped storage can help the grid meet demand by releasing stored energy when needed, but that benefit depends on the project entering service. Because the seller controls the buyer, the appraisal and payment terms matter particularly to outside shareholders.",
+          "uncertainty": "The filing said the transfer agreements had not all been signed. The disclosed consideration is not evidence of a completed payment, and the appraisal does not establish future project returns or remaining construction costs.",
+          "watch": "Look for signed transfer agreements and confirmation of payment and closing, followed by project spending, financing and commissioning updates.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Approximate announced direct financial commitments"
+              "label": "Disclosed cash consideration for proposed purchases"
+            },
+            {
+              "id": "m2",
+              "label": "Proposed consideration for Xulong Hydropower stake"
+            },
+            {
+              "id": "m3",
+              "label": "Xulong Hydropower revenue through appraisal month"
+            },
+            {
+              "id": "m4",
+              "label": "Xulong Hydropower net income through appraisal month"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Worthington earnings explainer: profit rose as operating cash fell",
-          "summary": "Worthington Enterprises reported higher fiscal quarterly sales and net earnings but lower operating cash flow than a year earlier.",
-          "impact": "The split matters because reported profit can rise without generating more cash for inventory, equipment, or debt service.",
-          "what": "Worthington makes products for commercial and residential buildings, including products used in heating, cooling and construction, and sells specialty goods such as portable fuel cylinders and tools. The December earnings release attributed sales growth to acquired businesses as well as growth in existing operations. Unconsolidated affiliates, which are businesses in which Worthington holds stakes but does not report their full sales and costs as its own, also contributed more to accounting earnings.",
-          "why": "A manufacturer can book a sale before the customer pays, and it may have paid suppliers to build the product earlier. Likewise, recognizing a share of an affiliate's earnings is not the same as receiving a cash distribution. That is why the earnings statement and the cash flow reconciliation answer different questions. For suppliers and lenders, the cash measure helps show what operations actually brought in while the business was growing.",
-          "uncertainty": "The release establishes that quarterly cash generation fell but does not isolate the full drivers of that change on a standalone quarterly basis. It does not show how much of the gap will persist.",
-          "watch": "In the next quarterly report, compare sales excluding acquisitions, operating cash flow, inventory, receivables and cash distributions from affiliates.",
+          "title": "Engineering group board approves Trinzic spin-off",
+          "summary": "The board approved separating its government-services business as Trinzic and declared a stock distribution for eligible holders.",
+          "impact": "The split would separate the businesses for shareholders while leaving the new company with debt used partly to fund a payment to its former parent.",
+          "what": "The parent supplies engineering and technology services in markets including energy and industrial infrastructure. Trinzic, the business being separated, provides services in areas such as logistics and space programs and relies heavily on US government contracts. The board vote moved the separation forward, but it was not the closing. The information statement includes historical revenue, continuing profit and operating cash flow for the carved-out operations.",
+          "why": "A spin-off generally gives eligible shareholders stock in an independent business rather than selling that business to an outside buyer. The financing is separate from the stock distribution: part of the borrowing proceeds is intended to fund a payment to the parent. That transfer is not cash earned from customers. After separation, interest and principal payments would compete with investment needs for the cash the new company generates from contracts.",
+          "uncertainty": "The distribution remains conditional. The historical accounts include allocations for services previously supplied by the parent, so they do not establish what it will cost to operate independently.",
+          "watch": "Look for confirmation of the distribution and debt funding, then compare the standalone cash-flow statement and interest expense with the historical carve-out figures.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Quarterly net sales"
+              "label": "Share of spin-off stock covered by the declared distribution"
             },
             {
               "id": "m2",
-              "label": "Net sales change from a year earlier"
+              "label": "Trinzic fiscal year-to-date revenue"
             },
             {
               "id": "m3",
-              "label": "Quarterly GAAP net earnings"
+              "label": "Trinzic fiscal year-to-date net income from continuing operations"
             },
             {
               "id": "m4",
-              "label": "Quarterly operating cash flow"
-            },
-            {
-              "id": "m5",
-              "label": "Operating cash flow in the comparable prior quarter"
-            },
-            {
-              "id": "m6",
-              "label": "Share of earnings from unconsolidated affiliates"
+              "label": "Trinzic fiscal year-to-date operating cash flow from continuing operations"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "China's industrial growth outpaced retail sales growth",
-          "summary": "China's November activity release showed strong high-tech manufacturing and export growth alongside modest gains in retail receipts.",
-          "impact": "Stronger factory activity can support suppliers even when retailers and other businesses that rely on domestic shoppers see less improvement.",
-          "what": "The National Bureau of Statistics reported growth in industrial value added, a measure of what producers add to the goods and materials they use. High-tech manufacturing grew faster than the broader industrial measure, which covers firms above a size threshold. The same release showed higher merchandise export values and a modest increase in nationwide retail receipts, a measure that includes purchases of goods and spending at restaurants.",
-          "why": "A factory can increase output to meet demand from overseas buyers or from other businesses without seeing any corresponding increase in local shopping. A retailer has a different exposure: it needs customers to spend in its stores or online, and can be under pressure even while manufacturers are busy. For households, strong figures in selected industries do not automatically translate into better job or income prospects across the economy.",
-          "uncertainty": "Industrial growth is adjusted for prices, while retail receipts and export values are not. Retail sales also omit many services, so the contrast is not a direct comparison of factory volumes with total household consumption.",
-          "watch": "Look for broader retail gains in the next activity release and compare them with industrial output, export values, and urban employment indicators.",
+          "title": "Sinochem International registers shares for materials acquisition",
+          "summary": "Sinochem International confirmed that it registered the shares used to acquire Nantong Xingchen from a related seller.",
+          "impact": "Paying in shares avoids a cash purchase payment but reduces the ownership percentage of existing holders who received no new shares.",
+          "what": "Sinochem International makes and markets chemical materials. The acquired business develops and manufactures engineering plastics and epoxy resins, giving the listed group a broader range of materials to sell to industrial customers. The filing confirms that the target equity was transferred and the restricted consideration shares were registered to the selling affiliate. The ultimate controller did not change. Share registration does not make those restricted shares immediately available for trading.",
+          "why": "The transaction exchanges an ownership stake in the listed company for an operating business. The buyer did not raise new cash from investors through the issuance, and the recorded deal value is not sales or operating cash flow. Existing holders now share future earnings across more shares. For industrial customers, a broader product range could simplify sourcing, but that depends on how well the businesses combine production and sales.",
+          "uncertainty": "The completed transfer does not establish how much the combined business will earn or collect in cash. The filing also identifies a remaining process to determine and allocate the target's profit or loss during the transition period.",
+          "watch": "Check subsequent reports for the consolidation treatment, the transition-period settlement and evidence that the acquired operations contribute to earnings and cash.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Industrial value added growth"
+              "label": "Acquisition consideration paid in shares"
             },
             {
               "id": "m2",
-              "label": "High-tech manufacturing value added growth"
+              "label": "Restricted ordinary shares registered"
             },
             {
               "id": "m3",
-              "label": "Total consumer goods retail sales including catering"
+              "label": "Seller's direct ownership after registration"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "US retail sales stall at the headline level",
+          "summary": "The advance Census estimate showed little monthly change in retail and food-service receipts, while sales excluding auto and gasoline sellers rose.",
+          "impact": "The headline suggests softer spending momentum, but results outside those categories give retailers a more mixed picture of holiday demand.",
+          "what": "The Census Bureau's November report tracks what retailers and food-service businesses take in. It adjusts for normal seasonal patterns and differences in shopping days, but not for prices. Gasoline station receipts fell, while nonstore retailers, a category that includes online sellers, recorded higher receipts. The advance estimate also left total receipts higher than in the same month a year earlier.",
+          "why": "A household can spend less at the pump and more elsewhere, while total receipts barely move. But the survey cannot say whether that happened because drivers bought less fuel or because fuel cost less. Likewise, an increase in a store category can reflect higher prices, more items sold or a different mix of products. Businesses deciding how much inventory to carry or how much to discount need to know which of those explanations fits their own sales.",
+          "uncertainty": "The monthly headline estimate is not statistically distinguishable from no change and can be revised. The report does not cover most services and cannot, by itself, show whether inflation-adjusted household spending rose.",
+          "watch": "Compare the revised retail figures with the next month's release and with inflation-adjusted consumer spending data.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Seasonally adjusted retail and food-service sales"
+            },
+            {
+              "id": "m2",
+              "label": "Retail and food-service sales change from prior month"
+            },
+            {
+              "id": "m3",
+              "label": "Retail and food-service sales growth from a year earlier"
             },
             {
               "id": "m4",
-              "label": "Retail sales growth"
+              "label": "Monthly sales growth excluding auto and gasoline sellers"
             },
             {
               "id": "m5",
-              "label": "Merchandise export value growth"
+              "label": "Gasoline station sales change from prior month"
+            },
+            {
+              "id": "m6",
+              "label": "Nonstore retail sales change from prior month"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "Hunan Valin Wire and Cable explores a move into flexible circuits",
-          "summary": "Hunan Valin Wire and Cable disclosed plans for a flexible circuit project in Yiyang and a possible cash acquisition of a circuit-board producer.",
-          "impact": "The proposals could let the cable maker sell more of an assembled connection system, but they are not yet committed spending or future sales.",
-          "what": "The listed company supplies wire and cable, including specialized transmission products for aerospace and other equipment makers. It wants a locally based project company to develop and produce flexible printed circuits and is separately pursuing control of a Shenzhen circuit-board maker. The filing includes audited revenue and net profit for the target through September; those figures describe the business being considered, not the listed company or the proposed plant.",
-          "why": "Flexible circuits can carry signals through tight spaces where fitting a rigid board or separate wiring is difficult. A supplier that sells cables, connectors and flexible circuits together could take on more of a customer's design work. Buying a producer could bring manufacturing expertise sooner than building all of it internally, but a cash acquisition and a factory project would compete for funding. A profitable target does not necessarily generate enough cash to fund expansion.",
-          "uncertainty": "The proposed agreements were unsigned at disclosure, and the project company had not been formed. The stake, purchase price and construction investment were not final. The target figures disclosed in the notice do not establish its operating cash flow.",
-          "watch": "Look for signed agreements, completion of the applicable state-asset procedures, the final stake and price, and a funded factory plan.",
+          "title": "China's factories and exports show more strength than retail",
+          "summary": "China's November activity release showed growth in factory output and exports alongside modest retail growth and a continued contraction in cumulative property investment.",
+          "impact": "The figures suggest a firmer backdrop for exporters than for businesses that rely on domestic shoppers or construction, without showing how individual companies fared.",
+          "what": "The National Bureau of Statistics reported higher industrial value added from a year earlier, with high-tech manufacturing growing faster than the overall industrial measure. Merchandise export values also climbed. Consumer-goods retail sales rose much more modestly in nominal terms, and real estate development investment was down over the year to date. The surveyed urban unemployment rate was unchanged from the previous month.",
+          "why": "Foreign orders can sustain production at factories without producing an equally strong lift in sales for domestic retailers. Weak property investment can also limit demand for construction materials and equipment, even when manufacturers serving other industries are busy. For households, a stable unemployment rate is useful context, but it does not show whether incomes or confidence improved enough to support stronger spending.",
+          "uncertainty": "Industrial value added is adjusted for prices, while retail and export figures cited here are measured in money terms. The property figure spans the year to date and cannot show whether construction improved in November alone.",
+          "watch": "Look for subsequent retail and housing-sales reports to show whether domestic demand is strengthening, and check whether further industrial growth is accompanied by higher sales.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Acquisition target audited revenue through September"
+              "label": "Industrial value-added growth from a year earlier"
             },
             {
               "id": "m2",
-              "label": "Acquisition target audited net profit through September"
+              "label": "High-tech manufacturing value-added growth from a year earlier"
+            },
+            {
+              "id": "m3",
+              "label": "Consumer-goods retail sales growth from a year earlier"
+            },
+            {
+              "id": "m4",
+              "label": "Merchandise export value growth from a year earlier"
+            },
+            {
+              "id": "m5",
+              "label": "Year-to-date fixed-asset investment growth"
+            },
+            {
+              "id": "m6",
+              "label": "Year-to-date real estate development investment growth"
+            },
+            {
+              "id": "m7",
+              "label": "Surveyed urban unemployment rate"
             }
           ]
         }
       ]
     },
     "zh-CN": {
-      "status": "本期涵盖美国和中国的市场与财经动态。请留意各条消息的发布日期；近期公司报告在本期仅作背景解读。",
+      "status": "本期关注美国和中国的动态。请留意各条内容的发布日期；近期公司报告用于解读背景。",
       "marketSummary": {
-        "us": "本期跟踪的指数在各自最近经核实的交易日均收涨。标注日期的收盘数据只反映对应交易日，并非实时行情。",
-        "cn": "本期跟踪的指数涨跌不一，部分持平。每张卡片都标明了数据对应的已结束交易日。"
+        "us": "跟踪的美国股指在各自最近经核实的交易日均收涨。标注日期的收盘数据反映的是当日表现，并非实时行情。",
+        "cn": "跟踪的中国股指在各自最近经核实的交易日均收跌。标注日期的收盘数据反映的是当日表现，并非实时行情。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "美国零售和餐饮销售额基本持平，剔除加油站后有所增长",
-          "summary": "初步报告显示，零售和餐饮销售总额变化不大，加油站销售额下降抵消了其他类别的增长。",
-          "impact": "对零售商来说，销售总额不如剔除加油站后的数据有参考价值，但两种口径都看不出顾客实际多买了多少。",
-          "what": "美国人口普查局公布的数据显示，销售额高于上年同期，但与上月相比几乎没有变化。分项数据很关键：剔除加油站后，销售额呈增长态势。初步估算显示，餐饮店和服装店是销售额上升的类别，汽车及零部件经销商的销售额则基本持平。",
-          "why": "报告统计的是以美元计的销售额，而不是卖出了多少商品。如果油价下跌，即使司机加的油和以前一样多，加油站的销售额也可能下降。对其他零售商来说，反过来也成立：销售额上升不代表卖出的商品更多。门店在决定备多少货、安排多少员工时，自己所属类别的数据比总体数据更有参考价值。",
-          "uncertainty": "初步估算无法在统计上确认销售总额是上升还是下降，数据也可能修订。报告未涵盖大部分服务，也没有区分价格变化和销售量变化。",
-          "watch": "可关注本期数据的修订值、随后月份的分项数据，以及扣除价格影响后的消费者支出，看看剔除加油站后的销售增长是否贯穿节日购物季。",
+          "title": "莱纳新房订单走弱，利润大幅下滑",
+          "summary": "莱纳的季度营收下降，利润大幅下滑，原因包括住宅交付量减少和存货减值。",
+          "impact": "这份业绩表明，购房者负担能力下降时，即使新房挂牌价尚未普遍下调，房企的盈利也可能已经受到挤压。",
+          "what": "莱纳建造并销售住宅，也提供住房按揭贷款等金融服务。财年末发布的业绩报告显示，新房订单和交付量均低于上年同期，已交付住宅的平均售价也同比下降。住宅建造业务的利润率收窄，住宅社区项目减值和科技投资亏损拖累了账面利润。按揭业务的放贷量和每笔贷款的利润均下降，该业务的利润也随之减少。",
+          "why": "购房者衡量自己买不买得起时，不只看挂牌价，也看每月要还多少贷款。当贷款还款压力挤压购房预算时，房企可以提供购房优惠、下调售价或放慢施工，但这些做法对利润和现金的影响并不相同。计提减值会降低账面利润，却不意味着当季有相应的现金支出。资产负债表上的现金余额是不同的指标，不能说明企业当季产生了多少现金。",
+          "uncertainty": "报告未提供季度经营现金流数据。公司给出的业绩指引也较为有限，并明确表示利润率前景取决于尚不明朗的市场状况。",
+          "watch": "在下期报告中对照新房订单和交付量，并通过年度现金流量表了解存货和土地支出如何影响现金流入和流出。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "零售和餐饮销售额"
+              "label": "季度营收"
             },
             {
               "id": "m2",
-              "label": "销售总额环比变动"
+              "label": "季度归母净利润"
             },
             {
               "id": "m3",
-              "label": "销售总额同比变动"
+              "label": "季度新房订单量"
             },
             {
               "id": "m4",
-              "label": "剔除加油站后的销售额环比变动"
+              "label": "新房订单量同比增速"
             },
             {
               "id": "m5",
-              "label": "加油站销售额环比变动"
+              "label": "季度住宅交付量"
+            },
+            {
+              "id": "m6",
+              "label": "披露的住宅销售毛利率"
+            },
+            {
+              "id": "m7",
+              "label": "期末住宅建造业务现金及现金等价物"
+            },
+            {
+              "id": "m8",
+              "label": "下财季住宅销售毛利率指引"
             }
           ]
         },
         {
           "id": "f2",
-          "title": "美光与苹果扩大在弗吉尼亚州的内存芯片合作",
-          "summary": "美光与苹果宣布达成协议，将为苹果自研的蜂窝网络调制解调器开发低功耗内存芯片，并由弗吉尼亚州的工厂供货。",
-          "impact": "这些承诺让美光扩建工厂有了更明确的依据，也让苹果为这种专用部件有了计划中的美国本土供货来源。",
-          "what": "美光生产内存和存储芯片；苹果设计设备，也设计让设备接入蜂窝网络的调制解调器。双方计划开发与该调制解调器配套的内存芯片，由美光位于马纳萨斯的工厂生产。已公布的承诺涉及从该工厂采购。披露的金额是协议所涉金额，不是已经入账的销售收入、已经收到的现金，也不是对特定季度的预测。",
-          "why": "新建或扩充芯片产能成本很高，从工厂筹备到符合要求的芯片出货，也可能相隔很久。客户作出采购承诺后，美光更容易判断这项投资是否值得。苹果则能在部件还处于设计阶段时就与供应商合作。这可能让苹果的供应链更能应对中断，但仅凭这项合作，不能让设备变得更便宜，也不能断定普遍的内存短缺会缓解。",
-          "uncertainty": "公告没有详述采购量、付款时间、产品利润率或承诺所附带的条件。投产时间只是预期，并未敲定；双方也没有说明能否按预期投产是否取决于工厂扩建完成或新芯片通过验证。",
-          "watch": "可关注工厂扩建进展和公开披露的芯片验证节点，之后再看产品是否开始商业出货，以及后续披露是否说明这些协议何时开始对业绩作出贡献。",
+          "title": "国电电力董事会批准以现金收购控股股东集团旗下能源项目股权",
+          "summary": "国电电力披露，董事会已批准以现金收购控股股东所属集团旗下发电项目的控股权。",
+          "impact": "若交易完成，这家上市发电公司的项目储备将扩大，但截至评估基准日，大部分标的资产尚未发电。",
+          "what": "国电电力从事发电业务，也是控股股东整合旗下部分发电资产的上市平台。拟以现金收购的标的涉及水电、抽水蓄能和火电项目，还包括持有部分已投运太阳能发电资产的能源控股公司。收购价格明细中，旭龙水电股权的拟收购价最高。经审计的财务数据表明，在评估涵盖的期间内，旭龙水电营收很少，净利润为负。",
+          "why": "收购价只是需要投入的部分资金。企业可能在项目建成或取得售电收入之前很久就已支付收购款。抽水蓄能可以在电网有需要时释放储存的能量、帮助满足用电需求，但前提是项目已经投运。由于卖方控制买方，评估结果和付款条款对外部股东尤其重要。",
+          "uncertainty": "公告称，股权转让协议尚未全部签署。披露交易对价并不代表款项已经支付，评估结果也不能确定项目未来的回报或剩余建设成本。",
+          "watch": "关注转让协议是否签署、款项是否支付以及交易是否交割，随后留意项目支出、融资和投运进展。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "已公布的直接财务承诺金额（约数）"
+              "label": "披露的拟收购现金对价"
+            },
+            {
+              "id": "m2",
+              "label": "旭龙水电股权拟收购对价"
+            },
+            {
+              "id": "m3",
+              "label": "旭龙水电截至评估基准月的营收"
+            },
+            {
+              "id": "m4",
+              "label": "旭龙水电截至评估基准月的净利润"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "沃辛顿企业财报解读：利润上升，经营现金流下降",
-          "summary": "沃辛顿企业公布的财季销售额和净利润均高于上年同期，但经营现金流有所下降。",
-          "impact": "利润增加并不意味着企业有更多现金用于备货、购置设备或偿还债务。",
-          "what": "沃辛顿企业生产商用和住宅建筑所用的产品，包括供暖、制冷和施工用品，也销售便携式燃料气瓶、工具等专用产品。财报将销售增长归因于收购的业务和原有业务的增长。未纳入合并报表的参股企业对账面利润的贡献也有所增加。沃辛顿持有这些企业的股份，但不会把它们的全部销售额和成本计入自家报表。",
-          "why": "制造商可以在客户付款前确认销售收入，也可能早就付钱给供应商采购生产所需的物料。同样，按持股权益确认参股企业的利润，不等于已经收到现金分红。因此，利润表和现金流量调节表回答的是不同的问题。对供应商和贷款方而言，经营现金流有助于了解企业在业务增长期间实际从经营中获得了多少现金。",
-          "uncertainty": "财报确认该财季经营现金流下降，但没有完整说明该财季本身有哪些因素导致了这项变化，也没有说明利润与现金流的这种背离会在多大程度上持续。",
-          "watch": "可在下一份季度财报中对照查看剔除收购影响后的销售额、经营现金流、存货、应收账款和参股企业支付的现金分红。",
+          "title": "工程集团董事会批准分拆 Trinzic",
+          "summary": "董事会批准将政府服务业务分拆为 Trinzic，并宣布向符合条件的股东分派该公司的股份。",
+          "impact": "分拆将使股东分别持有两项业务的股份，新公司则将承担债务，所借资金有部分用于向原母公司付款。",
+          "what": "母公司为能源和工业基础设施等领域提供工程和技术服务。拟分拆的 Trinzic 为物流、航天项目等领域提供服务，业务高度依赖美国政府合同。董事会表决通过推动了分拆，但并不意味着交易已经完成。信息披露文件列出了拟分拆业务过去的营收、持续经营业务利润和经营现金流。",
+          "why": "分拆通常是向符合条件的股东分派独立公司的股份，而不是把业务卖给外部买家。举债融资和股份分派是不同的安排：部分借款拟用于向母公司付款。这笔款项并不是靠向客户提供服务赚来的现金。分拆后，新公司从合同业务中获得的现金既要用于还本付息，也要满足投资需求。",
+          "uncertainty": "股份分派仍需满足相关条件。历史财务数据包含原先由母公司提供服务所分摊的费用，因此不能据此确定独立运营的成本。",
+          "watch": "关注股份分派和债务融资是否落实，再将独立运营后的现金流量表和利息费用与分拆业务的历史数据对照。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "季度净销售额"
+              "label": "已宣布分派的股份占分拆公司股份的比例"
             },
             {
               "id": "m2",
-              "label": "净销售额同比变动"
+              "label": "Trinzic 本财年截至报告期的累计营收"
             },
             {
               "id": "m3",
-              "label": "季度净利润（美国公认会计准则）"
+              "label": "Trinzic 本财年截至报告期的持续经营业务累计净利润"
             },
             {
               "id": "m4",
-              "label": "季度经营现金流"
-            },
-            {
-              "id": "m5",
-              "label": "上年同期经营现金流"
-            },
-            {
-              "id": "m6",
-              "label": "应占未并表参股企业利润"
+              "label": "Trinzic 本财年截至报告期的持续经营业务累计经营现金流"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "中国工业增加值增速快于零售额增速",
-          "summary": "中国公布的当月经济数据显示，高技术制造业和出口增长较强，零售额则小幅增长。",
-          "impact": "即使零售商和其他依赖国内消费者的企业感受到的改善有限，工厂生产走强仍能给供应商带来支撑。",
-          "what": "国家统计局公布的数据显示，工业增加值有所增长。工业增加值衡量生产企业在投入的商品和材料价值基础上新创造了多少价值。高技术制造业增加值的增速快于整体规模以上工业增加值，后者统计的是达到规模门槛的企业。同批数据还显示，货物出口额上升，全国社会消费品零售总额小幅增长；零售总额既包括商品零售，也包括餐饮收入。",
-          "why": "工厂可以为了满足海外买家或其他企业的需求而增产，本地购物支出却未必随之增加。零售商面对的情况不同：它们依赖顾客到店或在网上消费，所以即使工厂很忙，零售商也可能承压。对家庭来说，部分行业数据表现强劲，并不意味着整个经济的就业或收入前景都会改善。",
-          "uncertainty": "工业增加值增速扣除了价格变动的影响，零售额和出口额则没有。零售数据也不包含许多服务，因此不能用这些数据直接比较工厂的实际产出和居民消费总量。",
-          "watch": "可关注下次公布的经济数据，看看零售增长是否扩展到更多类别，并与工业产出、出口额及城镇就业指标对照。",
+          "title": "中化国际完成材料业务收购的对价股份登记",
+          "summary": "中化国际确认，已完成向关联卖方收购南通星辰所用对价股份的登记。",
+          "impact": "以股份支付无需为收购支付现金，但未获配新股的原有股东持股比例会下降。",
+          "what": "中化国际生产和销售化工材料。被收购的南通星辰研发和生产工程塑料及环氧树脂，让上市公司能向工业客户提供更多种类的材料。公告确认，标的股权已完成过户，用于支付对价的限售股份也已登记在关联卖方名下。实际控制人没有变化。完成股份登记并不意味着这些限售股份可以立即交易。",
+          "why": "这笔交易用上市公司的部分股权换取仍在经营的业务。买方没有通过发行股份从投资者那里募集新的现金，入账的交易金额也不是销售收入或经营现金流。未来的盈利将由更多股份分享。对工业客户而言，产品种类增加可能让采购更方便，但这取决于双方如何整合生产和销售。",
+          "uncertainty": "完成过户并不能说明合并后的业务能赚取多少利润或收到多少现金。公告也指出，标的公司在过渡期的损益仍需确定归属并结算。",
+          "watch": "查看后续报告如何将标的公司纳入合并报表、如何结算过渡期损益，以及被收购业务是否为盈利和现金流作出贡献。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "工业增加值增速"
+              "label": "以股份支付的收购对价"
             },
             {
               "id": "m2",
-              "label": "高技术制造业增加值增速"
+              "label": "已登记的限售普通股数量"
             },
             {
               "id": "m3",
-              "label": "社会消费品零售总额（含餐饮收入）"
+              "label": "登记后卖方直接持股比例"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "美国零售和餐饮销售总额环比基本持平",
+          "summary": "美国人口普查局的初步估算显示，零售和餐饮销售总额环比变化不大，但剔除汽车经销商和加油站后，销售额有所上升。",
+          "impact": "总体数据表明消费支出的势头可能偏弱，但剔除汽车经销商和加油站后，数据为零售商判断假日购物需求提供了不同的信号。",
+          "what": "美国人口普查局本期月报跟踪零售商和餐饮企业的销售额。数据对通常的季节性规律和购物日差异作了调整，但未剔除价格变动的影响。加油站销售额下降，无店铺零售商的销售额则有所上升，这类零售商包括网店。初步估算还显示，销售总额仍高于上年同月。",
+          "why": "家庭可能在加油上少花钱、在其他地方多花钱，而总支出变化不大。但这项调查无法判断，加油支出减少究竟是因为买的油少了，还是因为油价降了。同样，某类零售商的销售额增加，可能是因为价格上涨、卖出的商品更多，或售出的商品组合发生变化。企业在决定备多少货、打多大折扣时，需要知道哪种解释符合自己的销售情况。",
+          "uncertainty": "销售总额的初步环比变动在统计上与持平没有显著差异，数据仍可能修订。报告未涵盖大部分服务，仅凭这份报告无法判断剔除价格变动后，家庭支出是否增加。",
+          "watch": "将修订后的零售数据与下月发布的数据以及剔除通胀影响后的消费支出数据作比较。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "经季节调整的零售和餐饮销售额"
+            },
+            {
+              "id": "m2",
+              "label": "零售和餐饮销售额环比变动"
+            },
+            {
+              "id": "m3",
+              "label": "零售和餐饮销售额同比增速"
             },
             {
               "id": "m4",
-              "label": "零售额增速"
+              "label": "剔除汽车经销商和加油站后的销售额环比增速"
             },
             {
               "id": "m5",
-              "label": "货物出口额增速"
+              "label": "加油站销售额环比变动"
+            },
+            {
+              "id": "m6",
+              "label": "无店铺零售销售额环比变动"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "湖南华菱线缆探索进入柔性电路领域",
-          "summary": "湖南华菱线缆披露，拟在益阳推进柔性电路项目，并可能以现金收购电路板生产企业。",
-          "impact": "这些方案可能让华菱线缆为客户提供成套连接系统中的更多部件，但目前还不是已承诺的支出，也不代表未来销售。",
-          "what": "这家上市公司供应电线电缆，包括面向航空航天及其他设备制造商的专用传输产品。公司拟在当地设立项目公司，研发和生产柔性印制电路，同时另行寻求取得深圳电路板生产企业的控股权。公告披露了收购标的截至所列月份的经审计营收和净利润。这些数据反映的是拟收购企业的经营情况，不是上市公司或拟建工厂的业绩。",
-          "why": "在难以安装硬质电路板或单独布线的狭小空间里，柔性电路可以用来传输信号。如果供应商能配套提供线缆、连接器和柔性电路，就有可能承担客户更多的设计工作。与完全依靠内部培养制造能力相比，收购生产企业可能更快获得生产经验和技术，但现金收购和建厂都需要资金。收购标的即使盈利，也未必能产生足够的现金来支持扩张。",
-          "uncertainty": "披露时，拟议协议尚未签署，项目公司也尚未成立。拟收购的股权比例、收购价格和建设投资额均未最终确定。公告披露的数据不足以判断收购标的的经营现金流。",
-          "watch": "可关注协议是否签署、适用的国有资产管理程序是否完成、最终股权比例和收购价格，以及建厂方案是否落实资金。",
+          "title": "中国工业生产和出口表现强于零售",
+          "summary": "中国本期公布的经济数据显示，工业生产和出口增长，零售小幅增长，年内累计房地产开发投资继续下降。",
+          "impact": "数据表明，出口企业面临的整体环境可能好于依赖国内消费者或建筑活动的企业，但看不出具体企业的表现。",
+          "what": "国家统计局公布的数据显示，工业增加值同比增长，高技术制造业增加值增速高于总体工业增速。货物出口额也有所上升。社会消费品零售总额按名义金额计算，增幅明显较小；房地产开发投资年内累计同比下降。城镇调查失业率与上月持平。",
+          "why": "海外订单可以支撑工厂生产，却不一定会同样明显地拉动国内零售销售。即使服务其他行业的制造商生产忙碌，房地产投资疲软仍可能限制对建筑材料和设备的需求。失业率保持稳定，有助于了解居民面临的就业环境，但不能说明收入或信心的改善是否足以带动更多消费。",
+          "uncertainty": "工业增加值已剔除价格变动的影响，而这里的零售和出口数据按当期价格计算。房地产开发投资是年内累计数据，无法据此判断报告所涉月份的施工情况是否好转。",
+          "watch": "留意后续零售和住房销售数据是否显示国内需求好转，并观察工业生产若继续增长，销售是否也随之增加。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "收购标的截至所列月份的经审计营收"
+              "label": "工业增加值同比增速"
             },
             {
               "id": "m2",
-              "label": "收购标的截至所列月份的经审计净利润"
+              "label": "高技术制造业增加值同比增速"
+            },
+            {
+              "id": "m3",
+              "label": "社会消费品零售总额同比增速"
+            },
+            {
+              "id": "m4",
+              "label": "货物出口额同比增速"
+            },
+            {
+              "id": "m5",
+              "label": "固定资产投资年内累计同比增速"
+            },
+            {
+              "id": "m6",
+              "label": "房地产开发投资年内累计同比增速"
+            },
+            {
+              "id": "m7",
+              "label": "城镇调查失业率"
             }
           ]
         }
       ]
     },
     "fr": {
-      "status": "Cette édition couvre l’actualité des États-Unis et de la Chine. Vérifiez la date de chaque publication : les rapports récents des entreprises sont présentés pour donner du contexte.",
+      "status": "Cette édition couvre l’actualité économique et financière des États-Unis et de la Chine. Vérifiez la date de chaque publication : les résultats récents des entreprises sont présentés pour aider à comprendre le contexte.",
       "marketSummary": {
-        "us": "Les indices suivis ont tous progressé lors de leurs dernières séances vérifiées. Les cours de clôture indiqués se rapportent à ces séances et ne reflètent pas les échanges en cours.",
-        "cn": "Les indices suivis ont évolué dans des directions différentes ou sont restés stables. Chaque fiche précise à quelle séance déjà terminée elle se rapporte."
+        "us": "Les indices suivis ont chacun progressé lors de leur dernière séance vérifiée. Les cours de clôture indiqués correspondent à ces séances, et non aux échanges en cours.",
+        "cn": "Les indices suivis ont chacun reculé lors de leur dernière séance vérifiée. Les cours de clôture indiqués correspondent à ces séances, et non aux échanges en cours."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Aux États-Unis, les ventes au détail ont peu varié, mais ont progressé hors stations-service",
-          "summary": "Selon l’estimation préliminaire, les ventes totales du commerce de détail et de la restauration ont peu varié : le recul des recettes des stations-service a compensé les hausses ailleurs.",
-          "impact": "Le chiffre global donne aux commerçants un signal moins favorable que le chiffre hors stations-service. Mais aucun ne leur dit dans quelle mesure les clients ont réellement acheté davantage.",
-          "what": "Selon le Bureau du recensement, les ventes dépassent leur niveau de la même période de l’année précédente, même si le total a à peine bougé par rapport au mois précédent. Le détail mensuel compte : lorsqu’on exclut les stations-service, les ventes ressortent en hausse. Les restaurants et les magasins de vêtements figurent parmi les catégories où les recettes ont progressé, tandis que les ventes de véhicules automobiles et de pièces sont restées stables selon l’estimation préliminaire.",
-          "why": "Ces chiffres mesurent les recettes en dollars, pas les quantités vendues. Si les prix à la pompe baissent, une station-service peut encaisser moins même si les automobilistes achètent autant de carburant. À l’inverse, chez d’autres commerçants, une hausse des recettes ne signifie pas forcément que davantage de produits ont été vendus. Pour un magasin qui doit fixer le niveau de ses stocks ou organiser les horaires du personnel, les chiffres de son propre secteur sont plus utiles que le total.",
-          "uncertainty": "L’estimation préliminaire ne permet pas de conclure à une hausse ou à une baisse statistiquement significative des ventes totales et peut être révisée. Le rapport ne couvre pas la plupart des services et ne distingue pas l’évolution des prix de celle des quantités vendues.",
-          "watch": "Consulter l’estimation révisée, le détail des ventes du mois suivant et les dépenses de consommation corrigées de l’inflation pour voir si la hausse hors stations-service s’est poursuivie pendant les fêtes de fin d’année.",
+          "title": "Le bénéfice de Lennar chute alors que les commandes de logements reculent",
+          "summary": "Lennar a publié un chiffre d’affaires en baisse et un bénéfice trimestriel en net recul, sur fond de baisse des livraisons de logements et de dépréciation des stocks.",
+          "impact": "Ces résultats montrent que les difficultés des ménages à financer un logement peuvent peser sur les bénéfices d’un constructeur avant même que les prix affichés ne baissent à grande échelle.",
+          "what": "Lennar construit et vend des logements. Le groupe propose aussi des prêts immobiliers et d’autres services financiers. Sa publication de fin d’exercice fait état d’un recul des nouvelles commandes et des livraisons, ainsi que d’une baisse du prix de vente moyen des logements livrés par rapport à la même période de l’exercice précédent. Les marges de la construction résidentielle se sont resserrées. Les dépréciations de projets résidentiels et les pertes sur des investissements dans la technologie ont pesé sur le bénéfice publié. L’activité de crédit immobilier a également dégagé moins de bénéfices, car le volume de prêts et le bénéfice par prêt ont diminué.",
+          "why": "Pour choisir un logement, un acheteur regarde le montant qu’il devra rembourser chaque mois, pas seulement le prix affiché. Lorsque le coût du financement pèse sur le budget des ménages, un constructeur peut offrir des avantages commerciaux, baisser ses prix ou ralentir les chantiers. Ces mesures n’ont pas les mêmes effets sur le bénéfice et sur la trésorerie. Une dépréciation réduit le bénéfice comptable sans qu’un décaissement correspondant apparaisse dans les comptes du trimestre. La trésorerie inscrite au bilan est un indicateur distinct : elle ne dit pas combien de liquidités l’activité a générées pendant le trimestre.",
+          "uncertainty": "La publication ne présente pas de tableau trimestriel des flux de trésorerie d’exploitation. L’entreprise a aussi donné peu d’indications sur ses résultats à venir et a précisé que ses perspectives de marge dépendent de conditions de marché incertaines.",
+          "watch": "Dans la prochaine publication, comparez les nouvelles commandes aux livraisons. Le tableau annuel des flux de trésorerie permettra de voir comment les stocks et les dépenses liées aux terrains ont influé sur les liquidités générées.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ventes du commerce de détail et de la restauration"
+              "label": "Chiffre d’affaires trimestriel"
             },
             {
               "id": "m2",
-              "label": "Variation mensuelle des ventes totales"
+              "label": "Résultat net trimestriel attribuable à la société"
             },
             {
               "id": "m3",
-              "label": "Variation des ventes totales par rapport à la même période de l’année précédente"
+              "label": "Nouvelles commandes de logements du trimestre"
             },
             {
               "id": "m4",
-              "label": "Variation mensuelle des ventes hors stations-service"
+              "label": "Évolution des nouvelles commandes de logements en glissement annuel"
             },
             {
               "id": "m5",
-              "label": "Variation mensuelle des ventes des stations-service"
+              "label": "Livraisons de logements du trimestre"
+            },
+            {
+              "id": "m6",
+              "label": "Marge brute publiée sur les ventes de logements"
+            },
+            {
+              "id": "m7",
+              "label": "Trésorerie et équivalents de trésorerie de la construction résidentielle en fin de période"
+            },
+            {
+              "id": "m8",
+              "label": "Prévision de marge brute sur les ventes de logements pour le prochain trimestre de l’exercice"
             }
           ]
         },
         {
           "id": "f2",
-          "title": "Micron et Apple élargissent leur partenariat dans les puces mémoire en Virginie",
-          "summary": "Micron et Apple ont annoncé des accords pour développer des puces mémoire à faible consommation destinées aux modems cellulaires conçus par Apple et pour s’approvisionner auprès d’une usine en Virginie.",
-          "impact": "Ces engagements donnent à Micron une raison plus concrète d’agrandir l’usine et prévoient pour Apple une source d’approvisionnement aux États-Unis pour ce composant spécialisé.",
-          "what": "Micron fabrique des puces de mémoire et de stockage. Apple conçoit des appareils ainsi que le modem qui les relie aux réseaux mobiles. Les entreprises prévoient de développer des puces mémoire compatibles avec ce modem et de les produire dans l’usine Micron de Manassas. Les engagements annoncés prévoient des achats auprès de cette usine. Les montants annoncés correspondent à la valeur déclarée des accords, et non à des ventes déjà comptabilisées, à de l’argent déjà encaissé ou à une prévision pour un trimestre précis.",
-          "why": "Créer ou accroître des capacités de production de puces coûte cher, et il peut s’écouler beaucoup de temps entre la préparation de l’usine et la livraison de composants qui ont passé les tests de validation. L’engagement d’un client peut faciliter la décision d’investir. Apple peut, de son côté, travailler avec le fournisseur dès la conception du composant. Cela pourrait rendre son approvisionnement moins vulnérable aux perturbations, mais ne suffit pas à faire baisser le prix des appareils ni à conclure que les pénuries de puces mémoire vont s’atténuer à grande échelle.",
-          "uncertainty": "Le communiqué ne précise ni les volumes d’achat, ni le calendrier des paiements, ni les marges sur les produits, ni les conditions liées aux engagements. Le démarrage de la production est prévu, mais sa date n’est pas garantie. Les entreprises n’ont pas indiqué si ce calendrier dépend de la fin des travaux d’agrandissement ou de la validation des nouvelles puces.",
-          "watch": "Suivre l’avancement de l’agrandissement de l’usine et les éventuelles étapes annoncées de validation des puces, puis les livraisons commerciales ou les communications précisant quand les accords commencent à se refléter dans les résultats.",
+          "title": "GD Power approuve le rachat en numéraire de projets énergétiques de sa maison mère",
+          "summary": "GD Power a annoncé que son conseil d’administration avait approuvé l’achat de participations de contrôle dans des projets de production d’électricité auprès du groupe de son actionnaire de contrôle.",
+          "impact": "L’opération étofferait le portefeuille de projets du producteur d’électricité coté, mais la plupart des actifs ne produisaient pas encore d’électricité à la date de l’évaluation.",
+          "what": "GD Power produit de l’électricité. Cette société cotée sert aussi à regrouper certains actifs de production de sa maison mère. Les achats en numéraire envisagés concernent des projets hydroélectriques, de pompage-turbinage et de production thermique, ainsi qu’une société holding du secteur de l’énergie qui détient des installations solaires déjà en service. La participation dans Xulong Hydropower représente le montant le plus élevé du tableau des prix d’achat. Ses comptes audités font état d’un faible chiffre d’affaires et d’une perte nette sur la période couverte par l’évaluation.",
+          "why": "Le prix d’achat ne représente qu’une partie de l’engagement financier. Une entreprise peut payer pour acquérir un projet bien avant d’en achever la construction ou de tirer des recettes de la vente d’électricité. Le pompage-turbinage peut aider le réseau à répondre à la demande en restituant de l’énergie stockée au moment voulu, mais seulement après la mise en service du projet. Comme le vendeur contrôle l’acheteur, l’évaluation et les modalités de paiement comptent particulièrement pour les actionnaires extérieurs au groupe.",
+          "uncertainty": "Le document publié indiquait que certains accords de cession restaient à signer. Le prix annoncé ne prouve pas que le paiement a eu lieu, et l’évaluation ne permet pas d’établir la rentabilité future des projets ni les coûts restant à engager pour leur construction.",
+          "watch": "Surveillez la signature des accords de cession et la confirmation du paiement et de la finalisation de l’opération, puis les informations sur les dépenses, le financement et la mise en service des projets.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Montant approximatif des engagements financiers directs annoncés"
+              "label": "Prix annoncé en numéraire pour les acquisitions envisagées"
+            },
+            {
+              "id": "m2",
+              "label": "Prix proposé pour la participation dans Xulong Hydropower"
+            },
+            {
+              "id": "m3",
+              "label": "Chiffre d’affaires de Xulong Hydropower jusqu’au mois de l’évaluation"
+            },
+            {
+              "id": "m4",
+              "label": "Résultat net de Xulong Hydropower jusqu’au mois de l’évaluation"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Les résultats de Worthington expliqués : le bénéfice augmente, mais le flux de trésorerie d’exploitation recule",
-          "summary": "Pour son trimestre fiscal, Worthington Enterprises a publié des ventes et un bénéfice net en hausse par rapport à la même période de l’exercice précédent, mais un flux de trésorerie d’exploitation en baisse.",
-          "impact": "La distinction compte : le bénéfice publié peut augmenter sans que l’entreprise dispose de plus de liquidités pour financer ses stocks, acheter du matériel ou payer ses dettes.",
-          "what": "Worthington fabrique des produits destinés aux bâtiments commerciaux et résidentiels, notamment pour le chauffage, la climatisation et la construction. L’entreprise vend aussi des produits spécialisés, comme des bouteilles de combustible portables et des outils. Son communiqué de résultats attribue la hausse des ventes aux entreprises acquises ainsi qu’à la croissance des activités existantes. Les sociétés affiliées non consolidées, dans lesquelles Worthington détient une participation sans intégrer la totalité de leurs ventes et de leurs coûts dans ses propres comptes, ont également davantage contribué au bénéfice comptable.",
-          "why": "Un fabricant peut comptabiliser une vente avant d’être payé par le client, alors qu’il a peut-être déjà réglé les fournisseurs qui lui ont permis de fabriquer le produit. De même, comptabiliser une part du bénéfice d’une société affiliée ne revient pas à recevoir un versement de cette société. C’est pourquoi le compte de résultat et le rapprochement entre le bénéfice et les flux de trésorerie ne répondent pas à la même question. Pour les fournisseurs et les prêteurs, le flux de trésorerie d’exploitation aide à voir ce que l’activité a réellement généré en liquidités pendant que l’entreprise se développait.",
-          "uncertainty": "Le communiqué confirme que l’activité a généré moins de liquidités sur le trimestre, mais ne permet pas d’isoler toutes les causes de ce recul pour le trimestre pris séparément. Il ne montre pas quelle part de l’écart pourrait durer.",
-          "watch": "Dans le prochain rapport trimestriel, comparer les ventes hors acquisitions, le flux de trésorerie d’exploitation, les stocks, les créances clients et les versements reçus des sociétés affiliées.",
+          "title": "Le conseil d’administration du groupe d’ingénierie approuve la scission de Trinzic",
+          "summary": "Le conseil a approuvé la séparation des activités de services aux administrations, qui prendront le nom de Trinzic, et a décidé de distribuer des actions aux actionnaires éligibles.",
+          "impact": "La scission séparerait les activités pour les actionnaires. La nouvelle société porterait une dette qui servirait en partie à financer un versement à son ancienne maison mère.",
+          "what": "La maison mère fournit des services d’ingénierie et de technologie, notamment dans l’énergie et les infrastructures industrielles. Trinzic, l’activité appelée à devenir indépendante, fournit des services dans des domaines comme la logistique et les programmes spatiaux. Elle dépend fortement des contrats du gouvernement américain. Le vote du conseil a fait avancer la scission sans pour autant la finaliser. Le document d’information présente le chiffre d’affaires, le résultat des activités poursuivies et les flux de trésorerie d’exploitation historiques des activités concernées par la scission.",
+          "why": "Lors d’une scission, les actionnaires éligibles reçoivent généralement des actions d’une société indépendante, au lieu que l’activité soit vendue à un acheteur extérieur. Le financement est distinct de la distribution d’actions : une partie des fonds empruntés doit servir à verser de l’argent à la maison mère. Ce versement ne provient pas de paiements de clients. Après la scission, sur les liquidités générées par ses contrats, la nouvelle société devrait financer ses investissements tout en payant les intérêts et en remboursant le capital emprunté.",
+          "uncertainty": "La distribution reste soumise à des conditions. Les comptes historiques imputent à Trinzic une part du coût des services jusque-là fournis par la maison mère. Ils ne permettent donc pas d’établir ce qu’il en coûtera de fonctionner de manière indépendante.",
+          "watch": "Attendez la confirmation de la distribution et de la mise en place du financement par emprunt, puis comparez le tableau des flux de trésorerie et les charges d’intérêts de la société indépendante aux chiffres historiques des activités séparées.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Chiffre d’affaires net trimestriel"
+              "label": "Part des actions de Trinzic visée par la distribution annoncée"
             },
             {
               "id": "m2",
-              "label": "Variation du chiffre d’affaires net par rapport à la même période de l’exercice précédent"
+              "label": "Chiffre d’affaires de Trinzic depuis le début de l’exercice"
             },
             {
               "id": "m3",
-              "label": "Bénéfice net trimestriel selon les normes GAAP"
+              "label": "Résultat net des activités poursuivies de Trinzic depuis le début de l’exercice"
             },
             {
               "id": "m4",
-              "label": "Flux de trésorerie d’exploitation trimestriel"
-            },
-            {
-              "id": "m5",
-              "label": "Flux de trésorerie d’exploitation du trimestre comparable de l’exercice précédent"
-            },
-            {
-              "id": "m6",
-              "label": "Quote-part du résultat des sociétés affiliées non consolidées"
+              "label": "Flux de trésorerie d’exploitation des activités poursuivies de Trinzic depuis le début de l’exercice"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "En Chine, l’industrie a progressé plus vite que les ventes au détail",
-          "summary": "Le rapport mensuel sur l’activité en Chine fait état d’une forte progression dans l’industrie manufacturière de haute technologie et dans les exportations, tandis que les ventes au détail n’ont que modestement augmenté.",
-          "impact": "Une activité plus soutenue dans les usines peut profiter aux fournisseurs, même si la situation s’améliore moins pour les détaillants et les autres entreprises qui dépendent des consommateurs du pays.",
-          "what": "Le Bureau national des statistiques a annoncé une hausse de la valeur ajoutée industrielle, qui mesure la valeur que les producteurs ajoutent aux biens et aux matières qu’ils utilisent. L’industrie manufacturière de haute technologie a progressé plus vite que l’indicateur industriel global, qui couvre les entreprises au-dessus d’un seuil de taille. Le même rapport fait état d’une hausse de la valeur des exportations de marchandises et d’une progression modeste des ventes au détail à l’échelle nationale. Ces ventes comprennent les achats de biens et les dépenses dans les restaurants.",
-          "why": "Une usine peut produire davantage pour répondre à la demande de clients étrangers ou d’autres entreprises, sans que les achats des consommateurs locaux augmentent pour autant. Un détaillant dépend, lui, des dépenses de ses clients en magasin ou en ligne. Il peut donc être en difficulté même si les usines tournent bien. Pour les ménages, de bons chiffres dans certains secteurs ne se traduisent pas automatiquement par de meilleures perspectives d’emploi ou de revenus dans l’ensemble de l’économie.",
-          "uncertainty": "La croissance industrielle est corrigée des variations de prix, contrairement aux ventes au détail et à la valeur des exportations. Les ventes au détail ne couvrent pas non plus de nombreux services. Ces chiffres ne permettent donc pas de comparer directement les volumes produits par les usines et l’ensemble de la consommation des ménages.",
-          "watch": "Dans le prochain rapport sur l’activité, voir si la hausse des ventes au détail s’étend à davantage de catégories et comparer leur évolution à celle de la production industrielle, de la valeur des exportations et des indicateurs de l’emploi urbain.",
+          "title": "Sinochem International enregistre les actions émises pour acquérir Nantong Xingchen",
+          "summary": "Sinochem International a confirmé avoir enregistré les actions remises à une société liée pour acquérir Nantong Xingchen.",
+          "impact": "Le paiement en actions évite un décaissement pour l’achat, mais réduit la part du capital détenue par les actionnaires existants qui n’ont pas reçu de nouveaux titres.",
+          "what": "Sinochem International fabrique et commercialise des matériaux chimiques. L’entreprise acquise développe et fabrique des plastiques techniques et des résines époxy, ce qui élargit la gamme que le groupe coté peut proposer à ses clients industriels. Le document publié confirme que les titres de l’entreprise acquise ont été transférés et que les actions remises en paiement ont été inscrites au nom de la société liée qui a effectué la cession. L’entité qui exerce le contrôle en dernier ressort n’a pas changé. L’enregistrement ne permet pas de négocier immédiatement les actions soumises à des restrictions.",
+          "why": "L’opération échange une participation dans la société cotée contre une entreprise en activité. L’acheteur n’a pas levé de fonds auprès des investisseurs en émettant ces actions, et la valeur comptabilisée de l’opération ne correspond ni à du chiffre d’affaires ni à un flux de trésorerie d’exploitation. Les bénéfices futurs seront désormais répartis sur davantage d’actions. Une gamme plus large pourrait simplifier l’approvisionnement des clients industriels, mais cela dépendra de la capacité des entreprises à réunir leurs activités de production et de vente.",
+          "uncertainty": "Le transfert est terminé, mais il ne permet pas de savoir quels bénéfices la société issue du rapprochement dégagera ni quelles sommes elle encaissera. Le document indique aussi qu’il reste à déterminer, puis à répartir, le bénéfice ou la perte de l’entreprise acquise pendant la période de transition.",
+          "watch": "Dans les prochaines publications, vérifiez comment l’entreprise acquise est intégrée aux comptes du groupe, comment le résultat de la période de transition est réglé et si les activités acquises contribuent aux bénéfices et à la trésorerie.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Croissance de la valeur ajoutée industrielle"
+              "label": "Prix d’acquisition payé en actions"
             },
             {
               "id": "m2",
-              "label": "Croissance de la valeur ajoutée de l’industrie manufacturière de haute technologie"
+              "label": "Actions ordinaires à négociabilité restreinte enregistrées"
             },
             {
               "id": "m3",
-              "label": "Ventes totales au détail de biens de consommation, restauration comprise"
+              "label": "Participation directe du vendeur après l’enregistrement"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "Les ventes au détail stagnent dans l’ensemble aux États-Unis",
+          "summary": "Selon l’estimation préliminaire du Bureau du recensement, les ventes du commerce de détail et de la restauration ont peu évolué sur le mois, mais elles ont progressé hors vendeurs d’automobiles et stations-service.",
+          "impact": "Le chiffre global suggère un essoufflement des dépenses, mais les ventes hors de ces catégories donnent aux commerçants une image plus nuancée de la demande pendant les fêtes.",
+          "what": "Le rapport mensuel du Bureau du recensement des États-Unis suit les recettes des commerces de détail et des établissements de restauration. Il tient compte des variations saisonnières habituelles et des différences de calendrier commercial, mais ne corrige pas les effets des variations de prix. Les ventes des stations-service ont reculé, tandis que le commerce de détail hors magasin, qui comprend les vendeurs en ligne, a enregistré une hausse. Selon l’estimation préliminaire, les recettes totales restent supérieures à celles du même mois de l’année précédente.",
+          "why": "Un ménage peut dépenser moins à la pompe et davantage ailleurs, sans que le total des ventes change beaucoup. Mais l’enquête ne permet pas de dire si les automobilistes ont acheté moins de carburant ou si le carburant leur a coûté moins cher. De même, dans une catégorie de commerces, une hausse des ventes peut tenir à des prix plus élevés, à une augmentation des quantités vendues ou à un changement dans les produits achetés. Pour décider du niveau de leurs stocks ou de l’ampleur de leurs remises, les entreprises doivent savoir laquelle de ces explications correspond à leurs propres ventes.",
+          "uncertainty": "L’estimation mensuelle du total ne permet pas de distinguer statistiquement la variation observée d’une stabilité, et elle peut être révisée. Le rapport ne couvre pas la plupart des services et ne suffit pas à établir que les dépenses des ménages ont augmenté après correction de l’inflation.",
+          "watch": "Comparez les chiffres révisés des ventes au détail avec la publication du mois suivant et avec les données sur les dépenses de consommation corrigées de l’inflation.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Ventes du commerce de détail et de la restauration corrigées des variations saisonnières"
+            },
+            {
+              "id": "m2",
+              "label": "Variation mensuelle des ventes du commerce de détail et de la restauration"
+            },
+            {
+              "id": "m3",
+              "label": "Évolution des ventes du commerce de détail et de la restauration en glissement annuel"
             },
             {
               "id": "m4",
-              "label": "Croissance des ventes au détail"
+              "label": "Évolution mensuelle des ventes hors vendeurs d’automobiles et stations-service"
             },
             {
               "id": "m5",
-              "label": "Croissance de la valeur des exportations de marchandises"
+              "label": "Variation mensuelle des ventes des stations-service"
+            },
+            {
+              "id": "m6",
+              "label": "Variation mensuelle des ventes du commerce de détail hors magasin"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "Hunan Valin Wire and Cable envisage de se lancer dans les circuits imprimés flexibles",
-          "summary": "Hunan Valin Wire and Cable a présenté un projet de circuits imprimés flexibles à Yiyang et évoqué le possible rachat en numéraire d’un fabricant de cartes de circuits imprimés.",
-          "impact": "Ces projets pourraient permettre au fabricant de câbles de fournir une plus grande partie d’un système de connexion assemblé, mais ils ne constituent ni des dépenses déjà engagées ni des ventes futures acquises.",
-          "what": "La société cotée fournit des fils et des câbles, notamment des produits de transmission spécialisés destinés au secteur aérospatial et à d’autres fabricants d’équipements. Elle souhaite créer une société locale pour développer et produire des circuits imprimés flexibles. En parallèle, elle cherche à prendre le contrôle d’un fabricant de cartes de circuits imprimés à Shenzhen. Le document publié indique le chiffre d’affaires et le bénéfice net audités de la société visée pour la période présentée. Ces chiffres concernent la société qu’elle envisage de racheter, et non la société cotée ou la future usine.",
-          "why": "Les circuits flexibles peuvent transmettre des signaux dans des espaces où il est difficile d’installer une carte rigide ou des fils séparés. Un fournisseur qui propose à la fois des câbles, des connecteurs et des circuits flexibles pourrait prendre en charge une plus grande partie de la conception pour ses clients. Racheter un fabricant pourrait lui permettre d’acquérir un savoir-faire industriel plus vite qu’en le développant en interne, mais le rachat en numéraire et la construction de l’usine mobiliseraient les mêmes ressources financières. Une entreprise rentable ne génère pas forcément assez de liquidités pour financer son expansion.",
-          "uncertainty": "Lors de la publication, les projets d’accord n’avaient pas été signés et la société chargée du projet n’avait pas encore été créée. La participation à acquérir, le prix d’achat et le montant de l’investissement dans la construction n’étaient pas définitifs. Les chiffres publiés sur la société visée ne permettent pas de déterminer son flux de trésorerie d’exploitation.",
-          "watch": "Surveiller la signature des accords, l’achèvement des démarches applicables aux actifs de l’État, la confirmation de la participation et du prix définitifs, ainsi que la présentation d’un projet d’usine dont le financement est assuré.",
+          "title": "En Chine, l’industrie et les exportations sont plus dynamiques que les ventes au détail",
+          "summary": "Les données mensuelles sur l’activité en Chine montrent une hausse de la production industrielle et des exportations, ainsi qu’une progression modeste des ventes au détail. L’investissement immobilier reste en baisse en cumul depuis le début de l’année.",
+          "impact": "Les chiffres suggèrent un contexte plus favorable aux exportateurs qu’aux entreprises qui dépendent des consommateurs chinois ou de la construction, sans montrer comment chaque entreprise s’en est sortie.",
+          "what": "Le Bureau national des statistiques a annoncé une hausse de la valeur ajoutée industrielle par rapport à la même période de l’année précédente. La fabrication de haute technologie a progressé plus vite que l’ensemble de l’industrie. La valeur des exportations de marchandises a aussi augmenté. Les ventes au détail de biens de consommation ont progressé bien plus modestement en valeur, et l’investissement dans le développement immobilier a reculé en cumul depuis le début de l’année. Le taux de chômage urbain mesuré par enquête est resté stable par rapport au mois précédent.",
+          "why": "Les commandes étrangères peuvent soutenir la production des usines sans stimuler autant les ventes des commerçants sur le marché intérieur. La faiblesse de l’investissement immobilier peut aussi limiter la demande de matériaux et d’équipements de construction, même lorsque les fabricants qui travaillent pour d’autres secteurs sont très actifs. Pour comprendre la situation des ménages, la stabilité du chômage est un repère utile, mais elle ne dit pas si leurs revenus ou leur confiance se sont suffisamment améliorés pour qu’ils dépensent davantage.",
+          "uncertainty": "La valeur ajoutée industrielle est corrigée des variations de prix, tandis que les ventes au détail et les exportations citées ici sont mesurées en valeur, sans cette correction. Le chiffre de l’investissement immobilier couvre la période écoulée depuis le début de l’année : il ne permet pas de savoir si la construction s’est redressée pendant le mois considéré, pris isolément.",
+          "watch": "Les prochaines publications sur le commerce de détail et les ventes de logements aideront à voir si la demande intérieure se renforce. Vérifiez aussi si une nouvelle progression de l’activité industrielle s’accompagne d’une hausse des ventes.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Chiffre d’affaires audité de la société visée sur la période présentée"
+              "label": "Croissance de la valeur ajoutée industrielle en glissement annuel"
             },
             {
               "id": "m2",
-              "label": "Bénéfice net audité de la société visée sur la période présentée"
+              "label": "Croissance de la valeur ajoutée manufacturière de haute technologie en glissement annuel"
+            },
+            {
+              "id": "m3",
+              "label": "Croissance des ventes au détail de biens de consommation en glissement annuel"
+            },
+            {
+              "id": "m4",
+              "label": "Croissance de la valeur des exportations de marchandises en glissement annuel"
+            },
+            {
+              "id": "m5",
+              "label": "Évolution de l’investissement en actifs fixes en cumul depuis le début de l’année"
+            },
+            {
+              "id": "m6",
+              "label": "Évolution de l’investissement dans le développement immobilier en cumul depuis le début de l’année"
+            },
+            {
+              "id": "m7",
+              "label": "Taux de chômage urbain mesuré par enquête"
             }
           ]
         }
       ]
     },
     "es": {
-      "status": "Esta edición recoge novedades de Estados Unidos y China. Consulta la fecha de publicación de cada nota. Los informes empresariales recientes se presentan para explicar el contexto.",
+      "status": "Esta edición recoge novedades de Estados Unidos y China. Consulta la fecha de publicación de cada noticia. Los informes empresariales recientes se presentan como material explicativo de contexto.",
       "marketSummary": {
-        "us": "Los índices que seguimos subieron en sus últimas sesiones verificadas. Los datos de cierre corresponden a las sesiones indicadas y no reflejan la cotización actual.",
-        "cn": "Entre los índices que seguimos hubo movimientos dispares y algunos no registraron cambios. Cada ficha indica a qué sesión ya cerrada corresponden los datos."
+        "us": "Los índices que seguimos subieron en sus últimas sesiones verificadas. Los datos de cierre corresponden a esas sesiones y no reflejan la cotización actual.",
+        "cn": "Los índices que seguimos bajaron en sus últimas sesiones verificadas. Los datos de cierre corresponden a esas sesiones y no reflejan la cotización actual."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Las ventas minoristas de Estados Unidos apenas variaron, pero subieron al excluir las gasolineras",
-          "summary": "El informe preliminar de noviembre mostró pocos cambios en las ventas totales del comercio minorista y los servicios de comidas: la caída en las gasolineras compensó las subidas en otras categorías.",
-          "impact": "La cifra total da una señal menos favorable para los comercios que la cifra sin gasolineras, pero ninguna indica cuánto más compraron realmente los consumidores.",
-          "what": "El informe de la Oficina del Censo muestra que las ventas subieron en términos interanuales, aunque la cifra total apenas cambió respecto de octubre. El desglose mensual importa: al excluir las gasolineras, la variación pasa a ser positiva. Los restaurantes y las tiendas de ropa estuvieron entre las categorías que facturaron más, mientras que las ventas de vehículos y repuestos se mantuvieron estables en la estimación preliminar.",
-          "why": "Las cifras miden ingresos en dólares, no cantidades vendidas. Una gasolinera puede ingresar menos si baja el precio del combustible, aunque los conductores compren la misma cantidad. En otros comercios puede ocurrir lo contrario: facturar más no significa necesariamente vender más productos. Para una tienda que debe decidir cuánto inventario mantener o cuánto personal programar, los datos de su propia categoría importan más que la cifra total.",
-          "uncertainty": "La estimación preliminar no permite afirmar con claridad estadística que las ventas totales hayan subido o bajado y puede revisarse. El informe no abarca la mayoría de los servicios ni distingue entre cambios de precios y cambios en las cantidades vendidas.",
-          "watch": "La estimación revisada de noviembre, el desglose de diciembre y el gasto de los consumidores ajustado por inflación ayudarán a ver si el repunte fuera de las gasolineras se mantuvo durante la temporada festiva.",
+          "title": "El beneficio de Lennar se desploma al debilitarse los pedidos de viviendas",
+          "summary": "Lennar registró menores ingresos y una fuerte caída del beneficio trimestral tras entregar menos viviendas y rebajar el valor contable de sus existencias.",
+          "impact": "Los resultados muestran cómo la dificultad para pagar una vivienda puede presionar las cuentas de una constructora antes de que se generalicen las rebajas en los precios anunciados.",
+          "what": "Lennar construye y vende viviendas, y también ofrece hipotecas y otros servicios financieros. Su informe de cierre del ejercicio fiscal mostró que, frente al mismo periodo del año anterior, bajaron los nuevos pedidos, las entregas y el precio medio de venta de las viviendas entregadas. Se estrecharon los márgenes del negocio de construcción de viviendas, y las rebajas del valor contable de las promociones y las pérdidas en inversiones tecnológicas redujeron el beneficio declarado. El negocio hipotecario también ganó menos porque bajaron el volumen de préstamos y el beneficio por préstamo.",
+          "why": "Quien compra una vivienda se fija en la cuota mensual que puede pagar, no solo en el precio anunciado. Cuando financiar la compra pone el presupuesto bajo presión, la constructora puede ofrecer incentivos, rebajar precios o ralentizar las obras, pero cada medida afecta de manera distinta al beneficio y al efectivo. Una rebaja del valor contable reduce el beneficio sin que haya un desembolso equivalente en ese trimestre. El efectivo que figura en el balance es un dato distinto: no indica cuánto efectivo generó el negocio durante el trimestre.",
+          "uncertainty": "El informe no incluye un estado trimestral de flujos de efectivo de las actividades operativas. La empresa también ofreció previsiones limitadas y dejó claro que la evolución de los márgenes depende de unas condiciones de mercado inciertas.",
+          "watch": "Compara los nuevos pedidos con las entregas en el próximo informe y consulta el estado anual de flujos de efectivo para ver cómo influyó el gasto en existencias y terrenos en la generación de efectivo.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ventas minoristas y de servicios de comidas"
+              "label": "Ingresos trimestrales"
             },
             {
               "id": "m2",
-              "label": "Variación mensual de las ventas totales"
+              "label": "Beneficio neto trimestral atribuible a la empresa"
             },
             {
               "id": "m3",
-              "label": "Variación interanual de las ventas totales"
+              "label": "Nuevos pedidos de viviendas en el trimestre"
             },
             {
               "id": "m4",
-              "label": "Variación mensual de las ventas sin gasolineras"
+              "label": "Crecimiento interanual de los nuevos pedidos de viviendas"
             },
             {
               "id": "m5",
-              "label": "Variación mensual de las ventas en gasolineras"
+              "label": "Viviendas entregadas en el trimestre"
+            },
+            {
+              "id": "m6",
+              "label": "Margen bruto declarado de la venta de viviendas"
+            },
+            {
+              "id": "m7",
+              "label": "Efectivo y equivalentes del negocio de construcción de viviendas al cierre del periodo"
+            },
+            {
+              "id": "m8",
+              "label": "Previsión del margen bruto de la venta de viviendas para el próximo trimestre fiscal"
             }
           ]
         },
         {
           "id": "f2",
-          "title": "Micron y Apple amplían su colaboración en chips de memoria en Virginia",
-          "summary": "Micron y Apple anunciaron acuerdos para desarrollar chips de memoria de bajo consumo para los módems móviles diseñados por Apple y obtenerlos de una planta en Virginia.",
-          "impact": "Los compromisos dan a Micron un motivo más claro para ampliar la planta y permiten a Apple contar en sus planes con un proveedor nacional para un componente especializado.",
-          "what": "Micron fabrica chips de memoria y almacenamiento. Apple diseña dispositivos y el módem que los conecta a las redes móviles. Las empresas planean desarrollar chips de memoria compatibles con ese módem y fabricarlos en la planta de Micron en Manassas. Los compromisos anunciados prevén compras a esa planta. El importe divulgado corresponde al valor de los acuerdos: no son ventas ya registradas, efectivo ya cobrado ni una previsión para un trimestre concreto.",
-          "why": "Instalar o ampliar la capacidad de fabricación de chips cuesta mucho, y puede pasar bastante tiempo entre la preparación de una planta y los primeros envíos de componentes que hayan superado las pruebas. El compromiso de un cliente puede facilitar que se justifique esa inversión. Apple, por su parte, puede colaborar con el proveedor mientras se diseña el componente. Eso podría hacer que su cadena de suministro resista mejor las interrupciones, pero no basta para abaratar los dispositivos ni demuestra que vaya a aliviarse una escasez general de chips de memoria.",
-          "uncertainty": "El comunicado no detalla los volúmenes de compra, los plazos de pago, los márgenes de los productos ni las condiciones de los compromisos. El inicio de la producción es una fecha prevista, no confirmada. Las empresas tampoco indicaron si el calendario depende de terminar la ampliación o de validar los nuevos chips.",
-          "watch": "Los próximos hitos son las novedades sobre la ampliación de la planta y las etapas de validación que se hagan públicas. Después, los envíos comerciales o los comunicados podrán aclarar cuándo empiezan los acuerdos a reflejarse en los resultados.",
+          "title": "GD Power aprueba la compra en efectivo de proyectos energéticos de su grupo matriz",
+          "summary": "GD Power comunicó que su consejo aprobó la compra de participaciones de control en proyectos eléctricos del grupo de su accionista de control.",
+          "impact": "La operación ampliaría la cartera de proyectos de la eléctrica cotizada, pero la mayoría de los activos aún no generaba electricidad en la fecha de la valoración.",
+          "what": "GD Power genera electricidad y es la empresa cotizada a través de la cual su matriz agrupa parte de sus activos de generación. Las compras propuestas, que se pagarían en efectivo, abarcan proyectos hidroeléctricos, centrales de bombeo y proyectos térmicos, además de una sociedad de cartera energética con algunos activos solares ya en funcionamiento. Xulong Hydropower es la partida de mayor importe en el desglose del precio de compra. Sus cuentas auditadas muestran ingresos escasos y una pérdida neta en el periodo cubierto por la valoración.",
+          "why": "El precio de compra solo cubre parte del compromiso financiero. Una empresa puede pagar por un proyecto mucho antes de terminar las obras o de obtener ingresos por la venta de electricidad. Las centrales de bombeo pueden ayudar a la red a cubrir la demanda al suministrar la energía almacenada cuando hace falta, pero esa ventaja depende de que el proyecto entre en servicio. Como el vendedor controla al comprador, la valoración y las condiciones de pago son especialmente importantes para los accionistas ajenos al grupo.",
+          "uncertainty": "El comunicado indicaba que aún no se habían firmado todos los acuerdos de traspaso. El importe anunciado no demuestra que se haya realizado el pago, y la valoración no determina la rentabilidad futura de los proyectos ni cuánto costará terminar las obras.",
+          "watch": "Comprueba si se firman los acuerdos de traspaso y se confirman el pago y el cierre de la operación. Después, consulta las novedades sobre el gasto, la financiación y la puesta en servicio de los proyectos.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Importe aproximado de los compromisos financieros directos anunciados"
+              "label": "Importe anunciado en efectivo por las compras propuestas"
+            },
+            {
+              "id": "m2",
+              "label": "Importe propuesto por la participación en Xulong Hydropower"
+            },
+            {
+              "id": "m3",
+              "label": "Ingresos de Xulong Hydropower hasta el mes de la valoración"
+            },
+            {
+              "id": "m4",
+              "label": "Resultado neto de Xulong Hydropower hasta el mes de la valoración"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Resultados de Worthington: subió el beneficio, pero cayó el flujo de caja operativo",
-          "summary": "Worthington Enterprises registró más ventas y un mayor beneficio neto en su trimestre fiscal, pero un menor flujo de caja operativo en términos interanuales.",
-          "impact": "La diferencia importa porque el beneficio contable puede subir sin que el negocio genere más efectivo para comprar inventario o equipos, o para atender la deuda.",
-          "what": "Worthington fabrica productos para edificios comerciales y residenciales, incluidos los que se usan en calefacción, refrigeración y construcción. También vende artículos especializados, como cilindros portátiles de combustible y herramientas. En su informe de resultados de diciembre, atribuyó el aumento de las ventas tanto a los negocios adquiridos como al crecimiento de las operaciones que ya tenía. Las empresas participadas no consolidadas también aportaron más al beneficio contable. Son empresas en las que Worthington tiene una participación, pero cuyas ventas y costes no incorpora íntegramente a sus propias cuentas.",
-          "why": "Un fabricante puede registrar una venta antes de que el cliente pague, aunque ya haya pagado a sus proveedores para fabricar el producto. Del mismo modo, contabilizar la parte que le corresponde del beneficio de una empresa participada no equivale a recibir efectivo de ella. Por eso, el estado de resultados y la conciliación del flujo de caja responden a preguntas distintas. Para proveedores y prestamistas, el flujo de caja ayuda a ver cuánto efectivo generaron realmente las operaciones mientras crecía el negocio.",
-          "uncertainty": "El informe confirma que el negocio generó menos efectivo, pero no identifica todas las causas de la caída para ese trimestre por separado. Tampoco permite saber qué parte de la diferencia se mantendrá.",
-          "watch": "En el próximo informe trimestral, los datos clave para comparar son las ventas sin contar las adquisiciones, el flujo de caja operativo, el inventario, las cuentas por cobrar y los pagos en efectivo de las empresas participadas.",
+          "title": "El consejo de un grupo de ingeniería aprueba la escisión de Trinzic",
+          "summary": "El consejo aprobó separar el negocio de servicios al sector público para crear Trinzic y anunció un reparto de acciones entre los accionistas que cumplan los requisitos.",
+          "impact": "La escisión separaría los negocios para los accionistas y dejaría a la nueva empresa con una deuda que se usaría en parte para pagar a su antigua matriz.",
+          "what": "La matriz presta servicios de ingeniería y tecnología en sectores como la energía y la infraestructura industrial. Trinzic, el negocio que se separa, presta servicios en ámbitos como la logística y los programas espaciales, y depende en gran medida de contratos con el Gobierno de Estados Unidos. La aprobación del consejo fue un paso más hacia la escisión, pero no supuso su cierre. El documento informativo incluye datos históricos de ingresos, beneficio de las operaciones continuadas y flujo de efectivo operativo del negocio que se separa.",
+          "why": "En una escisión, los accionistas que cumplen los requisitos suelen recibir acciones de una empresa independiente, en lugar de que el negocio se venda a un comprador externo. La financiación es independiente del reparto de acciones: parte del dinero obtenido con la deuda se destinaría a pagar a la matriz. Ese pago no es efectivo generado por las ventas a clientes. Tras la separación, la nueva empresa tendría que destinar el efectivo que genere con sus contratos tanto a pagar los intereses y devolver el capital de la deuda como a cubrir sus necesidades de inversión.",
+          "uncertainty": "El reparto sigue sujeto a condiciones. Las cuentas históricas incluyen costes asignados por servicios que antes prestaba la matriz, por lo que no determinan cuánto costará operar de forma independiente.",
+          "watch": "Comprueba si se confirman el reparto y la financiación mediante deuda. Después, compara el estado de flujos de efectivo y los gastos por intereses de Trinzic como empresa independiente con las cifras históricas del negocio antes de la escisión.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ventas netas trimestrales"
+              "label": "Proporción de las acciones de Trinzic incluida en el reparto anunciado"
             },
             {
               "id": "m2",
-              "label": "Variación interanual de las ventas netas"
+              "label": "Ingresos de Trinzic en lo que va del ejercicio fiscal"
             },
             {
               "id": "m3",
-              "label": "Beneficio neto trimestral según las normas contables estadounidenses (GAAP)"
+              "label": "Beneficio neto de las operaciones continuadas de Trinzic en lo que va del ejercicio fiscal"
             },
             {
               "id": "m4",
-              "label": "Flujo de caja operativo trimestral"
-            },
-            {
-              "id": "m5",
-              "label": "Flujo de caja operativo del trimestre comparable anterior"
-            },
-            {
-              "id": "m6",
-              "label": "Participación en los beneficios de empresas no consolidadas"
+              "label": "Flujo de efectivo operativo de las operaciones continuadas de Trinzic en lo que va del ejercicio fiscal"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "La industria china creció más que las ventas minoristas",
-          "summary": "Los datos de actividad de China de noviembre mostraron un fuerte crecimiento de la fabricación de alta tecnología y de las exportaciones, junto con un aumento moderado de las ventas minoristas.",
-          "impact": "Una mayor actividad industrial puede beneficiar a los proveedores aunque los comercios y otros negocios que dependen del consumidor chino noten menos mejoría.",
-          "what": "La Oficina Nacional de Estadística informó de un aumento del valor añadido industrial, que mide cuánto valor incorporan los productores a los bienes y materiales que utilizan. La fabricación de alta tecnología creció más rápido que el indicador industrial general, que abarca empresas a partir de cierto tamaño. El informe también mostró un aumento del valor de las exportaciones de bienes y un avance moderado de las ventas minoristas en el país, que incluyen tanto las compras de bienes como el gasto en restaurantes.",
-          "why": "Una fábrica puede aumentar su producción para responder a pedidos de compradores extranjeros o de otras empresas sin que aumenten las compras de los consumidores locales. Un comercio depende de que los clientes gasten en sus tiendas o por internet y puede atravesar dificultades aunque las fábricas tengan mucho trabajo. Para los hogares, los buenos datos de ciertas industrias no se traducen automáticamente en mejores perspectivas de empleo o de ingresos para el conjunto de la economía.",
-          "uncertainty": "El crecimiento industrial se ajusta por los cambios de precios, pero las ventas minoristas y el valor de las exportaciones no. Además, las ventas minoristas dejan fuera muchos servicios, así que estas cifras no comparan directamente el volumen de producción industrial con el consumo total de los hogares.",
-          "watch": "El próximo informe de actividad permitirá ver si el aumento de las ventas minoristas se extiende a más categorías y compararlo con la producción industrial, el valor de las exportaciones y los indicadores de empleo urbano.",
+          "title": "Sinochem International registra las acciones emitidas para comprar una empresa de materiales",
+          "summary": "Sinochem International confirmó que registró las acciones con las que pagó la compra de Nantong Xingchen a una empresa vinculada.",
+          "impact": "Pagar con acciones evita un desembolso en efectivo por la compra, pero reduce el porcentaje de participación de los accionistas que no recibieron acciones nuevas.",
+          "what": "Sinochem International fabrica y comercializa materiales químicos. La empresa adquirida desarrolla y fabrica plásticos de ingeniería y resinas epoxi, lo que amplía la gama de materiales que el grupo cotizado puede vender a clientes industriales. El comunicado confirma que se traspasó la participación en la empresa adquirida y que las acciones entregadas como pago quedaron registradas a nombre de la empresa vinculada que las recibió. El control último de la empresa no cambió. El registro no permite negociar de inmediato esas acciones, que siguen sujetas a restricciones.",
+          "why": "La operación intercambia una participación en la empresa cotizada por un negocio en marcha. El comprador no captó efectivo nuevo de los inversores con la emisión, y el valor registrado de la operación no equivale a ventas ni a flujo de efectivo operativo. Los accionistas existentes pasan a repartirse los beneficios futuros entre más acciones. Para los clientes industriales, una gama más amplia podría simplificar el abastecimiento, pero eso depende de cómo se integren la producción y las ventas de las empresas.",
+          "uncertainty": "El traspaso ya completado no determina cuánto ganará el negocio combinado ni cuánto efectivo cobrará. El comunicado también señala que queda pendiente determinar y asignar el beneficio o la pérdida de la empresa adquirida durante el periodo de transición.",
+          "watch": "Consulta los próximos informes para ver cómo se incorpora la empresa adquirida a las cuentas consolidadas, cómo se liquida el resultado del periodo de transición y si el negocio adquirido aporta beneficios y efectivo.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Crecimiento del valor añadido industrial"
+              "label": "Importe de la compra pagado en acciones"
             },
             {
               "id": "m2",
-              "label": "Crecimiento del valor añadido de la fabricación de alta tecnología"
+              "label": "Acciones ordinarias con restricciones inscritas en el registro"
             },
             {
               "id": "m3",
-              "label": "Ventas minoristas totales de bienes de consumo, incluidos los servicios de comidas"
+              "label": "Participación directa del vendedor tras el registro"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "Las ventas minoristas de Estados Unidos apenas cambian en conjunto",
+          "summary": "La estimación preliminar de la Oficina del Censo mostró que las ventas del comercio minorista y los servicios de comidas apenas variaron respecto al mes anterior, aunque subieron al excluir a los vendedores de automóviles y las gasolineras.",
+          "impact": "El dato general apunta a un menor impulso del gasto, pero las ventas fuera de esas categorías ofrecen a los comerciantes un panorama menos uniforme de la demanda durante la temporada festiva.",
+          "what": "El informe mensual de la Oficina del Censo mide cuánto ingresan los comercios minoristas y los negocios de servicios de comidas. Corrige los efectos estacionales habituales y las diferencias en los días de compra, pero no los cambios de precios. Los ingresos de las gasolineras bajaron, mientras que subieron los del comercio sin tienda física, una categoría que incluye a los vendedores por internet. Según la estimación preliminar, las ventas totales también superaron las del mismo mes del año anterior.",
+          "why": "Un hogar puede gastar menos en la gasolinera y más en otros sitios sin que apenas cambie el total de ventas. La encuesta no permite saber si el gasto en las gasolineras bajó porque los conductores compraron menos combustible o porque pagaron menos por él. Del mismo modo, un aumento de las ventas en una categoría puede deberse a precios más altos, a que se vendieron más artículos o a que cambió el tipo de productos vendidos. Para decidir cuánto inventario mantener o qué descuentos ofrecer, los negocios necesitan saber cuál de esas explicaciones encaja con sus propias ventas.",
+          "uncertainty": "La variación mensual estimada del total no se distingue estadísticamente de una ausencia de cambio y puede revisarse. El informe no abarca la mayoría de los servicios y, por sí solo, no permite saber si aumentó el gasto de los hogares una vez descontada la inflación.",
+          "watch": "Compara las cifras revisadas de ventas minoristas con el informe del mes siguiente y con los datos de gasto de los consumidores ajustados por inflación.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Ventas del comercio minorista y los servicios de comidas ajustadas por estacionalidad"
+            },
+            {
+              "id": "m2",
+              "label": "Variación mensual de las ventas del comercio minorista y los servicios de comidas"
+            },
+            {
+              "id": "m3",
+              "label": "Crecimiento interanual de las ventas del comercio minorista y los servicios de comidas"
             },
             {
               "id": "m4",
-              "label": "Crecimiento de las ventas minoristas"
+              "label": "Crecimiento mensual de las ventas excluidos los vendedores de automóviles y las gasolineras"
             },
             {
               "id": "m5",
-              "label": "Crecimiento del valor de las exportaciones de bienes"
+              "label": "Variación mensual de las ventas de las gasolineras"
+            },
+            {
+              "id": "m6",
+              "label": "Variación mensual de las ventas del comercio minorista sin tienda física"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "Hunan Valin Wire and Cable estudia entrar en el negocio de los circuitos flexibles",
-          "summary": "Hunan Valin Wire and Cable anunció planes para un proyecto de circuitos flexibles en Yiyang y una posible compra en efectivo de un fabricante de placas de circuito.",
-          "impact": "Las propuestas podrían permitir al fabricante de cables vender más componentes de un sistema de conexión ensamblado, pero todavía no representan compromisos de gasto ni aseguran ventas futuras.",
-          "what": "La empresa cotizada suministra alambres y cables, incluidos productos especializados de transmisión para fabricantes de equipos aeroespaciales y de otros sectores. Quiere crear una sociedad local para desarrollar y fabricar circuitos impresos flexibles. Por separado, busca tomar el control de un fabricante de placas de circuito de Shenzhen. El comunicado incluye los ingresos y el beneficio neto auditados de la empresa que estudia comprar hasta septiembre. Esas cifras corresponden a esa empresa, no a la compañía cotizada ni a la planta propuesta.",
-          "why": "Los circuitos flexibles pueden transmitir señales por espacios estrechos donde cuesta instalar una placa rígida o cables separados. Un proveedor que venda cables, conectores y circuitos flexibles en conjunto podría encargarse de una mayor parte del trabajo de diseño de sus clientes. Comprar un fabricante podría aportar experiencia de producción más rápido que desarrollarla por completo dentro de la empresa, pero la compra en efectivo y el proyecto de la planta competirían por los mismos fondos. Que la empresa que se estudia comprar sea rentable no significa que genere suficiente efectivo para financiar la expansión.",
-          "uncertainty": "Cuando se publicó el comunicado, los acuerdos propuestos aún no se habían firmado y la sociedad del proyecto no se había constituido. La participación que se compraría, el precio de compra y la inversión en la construcción aún no eran definitivos. Las cifras publicadas sobre la empresa que se estudia comprar no permiten determinar su flujo de caja operativo.",
-          "watch": "Queda por ver si se firman los acuerdos, si se completan los trámites aplicables a los activos estatales, qué participación y precio se acuerdan y si el plan de la planta obtiene financiación.",
+          "title": "La industria y las exportaciones de China muestran más fuerza que las ventas minoristas",
+          "summary": "El informe mensual de actividad de China mostró un aumento de la producción industrial y las exportaciones, un crecimiento moderado de las ventas minoristas y una caída persistente de la inversión inmobiliaria acumulada en el año.",
+          "impact": "Las cifras apuntan a un entorno más favorable para los exportadores que para los negocios que dependen de los consumidores del país o de la construcción, pero no muestran cómo le fue a cada empresa.",
+          "what": "La Oficina Nacional de Estadística informó de que el valor añadido industrial subió frente al mismo periodo del año anterior y de que la fabricación de alta tecnología creció más rápido que la industria en conjunto. También aumentó el valor de las exportaciones de mercancías. Las ventas minoristas de bienes de consumo crecieron mucho menos en términos nominales, es decir, sin ajustar por los cambios de precios. La inversión en desarrollo inmobiliario bajó en el acumulado del año. La tasa de desempleo urbano medida por encuesta no varió respecto al mes anterior.",
+          "why": "Los pedidos del exterior pueden sostener la producción de las fábricas sin dar un impulso comparable a las ventas de los comercios que atienden al mercado nacional. La debilidad de la inversión inmobiliaria también puede limitar la demanda de materiales y equipos de construcción, aunque las fábricas que abastecen a otros sectores tengan mucho trabajo. Para los hogares, una tasa de desempleo estable aporta contexto, pero no indica si los ingresos o la confianza mejoraron lo suficiente para impulsar el gasto.",
+          "uncertainty": "El valor añadido industrial se ajusta por los cambios de precios, mientras que las cifras de ventas minoristas y exportaciones citadas aquí se expresan a precios corrientes. El dato inmobiliario abarca lo que va del año y no permite saber si la construcción mejoró en el mes del informe por separado.",
+          "watch": "Consulta los próximos informes de ventas minoristas y de viviendas para ver si se fortalece la demanda interna, y comprueba si el crecimiento industrial continúa y va acompañado de un aumento de las ventas.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Ingresos auditados hasta septiembre de la empresa que se estudia adquirir"
+              "label": "Crecimiento interanual del valor añadido industrial"
             },
             {
               "id": "m2",
-              "label": "Beneficio neto auditado hasta septiembre de la empresa que se estudia adquirir"
+              "label": "Crecimiento interanual del valor añadido de la industria de alta tecnología"
+            },
+            {
+              "id": "m3",
+              "label": "Crecimiento interanual de las ventas minoristas de bienes de consumo"
+            },
+            {
+              "id": "m4",
+              "label": "Crecimiento interanual del valor de las exportaciones de mercancías"
+            },
+            {
+              "id": "m5",
+              "label": "Crecimiento de la inversión en activos fijos en el acumulado del año"
+            },
+            {
+              "id": "m6",
+              "label": "Crecimiento de la inversión en desarrollo inmobiliario en el acumulado del año"
+            },
+            {
+              "id": "m7",
+              "label": "Tasa de desempleo urbano medida por encuesta"
             }
           ]
         }
       ]
     },
     "ja": {
-      "status": "米国と中国の動きを取り上げます。記事ごとの公表日をご確認ください。最近の企業発表は、背景を理解するための解説として掲載しています。",
+      "status": "今回は米国と中国の動きを取り上げます。各記事の公表日をご確認ください。最近の企業発表は、背景を理解するための解説として紹介しています。",
       "marketSummary": {
-        "us": "対象の株価指数はいずれも、確認できた直近の取引日に上昇しました。日付付きの終値は、その日の取引結果であり、現在の値動きではありません。",
-        "cn": "対象の株価指数の値動きはまちまちで、横ばいの指数もありました。各カードには、取引が終了したどの日の結果かを示しています。"
+        "us": "対象の株価指数はいずれも、直近で確認できた取引日に上昇しました。掲載の終値は、記載された取引日のもので、現在の値動きを示すものではありません。",
+        "cn": "対象の株価指数はいずれも、直近で確認できた取引日に下落しました。掲載の終値は、記載された取引日のもので、現在の値動きを示すものではありません。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "米小売売上高はほぼ横ばい、ガソリンスタンドを除くと増加",
-          "summary": "速報では、ガソリンスタンドの売上減少が他の業種の伸びを打ち消し、小売・飲食サービスの売上高全体はほとんど変わらなかった。",
-          "impact": "全体の数字は、ガソリンスタンドを除いた数字ほど小売の勢いを示していない。ただし、どちらの数字からも、買い物客が実際に買った量がどれだけ変わったかは分からない。",
-          "what": "米国勢調査局の発表によると、売上高全体は前月からほとんど変わらなかったものの、前年同月を上回った。業種別の内訳を見ると、ガソリンスタンドを除いた売上高は前月比で増加した。飲食店や衣料品店などで売上高が増えたが、自動車・部品販売店は速報値で横ばいだった。",
-          "why": "この統計が示すのはドル建ての売上高であり、売れた商品の数量ではない。ガソリンスタンドでは、給油量が変わらなくても店頭価格が下がれば売上高は減りうる。他の小売店でも同様に、売上高が増えたからといって、売れた商品の数量まで増えたとは限らない。在庫の量や勤務シフトを決める店にとっては、小売全体の数字よりも、自店が属する業種の動きの方が参考になる。",
-          "uncertainty": "速報値では、売上高全体が増えたとも減ったとも統計的には明確に言えず、今後改定される可能性もある。サービスの大半は集計対象に含まれず、売上高の変化を価格と販売量の変化に分けることもできない。",
-          "watch": "対象月の改定値、翌月の業種別内訳、物価変動の影響を除いた個人消費支出を確認し、ガソリンスタンドを除いた売上高の伸びが年末商戦を通じて続いたかを見る。",
+          "title": "レナー、住宅受注が弱まり利益が大幅減",
+          "summary": "レナーは、住宅の引き渡しが減り、棚卸資産の評価損を計上したことで、四半期の売上高が減少し、利益も大幅に落ち込んだと発表しました。",
+          "impact": "住宅が買いにくくなると、売り出し価格の引き下げが広がる前から、住宅会社の利益が圧迫されることを示す決算です。",
+          "what": "レナーは住宅を建てて販売し、住宅ローンなどの金融サービスも提供しています。年度末の決算発表では、前年同期に比べて新規受注が弱まり、引き渡し戸数が減り、引き渡した住宅の平均販売価格も下がりました。住宅建設事業の利益率が低下したうえ、住宅開発案件の評価損やテクノロジー分野への投資損失も、発表された利益を押し下げました。住宅ローン事業でも、融資の取扱いが減り、融資あたりの利益が下がったため、利益が減少しました。",
+          "why": "買い手が住宅を選ぶときに見るのは、売り出し価格だけでなく、毎月の返済額です。ローン返済が家計の負担になると、住宅会社は購入特典を付けたり、価格を下げたり、建設のペースを落としたりできますが、利益と現金への影響は対応によって異なります。評価損を計上すると会計上の利益は減りますが、その四半期に同額の現金が出ていくわけではありません。貸借対照表の現金残高は別の指標で、その四半期に事業でどれだけ現金を生み出したかは分かりません。",
+          "uncertainty": "今回の発表には、四半期の営業キャッシュフローの内訳は含まれていません。会社が示した業績見通しは限られており、利益率の見通しは先行きが不透明な市場環境に左右されると説明しています。",
+          "watch": "次回の発表では、新規受注と引き渡しの動きが注目です。通期のキャッシュフロー計算書では、在庫や土地への支出が、事業で生み出す現金にどう影響したかを確認できます。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "小売・飲食サービス売上高"
+              "label": "四半期売上高"
             },
             {
               "id": "m2",
-              "label": "売上高全体の前月比"
+              "label": "レナーに帰属する四半期純利益"
             },
             {
               "id": "m3",
-              "label": "売上高全体の前年同月比"
+              "label": "四半期の新築住宅受注戸数"
             },
             {
               "id": "m4",
-              "label": "ガソリンスタンドを除く売上高の前月比"
+              "label": "新築住宅受注戸数の前年同期比"
             },
             {
               "id": "m5",
-              "label": "ガソリンスタンド売上高の前月比"
+              "label": "四半期の住宅引き渡し戸数"
+            },
+            {
+              "id": "m6",
+              "label": "住宅販売の粗利益率（公表値）"
+            },
+            {
+              "id": "m7",
+              "label": "期末の住宅建設事業の現金及び現金同等物"
+            },
+            {
+              "id": "m8",
+              "label": "翌四半期の住宅販売粗利益率の会社見通し"
             }
           ]
         },
         {
           "id": "f2",
-          "title": "マイクロンとアップル、バージニア州でメモリー分野の提携を拡大",
-          "summary": "マイクロンとアップルは、アップルが設計した携帯通信向けモデムに使う低消費電力メモリーを開発し、バージニア州の工場から調達する契約を発表した。",
-          "impact": "契約上の約束によって、マイクロンには工場を拡張する根拠ができ、アップルには専用部品を米国内で調達するめどが立つ。",
-          "what": "マイクロンはメモリーやデータ保存用の半導体を製造し、アップルは端末と、それを携帯通信網につなぐモデムを設計している。マイクロンとアップルは、そのモデムに対応するメモリーを開発し、マナサスにあるマイクロンの工場で生産する計画だ。発表された契約には、同工場からの購入が盛り込まれている。公表額は契約で約束された金額であり、すでに計上された売上高でも、受け取り済みの現金でも、特定の四半期の業績予想でもない。",
-          "why": "半導体の生産設備を新設・拡張するには費用がかかり、工場の準備から認定を受けた部品の出荷までには時間がかかることがある。顧客から購入の約束があれば、設備投資に踏み切る根拠になる。アップルも部品の設計段階から供給元と協力できる。それによって調達が途切れにくくなる可能性はあるが、それだけで端末が安くなったり、メモリー不足が市場全体で和らいだりするとは言えない。",
-          "uncertainty": "発表では、購入数量、支払い時期、製品の利益率、契約上の約束に付く条件の詳細は示されていない。生産開始時期は見通しであり、確定していない。工場の拡張完了や新しい半導体の認定が、生産開始の前提になるかどうかも明らかにされていない。",
-          "watch": "工場拡張の進み具合や、部品の認定に向けた進展が公表されるかに注目する。その先は、商用出荷が始まるか、契約がいつから業績に寄与するかが開示されるかを確認する。",
+          "title": "国電電力、親会社グループの発電事業を現金で取得する計画を承認",
+          "summary": "国電電力は、支配株主のグループから発電事業の支配権を握る持分を取得する計画を、取締役会が承認したと発表しました。",
+          "impact": "取引が実現すれば、上場企業である国電電力が手がける発電案件は増えます。ただし、評価時点では、対象資産の大半がまだ発電を始めていませんでした。",
+          "what": "国電電力は発電事業を営み、親会社が持つ発電資産の一部を集約する上場企業でもあります。現金での取得対象には、水力、揚水、火力の発電事業に加え、稼働中の太陽光発電設備も保有するエネルギー持株会社が含まれます。取得価格の一覧では、旭龍水力発電の持分取得額が最も大きくなっています。監査済みの財務諸表によると、評価対象期間の旭龍水力発電の売上高はわずかで、純損失を計上しました。",
+          "why": "取得代金は、必要な資金のすべてではありません。工事が終わり、電力販売で収入を得るようになるよりも、かなり前に取得代金を支払う場合があります。揚水発電は、必要なときに蓄えたエネルギーを使って発電し、電力需要に対応する助けになりますが、それには設備が稼働する必要があります。売り手が買い手を支配しているため、グループ外の株主にとっては、資産の評価や支払い条件が特に重要です。",
+          "uncertainty": "開示によると、譲渡契約には未締結のものが残っています。公表された対価は支払いが済んだことを示すものではなく、資産評価からも将来の事業収益や残りの建設費は確定できません。",
+          "watch": "まず注目されるのは、譲渡契約の締結、代金の支払い、取引完了の確認です。その後は、事業への支出、資金調達、稼働開始に関する発表が焦点になります。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "公表された直接的な資金コミットメント額（概算）"
+              "label": "取得予定案件の現金対価（公表額）"
+            },
+            {
+              "id": "m2",
+              "label": "旭龍水力発電の持分取得予定額"
+            },
+            {
+              "id": "m3",
+              "label": "評価月までの旭龍水力発電の売上高"
+            },
+            {
+              "id": "m4",
+              "label": "評価月までの旭龍水力発電の純利益"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "ウォーシントンの決算解説：増益でも営業キャッシュフローは減少",
-          "summary": "ウォーシントン・エンタープライゼズの四半期決算では、前年同期より売上高と純利益が増えたが、営業キャッシュフローは減少した。",
-          "impact": "会計上の利益が増えても、在庫や設備への支出、借入金の返済などに使える現金が増えるとは限らない。",
-          "what": "ウォーシントンは、商業施設や住宅の冷暖房や建設に使う製品を製造し、携帯用燃料ボンベや工具などの製品も販売している。決算発表によると、買収した事業に加え、既存事業の伸びも増収に寄与した。非連結の関連会社からの利益の寄与も増えた。こうした関連会社は、ウォーシントンが出資しているものの、その売上高や費用の全額を自社のものとして計上していない会社を指す。",
-          "why": "メーカーは、代金を受け取る前に売上を計上することがあり、製品を作るために仕入れ先への支払いを先に済ませていることもある。同じように、関連会社の利益のうち持分に応じた額を計上しても、その額の現金を受け取ったことにはならない。だからこそ、損益計算書と、利益から営業キャッシュフローへの調整明細では、分かることが異なる。仕入れ先や融資元にとって、営業キャッシュフローは、事業が拡大するなかで本業が実際にどれだけ現金を生み出したかを知る手がかりになる。",
-          "uncertainty": "発表から、四半期の営業キャッシュフローが減少したことは分かる。ただし、その四半期だけを取り出して、減少の要因をすべて特定できるわけではない。利益と営業キャッシュフローの開きが今後どの程度残るかも分からない。",
-          "watch": "次の四半期決算では、買収の影響を除いた売上高、営業キャッシュフロー、棚卸資産、売掛金、関連会社から受け取った現金配当などを比較する。",
+          "title": "エンジニアリンググループの取締役会、Trinzicの分離・独立を承認",
+          "summary": "取締役会は、政府向けサービス事業をTrinzicとして切り離し、対象となる株主にその株式を分配することを決議しました。",
+          "impact": "分離が実現すれば、株主はそれぞれの事業の株式を持つことになります。新会社には負債が残り、借り入れで調達する資金の一部は、分離前の親会社への支払いに充てられる予定です。",
+          "what": "親会社は、エネルギーや産業インフラなどの分野でエンジニアリングと技術サービスを提供しています。切り離されるTrinzicは、物流や宇宙計画などの分野でサービスを提供し、米国政府との契約に大きく依存しています。取締役会の承認で分離の手続きは進みましたが、取引が完了したわけではありません。開示資料には、切り出す事業の過去の売上高、継続事業の利益、営業キャッシュフローが記載されています。",
+          "why": "スピンオフでは通常、事業を外部の買い手に売るのではなく、独立する会社の株式を対象株主に分配します。資金調達は株式の分配とは別で、借入金の一部は親会社への支払いに使われる予定です。この支払いの原資は、顧客との取引で稼いだ現金ではありません。分離後、新会社は契約で得た現金を、利払いや元本の返済と、事業に必要な投資に振り分けることになります。",
+          "uncertainty": "株式の分配には、なお条件が付いています。過去の財務諸表には、親会社が提供していたサービスの費用を割り当てた金額が含まれているため、独立後にどれだけの運営費がかかるかは分かりません。",
+          "watch": "株式の分配と借り入れによる資金調達が実施されたかが、まず焦点になります。その後は、独立後のキャッシュフロー計算書と支払利息を、切り出した事業の過去の数値と比較できます。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "四半期純売上高"
+              "label": "分離する会社の株式のうち分配が決議された割合"
             },
             {
               "id": "m2",
-              "label": "純売上高の前年同期比"
+              "label": "Trinzicの会計年度累計売上高"
             },
             {
               "id": "m3",
-              "label": "四半期純利益（米国会計基準）"
+              "label": "Trinzicの会計年度累計の継続事業からの純利益"
             },
             {
               "id": "m4",
-              "label": "四半期営業キャッシュフロー"
-            },
-            {
-              "id": "m5",
-              "label": "前年同期の営業キャッシュフロー"
-            },
-            {
-              "id": "m6",
-              "label": "非連結関連会社の利益の持分相当額"
+              "label": "Trinzicの会計年度累計の継続事業からの営業キャッシュフロー"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "中国、工業の伸びが小売売上高の伸びを上回る",
-          "summary": "中国の経済活動に関する発表では、ハイテク製造業と輸出が大きく伸びたが、小売売上高の伸びは小幅にとどまった。",
-          "impact": "国内の消費者に頼る小売店などで改善が限られていても、工場の生産活動が活発になれば、取引先の事業を支えることがある。",
-          "what": "中国国家統計局は、工業付加価値が伸びたと発表した。工業付加価値とは、企業が原材料などを使って生産する過程で新たに生み出した価値を示す指標だ。ハイテク製造業の付加価値の伸びは、所定の規模以上の企業を対象とする工業全体の指標を上回った。同じ発表では、財の輸出額が増え、全国の小売売上高も小幅に伸びた。小売売上高には、商品の購入だけでなく、外食への支出も含まれる。",
-          "why": "工場は、地元の買い物客の支出が増えなくても、海外の買い手や取引先企業からの需要に応じて生産を増やせる。これに対し、小売店は店頭やネットでの消費者の支出に頼るため、工場が忙しくても苦戦することがある。家計にとっても、特定の業種の数字が好調だからといって、経済全体で雇用や所得の見通しが良くなるとは限らない。",
-          "uncertainty": "工業付加価値の伸びは価格変動の影響を除いているが、小売売上高と輸出額は価格変動の影響を含む。小売売上高には多くのサービスも含まれないため、これらの数字から工場の生産量と家計消費全体を直接比べることはできない。",
-          "watch": "次の経済活動の発表では、小売売上高の伸びが幅広い分野に広がるかを確認し、工業生産、輸出額、都市部の雇用指標の動きと比べる。",
+          "title": "中化国際、素材メーカーの買収対価となる株式の登録を完了",
+          "summary": "中化国際は、関係会社から南通星辰を買収する対価として交付した株式の登録が完了したと発表しました。",
+          "impact": "株式で支払うことで買収代金の現金支払いは発生しませんが、新株を受け取らなかった既存株主の持株比率は下がります。",
+          "what": "中化国際は化学素材を製造・販売しています。買収した南通星辰は、エンジニアリングプラスチックやエポキシ樹脂を開発・製造しており、上場企業である中化国際のグループは、産業向けの素材の品ぞろえを広げられます。開示資料によると、買収対象の持分は移転し、対価となる譲渡制限付き株式は売り手である関係会社の名義で登録されました。最終的な支配者は変わっていません。登録が済んでも、譲渡制限付き株式をすぐに売買できるわけではありません。",
+          "why": "この取引では、上場会社の株式と、実際に事業を営む会社を交換しています。買い手は株式の発行を通じて投資家から新たな現金を調達したわけではなく、計上された取引金額も売上高や営業キャッシュフローではありません。今後の利益は、これまでより多くの株式に分かれることになります。産業向けの顧客にとっては、品ぞろえが広がって調達しやすくなる可能性がありますが、生産や販売をうまく統合できるかにかかっています。",
+          "uncertainty": "持分の移転が完了しても、統合後の事業がどれだけの利益を上げ、どれだけ現金を回収できるかは分かりません。また開示資料によると、移行期間中に買収先で生じた損益の金額と、その帰属先を決める手続きが残っています。",
+          "watch": "今後の報告では、買収先を連結決算にどう反映するか、移行期間中の損益をどう精算するか、買収した事業が利益や現金の創出に貢献しているかが焦点になります。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "工業付加価値の伸び率"
+              "label": "株式で支払った買収対価"
             },
             {
               "id": "m2",
-              "label": "ハイテク製造業の付加価値の伸び率"
+              "label": "登録された譲渡制限付き普通株式数"
             },
             {
               "id": "m3",
-              "label": "社会消費品小売総額（外食を含む）"
+              "label": "登録後の売り手の直接保有比率"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "米小売・飲食サービス売上高、全体では横ばい",
+          "summary": "米国勢調査局の速報では、小売・飲食サービスの売上高は前月からほぼ変わりませんでしたが、自動車販売店とガソリンスタンドを除く売上高は増えました。",
+          "impact": "全体では消費の勢いが鈍ったことがうかがえますが、自動車販売店とガソリンスタンドを除くと、小売業にとって年末商戦の需要が一様に弱いとはいえません。",
+          "what": "米国勢調査局の対象月の報告は、小売店や飲食サービス事業者の売上高を集計しています。通常の季節変動や買い物日数の違いは調整していますが、物価の変動は調整していません。ガソリンスタンドの売上高は減った一方、ネット通販などを含む無店舗小売業の売上高は増えました。速報値では、全体の売上高は前年同月を上回りました。",
+          "why": "家計がガソリンに使うお金を減らし、ほかの支出を増やせば、全体の売上高はほとんど動かないことがあります。ただし、この調査では、ガソリンの購入量が減ったのか、価格が下がったのかは分かりません。同じように、ある業種の売上高が増えても、値上がり、販売点数の増加、売れた商品の内訳の変化など、いくつかの理由が考えられます。在庫の量や値引きの幅を決める企業にとっては、どの理由が自社の売上に当てはまるかが重要です。",
+          "uncertainty": "全体の前月比は、統計的には横ばいと区別できず、今後改定される可能性があります。この報告にはサービスの大半が含まれていないため、これだけでは、物価変動の影響を除いた家計消費が増えたかどうかは分かりません。",
+          "watch": "小売売上高の改定値を、翌月分の発表や物価変動の影響を除いた個人消費のデータと比べることが焦点です。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "小売・飲食サービス売上高（季節調整済み）"
+            },
+            {
+              "id": "m2",
+              "label": "小売・飲食サービス売上高の前月比"
+            },
+            {
+              "id": "m3",
+              "label": "小売・飲食サービス売上高の前年同月比"
             },
             {
               "id": "m4",
-              "label": "小売売上高の伸び率"
+              "label": "自動車販売店・ガソリンスタンドを除く売上高の前月比"
             },
             {
               "id": "m5",
-              "label": "財の輸出額の伸び率"
+              "label": "ガソリンスタンド売上高の前月比"
+            },
+            {
+              "id": "m6",
+              "label": "無店舗小売売上高の前月比"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "湖南華菱線纜、フレキシブル基板事業への参入を検討",
-          "summary": "湖南華菱線纜は、益陽市でのフレキシブル基板事業の計画と、プリント基板メーカーを現金で買収する可能性を明らかにした。",
-          "impact": "計画が実現すれば、電線メーカーの同社は、組み立て済みの接続システムをより広い範囲で供給できる可能性がある。ただし、支出が確定したわけでも、将来の売上が見込めると確認されたわけでもない。",
-          "what": "上場企業の同社は電線やケーブルを供給し、航空宇宙機器などのメーカー向けには特殊な伝送用製品も扱っている。現地に事業会社を設けて、曲げられるプリント基板を開発・生産する構想で、これとは別に深圳のプリント基板メーカーの経営権取得を目指している。開示資料には対象期間末までの監査済みの売上高と純利益が記載されている。これらは買収候補の業績であり、上場企業である同社や計画中の工場の数字ではない。",
-          "why": "フレキシブル基板は、硬い基板や個別の配線を収めにくい狭い場所でも信号を通せる。ケーブル、コネクター、フレキシブル基板をまとめて供給できれば、顧客の設計作業をより広く引き受けられる可能性がある。メーカーを買収すれば、製造ノウハウをすべて自社で蓄積するよりも早く手に入れられる可能性があるが、現金での買収と工場建設には同じ資金を振り向けることはできない。買収候補が黒字でも、事業拡大に必要な現金を生み出せるとは限らない。",
-          "uncertainty": "開示時点では、契約案は未署名で、事業会社も設立されていなかった。取得する持分の割合、買収価格、建設への投資額も確定していない。開示された数字だけでは、買収候補の営業キャッシュフローは分からない。",
-          "watch": "契約が締結されるか、適用される国有資産関連の手続きが完了するかを確認する。最終的な取得持分比率と買収価格、資金の裏付けがある工場計画が示されるかにも注目する。",
+          "title": "中国、工業生産と輸出の伸びが小売を上回る",
+          "summary": "中国が発表した対象月の経済指標では、工業生産と輸出が伸びた一方、小売の伸びは小幅で、不動産開発投資は年初からの累計で前年割れが続きました。",
+          "impact": "国内の買い物客や建設需要に頼る企業よりも、輸出企業を取り巻く環境のほうが底堅いことがうかがえます。ただし、企業ごとの業績までは分かりません。",
+          "what": "中国国家統計局の発表では、工業付加価値は前年同月を上回り、ハイテク製造業の伸びは工業全体を上回りました。財の輸出額も増えました。一方、消費財の小売売上高は名目で小幅な伸びにとどまり、不動産開発投資は年初からの累計で前年の同じ期間を下回りました。都市部の調査失業率は前月と変わりませんでした。",
+          "why": "海外からの受注が工場の生産を支えても、国内の小売店の売上が同じように伸びるとは限りません。また、ほかの業界向けの製造が好調でも、不動産投資が弱いと建設資材や設備の需要は伸びにくくなります。失業率が安定していることは家計の状況を見る参考になりますが、消費をさらに伸ばせるほど所得や消費者心理が改善したかは分かりません。",
+          "uncertainty": "工業付加価値は物価変動の影響を除いた指標ですが、ここで取り上げた小売と輸出の数字は、物価を調整していない金額ベースです。不動産開発投資は年初からの累計なので、対象月だけを見て建設が持ち直したかどうかは分かりません。",
+          "watch": "今後の小売や住宅販売の発表で国内需要の持ち直しが見られるか、また工業生産がさらに伸びた場合に販売の増加も伴うかが焦点です。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "買収候補の対象期間末までの監査済み売上高"
+              "label": "工業付加価値の前年同月比"
             },
             {
               "id": "m2",
-              "label": "買収候補の対象期間末までの監査済み純利益"
+              "label": "ハイテク製造業の付加価値の前年同月比"
+            },
+            {
+              "id": "m3",
+              "label": "消費財小売売上高の前年同月比"
+            },
+            {
+              "id": "m4",
+              "label": "財の輸出額の前年同月比"
+            },
+            {
+              "id": "m5",
+              "label": "固定資産投資の年初来累計の前年同期比"
+            },
+            {
+              "id": "m6",
+              "label": "不動産開発投資の年初来累計の前年同期比"
+            },
+            {
+              "id": "m7",
+              "label": "都市部調査失業率"
             }
           ]
         }
       ]
     },
     "pt": {
-      "status": "Esta edição cobre notícias dos EUA e da China. Confira a data de cada publicação: os relatórios recentes das empresas são apresentados para explicar o contexto.",
+      "status": "Esta edição acompanha acontecimentos nos Estados Unidos e na China. Confira a data de cada publicação: os relatórios empresariais recentes são apresentados para ajudar a entender o contexto.",
       "marketSummary": {
-        "us": "Os índices acompanhados subiram em seus pregões mais recentes com dados verificados. Os fechamentos se referem às sessões indicadas, não às negociações em andamento.",
-        "cn": "Entre os índices acompanhados, houve movimentos em direções diferentes ou estabilidade. Cada cartão identifica o pregão já encerrado a que se refere."
+        "us": "Os índices acompanhados subiram nos pregões mais recentes com dados verificados. Os fechamentos correspondem aos pregões indicados pelas datas, não às negociações de agora.",
+        "cn": "Os índices acompanhados caíram nos pregões mais recentes com dados verificados. Os fechamentos correspondem aos pregões indicados pelas datas, não às negociações de agora."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Vendas no varejo dos EUA ficaram quase estáveis, mas subiram sem contar os postos de combustíveis",
-          "summary": "A estimativa preliminar de novembro mostrou pouca mudança no faturamento total do varejo e dos serviços de alimentação: a queda nos postos de combustíveis compensou os ganhos nos demais setores.",
-          "impact": "O total mostra um quadro menos favorável para o varejo do que os dados sem os postos de combustíveis. Nenhuma dessas medidas, porém, revela quanto a mais os consumidores realmente compraram em volume.",
-          "what": "Os dados do Departamento do Censo dos EUA mostram que as vendas ficaram acima do nível registrado no mesmo período do ano anterior, embora o total pouco tenha mudado em relação a outubro. O detalhamento mensal faz diferença: ao excluir os postos de combustíveis, o resultado passa a mostrar alta. Restaurantes e lojas de roupas estiveram entre as categorias com aumento no faturamento, enquanto as vendas de veículos e peças ficaram estáveis na estimativa preliminar.",
-          "why": "Os dados medem o valor das vendas em dólares, não a quantidade de itens vendidos. Um posto pode faturar menos se o preço na bomba cair, mesmo que os motoristas comprem a mesma quantidade de combustível. O inverso vale para outros varejistas: faturar mais não significa necessariamente vender mais produtos. Para uma loja que precisa planejar o estoque e as escalas da equipe, os dados do próprio segmento importam mais do que o total do varejo.",
-          "uncertainty": "A estimativa preliminar não permite afirmar com segurança estatística que as vendas totais subiram ou caíram, e pode ser revisada. O relatório não abrange a maior parte dos serviços nem distingue mudanças nos preços de mudanças no volume vendido.",
-          "watch": "Acompanhe a revisão da estimativa de novembro, o detalhamento de dezembro e os gastos dos consumidores ajustados pela inflação para ver se a alta fora dos postos de combustíveis se manteve durante as festas de fim de ano.",
+          "title": "Lucro da Lennar despenca com a queda nos pedidos de imóveis residenciais",
+          "summary": "A Lennar registrou queda na receita e forte recuo no lucro trimestral, com menos imóveis entregues e reduções no valor contábil dos estoques.",
+          "impact": "O resultado mostra como a dificuldade de comprar um imóvel pode apertar as margens de uma construtora antes de provocar cortes generalizados nos preços anunciados.",
+          "what": "A Lennar constrói e vende imóveis residenciais e também oferece financiamento imobiliário e outros serviços financeiros. Na divulgação de encerramento do exercício fiscal, a empresa informou que os novos pedidos enfraqueceram, que entregou menos imóveis e que o preço médio de venda dos imóveis entregues caiu em relação ao mesmo período do ano anterior. As margens da construção residencial diminuíram, e as reduções no valor contábil de empreendimentos residenciais e as perdas com investimentos em tecnologia pressionaram o lucro divulgado. O negócio de financiamento imobiliário também lucrou menos, com a queda no volume de empréstimos e no lucro por empréstimo.",
+          "why": "Na hora de comprar, o cliente considera o valor da prestação mensal, não só o preço anunciado. Quando o financiamento pesa no orçamento, a construtora pode oferecer incentivos, baixar os preços ou desacelerar as obras, mas cada medida afeta o lucro e o caixa de um jeito diferente. Reduzir o valor contábil de um ativo diminui o lucro contábil sem uma saída de caixa correspondente naquele trimestre. O saldo de caixa no balanço é outra medida: ele não mostra quanto caixa o negócio gerou durante o trimestre.",
+          "uncertainty": "A divulgação não traz uma demonstração do fluxo de caixa operacional do trimestre. A empresa também divulgou projeções limitadas e deixou claro que as perspectivas para as margens dependem de condições de mercado incertas.",
+          "watch": "Na próxima divulgação, compare os novos pedidos com as entregas. Na demonstração anual dos fluxos de caixa, veja como os estoques e os gastos com terrenos afetaram a geração de caixa.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Vendas no varejo e nos serviços de alimentação"
+              "label": "Receita trimestral"
             },
             {
               "id": "m2",
-              "label": "Variação mensal das vendas totais"
+              "label": "Lucro líquido trimestral atribuível à companhia"
             },
             {
               "id": "m3",
-              "label": "Variação anual das vendas totais"
+              "label": "Novos pedidos de compra de imóveis residenciais no trimestre"
             },
             {
               "id": "m4",
-              "label": "Variação mensal das vendas sem os postos de combustíveis"
+              "label": "Variação dos novos pedidos de compra de imóveis residenciais ante o mesmo período do ano anterior"
             },
             {
               "id": "m5",
-              "label": "Variação mensal das vendas nos postos de combustíveis"
+              "label": "Entregas de imóveis residenciais no trimestre"
+            },
+            {
+              "id": "m6",
+              "label": "Margem bruta divulgada nas vendas de imóveis residenciais"
+            },
+            {
+              "id": "m7",
+              "label": "Caixa e equivalentes de caixa da construção residencial no fim do período"
+            },
+            {
+              "id": "m8",
+              "label": "Projeção da margem bruta nas vendas de imóveis residenciais para o próximo trimestre fiscal"
             }
           ]
         },
         {
           "id": "f2",
-          "title": "Micron e Apple ampliam parceria em chips de memória na Virgínia",
-          "summary": "Micron e Apple anunciaram acordos para desenvolver chips de memória de baixo consumo para modems de redes móveis projetados pela Apple. O fornecimento virá de uma fábrica na Virgínia.",
-          "impact": "Os compromissos reforçam a justificativa para a Micron ampliar a fábrica e dão à Apple uma fonte planejada de fornecimento nos EUA para um componente especializado.",
-          "what": "A Micron fabrica chips de memória e armazenamento. A Apple projeta dispositivos e o modem que os conecta às redes móveis. As empresas planejam desenvolver chips de memória compatíveis com esse modem e produzi-los na fábrica da Micron em Manassas. Os compromissos anunciados preveem compras dessa unidade. O valor divulgado é o dos acordos: não representa vendas já registradas, dinheiro já recebido nem uma previsão para algum trimestre específico.",
-          "why": "Criar ou ampliar a capacidade de fabricar chips custa caro, e pode demorar da preparação da fábrica até o envio de componentes aprovados para uso. Um compromisso de compra pode facilitar a justificativa para esse investimento. A Apple, por sua vez, pode trabalhar com o fornecedor enquanto o componente ainda está sendo projetado. Isso pode tornar sua cadeia de fornecimento mais resistente a interrupções, mas não significa, por si só, que os aparelhos ficarão mais baratos nem que a escassez generalizada de chips de memória vai diminuir.",
-          "uncertainty": "O comunicado não informa os volumes de compra, o prazo dos pagamentos, as margens dos produtos nem as condições dos compromissos. O início da produção é uma expectativa, sem data confirmada. As empresas não disseram se esse prazo depende da conclusão da expansão da fábrica ou da aprovação dos novos chips para uso.",
-          "watch": "Acompanhe as atualizações sobre a expansão da fábrica e as etapas divulgadas de aprovação dos chips. Depois, observe as entregas comerciais ou os comunicados que indiquem quando os acordos começam a contribuir para os resultados.",
+          "title": "GD Power aprova compra em dinheiro de projetos de energia do grupo controlador",
+          "summary": "A GD Power informou que seu conselho aprovou a compra de participações de controle em projetos de geração de energia do grupo de seu acionista controlador.",
+          "impact": "O negócio ampliaria a carteira de projetos da geradora listada em bolsa, mas a maior parte dos ativos ainda não produzia energia na data da avaliação.",
+          "what": "A GD Power gera eletricidade e é usada pelo grupo controlador para reunir parte de seus ativos de geração em uma empresa listada em bolsa. As compras propostas, com pagamento em dinheiro, abrangem projetos hidrelétricos, de armazenamento de energia por bombeamento e termelétricos, além de uma holding de energia com alguns ativos solares já em operação. A Xulong Hydropower tem o maior valor na tabela de preços de aquisição. Suas demonstrações financeiras auditadas mostram pouca receita e prejuízo líquido no período coberto pela avaliação.",
+          "why": "O preço de compra é apenas parte do compromisso financeiro. Uma empresa pode pagar pela aquisição muito antes de concluir as obras ou receber receita pela venda de eletricidade. O armazenamento por bombeamento pode ajudar a rede elétrica a atender à demanda ao liberar a energia armazenada quando necessário, mas esse benefício depende de o projeto entrar em operação. Como o vendedor controla a compradora, a avaliação e as condições de pagamento importam especialmente para os demais acionistas.",
+          "uncertainty": "O comunicado informou que nem todos os contratos de transferência haviam sido assinados. O valor divulgado não comprova que o pagamento foi feito, e a avaliação não determina os retornos futuros dos projetos nem quanto ainda será preciso gastar nas obras.",
+          "watch": "Acompanhe a assinatura dos contratos de transferência e a confirmação do pagamento e da conclusão da operação. Depois, observe as atualizações sobre os gastos, o financiamento e a entrada em operação dos projetos.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Valor aproximado dos compromissos financeiros diretos anunciados"
+              "label": "Valor divulgado para pagamento em dinheiro pelas aquisições propostas"
+            },
+            {
+              "id": "m2",
+              "label": "Valor proposto pela participação na Xulong Hydropower"
+            },
+            {
+              "id": "m3",
+              "label": "Receita da Xulong Hydropower até o mês da avaliação"
+            },
+            {
+              "id": "m4",
+              "label": "Lucro líquido da Xulong Hydropower até o mês da avaliação"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Entenda o balanço da Worthington: lucro subiu, mas a geração de caixa operacional caiu",
-          "summary": "A Worthington Enterprises registrou aumento nas vendas e no lucro líquido do trimestre fiscal, mas o fluxo de caixa operacional caiu em relação ao mesmo período do ano anterior.",
-          "impact": "Essa diferença importa porque o lucro contábil pode crescer sem que a empresa gere mais caixa para manter estoques, comprar equipamentos ou pagar suas dívidas.",
-          "what": "A Worthington fabrica produtos para imóveis comerciais e residenciais, incluindo itens usados em aquecimento, refrigeração e construção. Também vende produtos especializados, como cilindros portáteis de combustível e ferramentas. No comunicado de resultados de dezembro, a empresa atribuiu o crescimento das vendas tanto às aquisições quanto à expansão das operações que já mantinha. As investidas não consolidadas, empresas nas quais a Worthington tem participação, mas cujas vendas e custos não incorpora integralmente aos próprios resultados, também contribuíram mais para o lucro contábil.",
-          "why": "Uma fabricante pode registrar uma venda antes de receber do cliente e já ter pago aos fornecedores para fabricar o produto. Da mesma forma, contabilizar uma parcela do lucro de uma investida não equivale a receber dinheiro dela. Por isso, a demonstração do resultado e a conciliação do fluxo de caixa respondem a perguntas diferentes. Para fornecedores e credores, o fluxo de caixa ajuda a mostrar quanto dinheiro as operações efetivamente geraram enquanto a empresa crescia.",
-          "uncertainty": "O comunicado confirma que a geração de caixa caiu, mas não identifica todos os fatores por trás dessa queda quando se analisa o trimestre isoladamente. Também não mostra quanto da diferença entre lucro e caixa deve persistir.",
-          "watch": "No próximo relatório trimestral, compare as vendas sem o efeito das aquisições, o fluxo de caixa operacional, os estoques, as contas a receber e os valores recebidos das investidas.",
+          "title": "Conselho de grupo de engenharia aprova cisão para formar a Trinzic",
+          "summary": "O conselho aprovou a separação da área de serviços ao governo, que passaria a operar como Trinzic, e declarou a distribuição de ações aos acionistas elegíveis.",
+          "impact": "A cisão separaria os negócios para os acionistas e deixaria a nova empresa com uma dívida cujos recursos seriam usados, em parte, para pagar à antiga controladora.",
+          "what": "A controladora fornece serviços de engenharia e tecnologia a setores como energia e infraestrutura industrial. A Trinzic, o negócio a ser separado, presta serviços em áreas como logística e programas espaciais e depende fortemente de contratos com o governo dos Estados Unidos. A votação do conselho fez a cisão avançar, mas não concluiu a operação. O documento informativo apresenta dados históricos de receita, lucro das operações continuadas e fluxo de caixa operacional do negócio a ser separado.",
+          "why": "Em uma cisão desse tipo, os acionistas elegíveis geralmente recebem ações de uma empresa independente, em vez de o negócio ser vendido a um comprador externo. O financiamento é separado da distribuição de ações: parte dos recursos captados com a dívida se destina a um pagamento à controladora. Esse dinheiro não vem de clientes. Depois da separação, os pagamentos de juros e do principal da dívida disputariam com os investimentos os recursos que a nova empresa gera com seus contratos.",
+          "uncertainty": "A distribuição ainda depende do cumprimento de condições. As demonstrações históricas incluem parcelas dos custos de serviços antes prestados pela controladora. Por isso, não mostram quanto custará operar de forma independente.",
+          "watch": "Acompanhe a confirmação da distribuição e da captação dos recursos da dívida. Depois, compare a demonstração dos fluxos de caixa e as despesas com juros da empresa independente com os dados históricos do negócio antes da cisão.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Vendas líquidas trimestrais"
+              "label": "Parcela das ações da Trinzic abrangida pela distribuição declarada"
             },
             {
               "id": "m2",
-              "label": "Variação das vendas líquidas ante o mesmo período do ano anterior"
+              "label": "Receita da Trinzic no acumulado do exercício fiscal"
             },
             {
               "id": "m3",
-              "label": "Lucro líquido trimestral segundo as normas contábeis GAAP"
+              "label": "Lucro líquido das operações continuadas da Trinzic no acumulado do exercício fiscal"
             },
             {
               "id": "m4",
-              "label": "Fluxo de caixa operacional trimestral"
-            },
-            {
-              "id": "m5",
-              "label": "Fluxo de caixa operacional no trimestre comparável do ano anterior"
-            },
-            {
-              "id": "m6",
-              "label": "Parcela do lucro das investidas não consolidadas"
+              "label": "Fluxo de caixa operacional das operações continuadas da Trinzic no acumulado do exercício fiscal"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "Na China, a indústria cresceu mais do que as vendas no varejo",
-          "summary": "Os dados de atividade de novembro na China mostraram forte crescimento na indústria de alta tecnologia e nas exportações, enquanto o faturamento do varejo teve alta modesta.",
-          "impact": "Uma atividade industrial mais forte pode ajudar os fornecedores, mesmo quando varejistas e outros negócios que dependem dos consumidores chineses veem pouca melhora.",
-          "what": "O Escritório Nacional de Estatísticas da China informou que o valor adicionado industrial cresceu. Esse indicador mede o valor que os produtores acrescentam aos bens e materiais que utilizam. A indústria de transformação de alta tecnologia cresceu mais rápido do que o indicador industrial mais amplo, que abrange empresas acima de um limite de porte. O mesmo relatório apontou aumento no valor das exportações de mercadorias e uma alta modesta no faturamento do varejo em todo o país, que inclui compras de bens e gastos em restaurantes.",
-          "why": "Uma fábrica pode aumentar a produção para atender à demanda de compradores estrangeiros ou de outras empresas, sem que as compras dos consumidores locais aumentem. Já o varejo depende do que os clientes gastam nas lojas ou pela internet e pode enfrentar dificuldades mesmo quando as fábricas estão ocupadas. Para as famílias, resultados fortes em determinados setores não se traduzem automaticamente em melhores perspectivas de emprego ou renda no conjunto da economia.",
-          "uncertainty": "O crescimento industrial é ajustado para descontar o efeito dos preços, mas o faturamento do varejo e o valor das exportações não. Além disso, as vendas no varejo deixam de fora muitos serviços, de modo que esses dados não permitem comparar diretamente o volume produzido pelas fábricas com o consumo total das famílias.",
-          "watch": "No próximo relatório de atividade, observe se as altas se espalham pelo varejo e compare os resultados com a produção industrial, o valor das exportações e os indicadores de emprego urbano.",
+          "title": "Sinochem International registra ações usadas na aquisição de fabricante de materiais",
+          "summary": "A Sinochem International confirmou o registro das ações usadas para adquirir a Nantong Xingchen de uma empresa ligada ao grupo.",
+          "impact": "O pagamento em ações evita um desembolso pela compra, mas reduz a participação percentual dos acionistas que já estavam na empresa e não receberam novas ações.",
+          "what": "A Sinochem International fabrica e comercializa materiais químicos. A empresa adquirida desenvolve e fabrica plásticos de engenharia e resinas epóxi, ampliando a variedade de materiais que o grupo listado em bolsa pode vender a clientes industriais. O comunicado confirma a transferência da participação na empresa adquirida e o registro, em nome da vendedora ligada ao grupo, das ações com restrição de negociação usadas no pagamento. O controlador final não mudou. O registro não permite que essas ações sejam negociadas imediatamente.",
+          "why": "A operação troca uma participação na companhia listada por um negócio em funcionamento. A compradora não captou dinheiro novo de investidores com a emissão, e o valor registrado da operação não corresponde a receita de vendas nem a fluxo de caixa operacional. Os lucros futuros agora serão divididos entre mais ações. Para os clientes industriais, uma variedade maior de produtos pode facilitar as compras, mas isso depende de como as empresas integrarão a produção e as vendas.",
+          "uncertainty": "A conclusão da transferência não mostra quanto o negócio combinado vai lucrar ou receber em caixa. O comunicado também indica que ainda será preciso apurar o lucro ou prejuízo da empresa adquirida durante o período de transição e definir a quem cabe esse resultado.",
+          "watch": "Nos próximos relatórios, veja como os resultados da adquirida serão incorporados às contas do grupo, como será feito o acerto do período de transição e se as operações adquiridas contribuem para o lucro e a geração de caixa.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Crescimento do valor adicionado industrial"
+              "label": "Valor da aquisição pago em ações"
             },
             {
               "id": "m2",
-              "label": "Crescimento do valor adicionado da indústria de transformação de alta tecnologia"
+              "label": "Ações ordinárias com restrição de negociação registradas"
             },
             {
               "id": "m3",
-              "label": "Vendas totais de bens de consumo no varejo, incluindo serviços de alimentação"
+              "label": "Participação direta da vendedora após o registro"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "Vendas totais do varejo dos EUA ficam praticamente estáveis",
+          "summary": "A estimativa preliminar do Escritório do Censo mostrou pouca variação mensal nas receitas do varejo e dos serviços de alimentação, enquanto as vendas subiram quando excluídos os revendedores de veículos e os postos de gasolina.",
+          "impact": "O total sugere que os gastos perderam força, mas os resultados fora dessas categorias dão aos varejistas um quadro menos uniforme da demanda na temporada de festas.",
+          "what": "O relatório de novembro do Escritório do Censo acompanha as receitas de varejistas e empresas de serviços de alimentação. Os dados são ajustados para padrões sazonais e diferenças nos dias de compras, mas não para variações de preços. As receitas dos postos de gasolina caíram, enquanto as do varejo sem lojas físicas, categoria que inclui vendedores on-line, subiram. A estimativa preliminar também mostrou que a receita total ficou acima da registrada no mesmo mês do ano anterior.",
+          "why": "Uma família pode gastar menos no posto e mais em outras compras sem que o total das vendas mude muito. Mas a pesquisa não diz se o gasto no posto caiu porque os motoristas compraram menos combustível ou porque o combustível ficou mais barato. Da mesma forma, a alta nas vendas de uma categoria pode refletir preços maiores, mais produtos vendidos ou uma combinação diferente de produtos. Para decidir quanto manter em estoque ou que descontos oferecer, as empresas precisam entender qual dessas explicações se aplica às próprias vendas.",
+          "uncertainty": "Do ponto de vista estatístico, a estimativa mensal para o total é compatível com estabilidade e pode ser revisada. O relatório não cobre a maior parte dos serviços e, por si só, não mostra se o gasto das famílias aumentou depois de descontada a inflação.",
+          "watch": "Compare os dados revisados do varejo com a divulgação do mês seguinte e com os dados de gastos dos consumidores ajustados pela inflação.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Vendas do varejo e dos serviços de alimentação com ajuste sazonal"
+            },
+            {
+              "id": "m2",
+              "label": "Variação mensal das vendas do varejo e dos serviços de alimentação"
+            },
+            {
+              "id": "m3",
+              "label": "Variação anual das vendas do varejo e dos serviços de alimentação"
             },
             {
               "id": "m4",
-              "label": "Crescimento das vendas no varejo"
+              "label": "Variação mensal das vendas sem revendedores de veículos e postos de gasolina"
             },
             {
               "id": "m5",
-              "label": "Crescimento do valor das exportações de mercadorias"
+              "label": "Variação mensal das vendas dos postos de gasolina"
+            },
+            {
+              "id": "m6",
+              "label": "Variação mensal das vendas do varejo sem lojas físicas"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "Hunan Valin Wire and Cable avalia entrar no mercado de circuitos flexíveis",
-          "summary": "A Hunan Valin Wire and Cable divulgou planos para um projeto de circuitos flexíveis em Yiyang e para uma possível aquisição, paga em dinheiro, de uma fabricante de placas de circuito.",
-          "impact": "As propostas poderiam permitir que a fabricante de cabos fornecesse mais partes de um sistema de conexão já montado, mas ainda não representam gastos assumidos nem garantem vendas futuras.",
-          "what": "A empresa de capital aberto fornece fios e cabos, incluindo produtos especializados de transmissão para fabricantes do setor aeroespacial e de outros equipamentos. Ela pretende criar uma empresa local para desenvolver e produzir circuitos impressos flexíveis. Em uma iniciativa separada, busca assumir o controle de uma fabricante de placas de circuito de Shenzhen. O comunicado inclui a receita e o lucro líquido auditados até setembro da empresa que pode ser adquirida. Os dados se referem a essa fabricante, não à companhia listada nem à fábrica proposta.",
-          "why": "Circuitos flexíveis podem transmitir sinais em espaços apertados onde é difícil encaixar uma placa rígida ou passar fios separados. Um fornecedor que vende cabos, conectores e circuitos flexíveis em conjunto pode assumir uma parte maior do trabalho de projeto do cliente. Comprar uma fabricante poderia dar acesso a conhecimento de produção mais cedo do que desenvolver tudo internamente, mas uma aquisição paga em dinheiro e a construção da fábrica disputariam recursos. O fato de a empresa que pode ser adquirida ter lucro não significa que gere caixa suficiente para bancar a expansão.",
-          "uncertainty": "Os acordos propostos ainda não tinham sido assinados quando os planos foram divulgados, e a empresa do projeto ainda não havia sido criada. A participação a ser adquirida, o preço de compra e o investimento na construção não estavam definidos. Os dados divulgados sobre a possível aquisição não mostram o fluxo de caixa operacional da fabricante.",
-          "watch": "Acompanhe a assinatura dos acordos, a conclusão dos procedimentos aplicáveis a ativos estatais, a definição da participação e do preço e a apresentação de um plano para a fábrica com financiamento definido.",
+          "title": "Indústria e exportações da China mostram mais força que o varejo",
+          "summary": "Os dados de atividade de novembro na China mostraram alta na produção industrial e nas exportações, crescimento modesto no varejo e continuidade da queda no investimento imobiliário acumulado no ano.",
+          "impact": "Os números sugerem um cenário mais favorável para exportadores do que para empresas que dependem do consumo interno ou da construção, sem mostrar o desempenho de cada empresa.",
+          "what": "O Escritório Nacional de Estatísticas informou que o valor adicionado da indústria subiu em relação ao mesmo período do ano anterior. A indústria de transformação de alta tecnologia cresceu mais que a indústria como um todo. O valor das exportações de mercadorias também subiu. As vendas de bens de consumo no varejo avançaram bem menos em termos nominais, e o investimento em empreendimentos imobiliários caiu no acumulado do ano. A taxa de desemprego urbano apurada por pesquisa ficou estável em relação ao mês anterior.",
+          "why": "Os pedidos do exterior podem sustentar a produção das fábricas sem dar o mesmo impulso às vendas do varejo no mercado interno. A fraqueza do investimento imobiliário também pode limitar a demanda por materiais e equipamentos de construção, mesmo quando as fábricas que atendem a outros setores estão ocupadas. A estabilidade do desemprego ajuda a entender a situação das famílias, mas não indica se a renda ou a confiança melhoraram o suficiente para sustentar gastos maiores.",
+          "uncertainty": "O valor adicionado da indústria é ajustado pelas variações de preços, enquanto os dados de varejo e exportações citados aqui são expressos em valores monetários sem esse ajuste. O dado imobiliário é acumulado no ano e não permite saber se a construção melhorou considerando apenas novembro.",
+          "watch": "Acompanhe as próximas divulgações sobre varejo e vendas de imóveis para ver se a demanda interna está ganhando força. Observe também se novos avanços na indústria vêm acompanhados de aumento das vendas.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Receita auditada até setembro da empresa-alvo da aquisição"
+              "label": "Variação anual do valor adicionado da indústria"
             },
             {
               "id": "m2",
-              "label": "Lucro líquido auditado até setembro da empresa-alvo da aquisição"
+              "label": "Variação anual do valor adicionado da indústria de transformação de alta tecnologia"
+            },
+            {
+              "id": "m3",
+              "label": "Variação anual das vendas de bens de consumo no varejo"
+            },
+            {
+              "id": "m4",
+              "label": "Variação anual do valor das exportações de mercadorias"
+            },
+            {
+              "id": "m5",
+              "label": "Variação do investimento em ativos fixos no acumulado do ano"
+            },
+            {
+              "id": "m6",
+              "label": "Variação do investimento em empreendimentos imobiliários no acumulado do ano"
+            },
+            {
+              "id": "m7",
+              "label": "Taxa de desemprego urbano apurada por pesquisa"
             }
           ]
         }
       ]
     },
     "zh-TW": {
-      "status": "本期涵蓋美國與中國的最新動態。請留意各則消息的發布日期；近期公司報告以背景解說的方式呈現。",
+      "status": "本期涵蓋美國與中國的市場和企業動態。請留意各篇的發布日期；近期的公司報告用來說明背景。",
       "marketSummary": {
-        "us": "追蹤的指數在各自最近經查證的交易日均收高。標示日期的收盤資料只反映當天的交易表現，不代表即時行情。",
-        "cn": "追蹤的指數漲跌互見，也有持平的情況。各張卡片都標明資料所對應的已結束交易日。"
+        "us": "追蹤的指數在各自最近經查證的交易日均收高。所列收盤行情反映的是標示日期的交易情況，並非即時行情。",
+        "cn": "追蹤的指數在各自最近經查證的交易日均收低。所列收盤行情反映的是標示日期的交易情況，並非即時行情。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "美國零售與餐飲銷售額大致持平，扣除加油站後則上升",
-          "summary": "初估報告顯示，零售與餐飲服務銷售總額變動不大，因為加油站銷售額下滑，抵銷了其他類別的成長。",
-          "impact": "對零售業者來說，整體數據呈現的成長訊號不如扣除加油站後明顯，但光看這些銷售金額，仍無法知道消費者實際多買了多少商品。",
-          "what": "美國人口普查局公布的資料顯示，銷售額高於上年同期，但總額和前月相比幾乎沒變。分項數據很重要：扣除加油站後，銷售額轉為上升。餐廳和服飾店是銷售額增加的類別，汽車及零件經銷商的銷售額在初估中則持平。",
-          "why": "這些數字是以美元計算的銷售額，不是賣出的商品數量。即使駕駛人買了同樣多的油，油價下跌也可能讓加油站的銷售額減少。反過來說，其他零售商的銷售額增加，也不等於賣出更多商品。商家在決定要備多少貨、安排多少人上班時，自身所屬類別的表現比整體數據更有參考價值。",
-          "uncertainty": "初估尚無法在統計上確認銷售總額是上升還是下降，之後也可能修正。這份報告未涵蓋大多數服務，也沒有區分價格與銷量各自的變動。",
-          "watch": "後續可留意當月的修正值、次月的分項數據，以及扣除物價變動後的消費支出，看看加油站以外的銷售成長是否延續整個假期購物季。",
+          "title": "新屋訂單轉弱，Lennar 獲利大減",
+          "summary": "Lennar 公布營收下滑、單季獲利大減，原因包括交屋量減少及認列存貨減損。",
+          "impact": "這份財報顯示，買家愈難負擔購屋成本，建商的獲利就可能愈早受到擠壓，即使市場還沒出現普遍調降房屋開價的情況。",
+          "what": "Lennar 興建及銷售住宅，也提供房貸和其他金融服務。會計年度終了時公布的財報顯示，新屋訂單轉弱、交屋量減少，已交屋住宅的平均售價也低於去年同期。住宅建造業務的利潤率下滑，住宅開發案的減損和科技投資的虧損也拉低了帳面獲利。房貸業務的承作量和每筆貸款的利潤都下滑，獲利因而減少。",
+          "why": "買家看房時不只看開價，也會算每月要繳多少房貸。當貸款負擔擠壓買家的預算，建商可以提供優惠、降價或放慢施工，但這些做法對獲利和現金的影響不同。認列減損會降低帳面獲利，卻不代表當季有相應的現金支出。資產負債表上的現金是另一項衡量指標，不能用來判斷公司當季靠營運產生了多少現金。",
+          "uncertainty": "這次公布的資料未列出單季的營業活動現金流量。公司提供的財測也有限，並明確表示利潤率展望取決於仍不明朗的市場情況。",
+          "watch": "下次公布財報時，可比較新屋訂單與交屋量，並從年度現金流量表了解存貨和土地支出如何影響公司產生現金的能力。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "零售與餐飲服務銷售額"
+              "label": "單季營收"
             },
             {
               "id": "m2",
-              "label": "銷售總額月增率"
+              "label": "單季歸屬於公司股東的淨利"
             },
             {
               "id": "m3",
-              "label": "銷售總額年增率"
+              "label": "單季新屋訂單量"
             },
             {
               "id": "m4",
-              "label": "扣除加油站後的銷售額月增率"
+              "label": "新屋訂單量年增率"
             },
             {
               "id": "m5",
-              "label": "加油站銷售額月增率"
+              "label": "單季交屋量"
+            },
+            {
+              "id": "m6",
+              "label": "公布的房屋銷售毛利率"
+            },
+            {
+              "id": "m7",
+              "label": "住宅建造業務期末現金及約當現金"
+            },
+            {
+              "id": "m8",
+              "label": "下個會計季度房屋銷售毛利率財測"
             }
           ]
         },
         {
           "id": "f2",
-          "title": "美光與蘋果擴大在維吉尼亞州的記憶體合作",
-          "summary": "美光與蘋果宣布合作協議，將開發供蘋果自研行動通訊數據機使用的低功耗記憶體，並由維吉尼亞州的工廠供貨。",
-          "impact": "這些承諾讓美光有更明確的理由擴建工廠，也讓蘋果為這項專用零組件規劃了美國本土的供應來源。",
-          "what": "美光製造記憶體與儲存晶片；蘋果設計裝置，也自行設計讓裝置連上行動網路的數據機。雙方計畫開發可搭配這款數據機使用的記憶體，由美光位於馬納薩斯的工廠生產。公布的承諾包括向該廠採購。所揭露的金額是協議金額，不是已認列的營收、已收到的款項，也不是特定季度的預測。",
-          "why": "新建晶片產能或擴產都需要大筆資金，從工廠準備到符合要求的零組件出貨，也可能要很長時間。客戶的採購承諾能讓這類投資更有依據。蘋果則能在零組件仍處於設計階段時，就與供應商合作。這或許能讓蘋果的供應鏈更能應對變動，但不代表裝置會降價，也不能據此判定整體記憶體短缺將會緩解。",
-          "uncertainty": "公告未詳述採購量、付款時程、產品利潤率或承諾所附帶的條件。投產時間只是預期，尚未確定；雙方也未說明是否得等到擴建完成，或新晶片通過驗證後，才能投產。",
-          "watch": "後續可留意工廠擴建進度、是否公布新晶片的驗證進展，以及之後是否開始商業出貨，或有公告說明協議何時會反映在財務表現上。",
+          "title": "國電電力董事會核准以現金收購母集團旗下電力項目股權",
+          "summary": "國電電力公告，董事會已核准向控股股東所屬集團收購電力項目的控股股權。",
+          "impact": "若交易完成，這家上市發電公司的開發項目將增加，但截至評估基準日，多數資產尚未開始發電。",
+          "what": "國電電力經營發電業務，也是母公司整合旗下部分發電資產的上市平台。擬議的現金收購涵蓋水力發電、抽蓄水力發電及火力發電項目，以及一家旗下已有部分太陽能資產投入營運的能源控股公司。旭龍水電是收購價款表中金額最高的項目。經查核的財務資料顯示，旭龍水電在評估涵蓋的期間內營收不多，且出現淨虧損。",
+          "why": "收購價款只是公司要負擔的部分成本。公司可能早在工程完工或開始靠售電取得營收之前，就得付錢買下項目。抽蓄水力發電能在有需要時釋放儲存的能量，協助電網因應用電需求，但前提是項目已投入營運。由於賣方對買方有控制權，資產評估和付款條件對外部股東格外重要。",
+          "uncertainty": "公告表示，股權轉讓協議尚未全數簽署。已揭露的交易對價不代表款項已支付，資產評估也不能確定項目未來的報酬或剩餘的工程成本。",
+          "watch": "可留意轉讓協議是否簽妥、款項是否支付及交易是否完成，之後再追蹤項目支出、融資和投產進度。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "已公布的直接財務承諾金額（約數）"
+              "label": "擬議收購案已揭露的現金對價"
+            },
+            {
+              "id": "m2",
+              "label": "擬收購旭龍水電股權的對價"
+            },
+            {
+              "id": "m3",
+              "label": "旭龍水電截至評估當月的營收"
+            },
+            {
+              "id": "m4",
+              "label": "旭龍水電截至評估當月的淨利"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Worthington 財報解讀：淨利增加，營業活動現金流量下降",
-          "summary": "Worthington Enterprises 公布的會計季度業績顯示，營收與淨利均高於上年同期，但營業活動現金流量下降。",
-          "impact": "這項落差值得留意：帳面獲利增加，不代表公司有更多現金可用於備貨、添購設備或償付債務。",
-          "what": "Worthington 製造商用與住宅建築所需的產品，包括供暖、冷卻及施工用產品，也銷售可攜式燃料鋼瓶、工具等專用商品。這份財報指出，營收成長來自併購納入的業務與既有業務的成長。未納入合併報表的關聯企業對帳面獲利的貢獻也增加了。Worthington 持有這些企業的股份，但不會把對方的營收與成本全數列為自己的營收與成本。",
-          "why": "製造商可能在客戶付款前就認列營收，卻早已為了生產而向供應商付款。同樣地，按持股認列關聯企業的獲利，不等於已收到現金分配。這就是為什麼損益表和現金流量調節表回答的是不同問題。對供應商與放款機構而言，營業活動現金流量有助於看出公司在業務成長時，實際透過營運取得多少現金。",
-          "uncertainty": "財報確認當季營運產生的現金減少，但未完整拆解該季變動的原因，也無法看出這項落差有多少會持續下去。",
-          "watch": "下期季報可比較排除併購影響後的營收、營業活動現金流量、存貨、應收款項，以及來自關聯企業的現金分配。",
+          "title": "工程集團董事會核准分拆 Trinzic",
+          "summary": "董事會核准將政府服務業務分拆為 Trinzic，並宣布向符合資格的股東配發新公司股票。",
+          "impact": "分拆後，股東可分開持有兩家公司的股份；新公司則會背負債務，部分借款將用來向原母公司付款。",
+          "what": "母公司提供工程與科技服務，業務涵蓋能源和工業基礎設施等市場。即將分拆的 Trinzic 提供後勤和太空計畫等方面的服務，高度仰賴美國政府合約。董事會表決通過讓分拆向前推進，但不代表交易已完成。資訊說明書列出了分拆業務過往的營收、繼續營業單位獲利和營業活動現金流量。",
+          "why": "分拆通常是把獨立公司的股票配發給符合資格的股東，而不是把業務賣給外部買家。舉債籌資和配發股票是分開的安排：部分借款預計用來向母公司付款，這筆錢並非來自客戶付款。分拆之後，新公司從合約取得的現金既要用來還本付息，也要支應投資需求。",
+          "uncertainty": "股票配發仍須符合相關條件。過往財務資料包含由母公司提供服務所分攤的費用，因此無法據此確定獨立營運後的成本。",
+          "watch": "可留意股票配發和借款資金是否到位，再把獨立營運後的現金流量表及利息費用，與分拆業務過往的數據比較。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "季度淨營收"
+              "label": "已宣布配發的股份占分拆公司股份的比率"
             },
             {
               "id": "m2",
-              "label": "淨營收年增率"
+              "label": "Trinzic 本會計年度累計營收"
             },
             {
               "id": "m3",
-              "label": "季度淨利（依一般公認會計原則）"
+              "label": "Trinzic 本會計年度累計繼續營業單位淨利"
             },
             {
               "id": "m4",
-              "label": "季度營業活動現金流量"
-            },
-            {
-              "id": "m5",
-              "label": "上年同期營業活動現金流量"
-            },
-            {
-              "id": "m6",
-              "label": "認列的未合併關聯企業獲利份額"
+              "label": "Trinzic 本會計年度累計繼續營業單位營業活動現金流量"
             }
           ]
         },
         {
           "id": "f4",
-          "title": "中國工業增加值成長快於零售額",
-          "summary": "中國公布的月度經濟數據顯示，高科技製造業與商品出口成長強勁，零售額則小幅增加。",
-          "impact": "工廠生產轉強可以為供應商帶來支撐，即使零售商及其他仰賴國內消費的企業感受到的改善較有限。",
-          "what": "中國國家統計局公布，工業增加值有所成長。這項指標衡量業者運用商品與原材料進行生產時所創造的價值。高科技製造業的增加值成長快於整體工業指標，後者涵蓋達到規模門檻的企業。同份報告也顯示，商品出口金額上升，全國零售額小幅增加；這項零售指標包含商品購買與餐飲支出。",
-          "why": "工廠可能為了滿足海外買家或其他企業的需求而增產，本地消費卻未必跟著增加。零售商面對的情況不同：它們仰賴顧客在門市或網路上消費，即使工廠忙著生產，零售商仍可能面臨壓力。對家庭來說，部分產業表現亮眼，也不代表整體就業或所得前景會跟著改善。",
-          "uncertainty": "工業成長已扣除價格變動的影響，零售額與出口金額則未調整。零售額也未涵蓋許多服務，因此不能用這項差異來直接比較工廠的實際產量與家庭的整體消費。",
-          "watch": "下期經濟數據公布時，可留意零售成長是否擴及更多類別，並與工業產出、出口金額及城鎮就業指標對照。",
+          "title": "中化國際完成材料公司收購案的股份登記",
+          "summary": "中化國際確認，向關係人收購南通星辰所用的股份已完成登記。",
+          "impact": "以股份支付，不必拿現金支付收購價款，但未獲配新股的原有股東，持股比率會下降。",
+          "what": "中化國際生產並銷售化工材料。收購的南通星辰研發並製造工程塑膠和環氧樹脂，讓上市集團能向工業客戶銷售更多種類的材料。公告確認，收購標的的股權已完成移轉，用來支付價款的限售股份也已登記在出售股權的關係企業名下。最終控制方並未改變，限售股份也不會因為完成登記就能立即交易。",
+          "why": "這筆交易是用上市公司的股權換取正在營運的業務。買方沒有透過這次發行向投資人募得新資金，入帳的交易金額也不是營收或營業活動現金流量。未來的獲利如今要由更多股份分享。對工業客戶來說，產品選擇變多可能讓採購更方便，但仍要看雙方能否順利整合生產和銷售。",
+          "uncertainty": "股權已移轉，不代表能確定合併後的業務可賺多少錢或收到多少現金。公告也提到，收購標的在過渡期間的損益仍待確認及分配。",
+          "watch": "可留意後續報告如何將收購業務納入合併報表、如何結算過渡期間的損益，以及收購業務是否帶來獲利和現金。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "工業增加值成長率"
+              "label": "以股份支付的收購對價"
             },
             {
               "id": "m2",
-              "label": "高科技製造業增加值成長率"
+              "label": "已登記的限售普通股股數"
             },
             {
               "id": "m3",
-              "label": "社會消費品零售總額（含餐飲收入）"
+              "label": "股份登記後賣方的直接持股比率"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "title": "美國零售及餐飲銷售總額近乎持平",
+          "summary": "美國人口普查局初估，零售及餐飲銷售額與上月相比變動不大，但排除汽車零售商和加油站後，銷售額有所成長。",
+          "impact": "總額顯示消費動能可能轉弱，但若不看汽車零售和加油站，其他類別的表現不盡相同，零售業面對的假期需求有強有弱。",
+          "what": "美國人口普查局的這份月報追蹤零售及餐飲業的銷售額。數據已調整一般的季節性變化和購物日數差異，但未扣除價格變動。加油站銷售額下滑，包含網路賣家在內的無店面零售業銷售額則上升。初估的銷售總額仍高於去年同月。",
+          "why": "家庭可能少花錢加油、多花錢買其他東西，總支出卻幾乎沒變。但這項調查無法判斷，加油花費減少究竟是因為用油量少了，還是油價降了。同樣地，某類商家的銷售額增加，可能是價格漲了、賣出的商品變多了，或是賣出的商品組合變了。商家在決定要備多少貨、折扣要打多深時，需要看哪種解釋符合自家的銷售情況。",
+          "uncertainty": "從統計上看，銷售總額的月度變動與持平並無顯著差異，而且初估仍可能修正。這份報告未涵蓋大部分服務業，單靠它無法判斷扣除物價變動後的家庭支出是否增加。",
+          "watch": "可把修正後的零售數據與下個月公布的數據，以及扣除物價變動後的消費支出數據互相比較。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "經季節調整的零售及餐飲銷售額"
+            },
+            {
+              "id": "m2",
+              "label": "零售及餐飲銷售額月增率"
+            },
+            {
+              "id": "m3",
+              "label": "零售及餐飲銷售額年增率"
             },
             {
               "id": "m4",
-              "label": "零售額成長率"
+              "label": "排除汽車零售商及加油站的銷售額月增率"
             },
             {
               "id": "m5",
-              "label": "商品出口金額成長率"
+              "label": "加油站銷售額月增率"
+            },
+            {
+              "id": "m6",
+              "label": "無店面零售業銷售額月增率"
             }
           ]
         },
         {
           "id": "f6",
-          "title": "湖南華菱線纜評估跨足軟性電路",
-          "summary": "湖南華菱線纜揭露在益陽推動軟性電路專案的計畫，以及以現金收購電路板製造商的可能性。",
-          "impact": "這些提案若能落實，華菱線纜就可能供應整套連接系統中更多的組件，但目前既未承諾支出，也不代表未來會有營收。",
-          "what": "這家上市公司供應電線電纜，包括供航太及其他設備製造商使用的專用傳輸產品。公司打算在當地設立專案公司，開發與生產軟性印刷電路板，並另行尋求取得深圳某家電路板製造商的控制權。公告列出收購標的截至所示月份、經查核的營收與淨利。這些數據反映的是標的公司的營運，不是上市公司本身或擬建工廠的表現。",
-          "why": "在不易裝入硬式電路板或個別拉線的狹小空間裡，軟性電路仍可傳輸訊號。若供應商能同時提供線纜、連接器和軟性電路，就有機會承接更多客戶的設計工作。收購製造商可能比完全自行建立能力更快取得製造技術與經驗，但現金收購與建廠都需要資金，會相互排擠。收購標的即使有獲利，也不一定能產生足以支應擴張的現金。",
-          "uncertainty": "消息揭露時，擬議協議尚未簽署，專案公司也還沒成立。持股比例、收購價格與建廠投資額都還沒定案。公告揭露的標的公司數據不足以判斷其營業活動現金流量。",
-          "watch": "後續可留意協議是否簽署、適用的國有資產程序是否完成、最終持股比例與交易價格，以及建廠計畫是否落實資金安排。",
+          "title": "中國工廠生產和出口表現強於零售",
+          "summary": "中國公布的當月經濟數據顯示，工廠產出和出口成長，零售僅小幅成長，房地產投資累計仍在下滑。",
+          "impact": "數據顯示，出口商面對的整體環境可能比仰賴國內消費或營建需求的企業好一些，但看不出個別企業的表現。",
+          "what": "中國國家統計局公布，工業增加值較去年同期上升，高技術製造業的增幅高於整體工業。貨品出口額也增加。未扣除價格變動的消費品零售額增幅小得多，房地產開發投資自年初累計仍低於去年同期。城鎮調查失業率與上月持平。",
+          "why": "海外訂單能支撐工廠生產，卻不見得能同樣帶動國內零售銷售。即使供應其他產業的製造商業務忙碌，房地產投資疲弱仍可能限制建材和設備需求。失業率持平有助於了解家庭面對的就業環境，但並不能說明所得或信心是否已有足夠改善，足以帶動更多消費。",
+          "uncertainty": "工業增加值已扣除價格變動的影響，這裡引用的零售和出口數據則是未扣除價格變動的金額。房地產投資是從年初累計至報告當月的數據，無法看出當月的營建活動是否改善。",
+          "watch": "可從後續的零售和住宅銷售報告觀察內需是否轉強，也可留意工業若持續成長，銷售是否同步增加。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "收購標的截至公告所示月份的經查核營收"
+              "label": "工業增加值年增率"
             },
             {
               "id": "m2",
-              "label": "收購標的截至公告所示月份的經查核淨利"
+              "label": "高技術製造業增加值年增率"
+            },
+            {
+              "id": "m3",
+              "label": "消費品零售額年增率"
+            },
+            {
+              "id": "m4",
+              "label": "貨品出口額年增率"
+            },
+            {
+              "id": "m5",
+              "label": "固定資產投資年初至報告期累計年增率"
+            },
+            {
+              "id": "m6",
+              "label": "房地產開發投資年初至報告期累計年增率"
+            },
+            {
+              "id": "m7",
+              "label": "城鎮調查失業率"
             }
           ]
         }
