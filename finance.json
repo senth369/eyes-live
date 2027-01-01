@@ -1,78 +1,43 @@
 {
   "schemaVersion": 1,
-  "cutoffAt": "2027-01-01T19:04:18.974Z",
-  "generatedAt": "2027-01-01T19:12:58.547Z",
-  "model": "gpt-6.2-sol",
+  "cutoffAt": "2027-01-01T21:25:01.580Z",
+  "generatedAt": "2027-01-01T21:28:35.864Z",
+  "model": "gpt-6.3-astra",
   "sources": [
     {
       "id": "src1",
-      "label": "Investing.com — S&P price index daily closes",
+      "label": "Investing.com — S&P closing data",
       "url": "https://www.investing.com/indices/us-spx-500-historical-data"
     },
     {
       "id": "src2",
-      "label": "FRED — Nasdaq Composite daily closing levels",
-      "url": "https://fred.stlouisfed.org/data/NASDAQCOM"
+      "label": "Federal Reserve Bank of St. Louis — Nasdaq Composite daily closes",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
     },
     {
       "id": "src3",
-      "label": "Investing.com — Shanghai Composite daily closes",
-      "url": "https://cn.investing.com/indices/shanghai-composite-historical-data"
+      "label": "Investing.com — Shanghai Composite closing data",
+      "url": "https://www.investing.com/indices/shanghai-composite-historical-data"
     },
     {
       "id": "src4",
-      "label": "Investing.com — CSI price index daily closes",
-      "url": "https://cn.investing.com/indices/csi300-historical-data"
+      "label": "Investing.com — CSI benchmark closing data",
+      "url": "https://www.investing.com/indices/csi300-historical-data"
     },
     {
       "id": "src5",
-      "label": "Nasdaq Trader — US equity market holiday notice",
-      "url": "https://nasdaqtrader.com/TraderNews.aspx?id=UTP2026-37"
+      "label": "National Bureau of Statistics of China — December purchasing managers survey",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
     },
     {
       "id": "src6",
-      "label": "Shanghai Stock Exchange — holiday closure notice",
-      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml"
+      "label": "Micron Technology — December quarterly financial results and consolidated statements",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
     },
     {
       "id": "src7",
-      "label": "US Department of Labor — weekly unemployment insurance claims release",
-      "url": "https://www.dol.gov/ui/data.pdf"
-    },
-    {
-      "id": "src8",
-      "label": "National Bureau of Statistics of China — December purchasing managers survey",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html"
-    },
-    {
-      "id": "src9",
-      "label": "Acquisition completion release filed with the SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/945841/000119312526516378/pool-ex99_1.htm"
-    },
-    {
-      "id": "src10",
-      "label": "Battery manufacturer’s annual earnings forecast notice",
-      "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833518772_1.pdf"
-    },
-    {
-      "id": "src11",
-      "label": "Battery manufacturer’s full interim filing — main businesses and product applications",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483571.PDF#page=13"
-    },
-    {
-      "id": "src12",
-      "label": "China Securities Regulatory Commission — public consultation notice",
-      "url": "https://www.csrc.gov.cn/csrc/c101981/c7681558/content.shtml"
-    },
-    {
-      "id": "src13",
-      "label": "China Securities Regulatory Commission — draft brokerage derivatives rules",
-      "url": "https://www.csrc.gov.cn/csrc/c101981/c7681558/7681558/files/%E9%99%84%E4%BB%B61%EF%BC%9A%E8%AF%81%E5%88%B8%E5%85%AC%E5%8F%B8%E8%A1%8D%E7%94%9F%E5%93%81%E4%BA%A4%E6%98%93%E4%B8%9A%E5%8A%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%EF%BC%88%E5%BE%81%E6%B1%82%E6%84%8F%E8%A7%81%E7%A8%BF%EF%BC%89.pdf"
-    },
-    {
-      "id": "src14",
-      "label": "Athletic footwear and apparel maker’s quarterly SEC filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000235/nke-20261130.htm"
+      "label": "Xinhua Finance — Mainland equity market year-end financing review",
+      "url": "https://www.cnfin.com/gs-lb/detail/20261231/4516618_1.html"
     }
   ],
   "markets": [
@@ -83,8 +48,7 @@
       "previousClose": 7331.44,
       "changePercent": -0.9,
       "sourceIds": [
-        "src1",
-        "src5"
+        "src1"
       ]
     },
     {
@@ -94,8 +58,7 @@
       "previousClose": 24729.82,
       "changePercent": -0.96,
       "sourceIds": [
-        "src2",
-        "src5"
+        "src2"
       ]
     },
     {
@@ -105,8 +68,7 @@
       "previousClose": 3583.57,
       "changePercent": 0.76,
       "sourceIds": [
-        "src3",
-        "src6"
+        "src3"
       ]
     },
     {
@@ -116,76 +78,88 @@
       "previousClose": 3950.52,
       "changePercent": 0.89,
       "sourceIds": [
-        "src4",
-        "src6"
+        "src4"
       ]
     }
   ],
   "stories": [
     {
       "id": "f1",
-      "market": "us",
+      "market": "cn",
       "category": "economy",
       "publishedOn": "2026-12-31",
       "company": null,
       "metrics": [
         {
           "id": "m1",
-          "value": 188000,
-          "unit": "count",
-          "periodStart": "2026-12-20",
-          "periodEnd": "2026-12-26",
+          "value": 49.5,
+          "unit": "index",
+          "periodStart": "2026-12-01",
+          "periodEnd": "2026-12-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src5"
           ],
-          "evidence": "Opening seasonally adjusted data: advance initial claims."
+          "evidence": "Manufacturing survey table, December row, headline purchasing managers index."
         },
         {
           "id": "m2",
-          "value": 182000,
-          "unit": "count",
-          "periodStart": "2026-12-13",
-          "periodEnd": "2026-12-19",
+          "value": 51.2,
+          "unit": "index",
+          "periodStart": "2026-12-01",
+          "periodEnd": "2026-12-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src5"
           ],
-          "evidence": "Opening seasonally adjusted data: revised prior week initial claims."
+          "evidence": "Manufacturing survey table, December production column."
         },
         {
           "id": "m3",
-          "value": 1637000,
-          "unit": "count",
-          "periodStart": "2026-12-13",
-          "periodEnd": "2026-12-19",
+          "value": 49.3,
+          "unit": "index",
+          "periodStart": "2026-12-01",
+          "periodEnd": "2026-12-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src5"
           ],
-          "evidence": "Opening seasonally adjusted data: advance insured unemployment."
+          "evidence": "Manufacturing survey table, December new orders column."
         },
         {
           "id": "m4",
-          "value": 1638000,
-          "unit": "count",
-          "periodStart": "2026-12-06",
-          "periodEnd": "2026-12-12",
+          "value": 48.2,
+          "unit": "index",
+          "periodStart": "2026-12-01",
+          "periodEnd": "2026-12-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src7"
+            "src5"
           ],
-          "evidence": "Opening seasonally adjusted data: revised prior week insured unemployment."
+          "evidence": "Manufacturing survey table, December employment column."
+        },
+        {
+          "id": "m5",
+          "value": 50,
+          "unit": "index",
+          "periodStart": "2026-12-01",
+          "periodEnd": "2026-12-31",
+          "comparison": "level",
+          "basis": "reported",
+          "sourceIds": [
+            "src5"
+          ],
+          "evidence": "Nonmanufacturing survey table, December business activity column."
         }
       ],
       "sourceIds": [
-        "src7"
+        "src5"
       ],
-      "evidence": "The release’s opening seasonally adjusted section and regular state programs table confirm the separate reference weeks and revised prior readings. Initial claims and their moving average rose, while continuing claims edged down."
+      "evidence": "Official December manufacturing and nonmanufacturing survey tables show expanding factory production alongside contracting orders and employment, with nonmanufacturing activity at the neutral threshold."
     },
     {
       "id": "f2",
@@ -196,347 +170,143 @@
       "metrics": [
         {
           "id": "m1",
-          "value": 49.5,
-          "unit": "percent",
-          "periodStart": "2026-12-01",
+          "value": 146,
+          "unit": "count",
+          "periodStart": "2026-01-01",
           "periodEnd": "2026-12-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src7"
           ],
-          "evidence": "Manufacturing table, December row: seasonally adjusted headline reading."
+          "evidence": "Year-end financing section reports mainland initial public offerings including Beijing listings."
         },
         {
           "id": "m2",
-          "value": 0.1,
-          "unit": "percentage-points",
-          "periodStart": "2026-12-01",
+          "value": 238800000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
           "periodEnd": "2026-12-31",
-          "comparison": "mom",
+          "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src7"
           ],
-          "evidence": "Manufacturing section opening paragraph: increase from November."
+          "evidence": "Financing section gives approximate annual proceeds from mainland initial public offerings, converted to yuan."
         },
         {
           "id": "m3",
-          "value": 51.2,
-          "unit": "percent",
-          "periodStart": "2026-12-01",
+          "value": 960000000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
           "periodEnd": "2026-12-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src7"
           ],
-          "evidence": "Manufacturing table, December row: production component."
+          "evidence": "Financing section gives approximate annual private placement proceeds, converted to yuan."
         },
         {
           "id": "m4",
-          "value": 49.3,
-          "unit": "percent",
-          "periodStart": "2026-12-01",
+          "value": 558000000000000,
+          "unit": "CNY",
+          "periodStart": "2026-01-01",
           "periodEnd": "2026-12-31",
           "comparison": "level",
           "basis": "reported",
           "sourceIds": [
-            "src8"
+            "src7"
           ],
-          "evidence": "Manufacturing table, December row: new orders component."
-        },
-        {
-          "id": "m5",
-          "value": 50,
-          "unit": "percent",
-          "periodStart": "2026-12-01",
-          "periodEnd": "2026-12-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Nonmanufacturing table, December row: business activity at the neutral mark."
-        },
-        {
-          "id": "m6",
-          "value": 50.4,
-          "unit": "percent",
-          "periodStart": "2026-12-01",
-          "periodEnd": "2026-12-31",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src8"
-          ],
-          "evidence": "Composite output section: headline reading indicates expansion."
+          "evidence": "Opening market review reports approximate combined annual Shanghai and Shenzhen trading turnover, converted to yuan."
         }
       ],
       "sourceIds": [
-        "src8"
+        "src7"
       ],
-      "evidence": "The manufacturing and nonmanufacturing tables and the composite output section show a small improvement in the factory headline, expanding manufacturing production, contracting factory orders and neutral nonmanufacturing activity."
+      "evidence": "Xinhua Finance year-end market review distinguishes record secondary-market turnover from issuer fundraising and reports growth in initial listings and proceeds despite annual benchmark declines."
     },
     {
       "id": "f3",
       "market": "us",
-      "category": "company",
-      "publishedOn": "2026-12-31",
+      "category": "earnings",
+      "publishedOn": "2026-12-17",
       "company": {
-        "name": "Pool Corporation",
-        "ticker": "POOL",
+        "name": "Micron Technology",
+        "ticker": "MU",
         "exchange": "Nasdaq"
       },
       "metrics": [
         {
           "id": "m1",
-          "value": 200000000,
+          "value": 63613000000,
           "unit": "USD",
-          "periodStart": "2027-01-01",
-          "periodEnd": "2027-12-31",
+          "periodStart": "2026-09-04",
+          "periodEnd": "2026-12-03",
           "comparison": "level",
-          "basis": "guidance",
+          "basis": "reported",
           "sourceIds": [
-            "src9"
+            "src6"
           ],
-          "evidence": "Outlook paragraph: approximate full-year net sales expected from the acquired business."
+          "evidence": "Quarterly financial results, current fiscal quarter GAAP revenue row; fiscal boundaries follow the adjacent quarter-end dates in the reconciliation."
         },
         {
           "id": "m2",
-          "value": 1,
-          "unit": "percent",
-          "periodStart": "2027-01-01",
-          "periodEnd": "2027-12-31",
+          "value": 47211000000,
+          "unit": "USD",
+          "periodStart": "2026-09-04",
+          "periodEnd": "2026-12-03",
           "comparison": "level",
-          "basis": "guidance",
+          "basis": "reported",
           "sourceIds": [
-            "src9"
+            "src6"
           ],
-          "evidence": "Outlook paragraph: approximate incremental operating income uplift expected from the acquisition, including integration benefits; not year-over-year growth."
-        }
-      ],
-      "sourceIds": [
-        "src9"
-      ],
-      "evidence": "Opening paragraph confirms the distributor acquisition closed and identifies its Florida and New York footprint. The outlook paragraph gives expected sales and operating profit contributions, not realized results."
-    },
-    {
-      "id": "f4",
-      "market": "cn",
-      "category": "earnings",
-      "publishedOn": "2026-12-31",
-      "company": {
-        "name": "EVE Energy Co., Ltd.",
-        "ticker": "300014",
-        "exchange": "Shenzhen Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 6036083400,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-12-31",
-          "comparison": "level",
-          "basis": "guidance",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Annual forecast table: lower bound of net profit attributable to listed-company shareholders."
-        },
-        {
-          "id": "m2",
-          "value": 6449513700,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-12-31",
-          "comparison": "level",
-          "basis": "guidance",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Annual forecast table: upper bound of net profit attributable to listed-company shareholders."
+          "evidence": "Quarterly financial results, current fiscal quarter GAAP net income row."
         },
         {
           "id": "m3",
-          "value": 46,
-          "unit": "percent",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-12-31",
-          "comparison": "yoy",
-          "basis": "guidance",
+          "value": 48248000000,
+          "unit": "USD",
+          "periodStart": "2026-09-04",
+          "periodEnd": "2026-12-03",
+          "comparison": "level",
+          "basis": "reported",
           "sourceIds": [
-            "src10"
+            "src6"
           ],
-          "evidence": "Annual forecast table: lower bound of attributable net profit growth."
+          "evidence": "Consolidated cash flow statement, current quarter net cash provided by operating activities."
         },
         {
           "id": "m4",
-          "value": 56,
-          "unit": "percent",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-12-31",
-          "comparison": "yoy",
-          "basis": "guidance",
+          "value": 13210000000,
+          "unit": "USD",
+          "periodStart": "2026-09-04",
+          "periodEnd": "2026-12-03",
+          "comparison": "level",
+          "basis": "reported",
           "sourceIds": [
-            "src10"
+            "src6"
           ],
-          "evidence": "Annual forecast table: upper bound of attributable net profit growth."
+          "evidence": "Consolidated cash flow statement, investing activities, gross property and equipment expenditure shown as spending magnitude."
         },
         {
           "id": "m5",
-          "value": 4333993600,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-12-31",
+          "value": 36515000000,
+          "unit": "USD",
+          "periodStart": "2026-09-04",
+          "periodEnd": "2026-12-03",
           "comparison": "level",
-          "basis": "guidance",
+          "basis": "reported",
           "sourceIds": [
-            "src10"
+            "src6"
           ],
-          "evidence": "Annual forecast table: lower bound of net profit excluding nonrecurring gains and losses."
-        },
-        {
-          "id": "m6",
-          "value": 4953135600,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-12-31",
-          "comparison": "level",
-          "basis": "guidance",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Annual forecast table: upper bound of net profit excluding nonrecurring gains and losses."
-        },
-        {
-          "id": "m7",
-          "value": 100000000000,
-          "unit": "CNY",
-          "periodStart": "2026-01-01",
-          "periodEnd": "2026-12-31",
-          "comparison": "level",
-          "basis": "guidance",
-          "sourceIds": [
-            "src10"
-          ],
-          "evidence": "Reasons for the forecast: management expects sales revenue to exceed this threshold, not equal it."
+          "evidence": "Repurchase authorization calculation identifies adjusted free cash flow for the completed fiscal quarter as a company-defined measure."
         }
       ],
       "sourceIds": [
-        "src10",
-        "src11"
+        "src6"
       ],
-      "evidence": "The annual forecast table and management explanation give preliminary profit ranges and a sales threshold, citing new capacity and product deliveries. The notice says estimates are unaudited and does not provide annual operating cash flow. The full interim filing’s main business and product sections describe lithium batteries for consumer products, vehicles and energy storage."
-    },
-    {
-      "id": "f5",
-      "market": "cn",
-      "category": "economy",
-      "publishedOn": "2026-12-31",
-      "company": null,
-      "metrics": [],
-      "sourceIds": [
-        "src12",
-        "src13"
-      ],
-      "evidence": "The consultation notice opens public comment. The draft’s business conduct and internal control chapters cover customer eligibility, valuation, collateral, risk limits and stress testing, with possible eligibility exceptions for qualifying hedgers."
-    },
-    {
-      "id": "f6",
-      "market": "us",
-      "category": "earnings",
-      "publishedOn": "2026-12-30",
-      "company": {
-        "name": "NIKE, Inc.",
-        "ticker": "NKE",
-        "exchange": "New York Stock Exchange"
-      },
-      "metrics": [
-        {
-          "id": "m1",
-          "value": 22236000000,
-          "unit": "USD",
-          "periodStart": "2026-06-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Unaudited consolidated income statement, current fiscal year-to-date revenue column."
-        },
-        {
-          "id": "m2",
-          "value": 24147000000,
-          "unit": "USD",
-          "periodStart": "2025-06-01",
-          "periodEnd": "2025-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Unaudited consolidated income statement, prior fiscal year-to-date revenue column."
-        },
-        {
-          "id": "m3",
-          "value": 1255000000,
-          "unit": "USD",
-          "periodStart": "2026-06-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Unaudited consolidated income statement, current fiscal year-to-date net income."
-        },
-        {
-          "id": "m4",
-          "value": 1519000000,
-          "unit": "USD",
-          "periodStart": "2025-06-01",
-          "periodEnd": "2025-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Unaudited consolidated income statement, prior fiscal year-to-date net income."
-        },
-        {
-          "id": "m5",
-          "value": 551000000,
-          "unit": "USD",
-          "periodStart": "2026-06-01",
-          "periodEnd": "2026-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Consolidated cash flow statement and liquidity discussion, current fiscal year-to-date cash provided by operations."
-        },
-        {
-          "id": "m6",
-          "value": 801000000,
-          "unit": "USD",
-          "periodStart": "2025-06-01",
-          "periodEnd": "2025-11-30",
-          "comparison": "level",
-          "basis": "reported",
-          "sourceIds": [
-            "src14"
-          ],
-          "evidence": "Consolidated cash flow statement and liquidity discussion, prior fiscal year-to-date cash provided by operations."
-        }
-      ],
-      "sourceIds": [
-        "src14"
-      ],
-      "evidence": "The quarterly filing’s fiscal year-to-date income and cash flow statements show lower revenue, net income and operating cash flow than in the comparable period. The liquidity discussion explains adjustments for noncash items and changes in receivables and operating liabilities."
+      "evidence": "December earnings release, quarterly financial results, business unit results and consolidated cash flow statement establish revenue, accounting profit, operating cash generation and equipment spending for the completed fiscal quarter."
     }
   ],
   "locales": {
@@ -549,41 +319,13 @@
       "stories": [
         {
           "id": "f1",
-          "title": "New US jobless claims rise as continuing claims edge lower",
-          "summary": "New applications for unemployment benefits increased in the holiday week, while continuing claims dipped in their separately reported reference week.",
-          "impact": "The figures show more people filing for benefits but do not yet establish that layoffs are spreading or that people are staying on benefits longer.",
-          "what": "The Labor Department’s weekly release tracks initial claims, which are new applications for unemployment insurance, and continuing claims, which reflect ongoing claims for insured benefits. Initial claims rose from a revised prior reading, and their moving average also rose. Continuing claims edged lower, but that series is reported with a longer lag, so it is not a direct check on what happened to the people who filed in the latest week.",
-          "why": "Claims offer a quicker view of possible job losses than the monthly employment report. If new filings keep rising and continuing claims rise as well, that would be more consistent with people losing work and taking longer to leave the benefits system. Households facing that uncertainty may put off discretionary purchases; businesses that depend on those purchases would then have a reason to revisit sales and staffing plans. The latest release alone does not establish that chain of events.",
-          "uncertainty": "Holiday timing can affect when claims are filed and processed even after seasonal adjustment. The advance count can be revised, and claims do not cover everyone who loses a job or measure how many employers are hiring.",
-          "watch": "Watch for revisions, whether the moving average keeps rising after the holidays, and whether the next payroll report points in the same direction.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Initial claims"
-            },
-            {
-              "id": "m2",
-              "label": "Initial claims, prior week revised"
-            },
-            {
-              "id": "m3",
-              "label": "Continuing claims"
-            },
-            {
-              "id": "m4",
-              "label": "Continuing claims, prior week revised"
-            }
-          ]
-        },
-        {
-          "id": "f2",
-          "title": "Chinese factories report rising production but weaker orders",
-          "summary": "China’s headline factory survey improved slightly but remained in contraction territory, with reported production expanding as new orders weakened.",
-          "impact": "The gap makes incoming orders a better test of whether the pickup in factory activity can last.",
-          "what": "The official purchasing managers survey asks businesses whether conditions have improved, worsened or stayed the same since the previous month. The December report showed a small improvement in the headline factory reading without a return to expansion. Production expanded, but new orders remained weak. Outside manufacturing, the headline activity measure reached the neutral mark: services expanded slightly while construction contracted.",
-          "why": "A factory can stay busy filling an existing backlog even as the flow of new work slows. If new orders do not catch up, manufacturers may slow purchasing and production or hold off on adding shifts. That can travel beyond the factory gate to materials suppliers, freight operators and the households that earn income from those businesses. The services reading is a useful counterweight, but it does not tell a supplier whether demand from its own customers is recovering.",
-          "uncertainty": "The survey measures how widespread changes are, not the volume or value of goods made or sold. The gap between production and orders does not by itself establish that unsold inventory is accumulating.",
-          "watch": "Compare the next survey’s orders, production and inventories with official industrial output and retail sales to see whether demand is catching up.",
+          "title": "China's factories increase output while new orders remain weak",
+          "summary": "China's December purchasing managers survey showed manufacturing activity still contracting overall despite stronger production.",
+          "impact": "The gap between factory output and incoming orders raises questions about how readily manufacturers can sell their goods without cutting prices.",
+          "what": "China's National Bureau of Statistics reported a modest improvement in its headline manufacturing survey. The underlying responses tell a more complicated story. Production was expanding, but new orders were contracting, and the employment measure also remained in contraction. Outside manufacturing, overall business activity reached the boundary between expansion and contraction. These are survey indicators rather than direct measurements of the value of goods produced. They capture whether business conditions improved or deteriorated compared with the preceding month. That distinction matters because a factory can be producing more while its managers remain cautious about future demand.",
+          "why": "Manufacturers have to make production decisions before they know exactly how much customers will purchase. If incoming orders fail to keep pace with production, companies may eventually accumulate unsold goods, offer discounts or reduce their production schedules. Those choices affect suppliers, logistics businesses and employees as well as factory owners. For listed companies, rising production does not automatically translate into better earnings. A manufacturer might ship more products but earn less on each sale if customers demand cheaper prices. Cash can also become tied up in inventory or unpaid customer invoices. Persistent employment weakness would make the recovery less visible to households, particularly if businesses respond to uncertain demand by limiting recruitment or overtime. The survey therefore matters for understanding the quality of an industrial recovery, rather than simply whether factories are busy.",
+          "uncertainty": "The survey does not establish that unsold inventory is accumulating across the economy. Factories may be completing existing contracts or preparing for expected demand. Industry conditions can also differ considerably, and the headline reading does not reveal the financial position of individual listed manufacturers. Seasonal adjustment cannot remove every temporary influence.",
+          "watch": "Look for incoming orders to strengthen alongside production in subsequent surveys. Industrial revenue, factory-gate prices, inventories and corporate cash flow statements can help establish whether greater production is translating into profitable sales and actual collections from customers.",
           "metricLabels": [
             {
               "id": "m1",
@@ -591,179 +333,100 @@
             },
             {
               "id": "m2",
-              "label": "Manufacturing index change from prior month"
-            },
-            {
-              "id": "m3",
               "label": "Manufacturing production index"
             },
             {
-              "id": "m4",
+              "id": "m3",
               "label": "Manufacturing new orders index"
+            },
+            {
+              "id": "m4",
+              "label": "Manufacturing employment index"
             },
             {
               "id": "m5",
               "label": "Nonmanufacturing business activity index"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "Mainland fundraising strengthens despite a difficult equity year",
+          "summary": "Xinhua Finance's year-end review found that mainland companies raised more through initial public offerings even as major equity benchmarks declined over the year.",
+          "impact": "Improved access to public equity can help businesses finance expansion, but heavier trading does not necessarily mean that companies themselves receive more cash.",
+          "what": "The year-end review documented record trading turnover across Shanghai and Shenzhen alongside an increase in the number of mainland initial public offerings and the proceeds those offerings generated. It also reported substantial fundraising through private placements by existing listed companies. These activities serve different purposes. An initial public offering introduces a business to public investors. A private placement allows an already listed business to issue securities to selected investors. Ordinary exchange trading generally transfers existing shares between investors instead of putting money into the issuing company's accounts. The distinction explains how a market can be exceptionally active while many shareholders experience falling portfolio values.",
+          "why": "For businesses, access to equity financing can provide funds for new facilities, research, acquisitions or debt repayment without creating the same fixed repayment obligations as a conventional loan. That can be particularly useful when operating cash is constrained. Existing shareholders face a different calculation. New shares may dilute their ownership, so the eventual benefit depends on how effectively management invests the proceeds. For households, strong trading activity can make it easier to enter or exit some investments, but turnover alone says little about the underlying profitability of listed businesses. A busy market can reflect disagreement, frequent portfolio changes or efforts to reduce exposure just as readily as confidence in future earnings. The financing figures therefore provide a more direct indication of companies' access to public capital than trading turnover does.",
+          "uncertainty": "The annual figures are approximate aggregates from Xinhua Finance's market review, not audited statements from individual issuers. The initial offering statistics include Beijing listings, while the trading turnover measure covers Shanghai and Shenzhen. The totals do not establish that smaller firms and established businesses enjoyed equally favorable financing conditions, or that fundraising improved operating performance.",
+          "watch": "Upcoming prospectuses, placement completion announcements and reports on the use of proceeds will show where the capital is going. Subsequent financial statements can reveal whether funded projects generate operating cash, improve profitability or merely postpone refinancing pressure.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Mainland initial public offerings"
             },
             {
-              "id": "m6",
-              "label": "Composite output index"
+              "id": "m2",
+              "label": "Approximate initial offering proceeds"
+            },
+            {
+              "id": "m3",
+              "label": "Approximate private placement proceeds"
+            },
+            {
+              "id": "m4",
+              "label": "Approximate Shanghai and Shenzhen trading turnover"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Pool supplies wholesaler closes Florida-led distribution deal",
-          "summary": "Pool Corporation completed its purchase of Team Horner, adding a wholesale distribution network concentrated in Florida.",
-          "impact": "The deal immediately expands the buyer’s footprint, but the projected sales and profit benefits still depend on how well the businesses combine.",
-          "what": "Pool Corporation distributes swimming pool and outdoor living products to wholesale customers. The acquired business, which trades as HornerXpress, gives it additional distribution locations in Florida and New York. Management separately estimated the acquired operation’s sales contribution and the expected lift to the combined company’s operating income, including benefits from bringing the networks together. Those estimates describe what management expects after closing, not what has already been earned.",
-          "why": "For contractors and pool service firms, the ability to get a part locally can determine whether a repair takes another visit. A larger distribution network may improve product availability if the buyer can manage inventory across locations without losing customers or disrupting deliveries. The economics for the buyer are different: additional sales help only if enough is left after product, delivery and integration costs. A bigger network can also require more cash to keep shelves stocked.",
-          "uncertainty": "The closing release does not give an operating cash flow forecast for the acquired business. Customer retention, weather-sensitive demand and the costs of combining the operations can affect how much of the projected operating benefit materializes.",
-          "watch": "Look for acquisition contributions, integration costs and inventory changes in the next company filing that includes the acquired operation.",
+          "title": "December earnings explained: Micron turns rising memory sales into cash",
+          "summary": "Micron's December earnings release showed record quarterly revenue and strong operating cash generation alongside substantial investment in manufacturing equipment.",
+          "impact": "The results illustrate how demand for memory chips can support factory expansion while leaving shareholders exposed to changes in semiconductor prices and customer spending.",
+          "what": "Micron manufactures memory and storage products used in data centers, computers, mobile devices, vehicles and industrial equipment. Its December report covered a completed fiscal quarter rather than a calendar-year forecast. The company reported higher revenue and accounting profit than in the preceding fiscal quarter, with cloud memory and core data center operations contributing prominently to sales. The cash flow statement also showed substantial cash generated by ordinary business operations. That is an important distinction because revenue records sales under accounting rules, while operating cash flow reflects the movement of cash associated with running the business. A company can recognize a sale before its customer settles the invoice.",
+          "why": "Memory is an essential component of computing infrastructure. When customers expand data centers or require more sophisticated memory products, manufacturers can benefit from greater demand and favorable selling prices. But supplying those products requires costly fabrication facilities and specialized equipment. Micron's operating cash generation helps explain how the company can support manufacturing expansion without relying entirely on outside funding. Its accounting profit and operating cash flow were nevertheless different. The cash flow statement adjusts profit for depreciation, investment gains and changes in amounts owed by customers and suppliers. Rising receivables absorbed cash during the quarter, while other liability movements supported cash generation. Equipment purchases appear separately under investing activities. Micron also publishes adjusted free cash flow, which uses its own treatment of capital investment and related proceeds. That measure is useful for understanding management's capital allocation decisions, but it should not be confused with accounting earnings or unadjusted operating cash flow. The board also expanded its authority to repurchase shares. Authorization permits potential purchases; it does not demonstrate that those funds have already been distributed to shareholders.",
+          "uncertainty": "Memory prices can change quickly when manufacturers add supply or major customers adjust their purchasing plans. Strong current margins do not guarantee that newly installed equipment will earn an attractive return over its useful life. The reported cash flows also contain timing effects that may reverse. Customer deposits classified as financing inflows should not be mistaken for cash generated by ordinary operations. Management's expectations for future performance remain separate from the completed quarter's results.",
+          "watch": "The next financial statements should clarify whether customer collections keep pace with sales and whether inventory remains manageable. Compare manufacturing spending with operating cash generation, look for changes in data center profitability and check actual repurchase activity against the board's authorization. These disclosures will help show whether the business can sustain investment while preserving financial flexibility.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Expected acquired business net sales contribution"
+              "label": "Quarterly revenue"
             },
             {
               "id": "m2",
-              "label": "Expected operating income uplift from acquisition"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "Battery maker forecasts higher annual profit",
-          "summary": "EVE Energy issued preliminary annual guidance pointing to higher shareholder profit as it expanded production and delivered new products.",
-          "impact": "The forecast signals earnings growth, but the annual cash flow statement is needed to see whether the expansion produced cash as well as accounting profit.",
-          "what": "EVE Energy makes lithium batteries for consumer products, vehicles and energy storage. Its year-end notice gives a range for profit attributable to shareholders and a separate range after excluding nonrecurring gains and losses. It also gives a threshold it expects annual sales to exceed. Management links the expected improvement to product development, additional manufacturing capacity and deliveries of new products. The notice is an earnings forecast based on preliminary calculations, not a financial statement.",
-          "why": "A battery plant is expensive to equip and run. When more of its output finds buyers, the cost of keeping the plant open can be spread over more shipments. But filling orders can also tie up money in raw materials and finished batteries, and customers may pay after delivery. The profit measure excluding nonrecurring items helps readers assess whether the expected gains extend beyond unusual accounting items, but it still does not say how much cash customers paid during the year.",
-          "uncertainty": "The estimates are unaudited, the sales figure is a threshold rather than a final total, and the notice supplies no annual operating cash flow figure.",
-          "watch": "Read the audited annual report for sales by business line, the reconciliation of nonrecurring items, and whether receivables and inventory absorbed operating cash.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Attributable net profit guidance, lower bound"
-            },
-            {
-              "id": "m2",
-              "label": "Attributable net profit guidance, upper bound"
+              "label": "GAAP net income"
             },
             {
               "id": "m3",
-              "label": "Attributable net profit growth guidance, lower bound"
+              "label": "Operating cash flow"
             },
             {
               "id": "m4",
-              "label": "Attributable net profit growth guidance, upper bound"
+              "label": "Gross property and equipment spending"
             },
             {
               "id": "m5",
-              "label": "Net profit excluding nonrecurring items guidance, lower bound"
-            },
-            {
-              "id": "m6",
-              "label": "Net profit excluding nonrecurring items guidance, upper bound"
-            },
-            {
-              "id": "m7",
-              "label": "Threshold that sales revenue guidance expects to exceed"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "China proposes new derivatives rules for brokerages",
-          "summary": "China’s securities regulator opened a consultation on how securities firms assess customers, value derivatives and manage the risk of those contracts.",
-          "impact": "The proposal could change the cost and availability of hedges for businesses while requiring brokerages to apply more explicit safeguards.",
-          "what": "The draft addresses who may trade with securities firms, how firms value contracts and how they collect and manage collateral. It also calls for internal risk limits and stress testing. Qualifying customers using derivatives to manage risks such as commodity prices, exchange rates or interest rates could be exempted from some eligibility requirements under more detailed industry rules. The regulator has asked for feedback; the text is not a final rule.",
-          "why": "A derivative can help a business plan around a price it cannot control. An importer, for example, can use a currency hedge to make the cost of paying an overseas supplier more predictable. The brokerage on the other side must still manage the chance that a customer cannot pay when markets move. Clearer collateral and valuation practices can reduce that risk, but the money a customer must set aside as collateral can also affect whether a hedge is affordable.",
-          "uncertainty": "The final eligibility exceptions and implementation details are not settled, so the draft cannot tell businesses exactly what access will cost or how brokerages will change their offerings.",
-          "watch": "Look for the final text and accompanying industry rules on eligibility, collateral and how existing contracts will be handled.",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "Filing explainer: Sales and operating cash flow both fell",
-          "summary": "Nike’s quarterly filing shows that fiscal year-to-date sales, net profit and operating cash flow all fell from the comparable period.",
-          "impact": "The filing shows why accounting profit alone is a poor guide to the cash available for product launches, store investment and other spending.",
-          "what": "Nike sells athletic footwear, apparel and equipment through wholesale partners and directly to shoppers. Its quarterly filing shows weaker consolidated sales and profit across the fiscal year to date. In the cash flow discussion, the company points to payments for items including compensation and taxes, along with changes in supplier payments and customer receivables. The figures here cover the fiscal year to date, not the latest quarter on its own.",
-          "why": "A sale can count as revenue before the customer pays, and a bill can be paid in a different period from the one in which the expense was recorded. The operating cash flow statement shows how those timing differences, along with noncash accounting entries, change the cash actually generated by the business. For a brand that works with retailers, slower collection can limit how readily sales fund new stock and marketing, even while the company is profitable.",
-          "uncertainty": "Payment and collection timing can reverse, so this filing does not establish that the gap between profit and cash will persist. Operating cash flow also does not deduct spending on long-lived assets.",
-          "watch": "Check whether customer balances are collected, whether sales stabilize across direct and wholesale channels, and whether cash from operations recovers in the next filing.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Fiscal year-to-date revenue"
-            },
-            {
-              "id": "m2",
-              "label": "Comparable prior-year revenue"
-            },
-            {
-              "id": "m3",
-              "label": "Fiscal year-to-date net income"
-            },
-            {
-              "id": "m4",
-              "label": "Comparable prior-year net income"
-            },
-            {
-              "id": "m5",
-              "label": "Fiscal year-to-date operating cash flow"
-            },
-            {
-              "id": "m6",
-              "label": "Comparable prior-year operating cash flow"
+              "label": "Company-adjusted free cash flow"
             }
           ]
         }
       ]
     },
     "zh-CN": {
-      "status": "本期关注美国和中国的动态。请留意各篇内容的发布日期；近期发布的公司报告用于背景解读。",
+      "status": "本期涵盖美国和中国的市场动态。请留意各篇文章的发布日期；近期公司财报用作背景解读。",
       "marketSummary": {
-        "us": "所跟踪的美国股指在各自最近经核实的交易日均收跌。标注日期的收盘数据反映的是当日行情，并非实时行情。",
-        "cn": "所跟踪的中国股指在各自最近经核实的交易日均收涨。标注日期的收盘数据反映的是当日行情，并非实时行情。"
+        "us": "跟踪的指数在各自最近经核实的交易日均下跌。标注日期的收盘数据反映的是当日行情，并非实时行情。",
+        "cn": "跟踪的指数在各自最近经核实的交易日均上涨。标注日期的收盘数据反映的是当日行情，并非实时行情。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "美国初请失业金人数上升，续请人数小幅下降",
-          "summary": "假期所在周，首次申请失业金的人数增加；续请失业金人数则在单独统计的对应周小幅下降。",
-          "impact": "申请失业金的人变多了，但还不能据此判断裁员是否正在蔓延，或人们领取失业金的时间是否变长。",
-          "what": "美国劳工部每周公布初请和续请失业金人数。初请指新提交的失业保险待遇申请，续请反映持续申领失业保险待遇的情况。初请人数较前期修正值上升，其移动平均值也有所上升。续请人数小幅下降，但这项数据公布得更滞后，不能用来直接判断最新统计周提交申请的人之后怎么样了。",
-          "why": "与月度就业报告相比，失业金申领数据能更快反映可能出现的失业情况。如果初请人数持续上升，续请人数也跟着增加，就更符合失业者增多、领取失业金的时间变长的情形。面临这种不确定性的家庭可能推迟非必需消费，依赖这类消费的企业也就有理由重新审视销售和用工计划。不过，仅凭本期数据还不能断定这些情况已经相继发生。",
-          "uncertainty": "即使经过季节调整，假期安排仍可能影响申请提交和处理的时间。初步统计值可能修订；申领数据既不覆盖所有失业者，也不反映有多少雇主正在招聘。",
-          "watch": "留意数据是否修订、假期过后初请人数的移动平均值是否继续上升，以及下期就业报告中的非农就业人数是否释放类似信号。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "初请失业金人数"
-            },
-            {
-              "id": "m2",
-              "label": "初请失业金人数（前周修正值）"
-            },
-            {
-              "id": "m3",
-              "label": "续请失业金人数"
-            },
-            {
-              "id": "m4",
-              "label": "续请失业金人数（前周修正值）"
-            }
-          ]
-        },
-        {
-          "id": "f2",
-          "title": "中国制造业生产扩张，新订单偏弱",
-          "summary": "中国制造业采购经理指数略有回升，但仍处于收缩区间。调查显示，生产有所扩张，新订单却走弱。",
-          "impact": "生产和订单走势分化。要判断工厂生产回暖能否持续，新订单更值得关注。",
-          "what": "官方采购经理调查会询问企业经营状况较上月是好转、恶化还是持平。当期报告显示，制造业采购经理指数小幅回升，但尚未回到扩张区间。生产有所扩张，新订单仍然偏弱。非制造业商务活动指数达到荣枯线，其中服务业小幅扩张，建筑业则出现收缩。",
-          "why": "即使新接订单变少，工厂也可能忙着完成手头积压的订单。如果新订单跟不上，制造商可能放慢采购和生产，或暂缓增加班次。影响可能从工厂传到原材料供应商、货运企业，以及靠这些企业获得收入的家庭。服务业的表现为判断整体形势提供了有用的参照，却不能告诉供应商自家客户的需求是否正在恢复。",
-          "uncertainty": "这项调查衡量的是变化在企业中有多普遍，而不是商品的产销量或产销金额。仅凭生产和订单走势的分化，还不能认定未售出的库存正在积压。",
-          "watch": "把下期调查中的新订单、生产和库存数据与官方工业产出和零售销售数据对照，观察需求是否正在跟上。",
+          "title": "中国工厂增产，新订单仍显疲软",
+          "summary": "中国年末的采购经理调查显示，尽管生产有所增强，制造业活动整体仍处于收缩区间。",
+          "impact": "工厂产量与新接订单的走势出现分化，制造商能否在不降价的情况下顺利卖出产品，值得关注。",
+          "what": "中国国家统计局公布的制造业采购经理指数小幅回升，但细看调查结果，情况更为复杂。生产处于扩张区间，新订单却在收缩，从业人员指数也仍处于收缩区间。制造业以外的整体商务活动则达到扩张与收缩的临界点。这些指标来自调查，并不直接衡量产品的产值，而是反映企业经营状况与上月相比是好转还是恶化。区分这两种概念很重要，因为即使工厂产量增加，管理人员仍可能对未来需求持谨慎态度。",
+          "why": "制造商必须在确切了解客户采购量之前作出生产决策。如果新接订单跟不上生产步伐，企业最终可能积压滞销商品、打折促销或缩减生产计划。这些选择不仅影响工厂经营者，也会影响供应商、物流企业和员工。对上市公司而言，增产并不必然意味着盈利改善。如果客户要求降价，制造商即使出货更多，每笔销售赚到的钱也可能减少。库存和客户尚未支付的货款也可能占用资金。如果就业持续疲软，普通家庭就更难感受到经济复苏，尤其是当企业因需求不明朗而限制招聘或加班时。因此，这项调查的意义在于帮助了解工业复苏的质量，而不只是看工厂是否忙碌。",
+          "uncertainty": "调查并不能证明整个经济体普遍出现滞销库存积压。工厂可能正在履行已有合同，或为预期中的需求备货。不同行业的情况也可能相差很大，总体指数无法反映各家上市制造企业的财务状况。季节性调整也无法消除所有临时因素的影响。",
+          "watch": "关注后续调查中新订单能否随生产同步走强。工业企业营收、工业生产者出厂价格、库存和企业现金流量表，有助于判断增产能否带来有利润的销售，以及企业能否实际收回货款。",
           "metricLabels": [
             {
               "id": "m1",
@@ -771,359 +434,201 @@
             },
             {
               "id": "m2",
-              "label": "制造业采购经理指数较上月变动"
-            },
-            {
-              "id": "m3",
               "label": "制造业生产指数"
             },
             {
-              "id": "m4",
+              "id": "m3",
               "label": "制造业新订单指数"
+            },
+            {
+              "id": "m4",
+              "label": "制造业从业人员指数"
             },
             {
               "id": "m5",
               "label": "非制造业商务活动指数"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "股市全年表现艰难，内地企业融资仍有增长",
+          "summary": "新华财经的年终回顾显示，尽管主要股指全年下跌，内地企业通过首次公开发行股票筹集的资金仍有所增加。",
+          "impact": "企业更容易通过公开股票市场融资，有助于为业务扩张筹集资金。但市场交易更加活跃，并不代表企业本身就能收到更多现金。",
+          "what": "年终回顾显示，沪深市场成交额创下纪录，内地首次公开发行股票的企业数量和募资额也有所增加。回顾还显示，已上市公司通过定向增发筹集了大量资金。这些市场活动的用途各不相同。首次公开发行股票让企业面向公众投资者发行股票。定向增发则让已上市企业向特定投资者发行证券。交易所的日常股票交易通常只是投资者之间转让已有股份，资金并不进入发行公司的账户。这就解释了为什么市场交易可以异常活跃，而许多股东持有的投资组合却在缩水。",
+          "why": "对企业来说，股权融资可以为新建设施、研发、收购或偿还债务提供资金，同时不必像传统贷款那样承担固定的还款义务。这在经营活动产生的现金有限时尤其有用。现有股东需要考虑的问题则有所不同。发行新股可能稀释他们的持股比例，因此最终能否受益，取决于管理层能否有效运用募集资金。对普通家庭而言，交易活跃可能让部分投资品种更容易买卖，但仅凭成交额很难判断上市公司的实际盈利能力。市场交投活跃可能反映投资者看好未来盈利，也可能源于意见分歧、频繁调整投资组合或试图降低风险敞口。因此，与成交额相比，融资数据更能直接反映企业从公开资本市场获得资金的情况。",
+          "uncertainty": "年度数据是新华财经市场回顾中的汇总估算值，并非各发行人经审计的财务报表数据。首次公开发行统计包括在北交所上市的企业，而成交额统计仅涵盖沪深市场。汇总数据无法证明小型企业与成熟企业享有同样有利的融资条件，也无法证明募资改善了经营业绩。",
+          "watch": "即将发布的招股说明书、定向增发完成公告和募集资金使用情况报告将显示资金流向。后续财务报表有助于判断获资项目能否产生经营现金流、改善盈利能力，还是仅仅推迟了再融资压力。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "内地首次公开发行股票的企业数量"
             },
             {
-              "id": "m6",
-              "label": "综合PMI产出指数"
+              "id": "m2",
+              "label": "首次公开发行募资额（约）"
+            },
+            {
+              "id": "m3",
+              "label": "定向增发募资额（约）"
+            },
+            {
+              "id": "m4",
+              "label": "沪深市场成交额（约）"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "泳池用品批发商完成收购，扩大在佛罗里达州的分销网络",
-          "summary": "Pool Corporation 完成对 Team Horner 的收购，将主要集中在佛罗里达州的批发分销网络纳入旗下。",
-          "impact": "交易完成后，买方的业务覆盖范围随即扩大，但能否带来预期的销售和利润增长，仍取决于整合成效。",
-          "what": "Pool Corporation 向批发客户分销泳池和户外生活用品。被收购业务以 HornerXpress 的名称经营，为买方增加了位于佛罗里达州和纽约的分销网点。管理层分别估算了被收购业务能贡献的销售额，以及交易预计能为合并后的公司增加多少营业利润。营业利润的估算也计入了整合分销网络可能带来的收益。这些估算是管理层对交割后表现的预期，并非已经实现的业绩。",
-          "why": "对承包商和泳池维护公司来说，能不能在当地买到配件，可能决定维修是否需要再上门。分销网络扩大后，如果买方能协调各网点的库存，同时留住客户、不影响交货，配件就可能更容易买到。从买方的账上看，新增销售只有在扣除商品、配送和整合成本后还有足够盈余，才能带来好处。更大的网络也可能需要占用更多现金来备货。",
-          "uncertainty": "交割公告没有提供被收购业务的经营现金流预测。能否留住客户、受天气影响的需求以及业务整合成本，都会影响预期的营业利润增量能实现多少。",
-          "watch": "关注公司下次纳入被收购业务的披露文件，了解这笔收购带来的业绩贡献、整合成本和库存变化。",
+          "title": "年末财报解读：美光如何将存储芯片销售增长转化为现金",
+          "summary": "美光年末发布的财报显示，季度营收创下纪录，经营活动产生了充裕的现金，公司同时也在生产设备上投入了大量资金。",
+          "impact": "这份业绩报告说明，存储芯片需求可以为工厂扩张提供支持，但股东仍需面对半导体价格和客户支出变化带来的风险。",
+          "what": "美光生产的内存和存储产品用于数据中心、电脑、移动设备、汽车和工业设备。年末发布的报告披露的是已结束财季的业绩，而不是对自然年度的预测。公司营收和会计利润均高于上个财季，云内存和核心数据中心业务对销售的贡献尤为突出。现金流量表还显示，日常经营活动产生了大量现金。区分营收与经营现金流很重要，因为营收按会计规则记录销售额，而经营现金流反映企业日常经营中的现金流入和流出。客户还没付清货款，企业就可能已经确认了销售收入。",
+          "why": "内存是计算基础设施不可或缺的组成部分。当客户扩建数据中心或需要技术更先进的内存产品时，制造商可能受益于需求增长和有利的销售价格。但要供应这些产品，就需要造价高昂的芯片制造厂和专用设备。美光通过经营活动产生的现金，有助于解释公司为何能在不完全依赖外部融资的情况下扩大生产。不过，美光的会计利润与经营现金流并不相同。现金流量表从利润出发，对折旧、投资收益以及客户和供应商相关往来款项的变化作出调整。该财季应收账款增加占用了现金，而其他负债的变动则有助于增加现金流。购置设备的支出单独列在投资活动项下。美光还公布调整后自由现金流，按公司自己的口径处理资本投资及相关收款。这项指标有助于理解管理层如何分配资金，但不能与会计利润或未经调整的经营现金流混为一谈。董事会还扩大了股份回购授权。获得授权意味着公司可以进行回购，并不代表相关资金已经分配给股东。",
+          "uncertainty": "当制造商增加供应或主要客户调整采购计划时，存储芯片价格可能迅速变化。当前利润率较高，并不能保证新安装的设备在使用寿命内能带来理想回报。报告中的现金流也受到收付款时间的影响，这些影响日后可能逆转。归入筹资活动现金流入的客户预付款，不应被视为日常经营产生的现金。管理层对未来业绩的预期也应与已结束财季的实际业绩区分开来。",
+          "watch": "下期财务报表有望进一步说明客户回款能否跟上销售增长，以及库存是否仍在可控范围内。可对照生产方面的支出与经营活动产生的现金，关注数据中心业务盈利能力的变化，并将实际回购情况与董事会授权进行比较。这些披露有助于判断公司能否在持续投资的同时保持财务灵活性。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "被收购业务预计贡献的净销售额"
+              "label": "季度营收"
             },
             {
               "id": "m2",
-              "label": "收购预计带来的营业利润增量"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "电池制造商预计全年利润增长",
-          "summary": "随着产能扩大和新产品交付，亿纬锂能在初步年度业绩预告中预计归属于股东的净利润将增长。",
-          "impact": "预告指向利润增长，但还要看年度现金流量表，才能判断扩产除了带来账面利润，是否也带来了现金。",
-          "what": "亿纬锂能生产用于消费产品、车辆和储能的锂电池。公司在年末公告中给出了归属于股东的净利润区间，以及扣除非经常性损益后的净利润区间。公告还列出了预计全年营收将超过的门槛。管理层将预期中的业绩改善归因于产品研发、产能增加和新产品交付。这是根据初步测算作出的业绩预告，不是财务报表。",
-          "why": "电池工厂的设备和运营成本都很高。如果有更多产品卖得出去，维持工厂运转的成本就可以分摊到更多出货上。但完成订单也可能让资金被原材料和电池成品占用，而且客户可能在交货后才付款。扣除非经常性损益后的净利润，有助于判断预期中的利润改善是否不只是来自偶发的会计项目，但仍不能说明公司在财年内实际收到了多少客户货款。",
-          "uncertainty": "预告中的估算未经审计，营收数字只是预计将超过的门槛，并非最终总额；公告也没有披露全年经营现金流。",
-          "watch": "关注经审计的年报，查看各业务板块的营收、非经常性损益的调整明细，以及应收账款和库存是否占用了经营现金。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "归母净利润预告下限"
-            },
-            {
-              "id": "m2",
-              "label": "归母净利润预告上限"
+              "label": "按美国通用会计准则计算的净利润"
             },
             {
               "id": "m3",
-              "label": "归母净利润增速预告下限"
+              "label": "经营现金流"
             },
             {
               "id": "m4",
-              "label": "归母净利润增速预告上限"
+              "label": "购置房产及设备的支出总额"
             },
             {
               "id": "m5",
-              "label": "扣非净利润预告下限"
-            },
-            {
-              "id": "m6",
-              "label": "扣非净利润预告上限"
-            },
-            {
-              "id": "m7",
-              "label": "预告中营收预计将超过的门槛"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "中国就券商衍生品业务新规征求意见",
-          "summary": "中国证券监管部门就券商如何评估客户、为衍生品合约估值和管理合约风险公开征求意见。",
-          "impact": "拟议规则可能影响企业能否获得对冲工具以及使用这些工具的成本，同时要求券商采取更明确的风控措施。",
-          "what": "征求意见稿涉及哪些客户可以与券商交易、券商如何为合约估值，以及如何收取和管理担保品。草案还要求券商设置内部风险限额并开展压力测试。按照更细化的行业规则，使用衍生品管理商品价格、汇率或利率等风险的合格客户，可能可以豁免部分准入要求。监管部门仍在征求意见，草案并非最终规则。",
-          "why": "衍生品可以帮助企业应对自己无法控制的价格变动。例如，进口商可以通过外汇对冲，让向海外供应商付款的成本更容易预估。作为交易对手，券商仍须防范市场波动时客户无力付款的风险。更明确的担保品管理和估值办法可以降低这种风险，但客户需要拿出多少资金作担保，也会影响其能否负担对冲成本。",
-          "uncertainty": "最终的准入豁免范围和实施细节尚未确定，因此企业还不能从草案中判断具体的使用成本，也无法确定券商会如何调整所提供的产品和服务。",
-          "watch": "关注正式规则及配套行业规定，特别是客户准入、担保品和存量合约的处理方式。",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "财报解读：耐克营收和经营现金流均下降",
-          "summary": "耐克的季度财报显示，本财年截至报告期末的累计营收、净利润和经营现金流均较上年同期下降。",
-          "impact": "这份财报说明，仅看账面利润，很难判断公司有多少现金可用于推出新品、投资门店和支付其他开支。",
-          "what": "耐克通过批发合作伙伴销售运动鞋、服装和装备，也直接面向消费者销售。季度财报显示，截至报告期末，本财年累计合并营收和利润均有所下降。耐克在解释现金流时提到薪酬和税款等支出，以及向供应商付款和应收客户款项的变化。这里的数据涵盖本财年开始至报告期末，并不是最新季度单独的数据。",
-          "why": "客户还没付款，销售也可能已经计入营收；实际付款的时间，也可能和费用入账的时间不同。现金流量表中的经营活动部分反映了这些时间差以及非现金会计项目，如何影响企业实际从经营中获得的现金。对与零售商合作的品牌来说，即便公司仍然盈利，回款变慢也可能让公司更难用销售所得为进货和营销提供资金。",
-          "uncertainty": "付款和回款时间错开造成的影响可能在后续期间反转，因此这份财报不能证明利润与现金之间的差距会持续。经营现金流也没有扣除用于购置长期资产的支出。",
-          "watch": "关注下次披露时应收账款是否收回、直营和批发渠道的销售是否趋稳，以及经营现金流是否回升。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "本财年截至报告期末累计营收"
-            },
-            {
-              "id": "m2",
-              "label": "上财年同期营收"
-            },
-            {
-              "id": "m3",
-              "label": "本财年截至报告期末累计净利润"
-            },
-            {
-              "id": "m4",
-              "label": "上财年同期净利润"
-            },
-            {
-              "id": "m5",
-              "label": "本财年截至报告期末累计经营现金流"
-            },
-            {
-              "id": "m6",
-              "label": "上财年同期经营现金流"
+              "label": "按公司口径调整后的自由现金流"
             }
           ]
         }
       ]
     },
     "fr": {
-      "status": "Cette édition couvre l’actualité des États-Unis et de la Chine. Vérifiez la date de chaque publication : les rapports récents des entreprises sont présentés pour expliquer le contexte.",
+      "status": "Cette édition couvre l’actualité des États-Unis et de la Chine. Vérifiez les dates de publication : les rapports récents des entreprises sont présentés pour éclairer le contexte.",
       "marketSummary": {
-        "us": "Les indices suivis ont reculé lors de leurs dernières séances vérifiées. Les cours de clôture indiqués correspondent à ces séances passées et ne reflètent pas les échanges en cours.",
-        "cn": "Les indices suivis ont progressé lors de leurs dernières séances vérifiées. Les cours de clôture indiqués correspondent à ces séances passées et ne reflètent pas les échanges en cours."
+        "us": "Les indices suivis ont tous reculé lors de leur dernière séance vérifiée. Les cours de clôture datés correspondent à ces séances et non aux échanges en cours.",
+        "cn": "Les indices suivis ont tous progressé lors de leur dernière séance vérifiée. Les cours de clôture datés correspondent à ces séances et non aux échanges en cours."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "États-Unis : les nouvelles demandes d’allocations chômage augmentent, les demandes en cours reculent légèrement",
-          "summary": "Les nouvelles demandes d’allocations chômage ont augmenté pendant la semaine des fêtes. Les demandes en cours ont légèrement reculé sur une autre semaine de référence, dont les chiffres sont publiés séparément.",
-          "impact": "Davantage de personnes demandent une indemnisation, mais ces chiffres ne suffisent pas à montrer que les licenciements se généralisent ou que les personnes indemnisées le restent plus longtemps.",
-          "what": "Le ministère du Travail publie chaque semaine les demandes initiales, qui correspondent aux nouvelles demandes d’assurance chômage, et les demandes continues, qui correspondent aux dossiers d’indemnisation toujours en cours. Les demandes initiales ont augmenté par rapport au chiffre précédent, qui a été révisé. Leur moyenne mobile, qui lisse les variations d’une semaine à l’autre, a également progressé. Les demandes continues ont légèrement reculé, mais elles sont publiées avec un décalage plus important. Elles ne permettent donc pas de savoir directement ce qu’il est advenu des personnes qui viennent de déposer une demande.",
-          "why": "Les demandes d’allocations donnent une indication plus rapide des pertes d’emploi possibles que le rapport mensuel sur l’emploi. Si les nouvelles demandes continuaient d’augmenter et que les demandes en cours progressaient aussi, cela cadrerait davantage avec une situation où des personnes perdent leur emploi et restent indemnisées plus longtemps. Face à cette incertitude, les ménages pourraient reporter des achats non essentiels. Les entreprises qui dépendent de ces achats auraient alors des raisons de revoir leurs prévisions de ventes et leurs plans de recrutement. La dernière publication ne suffit pas, à elle seule, à établir cet enchaînement.",
-          "uncertainty": "Le calendrier des fêtes peut modifier les dates de dépôt et de traitement des demandes, même après correction des variations saisonnières. Le chiffre provisoire peut être révisé. Ces données ne couvrent pas toutes les personnes qui perdent leur emploi et ne mesurent pas combien d’employeurs recrutent.",
-          "watch": "À suivre : les révisions, l’évolution de la moyenne mobile après les fêtes et la direction indiquée par le prochain rapport sur l’emploi salarié non agricole.",
+          "title": "En Chine, les usines augmentent leur production mais les nouvelles commandes restent faibles",
+          "summary": "L’enquête de décembre auprès des directeurs d’achat en Chine montre que l’activité manufacturière restait globalement en recul malgré une production plus soutenue.",
+          "impact": "L’écart entre la production des usines et les commandes reçues soulève une question : les fabricants pourront-ils facilement vendre leurs produits sans baisser leurs prix ?",
+          "what": "Le Bureau national des statistiques de Chine a fait état d’une légère amélioration de l’indice global de son enquête sur le secteur manufacturier. Les réponses détaillées donnent une image plus nuancée. La production progressait, mais les nouvelles commandes reculaient et l’indicateur de l’emploi restait lui aussi en zone de contraction. Hors secteur manufacturier, l’activité globale des entreprises a atteint le seuil qui sépare l’expansion de la contraction. Ces indicateurs proviennent d’une enquête et ne mesurent pas directement la valeur des biens produits. Ils indiquent si les conditions d’activité se sont améliorées ou dégradées par rapport au mois précédent. Cette distinction est importante : une usine peut produire davantage alors que ses responsables restent prudents quant à la demande future.",
+          "why": "Les industriels doivent décider des volumes à produire avant de savoir exactement combien leurs clients achèteront. Si les commandes ne suivent pas le rythme de la production, les entreprises risquent à terme d’accumuler des invendus, de proposer des remises ou de revoir à la baisse leurs programmes de production. Ces choix ont des conséquences pour les fournisseurs, les entreprises de logistique et les salariés, mais aussi pour les propriétaires des usines. Pour les sociétés cotées, une hausse de la production ne se traduit pas automatiquement par de meilleurs résultats. Un fabricant peut livrer davantage de produits tout en gagnant moins sur chaque vente si ses clients exigent des prix plus bas. Des fonds peuvent aussi rester immobilisés dans les stocks ou dans les factures que les clients n’ont pas encore réglées. Si la faiblesse de l’emploi persistait, les ménages ressentiraient moins les effets de la reprise, surtout si les entreprises limitaient les embauches ou les heures supplémentaires face à une demande incertaine. L’enquête aide donc à évaluer la solidité de la reprise industrielle, au-delà du seul niveau d’activité des usines.",
+          "uncertainty": "L’enquête ne permet pas d’affirmer que les invendus s’accumulent dans l’ensemble de l’économie. Les usines peuvent être en train d’honorer des contrats existants ou de se préparer à une demande attendue. La situation peut aussi varier considérablement selon les secteurs, et l’indice global ne renseigne pas sur la situation financière de chaque industriel coté. La correction des variations saisonnières ne peut pas éliminer tous les effets temporaires.",
+          "watch": "Les prochaines enquêtes permettront de voir si les nouvelles commandes progressent au même rythme que la production. Le chiffre d’affaires de l’industrie, les prix à la sortie des usines, les stocks et les tableaux des flux de trésorerie des entreprises aideront à déterminer si la hausse de la production se traduit par des ventes rentables et des paiements effectivement reçus des clients.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Demandes initiales d’allocations chômage"
+              "label": "Indice des directeurs d’achat du secteur manufacturier"
             },
             {
               "id": "m2",
-              "label": "Demandes initiales d’allocations chômage, semaine précédente révisée"
+              "label": "Indice de la production manufacturière"
             },
             {
               "id": "m3",
-              "label": "Demandes continues d’allocations chômage"
+              "label": "Indice des nouvelles commandes du secteur manufacturier"
             },
             {
               "id": "m4",
-              "label": "Demandes continues d’allocations chômage, semaine précédente révisée"
+              "label": "Indice de l’emploi dans le secteur manufacturier"
+            },
+            {
+              "id": "m5",
+              "label": "Indice de l’activité des entreprises hors secteur manufacturier"
             }
           ]
         },
         {
           "id": "f2",
-          "title": "En Chine, les usines signalent une hausse de la production, mais des commandes plus faibles",
-          "summary": "L’indice global du secteur manufacturier chinois s’est légèrement redressé, tout en restant dans la zone de contraction. Les entreprises ont signalé une hausse de la production, mais un affaiblissement des nouvelles commandes.",
-          "impact": "Vu cet écart, l’évolution des nouvelles commandes aidera davantage à savoir si le regain d’activité des usines peut durer.",
-          "what": "L’enquête officielle auprès des directeurs d’achat demande aux entreprises si la situation s’est améliorée, détériorée ou est restée stable par rapport au mois précédent. L’indice global du secteur manufacturier s’est légèrement redressé, sans renouer avec la croissance. La production a augmenté, mais les nouvelles commandes sont restées faibles. Hors secteur manufacturier, l’indice global d’activité a atteint le seuil qui sépare croissance et contraction : les services ont légèrement progressé, tandis que la construction a reculé.",
-          "why": "Une usine peut rester occupée à traiter ses commandes en attente alors même que les nouvelles commandes ralentissent. Si celles-ci ne repartent pas suffisamment, les fabricants pourraient réduire leurs achats et leur production ou renoncer à faire travailler des équipes supplémentaires. Les effets pourraient alors se faire sentir chez les fournisseurs de matériaux, les transporteurs et les ménages qui tirent leurs revenus de ces entreprises. La légère progression des services nuance ce tableau, mais elle ne permet pas à un fournisseur de savoir si la demande de ses propres clients se redresse.",
-          "uncertainty": "L’enquête mesure à quel point les changements sont répandus parmi les entreprises, et non le volume ou la valeur des biens produits ou vendus. L’écart entre la production et les commandes ne suffit pas à montrer que les invendus s’accumulent.",
-          "watch": "Comparer les commandes, la production et les stocks de la prochaine enquête aux chiffres officiels de la production industrielle et des ventes au détail pour voir si la demande rattrape la production.",
+          "title": "Les levées de fonds progressent en Chine continentale malgré une année difficile pour les actions",
+          "summary": "Selon le bilan de fin d’année de Xinhua Finance, les entreprises de Chine continentale ont levé davantage de fonds lors de leur introduction en Bourse, malgré le recul annuel des principaux indices boursiers.",
+          "impact": "Un meilleur accès au financement par émission d’actions en Bourse peut aider les entreprises à se développer. Mais des échanges plus soutenus ne signifient pas nécessairement qu’elles encaissent davantage d’argent.",
+          "what": "Le bilan de fin d’année fait état d’un montant record de transactions sur les places de Shanghai et de Shenzhen, ainsi que d’une hausse du nombre d’introductions en Bourse en Chine continentale et des fonds levés à cette occasion. Il signale aussi que des sociétés déjà cotées ont levé des sommes importantes par placement privé. Ces opérations répondent à des objectifs différents. Une introduction en Bourse ouvre le capital d’une entreprise au public. Un placement privé permet à une société déjà cotée d’émettre des titres auprès d’investisseurs sélectionnés. Lors des échanges ordinaires en Bourse, les actions existantes changent généralement de mains entre investisseurs, sans que l’argent entre dans les comptes de la société émettrice. Cette distinction explique comment un marché peut être exceptionnellement actif alors que de nombreux actionnaires voient la valeur de leur portefeuille diminuer.",
+          "why": "Pour les entreprises, le financement par émission d’actions peut servir à financer de nouvelles installations, des travaux de recherche, des acquisitions ou le remboursement de dettes, sans imposer les mêmes échéances fixes de remboursement qu’un prêt classique. Cela peut être particulièrement utile lorsque l’activité courante génère peu de trésorerie. Pour les actionnaires existants, l’enjeu est différent. L’émission de nouvelles actions peut réduire leur part dans le capital. Le bénéfice qu’ils en tireront à terme dépend donc de l’efficacité avec laquelle la direction investira les fonds levés. Pour les ménages, des échanges soutenus peuvent faciliter l’achat ou la revente de certains placements, mais le montant des transactions en dit peu, à lui seul, sur la rentabilité réelle des sociétés cotées. Une forte activité boursière peut tout autant refléter des divergences de vues, des remaniements fréquents de portefeuilles ou une volonté de réduire les risques qu’une confiance dans les bénéfices futurs. Les montants levés renseignent donc plus directement sur l’accès des entreprises aux capitaux en Bourse que le montant des échanges.",
+          "uncertainty": "Les données annuelles sont des estimations globales tirées du bilan de marché de Xinhua Finance, et non des comptes audités de chaque société émettrice. Les statistiques sur les introductions en Bourse incluent les cotations à Pékin, tandis que le montant des transactions couvre Shanghai et Shenzhen. Ces totaux ne permettent pas d’établir si les petites entreprises ont bénéficié de conditions de financement aussi favorables que les sociétés bien établies, ni si les levées de fonds ont amélioré les résultats de l’activité courante.",
+          "watch": "Les prochains prospectus, les annonces de clôture des placements et les rapports sur l’utilisation des fonds levés montreront à quoi serviront les capitaux. Les états financiers ultérieurs permettront de voir si les projets financés génèrent de la trésorerie grâce à l’exploitation, améliorent la rentabilité ou ne font que repousser les difficultés de refinancement.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Indice des directeurs d’achat du secteur manufacturier (PMI)"
+              "label": "Introductions en Bourse en Chine continentale"
             },
             {
               "id": "m2",
-              "label": "Variation de l’indice manufacturier par rapport au mois précédent"
+              "label": "Montant estimé des fonds levés lors des introductions en Bourse"
             },
             {
               "id": "m3",
-              "label": "Indice de la production manufacturière"
+              "label": "Montant estimé des fonds levés par placement privé"
             },
             {
               "id": "m4",
-              "label": "Indice des nouvelles commandes du secteur manufacturier"
-            },
-            {
-              "id": "m5",
-              "label": "Indice d’activité du secteur non manufacturier"
-            },
-            {
-              "id": "m6",
-              "label": "Indice composite de la production"
+              "label": "Montant estimé des transactions à Shanghai et à Shenzhen"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Un grossiste en matériel de piscine finalise le rachat d’un réseau surtout implanté en Floride",
-          "summary": "Pool Corporation a finalisé le rachat de Team Horner, ajoutant à ses activités un réseau de distribution en gros principalement implanté en Floride.",
-          "impact": "Le rachat élargit immédiatement la présence de l’acheteur, mais les gains attendus sur les ventes et le résultat dépendent encore de la réussite de l’intégration.",
-          "what": "Pool Corporation distribue en gros des produits pour piscines et aménagements extérieurs. L’activité rachetée, qui opère sous le nom HornerXpress, lui apporte des sites de distribution supplémentaires en Floride et dans l’État de New York. La direction a estimé séparément la contribution de l’activité acquise aux ventes et la hausse attendue du résultat d’exploitation de l’ensemble, en tenant compte des gains liés au rapprochement des réseaux. Ces estimations décrivent ce que la direction attend après la finalisation du rachat, et non des ventes ou des bénéfices déjà réalisés.",
-          "why": "Pour les entrepreneurs et les entreprises d’entretien de piscines, trouver une pièce à proximité peut éviter de revenir sur place pour terminer une réparation. Un réseau plus étendu peut améliorer la disponibilité des produits si l’acheteur parvient à gérer les stocks entre ses sites sans perdre de clients ni perturber les livraisons. Pour l’acheteur, les ventes supplémentaires ne sont avantageuses que si elles laissent une marge suffisante après les coûts des produits, des livraisons et de l’intégration. Un réseau plus vaste peut aussi mobiliser davantage de trésorerie pour maintenir les stocks.",
-          "uncertainty": "Le communiqué annonçant la finalisation du rachat ne donne pas de prévision de flux de trésorerie d’exploitation pour l’activité acquise. La fidélité des clients, la sensibilité de la demande à la météo et les coûts d’intégration peuvent influer sur les gains d’exploitation qui se concrétiseront.",
-          "watch": "Dans la prochaine publication financière qui intégrera l’activité acquise, regarder sa contribution aux résultats, les coûts d’intégration et l’évolution des stocks.",
+          "title": "Décryptage des résultats publiés en décembre : Micron transforme la hausse de ses ventes de mémoires en trésorerie",
+          "summary": "Les résultats publiés en décembre par Micron font état d’un chiffre d’affaires trimestriel record et d’une forte génération de trésorerie liée à l’exploitation, parallèlement à d’importants investissements dans les équipements de production.",
+          "impact": "Ces résultats illustrent comment la demande de puces mémoire peut soutenir l’agrandissement des usines tout en laissant les actionnaires exposés aux variations des prix des semi-conducteurs et des dépenses des clients.",
+          "what": "Micron fabrique des produits de mémoire et de stockage destinés aux centres de données, aux ordinateurs, aux appareils mobiles, aux véhicules et aux équipements industriels. Son rapport de décembre portait sur un trimestre comptable achevé et non sur des prévisions pour l’année civile. L’entreprise a annoncé un chiffre d’affaires et un bénéfice comptable en hausse par rapport au trimestre comptable précédent. Les mémoires destinées aux services cloud et les activités principales liées aux centres de données ont largement contribué aux ventes. Le tableau des flux de trésorerie montre aussi que l’activité courante a généré d’importantes rentrées nettes d’argent. La distinction est importante : le chiffre d’affaires comptabilise les ventes selon les règles comptables, tandis que les flux de trésorerie d’exploitation retracent les entrées et sorties d’argent liées au fonctionnement de l’entreprise. Une entreprise peut comptabiliser une vente avant que son client ne règle la facture.",
+          "why": "La mémoire est indispensable aux infrastructures informatiques. Lorsque les clients agrandissent leurs centres de données ou ont besoin de mémoires plus sophistiquées, les fabricants peuvent profiter d’une demande accrue et de prix de vente favorables. Mais la fabrication de ces produits nécessite des usines coûteuses et des équipements spécialisés. La trésorerie que Micron tire de son exploitation aide à comprendre comment l’entreprise peut accroître ses capacités de production sans dépendre entièrement de financements extérieurs. Son bénéfice comptable différait néanmoins de son flux de trésorerie d’exploitation. Pour passer du bénéfice à ce flux, le tableau de trésorerie tient compte des amortissements, des gains sur les placements et des variations des créances clients et des dettes fournisseurs. La hausse des créances clients a absorbé de la trésorerie au cours du trimestre, tandis que les variations d’autres postes du passif ont favorisé les entrées nettes de trésorerie. Les achats d’équipements figurent séparément parmi les activités d’investissement. Micron publie aussi un flux de trésorerie disponible ajusté, calculé selon sa propre méthode de prise en compte des dépenses d’investissement et des recettes associées. Cet indicateur aide à comprendre comment la direction répartit les capitaux, mais il ne faut pas le confondre avec le bénéfice comptable ou le flux de trésorerie d’exploitation non ajusté. Le conseil d’administration a également élargi l’autorisation de rachat d’actions. Cette autorisation permet d’éventuels rachats, mais ne prouve pas que les sommes correspondantes ont déjà été versées aux actionnaires.",
+          "uncertainty": "Les prix des mémoires peuvent évoluer rapidement lorsque les fabricants augmentent leur offre ou que de grands clients modifient leurs projets d’achat. Les marges élevées actuelles ne garantissent pas que les équipements nouvellement installés offriront un rendement intéressant sur leur durée d’utilisation. Les flux de trésorerie publiés reflètent aussi des décalages de paiement dont les effets pourraient s’inverser. Les acomptes de clients classés parmi les entrées de trésorerie liées au financement ne doivent pas être confondus avec les fonds générés par l’activité courante. Les attentes de la direction concernant les performances futures restent distinctes des résultats du trimestre achevé.",
+          "watch": "Les prochains états financiers devraient préciser si les encaissements auprès des clients suivent le rythme des ventes et si les stocks restent maîtrisés. Il faudra comparer les dépenses de production à la trésorerie générée par l’exploitation, suivre l’évolution de la rentabilité des activités liées aux centres de données et rapprocher les rachats d’actions effectivement réalisés de l’autorisation du conseil d’administration. Ces informations aideront à déterminer si l’entreprise peut maintenir ses investissements tout en conservant une marge de manœuvre financière.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Contribution attendue de l’activité acquise au chiffre d’affaires net"
+              "label": "Chiffre d’affaires trimestriel"
             },
             {
               "id": "m2",
-              "label": "Hausse attendue du résultat d’exploitation liée à l’acquisition"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "Un fabricant de batteries prévoit une hausse de son bénéfice annuel",
-          "summary": "Les prévisions annuelles préliminaires d’EVE Energy indiquent une hausse du bénéfice attribuable aux actionnaires, alors que l’entreprise a augmenté sa production et livré de nouveaux produits.",
-          "impact": "Les prévisions indiquent une progression du bénéfice, mais il faudra le tableau annuel des flux de trésorerie pour savoir si l’expansion a généré des liquidités en plus du bénéfice comptable.",
-          "what": "EVE Energy fabrique des batteries au lithium pour les produits grand public, les véhicules et le stockage d’énergie. Son communiqué de fin d’exercice donne une fourchette de bénéfice attribuable aux actionnaires et une autre après exclusion des gains et pertes non récurrents. Il précise aussi le seuil que le chiffre d’affaires annuel devrait dépasser. La direction attribue l’amélioration attendue au développement de produits, à l’augmentation des capacités de production et à la livraison de nouveaux produits. Le communiqué présente des prévisions de résultats fondées sur des calculs préliminaires, et non des états financiers.",
-          "why": "Équiper et faire fonctionner une usine de batteries coûte cher. Si elle vend une plus grande part de sa production, les coûts de fonctionnement peuvent être répartis sur davantage de produits livrés. Mais pour honorer les commandes, l’entreprise peut devoir immobiliser de l’argent dans les matières premières et les batteries prêtes à être vendues. Les clients peuvent aussi payer après la livraison. Le bénéfice hors éléments non récurrents aide à déterminer si l’amélioration attendue tient à autre chose qu’à des éléments comptables inhabituels. Il ne dit toutefois pas combien d’argent les clients ont effectivement versé pendant l’exercice.",
-          "uncertainty": "Les estimations n’ont pas été auditées. Le chiffre d’affaires annoncé correspond à un seuil, et non à un montant définitif. Le communiqué ne donne aucun chiffre annuel sur les flux de trésorerie d’exploitation.",
-          "watch": "Dans le rapport annuel audité, examiner le chiffre d’affaires par ligne d’activité, le rapprochement entre le bénéfice publié et le bénéfice hors éléments non récurrents, et vérifier si les créances clients et les stocks ont mobilisé de la trésorerie d’exploitation.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Prévision de bénéfice net attribuable aux actionnaires : borne basse"
-            },
-            {
-              "id": "m2",
-              "label": "Prévision de bénéfice net attribuable aux actionnaires : borne haute"
+              "label": "Résultat net selon les normes comptables américaines (GAAP)"
             },
             {
               "id": "m3",
-              "label": "Prévision de croissance du bénéfice net attribuable aux actionnaires : borne basse"
+              "label": "Flux de trésorerie d’exploitation"
             },
             {
               "id": "m4",
-              "label": "Prévision de croissance du bénéfice net attribuable aux actionnaires : borne haute"
+              "label": "Dépenses brutes en immobilisations corporelles"
             },
             {
               "id": "m5",
-              "label": "Prévision de bénéfice net hors éléments non récurrents : borne basse"
-            },
-            {
-              "id": "m6",
-              "label": "Prévision de bénéfice net hors éléments non récurrents : borne haute"
-            },
-            {
-              "id": "m7",
-              "label": "Seuil que le chiffre d’affaires devrait dépasser selon les prévisions"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "La Chine propose de nouvelles règles sur les produits dérivés pour les sociétés de courtage",
-          "summary": "L’autorité chinoise des marchés financiers a ouvert une consultation sur la façon dont les sociétés de courtage évaluent leurs clients, déterminent la valeur des produits dérivés et gèrent les risques de ces contrats.",
-          "impact": "Le projet pourrait modifier le coût des contrats de couverture et les conditions d’accès à ces contrats pour les entreprises, tout en imposant aux sociétés de courtage des mesures de protection plus précises.",
-          "what": "Le projet précise quels clients peuvent conclure des transactions avec les sociétés de courtage, comment celles-ci doivent évaluer les contrats et comment elles doivent recueillir et gérer les garanties. Il prévoit aussi des limites de risque internes et des tests de résistance. Les clients remplissant les critères et utilisant des produits dérivés pour gérer des risques liés, par exemple, aux prix des matières premières, aux taux de change ou aux taux d’intérêt pourraient être dispensés de certaines conditions d’accès par des règles sectorielles plus détaillées. L’autorité a sollicité des commentaires : le texte n’est pas définitif.",
-          "why": "Un produit dérivé peut aider une entreprise à mieux prévoir un coût qu’elle ne maîtrise pas. Un importateur peut, par exemple, se couvrir contre les variations du taux de change pour mieux prévoir ce que lui coûtera le paiement d’un fournisseur étranger. La société de courtage avec laquelle il conclut le contrat doit toutefois gérer le risque que son client ne puisse pas payer si le marché évolue. Des pratiques plus claires en matière de garanties et d’évaluation des contrats peuvent réduire ce risque. Mais les sommes que le client doit mettre de côté en garantie peuvent aussi déterminer s’il a les moyens de se couvrir.",
-          "uncertainty": "Les dérogations aux conditions d’accès et les modalités d’application ne sont pas arrêtées. Le projet ne permet donc pas aux entreprises de savoir exactement combien leur coûtera l’accès à ces contrats ni comment les sociétés de courtage adapteront leur offre.",
-          "watch": "À suivre dans le texte définitif et les règles sectorielles qui l’accompagneront : les conditions d’accès, les garanties et le traitement des contrats en cours.",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "Décryptage du rapport : le chiffre d’affaires et les flux de trésorerie d’exploitation ont reculé",
-          "summary": "Le rapport trimestriel de Nike montre que, depuis le début de l’exercice, le chiffre d’affaires, le bénéfice net et les flux de trésorerie d’exploitation ont reculé par rapport à la période comparable.",
-          "impact": "Le rapport montre pourquoi le bénéfice comptable ne suffit pas à estimer les liquidités disponibles pour lancer des produits, investir dans les magasins ou financer d’autres dépenses.",
-          "what": "Nike vend des chaussures, des vêtements et des équipements de sport par l’intermédiaire de partenaires de distribution en gros et directement aux consommateurs. Son rapport trimestriel fait état d’un recul du chiffre d’affaires et du bénéfice consolidés depuis le début de l’exercice. Dans son analyse des flux de trésorerie, l’entreprise mentionne notamment les versements de rémunérations et d’impôts, ainsi que l’évolution des paiements aux fournisseurs et des sommes dues par les clients. Les chiffres présentés ici couvrent la période écoulée depuis le début de l’exercice, et non le dernier trimestre pris isolément.",
-          "why": "Une vente peut être comptabilisée dans le chiffre d’affaires avant que le client ne paie. De même, une facture peut être réglée après ou avant la période où la charge correspondante a été enregistrée. La partie du tableau des flux de trésorerie consacrée à l’exploitation montre comment ces décalages, ainsi que les écritures comptables sans mouvement d’argent, influent sur les liquidités que l’activité génère réellement. Pour une marque qui vend par l’intermédiaire de détaillants, des encaissements plus lents peuvent rendre plus difficile le financement des nouveaux stocks et du marketing par les ventes, même si l’entreprise reste rentable.",
-          "uncertainty": "Les décalages dans les paiements et les encaissements peuvent s’inverser. Ce rapport ne permet donc pas de conclure que l’écart entre le bénéfice et les liquidités générées va durer. Les flux de trésorerie d’exploitation ne déduisent pas non plus les dépenses d’investissement dans des actifs durables.",
-          "watch": "Dans le prochain rapport, vérifier si les sommes dues par les clients sont encaissées, si les ventes se stabilisent dans les circuits de vente directe et de distribution en gros, et si les flux de trésorerie d’exploitation se redressent.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Chiffre d’affaires cumulé depuis le début de l’exercice"
-            },
-            {
-              "id": "m2",
-              "label": "Chiffre d’affaires de la période comparable de l’exercice précédent"
-            },
-            {
-              "id": "m3",
-              "label": "Bénéfice net cumulé depuis le début de l’exercice"
-            },
-            {
-              "id": "m4",
-              "label": "Bénéfice net de la période comparable de l’exercice précédent"
-            },
-            {
-              "id": "m5",
-              "label": "Flux de trésorerie d’exploitation cumulés depuis le début de l’exercice"
-            },
-            {
-              "id": "m6",
-              "label": "Flux de trésorerie d’exploitation de la période comparable de l’exercice précédent"
+              "label": "Flux de trésorerie disponible ajusté par l’entreprise"
             }
           ]
         }
       ]
     },
     "es": {
-      "status": "Esta edición recoge novedades de Estados Unidos y China. Consulta la fecha de publicación de cada nota: los informes empresariales recientes se presentan como material explicativo de contexto.",
+      "status": "Esta edición cubre novedades de Estados Unidos y China. Consulta la fecha de cada publicación; los informes empresariales recientes se presentan para explicar el contexto.",
       "marketSummary": {
-        "us": "Los índices que seguimos bajaron en sus últimas sesiones verificadas. Los datos de cierre corresponden a las fechas indicadas y no reflejan la negociación actual.",
-        "cn": "Los índices que seguimos subieron en sus últimas sesiones verificadas. Los datos de cierre corresponden a las fechas indicadas y no reflejan la negociación actual."
+        "us": "Los índices seguidos bajaron en sus últimas sesiones verificadas. Los cierres con sus respectivas fechas corresponden a esas sesiones y no reflejan la cotización actual.",
+        "cn": "Los índices seguidos subieron en sus últimas sesiones verificadas. Los cierres con sus respectivas fechas corresponden a esas sesiones y no reflejan la cotización actual."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Suben las solicitudes iniciales de subsidio por desempleo en Estados Unidos y bajan levemente las continuadas",
-          "summary": "Las nuevas solicitudes de subsidio por desempleo aumentaron durante la semana festiva, mientras que las continuadas bajaron ligeramente en la semana de referencia que se publica por separado.",
-          "impact": "Los datos muestran que más personas solicitan el subsidio, pero aún no demuestran que los despidos se estén generalizando ni que las personas cobren la prestación durante más tiempo.",
-          "what": "El informe semanal del Departamento de Trabajo recoge las solicitudes iniciales, que son nuevas peticiones del seguro de desempleo, y las continuadas, que reflejan las peticiones para seguir cobrando la prestación. Las solicitudes iniciales subieron respecto al dato anterior revisado, y su media móvil también aumentó. Las continuadas bajaron ligeramente, pero esa serie se publica con más retraso, así que no permite saber directamente qué pasó con quienes presentaron una solicitud en la semana más reciente.",
-          "why": "Las solicitudes dan una señal más rápida de posibles pérdidas de empleo que el informe mensual de empleo. Si las solicitudes iniciales siguen subiendo y las continuadas también aumentan, eso encajaría mejor con una situación en la que más personas pierden su trabajo y tardan más en dejar de cobrar el subsidio. Ante esa incertidumbre, los hogares podrían aplazar compras no esenciales. Las empresas que dependen de esas compras tendrían entonces motivos para revisar sus planes de ventas y de personal. El último informe, por sí solo, no demuestra que esa cadena de acontecimientos esté ocurriendo.",
-          "uncertainty": "Los festivos pueden alterar el momento en que se presentan y tramitan las solicitudes, incluso después del ajuste estacional. El recuento preliminar puede revisarse. Además, las solicitudes no incluyen a todas las personas que pierden su empleo ni indican cuántas empresas están contratando.",
-          "watch": "Conviene seguir las revisiones, ver si la media móvil sigue subiendo después de los festivos y comprobar si el próximo informe de empleo no agrícola apunta en la misma dirección.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Solicitudes iniciales de subsidio por desempleo"
-            },
-            {
-              "id": "m2",
-              "label": "Solicitudes iniciales de subsidio por desempleo, semana anterior revisada"
-            },
-            {
-              "id": "m3",
-              "label": "Solicitudes continuadas de subsidio por desempleo"
-            },
-            {
-              "id": "m4",
-              "label": "Solicitudes continuadas de subsidio por desempleo, semana anterior revisada"
-            }
-          ]
-        },
-        {
-          "id": "f2",
-          "title": "Las fábricas chinas informan de un aumento de la producción, pero de un debilitamiento de los pedidos",
-          "summary": "El indicador general de la encuesta manufacturera de China mejoró ligeramente, pero siguió en zona de contracción. Las empresas encuestadas señalaron que la producción aumentó y los pedidos nuevos perdieron fuerza.",
-          "impact": "Esa diferencia hace que los pedidos nuevos sean una mejor señal para saber si el repunte de la actividad en las fábricas puede mantenerse.",
-          "what": "La encuesta oficial de gestores de compras pregunta a las empresas si las condiciones han mejorado, empeorado o seguido igual respecto al mes anterior. El informe mensual mostró una leve mejora del indicador general de la industria manufacturera, sin que esta volviera a crecer. La producción aumentó, pero los pedidos nuevos siguieron débiles. Fuera de la industria manufacturera, el indicador general de actividad alcanzó el nivel que separa la expansión de la contracción: los servicios crecieron ligeramente y la construcción se contrajo.",
-          "why": "Una fábrica puede seguir ocupada atendiendo pedidos pendientes aunque le llegue menos trabajo nuevo. Si los pedidos nuevos no repuntan lo suficiente, los fabricantes podrían reducir sus compras y su producción o aplazar la incorporación de turnos. Eso puede afectar también a los proveedores de materiales, a las empresas de transporte de mercancías y a los hogares que obtienen ingresos de esos negocios. El dato de servicios sirve de contrapeso, pero no le dice a un proveedor si se está recuperando la demanda de sus propios clientes.",
-          "uncertainty": "La encuesta mide lo generalizados que están los cambios, no el volumen ni el valor de los bienes fabricados o vendidos. La diferencia entre producción y pedidos no demuestra por sí sola que se estén acumulando productos sin vender.",
-          "watch": "En la próxima encuesta, conviene comparar los datos de pedidos, producción e inventarios con las cifras oficiales de producción industrial y ventas minoristas para ver si la demanda está alcanzando el ritmo de la producción.",
+          "title": "Las fábricas chinas aumentan la producción, pero los nuevos pedidos siguen débiles",
+          "summary": "La encuesta de diciembre a los responsables de compras de China mostró que la actividad manufacturera en su conjunto seguía contrayéndose pese al aumento de la producción.",
+          "impact": "La diferencia entre la producción de las fábricas y los pedidos que reciben plantea dudas sobre la facilidad con la que los fabricantes pueden vender sus productos sin bajar los precios.",
+          "what": "La Oficina Nacional de Estadística de China informó de una leve mejora en el indicador general de su encuesta manufacturera. Las respuestas de las empresas muestran un panorama más complejo. La producción crecía, pero los nuevos pedidos disminuían y el indicador de empleo también seguía en terreno de contracción. Fuera del sector manufacturero, la actividad empresarial general se situó en el límite entre la expansión y la contracción. Estos indicadores proceden de encuestas y no miden directamente el valor de los bienes producidos. Reflejan si las condiciones empresariales mejoraron o empeoraron respecto al mes anterior. La distinción es importante porque una fábrica puede producir más mientras sus directivos mantienen una postura cautelosa sobre la demanda futura.",
+          "why": "Los fabricantes tienen que decidir cuánto producir antes de saber exactamente cuánto comprarán los clientes. Si los pedidos no crecen al ritmo de la producción, las empresas podrían acabar acumulando productos sin vender, ofreciendo descuentos o recortando sus planes de producción. Estas decisiones afectan tanto a los propietarios de las fábricas como a los proveedores, las empresas de logística y los empleados. Para las empresas que cotizan en bolsa, producir más no se traduce automáticamente en mayores beneficios. Un fabricante podría enviar más productos, pero ganar menos por cada venta si los clientes exigen precios más bajos. Además, el dinero puede quedar inmovilizado en existencias o en facturas pendientes de cobro. Si la debilidad del empleo persiste, los hogares notarían menos la recuperación, especialmente si las empresas responden a la incertidumbre sobre la demanda limitando las contrataciones o las horas extra. Por eso, la encuesta ayuda a entender la solidez de la recuperación industrial y no solo el nivel de actividad de las fábricas.",
+          "uncertainty": "La encuesta no demuestra que se estén acumulando productos sin vender en el conjunto de la economía. Las fábricas podrían estar terminando de cumplir contratos vigentes o preparándose para la demanda prevista. Las condiciones también pueden variar considerablemente entre sectores, y el indicador general no revela la situación financiera de cada fabricante que cotiza en bolsa. El ajuste estacional no puede eliminar todos los efectos temporales.",
+          "watch": "En las próximas encuestas, conviene observar si los nuevos pedidos cobran fuerza junto con la producción. Los ingresos del sector industrial, los precios a la salida de fábrica, las existencias y los estados de flujos de efectivo de las empresas pueden ayudar a determinar si el aumento de la producción se traduce en ventas rentables y en cobros efectivos a los clientes.",
           "metricLabels": [
             {
               "id": "m1",
@@ -1131,179 +636,100 @@
             },
             {
               "id": "m2",
-              "label": "Variación mensual del índice manufacturero"
-            },
-            {
-              "id": "m3",
               "label": "Índice de producción manufacturera"
             },
             {
+              "id": "m3",
+              "label": "Índice de nuevos pedidos del sector manufacturero"
+            },
+            {
               "id": "m4",
-              "label": "Índice de nuevos pedidos manufactureros"
+              "label": "Índice de empleo manufacturero"
             },
             {
               "id": "m5",
-              "label": "Índice de actividad empresarial no manufacturera"
+              "label": "Índice de actividad empresarial del sector no manufacturero"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "Las empresas de China continental captan más fondos pese a un año difícil para la bolsa",
+          "summary": "El balance de fin de año de Xinhua Finance mostró que las empresas de China continental captaron más fondos mediante ofertas públicas iniciales, pese a que los principales índices bursátiles bajaron durante el año.",
+          "impact": "Un mejor acceso a la financiación mediante la emisión pública de acciones puede ayudar a las empresas a financiar su expansión, pero una mayor actividad bursátil no significa necesariamente que las propias empresas reciban más dinero.",
+          "what": "El balance de fin de año registró un importe récord de negociación en las bolsas de Shanghái y Shenzhen, junto con un aumento tanto de las ofertas públicas iniciales en China continental como de los fondos captados mediante esas ofertas. También señaló que las empresas que ya cotizaban en bolsa captaron fondos considerables mediante colocaciones privadas. Estas operaciones tienen finalidades distintas. Una oferta pública inicial permite a una empresa ofrecer sus acciones al público por primera vez. Una colocación privada permite a una empresa que ya cotiza en bolsa emitir valores para inversores seleccionados. En las operaciones bursátiles habituales, las acciones existentes suelen cambiar de manos entre inversores sin que el dinero llegue a las cuentas de la empresa emisora. Esta distinción explica cómo un mercado puede registrar una actividad excepcional mientras muchos accionistas ven caer el valor de sus carteras.",
+          "why": "La financiación mediante la emisión de acciones puede aportar a las empresas fondos para nuevas instalaciones, investigación, adquisiciones o amortización de deuda sin imponer las mismas obligaciones de pago fijo que un préstamo convencional. Esto puede resultar especialmente útil cuando escasea el efectivo generado por las operaciones. Para los accionistas actuales, la situación es distinta. La emisión de nuevas acciones puede reducir su porcentaje de participación, por lo que el beneficio final depende de la eficacia con la que la dirección invierta los fondos captados. Para los hogares, una intensa actividad bursátil puede facilitar la compra o venta de determinadas inversiones, pero el importe negociado por sí solo dice poco sobre la rentabilidad real de las empresas cotizadas. Un mercado muy activo puede reflejar tanto desacuerdos, cambios frecuentes en las carteras o intentos de reducir la exposición al riesgo como confianza en los beneficios futuros. Por eso, las cifras de financiación indican de forma más directa que el importe negociado en bolsa hasta qué punto las empresas tienen acceso al capital de los mercados públicos.",
+          "uncertainty": "Las cifras anuales son totales aproximados procedentes del balance de mercado de Xinhua Finance, no de estados financieros auditados de cada emisor. Las estadísticas de ofertas públicas iniciales incluyen las salidas a bolsa en Pekín, mientras que el importe negociado corresponde a Shanghái y Shenzhen. Los totales no demuestran que las empresas pequeñas y las ya consolidadas disfrutaran de condiciones de financiación igual de favorables ni que la captación de fondos mejorara sus resultados operativos.",
+          "watch": "Los próximos folletos de emisión, anuncios de cierre de colocaciones e informes sobre el uso de los fondos captados mostrarán a qué se destina el capital. Los estados financieros posteriores pueden revelar si los proyectos financiados generan efectivo con sus operaciones, mejoran la rentabilidad o simplemente aplazan la presión para refinanciarse.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Ofertas públicas iniciales en China continental"
             },
             {
-              "id": "m6",
-              "label": "Índice compuesto de producción"
+              "id": "m2",
+              "label": "Fondos aproximados captados mediante ofertas públicas iniciales"
+            },
+            {
+              "id": "m3",
+              "label": "Fondos aproximados captados mediante colocaciones privadas"
+            },
+            {
+              "id": "m4",
+              "label": "Importe aproximado negociado en Shanghái y Shenzhen"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Un mayorista de suministros para piscinas cierra la compra de una red de distribución concentrada en Florida",
-          "summary": "Pool Corporation completó la compra de Team Horner e incorporó una red de distribución mayorista concentrada en Florida.",
-          "impact": "La operación amplía de inmediato la presencia del comprador, pero las mejoras previstas en ventas y beneficios aún dependen de cómo se integren los negocios.",
-          "what": "Pool Corporation distribuye productos para piscinas y espacios al aire libre a clientes mayoristas. El negocio adquirido, que opera con el nombre de HornerXpress, le aporta centros de distribución adicionales en Florida y Nueva York. La dirección estimó por separado cuánto aportaría el negocio adquirido a las ventas y cuánto aumentaría el beneficio operativo de la empresa combinada, teniendo en cuenta las ventajas de unir las redes. Esas estimaciones reflejan lo que la dirección espera tras el cierre, no resultados ya obtenidos.",
-          "why": "Para los contratistas y las empresas de mantenimiento de piscinas, conseguir un repuesto cerca puede evitar otro desplazamiento para terminar una reparación. Una red de distribución más amplia puede mejorar la disponibilidad de productos si el comprador logra gestionar las existencias entre centros sin perder clientes ni interrumpir las entregas. Para el comprador, vender más solo ayuda si queda un margen suficiente después de cubrir los costes de producto, entrega e integración. Una red más grande también puede exigir más efectivo para mantener las existencias.",
-          "uncertainty": "El comunicado de cierre no incluye una previsión del flujo de caja operativo del negocio adquirido. La capacidad de conservar clientes, la demanda que depende del tiempo meteorológico y los costes de integración pueden influir en cuánto se materializa de la mejora operativa prevista.",
-          "watch": "En el próximo informe que incluya el negocio adquirido, conviene buscar su aportación a los resultados, los costes de integración y los cambios en los inventarios.",
+          "title": "Resultados de diciembre explicados: Micron convierte el aumento de las ventas de memorias en efectivo",
+          "summary": "El informe de resultados de diciembre de Micron mostró ingresos trimestrales récord y una sólida generación de efectivo en sus operaciones, junto con una inversión considerable en equipos de fabricación.",
+          "impact": "Los resultados ilustran cómo la demanda de chips de memoria puede favorecer la expansión de las fábricas sin dejar de exponer a los accionistas a cambios en los precios de los semiconductores y en el gasto de los clientes.",
+          "what": "Micron fabrica productos de memoria y almacenamiento utilizados en centros de datos, ordenadores, dispositivos móviles, vehículos y equipos industriales. Su informe de diciembre correspondía a un trimestre fiscal ya cerrado, no a una previsión para el año natural. La empresa comunicó ingresos y beneficios contables superiores a los del trimestre fiscal anterior. Las áreas de memorias para servicios en la nube y de productos básicos para centros de datos tuvieron un peso destacado en las ventas. El estado de flujos de efectivo también mostró que la actividad habitual de la empresa generó una cantidad considerable de efectivo. La distinción es importante porque los ingresos registran las ventas según las normas contables, mientras que el flujo de efectivo operativo refleja las entradas y salidas de dinero relacionadas con la actividad de la empresa. Una empresa puede contabilizar una venta antes de que el cliente pague la factura.",
+          "why": "La memoria es un componente esencial de la infraestructura informática. Cuando los clientes amplían sus centros de datos o necesitan productos de memoria más avanzados, los fabricantes pueden beneficiarse de una mayor demanda y de precios de venta favorables. Sin embargo, fabricar esos productos exige instalaciones costosas y equipos especializados. El efectivo que Micron genera con sus operaciones ayuda a explicar cómo puede financiar la expansión de su capacidad de fabricación sin depender por completo de fondos externos. Aun así, su beneficio contable y su flujo de efectivo operativo fueron distintos. El estado de flujos de efectivo ajusta el beneficio para tener en cuenta la depreciación, las ganancias de inversiones y los cambios en los importes pendientes de cobro a clientes y de pago a proveedores. El aumento de las cuentas por cobrar absorbió efectivo durante el trimestre, mientras que otros cambios en los pasivos favorecieron la generación de efectivo. Las compras de equipos figuran por separado entre las actividades de inversión. Micron también publica un flujo de efectivo libre ajustado, que aplica los criterios propios de la empresa para contabilizar la inversión en activos fijos y los fondos recibidos en relación con ella. Esta medida es útil para entender cómo decide la dirección distribuir el capital, pero no debe confundirse con el beneficio contable ni con el flujo de efectivo operativo sin ajustar. El consejo de administración también amplió la autorización para recomprar acciones. La autorización permite realizar posibles recompras, pero no demuestra que esos fondos ya se hayan distribuido entre los accionistas.",
+          "uncertainty": "Los precios de las memorias pueden cambiar rápidamente cuando los fabricantes aumentan la oferta o los grandes clientes modifican sus planes de compra. Los sólidos márgenes actuales no garantizan que los equipos recién instalados generen una rentabilidad atractiva durante su vida útil. Los flujos de efectivo publicados también reflejan efectos derivados del momento en que se realizan los cobros y pagos, que podrían revertirse. Los depósitos de clientes clasificados como entradas de efectivo por financiación no deben confundirse con el efectivo generado por la actividad habitual. Las expectativas de la dirección sobre el desempeño futuro son distintas de los resultados del trimestre ya cerrado.",
+          "watch": "Los próximos estados financieros deberían aclarar si los cobros a clientes crecen al ritmo de las ventas y si las existencias se mantienen en niveles manejables. Conviene comparar el gasto en fabricación con el efectivo generado por las operaciones, observar los cambios en la rentabilidad del negocio de centros de datos y contrastar las recompras efectivas con la autorización del consejo. Esta información ayudará a determinar si la empresa puede mantener la inversión sin perder flexibilidad financiera.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Aportación prevista del negocio adquirido a las ventas netas"
+              "label": "Ingresos trimestrales"
             },
             {
               "id": "m2",
-              "label": "Aumento previsto del beneficio operativo por la adquisición"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "Un fabricante de baterías prevé un aumento del beneficio anual",
-          "summary": "EVE Energy publicó una previsión anual preliminar que apunta a un mayor beneficio para los accionistas tras ampliar la producción y entregar nuevos productos.",
-          "impact": "La previsión apunta a un aumento del beneficio, pero hace falta el estado anual de flujos de efectivo para saber si la expansión generó efectivo además de beneficio contable.",
-          "what": "EVE Energy fabrica baterías de litio para productos de consumo, vehículos y sistemas de almacenamiento de energía. Su comunicado de cierre del ejercicio da un rango para el beneficio atribuible a los accionistas y otro tras excluir las ganancias y pérdidas no recurrentes. También señala un umbral que espera superar en ventas anuales. La dirección atribuye la mejora prevista al desarrollo de productos, al aumento de la capacidad de fabricación y a la entrega de nuevos productos. El comunicado es una previsión de resultados basada en cálculos preliminares, no un estado financiero.",
-          "why": "Equipar y operar una fábrica de baterías es costoso. Cuando se vende una mayor parte de lo que produce, el coste de mantener la planta en marcha puede repartirse entre más unidades entregadas. Sin embargo, atender pedidos también puede inmovilizar dinero en materias primas y baterías terminadas, y los clientes pueden pagar después de la entrega. El beneficio sin partidas no recurrentes ayuda a valorar si la mejora prevista va más allá de partidas contables poco habituales, pero no indica cuánto efectivo pagaron los clientes durante el ejercicio.",
-          "uncertainty": "Las estimaciones no están auditadas, la cifra de ventas es un umbral y no un total definitivo, y el comunicado no incluye el flujo de caja operativo anual.",
-          "watch": "En el informe anual auditado, conviene revisar las ventas por línea de negocio, el detalle de cómo se ajustó el beneficio por las partidas no recurrentes y si las cuentas por cobrar y los inventarios absorbieron efectivo generado por la actividad.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Límite inferior de la previsión de beneficio neto atribuible"
-            },
-            {
-              "id": "m2",
-              "label": "Límite superior de la previsión de beneficio neto atribuible"
+              "label": "Beneficio neto según los principios contables estadounidenses (GAAP)"
             },
             {
               "id": "m3",
-              "label": "Límite inferior de la previsión de crecimiento del beneficio neto atribuible"
+              "label": "Flujo de efectivo operativo"
             },
             {
               "id": "m4",
-              "label": "Límite superior de la previsión de crecimiento del beneficio neto atribuible"
+              "label": "Inversión bruta en inmuebles y equipos"
             },
             {
               "id": "m5",
-              "label": "Límite inferior de la previsión de beneficio neto sin partidas no recurrentes"
-            },
-            {
-              "id": "m6",
-              "label": "Límite superior de la previsión de beneficio neto sin partidas no recurrentes"
-            },
-            {
-              "id": "m7",
-              "label": "Umbral que se prevé superar en ingresos por ventas"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "China propone nuevas normas sobre derivados para las firmas de valores",
-          "summary": "El regulador chino del mercado de valores abrió una consulta sobre cómo las firmas de valores evalúan a sus clientes, valoran los derivados y gestionan el riesgo de esos contratos.",
-          "impact": "La propuesta podría cambiar el coste y la disponibilidad de las coberturas para las empresas, además de exigir a las firmas de valores medidas de protección más explícitas.",
-          "what": "El borrador aborda quién puede operar con las firmas de valores, cómo valoran estas los contratos y cómo recogen y gestionan las garantías. También prevé límites internos de riesgo y pruebas de resistencia. Según las normas sectoriales que concreten la propuesta, los clientes que reúnan las condiciones y usen derivados para gestionar riesgos como los precios de las materias primas, los tipos de cambio o los tipos de interés podrían quedar exentos de algunos requisitos de acceso. El regulador ha pedido comentarios: el texto aún no es definitivo.",
-          "why": "Un derivado puede ayudar a una empresa a planificar sus gastos cuando no controla un precio. Por ejemplo, un importador puede usar una cobertura cambiaria para hacer más previsible el coste de pagar a un proveedor extranjero. La firma de valores con la que contrata debe gestionar el riesgo de que el cliente no pueda pagar si cambian las condiciones del mercado. Unas prácticas más claras de valoración y gestión de garantías pueden reducir ese riesgo, pero el dinero que el cliente debe reservar como garantía también influye en si la cobertura le resulta asequible.",
-          "uncertainty": "Las excepciones a los requisitos de acceso y los detalles de aplicación aún no están definidos. Por eso, el borrador no permite saber con exactitud cuánto les costará a las empresas acceder a estas coberturas ni cómo cambiará la oferta de las firmas de valores.",
-          "watch": "Conviene seguir el texto definitivo y las normas sectoriales que lo acompañen, en especial los requisitos de acceso, las garantías y el tratamiento de los contratos vigentes.",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "Claves del informe: caen las ventas y el flujo de caja operativo",
-          "summary": "El informe trimestral de Nike muestra que las ventas, el beneficio neto y el flujo de caja operativo acumulados en el ejercicio fiscal bajaron respecto al mismo periodo del ejercicio anterior.",
-          "impact": "El informe muestra por qué el beneficio contable, por sí solo, no indica bien cuánto efectivo hay disponible para lanzar productos, invertir en tiendas y atender otros gastos.",
-          "what": "Nike vende calzado, ropa y equipamiento deportivos a través de distribuidores mayoristas y directamente a los consumidores. Su informe trimestral muestra que las ventas y el beneficio del conjunto de la empresa bajaron en lo que va del ejercicio fiscal. Al explicar el flujo de caja, la empresa menciona pagos como los de remuneraciones e impuestos, además de cambios en los pagos a proveedores y en las cuentas por cobrar a clientes. Estas cifras corresponden al acumulado del ejercicio fiscal, no solo al último trimestre.",
-          "why": "Una venta puede registrarse como ingreso antes de que el cliente pague, y una factura puede pagarse en un periodo distinto de aquel en que se registró el gasto. La sección de flujo de caja operativo muestra cómo esas diferencias de calendario y los apuntes contables que no implican movimientos de efectivo afectan al dinero que realmente genera el negocio. Para una marca que vende a través de comercios minoristas, cobrar más tarde puede dificultar que las ventas financien nuevas existencias y actividades de marketing, aunque la empresa siga siendo rentable.",
-          "uncertainty": "Los desfases entre pagos y cobros pueden revertirse, así que este informe no demuestra que la diferencia entre el beneficio y el efectivo vaya a persistir. El flujo de caja operativo tampoco descuenta el gasto en activos de larga duración.",
-          "watch": "En el próximo informe, conviene comprobar si se cobran los saldos pendientes de los clientes, si las ventas se estabilizan en los canales directo y mayorista y si se recupera el flujo de caja operativo.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Ingresos acumulados en el ejercicio fiscal"
-            },
-            {
-              "id": "m2",
-              "label": "Ingresos del mismo periodo del ejercicio anterior"
-            },
-            {
-              "id": "m3",
-              "label": "Beneficio neto acumulado en el ejercicio fiscal"
-            },
-            {
-              "id": "m4",
-              "label": "Beneficio neto del mismo periodo del ejercicio anterior"
-            },
-            {
-              "id": "m5",
-              "label": "Flujo de caja operativo acumulado en el ejercicio fiscal"
-            },
-            {
-              "id": "m6",
-              "label": "Flujo de caja operativo del mismo periodo del ejercicio anterior"
+              "label": "Flujo de efectivo libre ajustado por la empresa"
             }
           ]
         }
       ]
     },
     "ja": {
-      "status": "今回は米国と中国の動きを取り上げます。各項目の公表日をご確認ください。最近の企業発表は、背景を理解するための解説として紹介しています。",
+      "status": "今回は米国と中国の動向を取り上げます。各記事の公表日をご確認ください。最近の企業決算は、背景を理解するための解説として紹介しています。",
       "marketSummary": {
-        "us": "対象の株価指数はいずれも、確認できた直近の取引日に下落しました。掲載の終値は、記載された取引日のもので、現在の値動きを示すものではありません。",
-        "cn": "対象の株価指数はいずれも、確認できた直近の取引日に上昇しました。掲載の終値は、記載された取引日のもので、現在の値動きを示すものではありません。"
+        "us": "対象の株価指数はいずれも、直近で確認できた取引日に下落しました。日付付きの終値はその日の取引結果で、現在の相場を示すものではありません。",
+        "cn": "対象の株価指数はいずれも、直近で確認できた取引日に上昇しました。日付付きの終値はその日の取引結果で、現在の相場を示すものではありません。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "米国の新規失業保険申請が増加、継続受給者は小幅減",
-          "summary": "祝日を含む週に、失業保険の新規申請が増えました。一方、別の週を対象に集計された継続受給者数はわずかに減りました。",
-          "impact": "失業保険を新たに申請した人は増えましたが、人員削減が広がっているのか、受給が長引いているのかは、まだ分かりません。",
-          "what": "米労働省は週次統計で、失業保険を新たに申請した件数と、給付を継続して受けている人の数を公表しています。新規申請件数は、前週の改定値を上回り、移動平均も上昇しました。継続受給者数は小幅に減りましたが、新規申請件数より遅れて公表されるため、直近の週に申請した人がその後どうなったかを直接示すものではありません。",
-          "why": "失業保険の申請状況を見ると、雇用が失われている可能性を月次の雇用統計より早く把握できます。新規申請が増え続け、継続受給者数も増えるなら、仕事を失う人が増え、受給を終えるまでに時間がかかっているという見方を裏づける材料になります。先行きに不安を感じた家計が急がない買い物を先送りすれば、そうした支出に頼る企業は、販売や人員配置の計画を見直す理由が出てきます。ただし、今回の発表だけで、こうした流れが起きているとは言えません。",
-          "uncertainty": "季節調整をしても、祝日の並びによって申請や処理の時期がずれることがあります。速報値は改定されることがあり、失業した人すべてが統計に含まれるわけではありません。また、採用を行っている企業の数も分かりません。",
-          "watch": "数値が改定されるか、祝日が過ぎても新規申請件数の移動平均が上がり続けるか、次回の雇用統計も同じ方向を示すかが注目点です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "新規失業保険申請件数"
-            },
-            {
-              "id": "m2",
-              "label": "新規失業保険申請件数（前週改定値）"
-            },
-            {
-              "id": "m3",
-              "label": "失業保険継続受給者数"
-            },
-            {
-              "id": "m4",
-              "label": "失業保険継続受給者数（前週改定値）"
-            }
-          ]
-        },
-        {
-          "id": "f2",
-          "title": "中国の製造業、生産は拡大するも新規受注は弱まる",
-          "summary": "中国の製造業の景況感を示す総合的な指標は小幅に改善しましたが、活動の縮小を示す水準にとどまりました。生産が拡大する一方、新規受注は弱まりました。",
-          "impact": "生産と受注の動きに差があるため、生産の持ち直しが続くかを見極めるうえでは、今後の受注がより重要な手がかりになります。",
-          "what": "政府の購買担当者調査では、企業に前月と比べて状況が改善したか、悪化したか、変わらなかったかを尋ねます。今回の月次調査では、製造業の総合的な指標はわずかに改善しましたが、拡大を示す水準には戻りませんでした。生産は拡大したものの、新規受注は低調なままでした。非製造業では、活動全体を示す指標が拡大と縮小の境目に達しました。サービス業は小幅に拡大し、建設業は縮小しました。",
-          "why": "新たな仕事が減っても、すでに受けた注文をこなす間は、工場の稼働を維持できます。新規受注が追いつかなければ、メーカーは仕入れや生産を抑えたり、勤務シフトを増やすのを見送ったりするかもしれません。その影響は工場の外にも及び、原材料の供給業者や貨物輸送業者、そうした事業から収入を得る家計にも波及し得ます。サービス業の指標は、製造業とは異なる動きを見る手がかりになりますが、供給業者が自社の取引先からの需要が回復しているかどうかを判断できるわけではありません。",
-          "uncertainty": "この調査が示すのは、変化が企業の間でどれほど広がっているかであり、生産や販売の数量、金額ではありません。生産と受注の動きに差があるだけで、売れ残りの在庫が積み上がっているとは言えません。",
-          "watch": "次回の調査で受注、生産、在庫がどう動くかを、政府が公表する鉱工業生産や小売売上高と照らし合わせると、需要が生産に追いついているかを確認する手がかりになります。",
+          "title": "中国の工場で生産が拡大、新規受注は引き続き低調",
+          "summary": "中国の年末の購買担当者調査では、生産が勢いを増したものの、製造業全体の活動は引き続き縮小していました。",
+          "impact": "工場の生産と新規受注の動きに差があることから、メーカーが値下げせずに製品をどれほど順調に売れるかが問われています。",
+          "what": "中国国家統計局によると、製造業の景況感を示す総合指数は小幅に改善しました。ただし、回答の内訳を見ると、状況はより複雑です。生産は拡大していましたが、新規受注は縮小し、雇用を示す指数も引き続き縮小圏にありました。非製造業では、事業活動全体を示す指数が拡大と縮小の境目に達しました。これらは調査に基づく指標で、生産された製品の金額を直接測ったものではありません。前月と比べて事業環境が改善したか、悪化したかを示します。この違いが重要なのは、工場が増産していても、経営者が先行きの需要に慎重な見方をしている場合があるためです。",
+          "why": "メーカーは、顧客が実際にどれだけ購入するかがはっきりする前に、生産量を決める必要があります。受注の伸びが生産に追いつかなければ、いずれ売れ残りが増えたり、値引きや生産計画の縮小を迫られたりする可能性があります。こうした判断は工場の経営者だけでなく、仕入れ先や物流会社、従業員にも影響します。上場企業にとって、増産がそのまま利益の増加につながるわけではありません。顧客から値下げを求められれば、出荷量が増えても、製品当たりの利益は減ることがあります。在庫や顧客から未回収の売掛金に資金が拘束されることもあります。雇用の弱さが続けば、家計は景気の回復を実感しにくくなります。需要の先行きが不透明なために企業が採用や残業を抑える場合は、特にそうです。この調査は、工場が忙しいかどうかだけでなく、産業の回復がどのような内容を伴っているかを理解するうえで重要です。",
+          "uncertainty": "この調査だけでは、経済全体で売れ残りの在庫が積み上がっているとは断定できません。工場はすでに受注した契約分の生産を進めているか、今後見込まれる需要に備えている可能性があります。業種によって状況が大きく異なることもあり、総合指数から個々の上場メーカーの財務状況はわかりません。季節調整をしても、一時的な影響をすべて取り除くことはできません。",
+          "watch": "今後の調査で、生産とともに新規受注も勢いを増すかが注目点です。工業企業の売上高、工場出荷価格、在庫、企業のキャッシュフロー計算書からは、増産が利益の出る販売につながり、顧客から実際に代金を回収できているかを判断する手がかりが得られます。",
           "metricLabels": [
             {
               "id": "m1",
@@ -1311,179 +737,100 @@
             },
             {
               "id": "m2",
-              "label": "製造業PMIの前月差"
-            },
-            {
-              "id": "m3",
               "label": "製造業生産指数"
             },
             {
-              "id": "m4",
+              "id": "m3",
               "label": "製造業新規受注指数"
+            },
+            {
+              "id": "m4",
+              "label": "製造業雇用指数"
             },
             {
               "id": "m5",
               "label": "非製造業事業活動指数"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "株式市場が苦戦するなか、中国本土で資金調達が活発に",
+          "summary": "新華財経の年末の総括によると、主要な株価指数が年間で下落するなかでも、中国本土企業の新規株式公開による資金調達額は増加しました。",
+          "impact": "株式市場で資金を調達しやすくなると、企業は事業拡大の資金を確保しやすくなります。ただし、株式の売買が活発になっても、企業自体に入る現金が増えるとは限りません。",
+          "what": "年末の総括によると、上海・深圳市場の合計売買代金は過去最高を記録し、中国本土では新規株式公開（IPO）の件数と調達額も増加しました。既存の上場企業も、私募を通じて多額の資金を調達したと報告されています。これらの取引はそれぞれ目的が異なります。IPOでは、企業が広く一般の投資家に株式を公開します。私募では、すでに上場している企業が、選ばれた投資家を対象に有価証券を発行できます。通常の取引所での売買では、既存の株式が投資家の間で移るのが一般的で、発行企業の口座に資金が入るわけではありません。この違いを踏まえると、市場が非常に活発でも、多くの株主が保有資産の値下がりを経験する理由がわかります。",
+          "why": "企業は株式による資金調達を利用すれば、通常の融資のように決まった返済義務を負うことなく、新たな設備や研究、企業買収、借入金の返済に必要な資金を確保できます。本業で得られる現金が限られているときには、特に役立ちます。既存株主にとっては、事情が異なります。新株の発行によって持ち株比率が下がる可能性があるため、最終的に株主の利益になるかどうかは、経営陣が調達資金をどれだけ有効に投じるかにかかっています。家計にとって、売買が活発になると、銘柄によっては投資を始めたり、保有分を売却したりしやすくなります。ただし、売買代金だけでは、上場企業の本来の収益力はほとんどわかりません。活発な売買は、将来の利益への期待だけでなく、投資家の見方の違いや頻繁な保有銘柄の入れ替え、投資リスクを減らそうとする動きでも生じます。そのため、企業が株式市場でどれほど資金を確保できているかを知るには、売買代金よりも資金調達の統計のほうが直接的な手がかりになります。",
+          "uncertainty": "年間の数値は新華財経の市場総括に基づく概算の集計値で、個々の発行企業の監査済み財務諸表に基づくものではありません。IPOの統計には北京市場への上場も含まれますが、売買代金の対象は上海・深圳市場です。集計値だけでは、小規模な企業と経営基盤の確立した企業が同じように有利な条件で資金を調達できたか、資金調達によって本業の業績が改善したかはわかりません。",
+          "watch": "今後公表される目論見書や私募の完了公告、調達資金の使途に関する報告書から、資金の行き先がわかります。その後の財務諸表からは、資金を投じた事業が本業で現金を生み出し、収益性を高めているのか、それとも借り換えの負担を先送りしただけなのかが見えてきます。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "中国本土の新規株式公開（IPO）件数"
             },
             {
-              "id": "m6",
-              "label": "総合PMI産出指数"
+              "id": "m2",
+              "label": "IPOによる資金調達額（概算）"
+            },
+            {
+              "id": "m3",
+              "label": "私募による資金調達額（概算）"
+            },
+            {
+              "id": "m4",
+              "label": "上海・深圳市場の売買代金（概算）"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "プール用品卸の買収が完了、フロリダ州を中心に流通網を拡大",
-          "summary": "プール・コーポレーションはチーム・ホーナーの買収を完了し、フロリダ州を中心とする卸売網を加えました。",
-          "impact": "買い手の事業網は買収によってすぐに広がりますが、見込んでいる売上や利益の押し上げ効果は、事業の統合がどれだけうまく進むかに左右されます。",
-          "what": "プール・コーポレーションは、プール用品や屋外で使う生活用品を卸売先に供給しています。HornerXpressの名称で営業する事業を買収したことで、フロリダ州とニューヨーク州の流通拠点が増えました。経営陣は、買収した事業が売上高にどれだけ貢献するかと、流通網の統合効果も含めて、買収後の会社全体の営業利益をどれだけ押し上げるかを、それぞれ試算しました。いずれも買収完了後の見通しで、すでに実現した成果ではありません。",
-          "why": "施工業者やプールの保守業者にとって、近くで部品を調達できるかどうかは、修理のために現場を再訪する必要があるかを左右します。買い手が顧客を失ったり配送を滞らせたりせず、拠点間で在庫を管理できれば、流通網の拡大で商品を入手しやすくなる可能性があります。買い手にとっては、売上が増えても、商品や配送、統合にかかる費用を差し引いた後に十分な利益が残ることが重要です。拠点が増えれば、品ぞろえを維持するために必要な資金も増えることがあります。",
-          "uncertainty": "買収完了の発表には、買収した事業の営業キャッシュフローの見通しは示されていません。既存顧客が取引を続けるか、天候に左右される需要がどう動くか、事業統合にどれだけ費用がかかるかによって、見込んでいた営業利益の押し上げ効果がどこまで実現するかは変わります。",
-          "watch": "買収した事業を含む次回の開示では、買収による業績への寄与、統合費用、在庫の変化が注目点です。",
+          "title": "年末の決算解説：マイクロン、メモリーの売上増を現金収入につなげる",
+          "summary": "マイクロンが年末に発表した決算では、四半期売上高が過去最高を記録し、本業で多くの現金を生み出すとともに、製造設備にも多額の投資をしていたことがわかりました。",
+          "impact": "今回の決算は、メモリーチップの需要が工場の拡張を支える仕組みと、株主が半導体価格や顧客の支出の変化によるリスクを負っていることを示しています。",
+          "what": "マイクロンは、データセンター、コンピューター、モバイル端末、自動車、産業機器などに使われるメモリーやストレージ製品を製造しています。年末の発表は、すでに終了した会計上の四半期の実績で、暦年の業績予想ではありません。売上高と会計上の利益は前四半期を上回り、クラウド向けメモリー事業と中核データセンター事業が売上高に大きく貢献しました。キャッシュフロー計算書からは、通常の事業活動で多額の現金を生み出したこともわかります。ここで重要なのは、売上高が会計ルールに従って販売額を記録するのに対し、営業キャッシュフローは事業運営に伴う現金の動きを示すという違いです。企業は顧客が代金を支払う前に売上を計上することがあります。",
+          "why": "メモリーはコンピューターの基盤に欠かせない部品です。顧客がデータセンターを拡張したり、より高度なメモリー製品を必要としたりすると、メーカーは需要の拡大や有利な販売価格の恩恵を受けられます。ただし、こうした製品を供給するには、高額な製造施設や専用設備が必要です。マイクロンが外部資金に頼り切らずに生産能力を拡大できる背景には、本業で現金を生み出す力があります。とはいえ、会計上の利益と営業キャッシュフローは異なりました。キャッシュフロー計算書では、利益に対し、減価償却費や投資利益、顧客からの売掛金や仕入れ先への買掛金の増減などを反映する調整を行います。当四半期は売掛金の増加が現金を減らす要因となる一方、その他の負債の変動は現金を増やす方向に働きました。設備の購入は、投資活動によるキャッシュフローに分けて記載されます。マイクロンは、設備投資とそれに関連する収入を独自の方法で扱った調整後フリーキャッシュフローも公表しています。この指標は経営陣の資金配分の判断を理解するうえで役立ちますが、会計上の利益や調整前の営業キャッシュフローとは別のものです。取締役会は自社株買いの承認枠も拡大しました。承認は買い付けを可能にするものですが、その資金がすでに株主に還元されたことを示すわけではありません。",
+          "uncertainty": "メーカーが供給を増やしたり、大口顧客が購入計画を変更したりすると、メモリー価格は急速に変動することがあります。現在の利益率が高くても、新たに導入した設備が使用期間を通じて十分な投資収益をもたらす保証はありません。報告されたキャッシュフローには、入出金の時期による影響も含まれ、後に逆方向に働く可能性があります。財務活動による現金流入に分類された顧客からの預り金は、通常の事業活動で得た現金とは区別する必要があります。経営陣の今後の業績見通しも、終了した四半期の実績とは別のものです。",
+          "watch": "次回の財務諸表では、顧客からの代金回収が売上の伸びに追いついているか、在庫が管理可能な範囲に収まっているかがより明確になるとみられます。製造関連の支出と本業で得た現金の比較、データセンター事業の収益性の変化、取締役会の承認枠に対する自社株買いの実績も注目点です。こうした開示は、財務面の柔軟性を保ちながら投資を続けられるかを判断する手がかりになります。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "買収事業の純売上高への寄与見込み"
+              "label": "四半期売上高"
             },
             {
               "id": "m2",
-              "label": "買収による営業利益の押し上げ見込み"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "電池メーカー、通期で増益を見込む",
-          "summary": "EVE Energyは、生産体制を拡大し、新製品を出荷するなか、株主に帰属する利益が増えるとの暫定的な通期見通しを公表しました。",
-          "impact": "見通しは増益を示していますが、事業の拡大が会計上の利益だけでなく現金も生み出したかは、通期のキャッシュフロー計算書で確認する必要があります。",
-          "what": "EVE Energyは、消費者向け製品、車両、蓄電設備に使われるリチウム電池を製造しています。期末の発表では、株主に帰属する純利益の見通しと、臨時的な損益を除いた純利益の見通しを、それぞれ幅で示しました。通期売上高については、どの水準を上回る見込みかも示しました。経営陣は、業績が改善する見通しの背景として、製品開発、生産能力の拡大、新製品の出荷を挙げています。今回の発表は暫定的な試算に基づく業績予想で、財務諸表ではありません。",
-          "why": "電池工場は、設備を整えるにも操業を続けるにも費用がかかります。製品がより多く売れれば、工場を稼働させる費用をより多くの出荷分に分散できます。ただし、注文に応じるために原材料や完成品の在庫に資金が回り、納品後まで代金が入らないこともあります。臨時的な損益を除いた利益を見ると、見込まれる増益が特殊な会計項目だけによるものかどうかを判断しやすくなりますが、年度内に顧客から実際にいくら入金されたかは分かりません。",
-          "uncertainty": "見通しの数値は監査を受けていません。売上高は最終的な総額ではなく、上回ると見込む水準で示されています。通期の営業キャッシュフローも公表されていません。",
-          "watch": "監査済みの年次報告書では、事業別の売上高、臨時的な損益を除く際の調整の内訳、売掛金や在庫が営業活動で得た現金を圧迫したかどうかが注目点です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "株主帰属純利益見通しの下限"
-            },
-            {
-              "id": "m2",
-              "label": "株主帰属純利益見通しの上限"
+              "label": "米国会計基準（GAAP）に基づく純利益"
             },
             {
               "id": "m3",
-              "label": "株主帰属純利益の増加率見通しの下限"
+              "label": "営業キャッシュフロー"
             },
             {
               "id": "m4",
-              "label": "株主帰属純利益の増加率見通しの上限"
+              "label": "有形固定資産の取得支出総額"
             },
             {
               "id": "m5",
-              "label": "臨時損益を除く純利益見通しの下限"
-            },
-            {
-              "id": "m6",
-              "label": "臨時損益を除く純利益見通しの上限"
-            },
-            {
-              "id": "m7",
-              "label": "売上高が上回ると見込む水準"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "中国、証券会社のデリバティブ取引に新ルールを提案",
-          "summary": "中国の証券規制当局は、証券会社による顧客の審査、デリバティブの価値の算定、契約に伴うリスクの管理について、規則案への意見募集を始めました。",
-          "impact": "この案により、企業が価格変動などのリスクを抑える取引（ヘッジ）の費用や利用のしやすさが変わる可能性があります。証券会社には、より明確なリスク対策が求められます。",
-          "what": "規則案は、誰が証券会社と取引できるか、証券会社が契約の価値をどう算定し、担保をどう受け入れて管理するかを定めています。社内でリスクの上限を設け、厳しい市場環境を想定したストレステストを行うことも求めています。商品価格や為替、金利などのリスクを抑えるためにデリバティブを使い、所定の条件を満たす顧客には、より詳しい業界ルールのもとで、取引資格に関する要件の一部が免除される可能性があります。当局は意見を募集しており、規則はまだ確定していません。",
-          "why": "デリバティブを使うと、企業は自社では決められない価格が変動しても、計画を立てやすくなります。例えば輸入業者は、為替ヘッジを使うことで、海外の仕入れ先への支払いにかかる費用を見通しやすくなります。一方、取引相手となる証券会社は、市場が動いたときに顧客が支払えなくなるリスクを管理しなければなりません。担保や価値の算定のルールが明確になれば、そのリスクを抑えられますが、顧客が担保として確保しておく必要のある資金によっては、ヘッジの負担が重くなることもあります。",
-          "uncertainty": "取引資格の例外や規則の適用方法はまだ決まっていません。そのため、企業がヘッジを利用するのにどれだけ費用がかかるか、証券会社が提供するサービスをどう変えるかは、規則案からは分かりません。",
-          "watch": "最終的な規則と関連する業界ルールで、取引資格、担保、既存の契約の扱いがどう定められるかが注目点です。",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "決算資料の読み方：ナイキは売上高も営業キャッシュフローも減少",
-          "summary": "ナイキの四半期報告書によると、年度初めからの累計の売上高、純利益、営業キャッシュフローはいずれも前年同期を下回りました。",
-          "impact": "この報告書は、新製品の発売や店舗への投資などに使える現金がどれだけあるかを、会計上の利益だけでは判断しにくいことを示しています。",
-          "what": "ナイキは、スポーツシューズや衣料品、用具を、小売店などの卸売先を通じて販売するほか、消費者にも直接販売しています。四半期報告書によると、年度初めからの累計で、連結売上高と純利益は前年同期を下回りました。キャッシュフローについては、報酬や税金などの支払いに加え、仕入れ先への支払いや顧客からの売掛金の動きにも触れています。ここで取り上げる数値は、直近の四半期だけではなく、年度初めからの累計です。",
-          "why": "顧客が代金を支払う前でも、売上が計上されることがあります。逆に、請求の支払いが、費用を計上した期間とは別の期間になることもあります。キャッシュフロー計算書の営業活動の欄では、こうした時期のずれや、現金の出入りを伴わない会計処理が、事業で実際に得た現金と会計上の利益の差にどうつながるかが分かります。小売店と取引するブランドでは、代金の回収が遅れると、黒字でも売上代金を新たな商品の仕入れや販促に回しにくくなることがあります。",
-          "uncertainty": "支払いや回収の時期によるずれは、後の期間に解消されることがあります。この報告書だけでは、利益と現金の差が続くとは言えません。また、営業キャッシュフローからは、長期にわたって使う資産への支出は差し引かれていません。",
-          "watch": "次回の報告書では、売掛金の回収が進むか、直販と卸売の売上がそれぞれ安定するか、営業キャッシュフローが回復するかが注目点です。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "年度初めからの累計売上高"
-            },
-            {
-              "id": "m2",
-              "label": "前年同期の累計売上高"
-            },
-            {
-              "id": "m3",
-              "label": "年度初めからの累計純利益"
-            },
-            {
-              "id": "m4",
-              "label": "前年同期の累計純利益"
-            },
-            {
-              "id": "m5",
-              "label": "年度初めからの累計営業キャッシュフロー"
-            },
-            {
-              "id": "m6",
-              "label": "前年同期の累計営業キャッシュフロー"
+              "label": "会社独自の調整後フリーキャッシュフロー"
             }
           ]
         }
       ]
     },
     "pt": {
-      "status": "Esta edição reúne notícias dos Estados Unidos e da China. Confira a data de cada publicação. Os relatórios recentes de empresas são apresentados em textos explicativos, para dar contexto.",
+      "status": "Esta edição aborda acontecimentos nos EUA e na China. Confira a data de cada publicação. Os relatórios empresariais recentes são apresentados para ajudar a entender o contexto.",
       "marketSummary": {
-        "us": "Os índices acompanhados caíram nos pregões mais recentes com dados verificados. Os valores de fechamento se referem aos pregões das datas indicadas, não às negociações atuais.",
-        "cn": "Os índices acompanhados subiram nos pregões mais recentes com dados verificados. Os valores de fechamento se referem aos pregões das datas indicadas, não às negociações atuais."
+        "us": "Os índices acompanhados caíram nos respectivos pregões mais recentes com dados verificados. Os valores de fechamento correspondem aos pregões das datas indicadas, não às negociações atuais.",
+        "cn": "Os índices acompanhados subiram nos respectivos pregões mais recentes com dados verificados. Os valores de fechamento correspondem aos pregões das datas indicadas, não às negociações atuais."
       },
       "stories": [
         {
           "id": "f1",
-          "title": "Pedidos iniciais de seguro-desemprego sobem nos EUA, enquanto os contínuos recuam levemente",
-          "summary": "Os novos pedidos de seguro-desemprego aumentaram na semana do feriado. Já os pedidos contínuos recuaram levemente na semana de referência divulgada separadamente.",
-          "impact": "Os dados mostram que mais pessoas solicitaram o benefício, mas ainda não indicam que as demissões estejam se espalhando ou que as pessoas estejam recebendo o benefício por mais tempo.",
-          "what": "O relatório semanal do Departamento do Trabalho acompanha os pedidos iniciais, que são novas solicitações de seguro-desemprego, e os pedidos contínuos, que refletem a continuidade dos pedidos de quem já recebe o benefício. Os pedidos iniciais subiram em relação ao dado anterior revisado, e a média móvel também aumentou. Os pedidos contínuos recuaram levemente, mas são divulgados com maior atraso. Por isso, não mostram diretamente o que ocorreu com quem solicitou o benefício na semana mais recente.",
-          "why": "Os pedidos dão sinais de possíveis perdas de emprego antes do relatório mensal de emprego. Se os novos pedidos continuarem subindo e os contínuos também aumentarem, isso seria mais compatível com um cenário em que as pessoas perdem o trabalho e demoram mais para deixar de receber o benefício. Diante dessa incerteza, as famílias podem adiar compras não essenciais. Nesse caso, as empresas que dependem dessas compras teriam motivo para rever seus planos de vendas e de pessoal. O relatório mais recente, por si só, não comprova essa sequência de acontecimentos.",
-          "uncertainty": "Os feriados podem mudar as datas em que os pedidos são feitos e processados, mesmo após o ajuste sazonal. O total preliminar pode ser revisado. Além disso, os pedidos não abrangem todas as pessoas que perdem o emprego nem medem quantos empregadores estão contratando.",
-          "watch": "Acompanhe as revisões, veja se a média móvel continua subindo depois dos feriados e se o próximo relatório de emprego aponta na mesma direção.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Pedidos iniciais de seguro-desemprego"
-            },
-            {
-              "id": "m2",
-              "label": "Pedidos iniciais de seguro-desemprego da semana anterior, revisados"
-            },
-            {
-              "id": "m3",
-              "label": "Pedidos contínuos de seguro-desemprego"
-            },
-            {
-              "id": "m4",
-              "label": "Pedidos contínuos de seguro-desemprego da semana anterior, revisados"
-            }
-          ]
-        },
-        {
-          "id": "f2",
-          "title": "Fábricas chinesas relatam aumento da produção, mas novos pedidos perdem força",
-          "summary": "O índice geral da pesquisa industrial chinesa melhorou um pouco, mas ainda indicava contração. As fábricas relataram aumento da produção, enquanto os novos pedidos perderam força.",
-          "impact": "Com a produção e os pedidos em direções diferentes, a entrada de novos pedidos ajuda mais a avaliar se a melhora da atividade nas fábricas pode durar.",
-          "what": "A pesquisa oficial com gerentes de compras pergunta às empresas se as condições melhoraram, pioraram ou ficaram estáveis em relação ao mês anterior. O relatório mostrou uma pequena melhora no índice geral da indústria de transformação, ainda sem voltar a indicar expansão. A produção cresceu, mas os novos pedidos continuaram fracos. Fora da indústria de transformação, o indicador geral de atividade atingiu o nível que separa expansão de contração: os serviços cresceram levemente, enquanto a construção recuou.",
-          "why": "Uma fábrica pode continuar ocupada atendendo a pedidos pendentes mesmo quando chegam menos encomendas. Se os novos pedidos não acompanharem a produção, os fabricantes podem reduzir o ritmo das compras e da produção ou adiar a abertura de novos turnos. Esse efeito pode chegar aos fornecedores de materiais, às transportadoras e às famílias que recebem renda dessas atividades. O resultado dos serviços ajuda a equilibrar o quadro, mas não diz a um fornecedor se a demanda dos próprios clientes está se recuperando.",
-          "uncertainty": "A pesquisa mede quão disseminadas estão as mudanças, não o volume nem o valor dos produtos fabricados ou vendidos. A diferença entre produção e pedidos, por si só, não mostra que produtos sem comprador estejam se acumulando nos estoques.",
-          "watch": "Compare os dados de pedidos, produção e estoques da próxima pesquisa com os dados oficiais de produção industrial e vendas no varejo para ver se a demanda está acompanhando a produção.",
+          "title": "Fábricas chinesas aumentam a produção, mas novos pedidos continuam fracos",
+          "summary": "A pesquisa de dezembro com gerentes de compras da China mostrou que a atividade da indústria de transformação continuava em retração no geral, apesar do avanço da produção.",
+          "impact": "A diferença entre a produção das fábricas e a entrada de pedidos levanta dúvidas sobre a facilidade com que os fabricantes poderão vender seus produtos sem reduzir os preços.",
+          "what": "O Departamento Nacional de Estatísticas da China informou que o indicador geral da pesquisa sobre a indústria de transformação apresentou uma melhora modesta. As respostas que compõem o indicador revelam um quadro mais complexo. A produção estava em expansão, mas os novos pedidos estavam em retração, e o indicador de emprego também continuava em retração. Fora da indústria de transformação, a atividade empresarial geral chegou ao limite entre expansão e retração. Esses indicadores vêm de pesquisas e não medem diretamente o valor dos bens produzidos. Eles mostram se as condições dos negócios melhoraram ou pioraram em relação ao mês anterior. Essa distinção importa porque uma fábrica pode estar produzindo mais enquanto seus gestores continuam cautelosos quanto à demanda futura.",
+          "why": "Os fabricantes precisam decidir quanto produzir antes de saber exatamente quanto os clientes vão comprar. Se a entrada de pedidos não acompanhar a produção, as empresas podem acabar acumulando produtos não vendidos, oferecendo descontos ou reduzindo a produção planejada. Essas decisões afetam fornecedores, empresas de logística e funcionários, além dos proprietários das fábricas. Para as empresas listadas em bolsa, o aumento da produção não se traduz automaticamente em lucros maiores. Um fabricante pode entregar mais produtos, mas ganhar menos por venda se os clientes exigirem preços mais baixos. O dinheiro também pode ficar preso em estoques ou em faturas que os clientes ainda não pagaram. A fraqueza persistente do emprego tornaria a recuperação menos perceptível para as famílias, especialmente se as empresas reagissem à incerteza sobre a demanda limitando as contratações ou as horas extras. Por isso, a pesquisa ajuda a entender a qualidade da recuperação industrial, e não apenas se as fábricas estão movimentadas.",
+          "uncertainty": "A pesquisa não comprova que produtos não vendidos estejam se acumulando nos estoques de toda a economia. As fábricas podem estar concluindo contratos existentes ou se preparando para a demanda esperada. As condições também podem variar bastante entre setores, e o indicador geral não revela a situação financeira de cada fabricante listado em bolsa. O ajuste sazonal não consegue eliminar todas as influências temporárias.",
+          "watch": "Nas próximas pesquisas, observe se os novos pedidos ganham força junto com a produção. A receita industrial, os preços na saída das fábricas, os estoques e as demonstrações dos fluxos de caixa das empresas podem ajudar a verificar se o aumento da produção está se traduzindo em vendas lucrativas e no efetivo recebimento dos pagamentos dos clientes.",
           "metricLabels": [
             {
               "id": "m1",
@@ -1491,179 +838,100 @@
             },
             {
               "id": "m2",
-              "label": "Variação mensal do índice da indústria de transformação"
-            },
-            {
-              "id": "m3",
               "label": "Índice de produção da indústria de transformação"
             },
             {
-              "id": "m4",
+              "id": "m3",
               "label": "Índice de novos pedidos da indústria de transformação"
             },
             {
-              "id": "m5",
-              "label": "Índice de atividade dos setores fora da indústria de transformação"
+              "id": "m4",
+              "label": "Índice de emprego da indústria de transformação"
             },
             {
-              "id": "m6",
-              "label": "Índice composto de produção"
+              "id": "m5",
+              "label": "Índice de atividade empresarial fora da indústria de transformação"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "Captação de recursos cresce na China continental apesar de ano difícil para as ações",
+          "summary": "O balanço de fim de ano da Xinhua Finance mostrou que empresas da China continental captaram mais recursos por meio de ofertas públicas iniciais de ações, apesar da queda dos principais índices acionários ao longo do ano.",
+          "impact": "O acesso mais fácil ao financiamento por meio de ações em bolsa pode ajudar as empresas a financiar sua expansão, mas um volume maior de negociações não significa necessariamente que elas próprias recebam mais dinheiro.",
+          "what": "O balanço de fim de ano registrou um volume financeiro recorde de negociações no conjunto das bolsas de Xangai e Shenzhen, além de crescimento na quantidade de ofertas públicas iniciais de ações na China continental e nos recursos captados nessas ofertas. Também apontou uma captação expressiva por meio de colocações privadas feitas por empresas já listadas em bolsa. Essas operações têm finalidades diferentes. Na oferta pública inicial, a empresa oferece suas ações ao público investidor pela primeira vez. A colocação privada permite que uma empresa já listada emita títulos ou ações para investidores selecionados. Nas negociações comuns em bolsa, as ações existentes geralmente passam de um investidor para outro, sem que o dinheiro entre nas contas da empresa emissora. Essa diferença explica como o mercado pode estar excepcionalmente movimentado enquanto muitos acionistas veem suas carteiras perderem valor.",
+          "why": "Para as empresas, o financiamento por meio da emissão de ações pode fornecer recursos para novas instalações, pesquisas, aquisições ou pagamento de dívidas sem criar as mesmas obrigações fixas de pagamento de um empréstimo convencional. Isso pode ser especialmente útil quando o caixa gerado pelas operações é limitado. Para os acionistas atuais, a questão é diferente. A emissão de novas ações pode reduzir a participação proporcional deles na empresa. Por isso, o benefício final depende da eficiência com que a gestão investe os recursos captados. Para as famílias, o grande volume de negociações pode facilitar a entrada ou a saída de certos investimentos, mas esse volume, por si só, diz pouco sobre a rentabilidade dos negócios das empresas listadas. Um mercado movimentado pode refletir tanto divergências de opinião, mudanças frequentes nas carteiras ou tentativas de reduzir a exposição ao risco quanto confiança nos lucros futuros. Assim, os dados de captação indicam de forma mais direta do que o volume de negociações até que ponto as empresas têm acesso a recursos no mercado de capitais.",
+          "uncertainty": "Os dados anuais são totais aproximados do balanço de mercado da Xinhua Finance, não demonstrações auditadas de cada empresa emissora. As estatísticas de ofertas públicas iniciais incluem as empresas que estrearam na bolsa de Pequim, enquanto o volume financeiro negociado abrange Xangai e Shenzhen. Os totais não demonstram que empresas menores e empresas já consolidadas tenham encontrado condições de financiamento igualmente favoráveis, nem que a captação tenha melhorado o desempenho operacional.",
+          "watch": "Os próximos prospectos, comunicados de conclusão de colocações privadas e relatórios sobre o uso dos recursos captados mostrarão para onde o capital está indo. As demonstrações financeiras posteriores poderão revelar se os projetos financiados geram caixa operacional, melhoram a rentabilidade ou apenas adiam a pressão para refinanciar dívidas.",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "Ofertas públicas iniciais de ações na China continental"
+            },
+            {
+              "id": "m2",
+              "label": "Valor aproximado captado em ofertas públicas iniciais"
+            },
+            {
+              "id": "m3",
+              "label": "Valor aproximado captado em colocações privadas"
+            },
+            {
+              "id": "m4",
+              "label": "Volume financeiro aproximado negociado em Xangai e Shenzhen"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "Atacadista de produtos para piscinas conclui compra de rede concentrada na Flórida",
-          "summary": "A Pool Corporation concluiu a compra da Team Horner, incorporando uma rede de distribuição atacadista concentrada na Flórida.",
-          "impact": "A compra amplia de imediato a presença da Pool Corporation, mas os ganhos previstos de vendas e lucro ainda dependem de como as operações serão integradas.",
-          "what": "A Pool Corporation distribui produtos para piscinas e áreas externas a clientes do atacado. A empresa adquirida, que opera sob o nome HornerXpress, acrescenta pontos de distribuição na Flórida e em Nova York. A administração estimou separadamente quanto a operação adquirida deve acrescentar às vendas e quanto pode elevar o lucro operacional da empresa combinada, considerando os ganhos esperados com a integração das redes. Essas estimativas refletem o que a administração espera após a conclusão da compra, não resultados já obtidos.",
-          "why": "Para prestadores de serviços de instalação e manutenção de piscinas, encontrar uma peça na região pode evitar outra visita para concluir um reparo. Uma rede maior pode melhorar a disponibilidade de produtos se a compradora conseguir administrar os estoques em diferentes locais sem perder clientes nem interromper entregas. Para a compradora, porém, vender mais só ajuda se sobrar o suficiente depois dos custos com produtos, entregas e integração. Uma rede maior também pode exigir mais dinheiro para manter os estoques abastecidos.",
-          "uncertainty": "O comunicado sobre a conclusão da compra não traz uma previsão de fluxo de caixa operacional para a empresa adquirida. A capacidade de manter clientes, a demanda que varia conforme o clima e os custos de integração podem afetar quanto do ganho operacional previsto se concretiza.",
-          "watch": "Veja, no próximo relatório da empresa que incluir a operação adquirida, quanto a compra contribuiu para os resultados, quais foram os custos de integração e como os estoques mudaram.",
+          "title": "Entenda os resultados de dezembro: Micron transforma o crescimento das vendas de memórias em caixa",
+          "summary": "O relatório de resultados divulgado pela Micron em dezembro mostrou receita trimestral recorde e forte geração de caixa operacional, além de investimentos expressivos em equipamentos de produção.",
+          "impact": "Os resultados ilustram como a demanda por chips de memória pode sustentar a expansão das fábricas, embora os acionistas continuem expostos a variações nos preços dos semicondutores e nos gastos dos clientes.",
+          "what": "A Micron fabrica produtos de memória e armazenamento usados em centros de dados, computadores, dispositivos móveis, veículos e equipamentos industriais. O relatório de dezembro tratava de um trimestre fiscal já encerrado, não de uma previsão para o ano civil. A empresa informou receita e lucro contábil superiores aos do trimestre fiscal anterior, com destaque para a contribuição das áreas de memórias para computação em nuvem e de operações centrais de centros de dados nas vendas. A demonstração dos fluxos de caixa também mostrou uma geração expressiva de caixa nas atividades habituais da empresa. Essa distinção é importante porque a receita registra as vendas de acordo com as regras contábeis, enquanto o fluxo de caixa operacional reflete as entradas e saídas de dinheiro ligadas ao funcionamento do negócio. Uma empresa pode registrar uma venda antes que o cliente pague a fatura.",
+          "why": "A memória é um componente essencial da infraestrutura de computação. Quando os clientes ampliam seus centros de dados ou precisam de produtos de memória mais sofisticados, os fabricantes podem se beneficiar do aumento da demanda e de preços de venda favoráveis. Mas fornecer esses produtos exige instalações de fabricação caras e equipamentos especializados. A geração de caixa operacional da Micron ajuda a explicar como a empresa consegue sustentar a expansão da produção sem depender inteiramente de recursos externos. Ainda assim, o lucro contábil e o fluxo de caixa operacional da empresa foram diferentes. A demonstração dos fluxos de caixa ajusta o lucro para levar em conta a depreciação, os ganhos com investimentos e as variações nos valores a receber de clientes e a pagar a fornecedores. O aumento das contas a receber consumiu caixa durante o trimestre, enquanto outras variações nos passivos favoreceram a geração de caixa. As compras de equipamentos aparecem separadamente nas atividades de investimento. A Micron também divulga o fluxo de caixa livre ajustado, que segue critérios próprios da empresa para tratar os investimentos em bens de capital e os recursos recebidos em relação a esses investimentos. Essa medida ajuda a entender como a administração decide aplicar o capital, mas não deve ser confundida com o lucro contábil nem com o fluxo de caixa operacional sem ajustes. O conselho de administração também ampliou a autorização para a recompra de ações. A autorização permite possíveis recompras, mas não demonstra que esses recursos já tenham sido distribuídos aos acionistas.",
+          "uncertainty": "Os preços das memórias podem mudar rapidamente quando os fabricantes ampliam a oferta ou grandes clientes ajustam seus planos de compras. As margens elevadas atuais não garantem que os equipamentos recém-instalados proporcionarão um retorno atraente ao longo da vida útil. Os fluxos de caixa divulgados também refletem efeitos das datas de recebimentos e pagamentos que podem se reverter. Os depósitos de clientes classificados como entradas de caixa de financiamento não devem ser confundidos com o caixa gerado pelas operações habituais. As expectativas da administração para o desempenho futuro são distintas dos resultados do trimestre encerrado.",
+          "watch": "As próximas demonstrações financeiras devem esclarecer se os recebimentos de clientes acompanham as vendas e se os estoques continuam sob controle. Compare os gastos com produção industrial à geração de caixa operacional, observe mudanças na rentabilidade da área de centros de dados e confira as recompras efetivamente realizadas em relação ao que o conselho autorizou. Essas informações ajudarão a mostrar se a empresa consegue manter os investimentos sem perder flexibilidade financeira.",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "Contribuição esperada da empresa adquirida para as vendas líquidas"
+              "label": "Receita trimestral"
             },
             {
               "id": "m2",
-              "label": "Aumento esperado do lucro operacional com a aquisição"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "Fabricante de baterias prevê aumento do lucro anual",
-          "summary": "A EVE Energy divulgou uma previsão anual preliminar que aponta para um lucro maior atribuível aos acionistas, após ampliar a produção e entregar novos produtos.",
-          "impact": "A previsão aponta para crescimento do lucro, mas a demonstração anual dos fluxos de caixa é necessária para saber se a expansão gerou caixa além de lucro contábil.",
-          "what": "A EVE Energy fabrica baterias de lítio para produtos de consumo, veículos e sistemas de armazenamento de energia. O comunicado de fim de exercício apresenta uma faixa de lucro atribuível aos acionistas e outra que exclui ganhos e perdas não recorrentes. Também indica um patamar que a empresa espera superar em vendas anuais. A administração atribui a melhora esperada ao desenvolvimento de produtos, à ampliação da capacidade de produção e às entregas de novos produtos. O comunicado traz uma previsão de resultados baseada em cálculos preliminares, não uma demonstração financeira.",
-          "why": "Equipar e manter uma fábrica de baterias em funcionamento custa caro. Quando uma parcela maior da produção encontra compradores, o custo de manter a fábrica aberta pode ser distribuído por mais remessas. Mas atender aos pedidos também pode deixar dinheiro empatado em matérias-primas e baterias prontas, e os clientes podem pagar só depois da entrega. O lucro sem itens não recorrentes ajuda a avaliar se a melhora esperada vai além de eventos contábeis fora do comum, mas não mostra quanto os clientes efetivamente pagaram durante o exercício.",
-          "uncertainty": "As estimativas não foram auditadas. O valor informado para as vendas é um patamar a superar, não o total definitivo, e o comunicado não informa o fluxo de caixa operacional anual.",
-          "watch": "No relatório anual auditado, veja as vendas por linha de negócio, a conciliação dos itens não recorrentes e se as contas a receber e os estoques consumiram caixa das operações.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Previsão de lucro líquido atribuível aos acionistas: limite inferior"
-            },
-            {
-              "id": "m2",
-              "label": "Previsão de lucro líquido atribuível aos acionistas: limite superior"
+              "label": "Lucro líquido segundo os princípios contábeis dos EUA (GAAP)"
             },
             {
               "id": "m3",
-              "label": "Previsão de crescimento do lucro líquido atribuível aos acionistas: limite inferior"
+              "label": "Fluxo de caixa operacional"
             },
             {
               "id": "m4",
-              "label": "Previsão de crescimento do lucro líquido atribuível aos acionistas: limite superior"
+              "label": "Gastos brutos com imóveis e equipamentos"
             },
             {
               "id": "m5",
-              "label": "Previsão de lucro líquido sem itens não recorrentes: limite inferior"
-            },
-            {
-              "id": "m6",
-              "label": "Previsão de lucro líquido sem itens não recorrentes: limite superior"
-            },
-            {
-              "id": "m7",
-              "label": "Patamar de receita de vendas que a empresa espera superar"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "China propõe novas regras para operações de corretoras com derivativos",
-          "summary": "O regulador do mercado de valores mobiliários da China abriu uma consulta sobre como as corretoras avaliam clientes, calculam o valor dos derivativos e administram os riscos desses contratos.",
-          "impact": "A proposta pode mudar o custo e a disponibilidade de operações de proteção financeira para as empresas, além de exigir medidas de proteção mais explícitas das corretoras.",
-          "what": "A minuta trata de quem pode negociar com as corretoras, de como elas calculam o valor dos contratos e de como exigem e administram garantias. Também prevê limites internos de risco e testes de estresse. Clientes que se enquadrem nos critérios e usem derivativos para administrar riscos, como oscilações nos preços de commodities, no câmbio ou nos juros, poderiam ser dispensados de alguns requisitos de acesso conforme regras mais detalhadas do setor. O regulador pediu contribuições, e o texto ainda não é definitivo.",
-          "why": "Um derivativo pode ajudar uma empresa a se planejar diante de um preço que ela não controla. Um importador, por exemplo, pode usar uma operação de proteção cambial para tornar mais previsível o custo de pagar um fornecedor no exterior. A corretora do outro lado do contrato ainda precisa lidar com o risco de o cliente não conseguir pagar quando o mercado oscila. Práticas mais claras para avaliar contratos e administrar garantias podem reduzir esse risco, mas o valor que o cliente precisa reservar como garantia também pode afetar sua capacidade de pagar pela proteção.",
-          "uncertainty": "As exceções aos critérios de acesso e os detalhes da aplicação das regras ainda não foram definidos. Por isso, a minuta não permite saber exatamente quanto custará o acesso nem como as corretoras mudarão suas ofertas.",
-          "watch": "Acompanhe o texto final e as regras complementares do setor sobre os critérios de acesso, as garantias e o tratamento dos contratos já existentes.",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "Entenda o relatório da Nike: vendas e fluxo de caixa operacional caíram",
-          "summary": "O relatório trimestral da Nike mostra que as vendas, o lucro líquido e o fluxo de caixa operacional no acumulado do exercício fiscal caíram em relação ao período comparável.",
-          "impact": "O relatório mostra por que o lucro contábil, por si só, não indica bem quanto dinheiro está disponível para lançamentos de produtos, investimentos em lojas e outros gastos.",
-          "what": "A Nike vende calçados, roupas e equipamentos esportivos por meio de parceiros do atacado e diretamente aos consumidores. Seu relatório trimestral mostra queda nas vendas e no lucro consolidados no acumulado do exercício fiscal. Ao explicar o fluxo de caixa, a empresa cita pagamentos como remuneração e impostos, além de mudanças nos pagamentos a fornecedores e nos valores a receber de clientes. Os dados apresentados cobrem o acumulado do exercício fiscal, e não apenas o trimestre mais recente.",
-          "why": "Uma venda pode ser registrada como receita antes de o cliente pagar. Da mesma forma, uma conta pode ser paga em um período diferente daquele em que a despesa foi registrada. A parte da demonstração dos fluxos de caixa dedicada às operações mostra como essas diferenças de prazo e os lançamentos contábeis que não movimentam dinheiro afetam o caixa que a empresa de fato gera. Para uma marca que vende por meio de varejistas, demorar mais para receber pode dificultar o uso do dinheiro das vendas para repor estoques e financiar ações de marketing, mesmo quando a empresa tem lucro.",
-          "uncertainty": "As diferenças nos prazos de pagamento e recebimento podem se inverter. Por isso, o relatório não demonstra que a diferença entre lucro e caixa vai persistir. Além disso, o fluxo de caixa operacional não desconta gastos com bens de longa duração.",
-          "watch": "No próximo relatório, veja se os clientes pagaram os valores em aberto, se as vendas se estabilizaram nos canais direto e atacadista e se o caixa gerado pelas operações se recuperou.",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "Receita no acumulado do exercício fiscal"
-            },
-            {
-              "id": "m2",
-              "label": "Receita no período comparável do exercício anterior"
-            },
-            {
-              "id": "m3",
-              "label": "Lucro líquido no acumulado do exercício fiscal"
-            },
-            {
-              "id": "m4",
-              "label": "Lucro líquido no período comparável do exercício anterior"
-            },
-            {
-              "id": "m5",
-              "label": "Fluxo de caixa operacional no acumulado do exercício fiscal"
-            },
-            {
-              "id": "m6",
-              "label": "Fluxo de caixa operacional no período comparável do exercício anterior"
+              "label": "Fluxo de caixa livre ajustado pela empresa"
             }
           ]
         }
       ]
     },
     "zh-TW": {
-      "status": "本期涵蓋美國與中國的最新發展。請留意各篇的發布日期；近期發布的公司報告是用來解說背景。",
+      "status": "本期涵蓋美國與中國的財經動態。請留意各篇報導的發布日期；近期企業財報作為背景解讀，供讀者了解相關情況。",
       "marketSummary": {
-        "us": "追蹤的美國股價指數在各自最近經查證的交易日均收跌。附有日期的收盤數據反映的是當時的交易情況，並非即時行情。",
-        "cn": "追蹤的中國股價指數在各自最近經查證的交易日均收漲。附有日期的收盤數據反映的是當時的交易情況，並非即時行情。"
+        "us": "追蹤的指數在各自最近經核實的交易日均下跌。標明日期的收盤數據反映當天的市況，並非即時行情。",
+        "cn": "追蹤的指數在各自最近經核實的交易日均上漲。標明日期的收盤數據反映當天的市況，並非即時行情。"
       },
       "stories": [
         {
           "id": "f1",
-          "title": "美國初領失業救濟金人數上升，續領人數小幅下降",
-          "summary": "假期當週，初次申請失業救濟金的人數增加；續領人數則在另行公布的統計週小幅下降。",
-          "impact": "數據顯示申請救濟金的人變多了，但還不能據此判定裁員正在擴大，或失業者領取救濟金的時間正在延長。",
-          "what": "美國勞工部每週公布初領與續領失業救濟金人數。初領是新提出的失業保險給付申請，續領則反映仍在申領給付的情況。初領人數比前週修正值高，移動平均值也上升。續領人數小幅下滑，但這項數據的公布時間落後較久，不能直接用來判斷最近申請者後來的情況。",
-          "why": "和每月的就業報告相比，失業救濟金申請數據能更快反映可能出現的失業變化。如果初領人數持續增加，續領人數也跟著上升，就更符合失去工作的人變多、也需要更長時間才能停止申領給付的情況。面對這種不確定性，家庭可能會推遲非必要消費，仰賴這類消費的企業也就可能重新檢視銷售與人力規劃。不過，僅憑這次公布的資料，還無法確認這些變化是否會接連發生。",
-          "uncertainty": "即使經過季節調整，假期落在何時仍可能影響申請送出和受理的時間。初步數據可能修正，而且申領數據既未涵蓋所有失業者，也無法衡量有多少雇主正在招人。",
-          "watch": "留意數據是否修正、假期過後移動平均值是否續升，以及下期非農就業報告是否顯示相同的趨勢。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "初領失業救濟金人數"
-            },
-            {
-              "id": "m2",
-              "label": "前週初領失業救濟金人數（修正值）"
-            },
-            {
-              "id": "m3",
-              "label": "續領失業救濟金人數"
-            },
-            {
-              "id": "m4",
-              "label": "前週續領失業救濟金人數（修正值）"
-            }
-          ]
-        },
-        {
-          "id": "f2",
-          "title": "中國製造業調查顯示生產擴張，新訂單轉弱",
-          "summary": "中國製造業採購經理人指數小幅回升，但仍處於萎縮區間。調查顯示生產擴張，新訂單卻轉弱。",
-          "impact": "生產和新訂單走勢分歧，因此後續新訂單的表現，更能檢驗工廠活動的回升能否持續。",
-          "what": "官方採購經理人調查詢問企業，營運情況比前月好轉、惡化，還是維持不變。此次報告顯示，製造業整體指數小幅回升，但尚未回到擴張區間。生產有所擴張，新訂單仍然疲弱。製造業以外，非製造業商務活動指數回到榮枯分界線：服務業小幅擴張，營建業則萎縮。",
-          "why": "即使新訂單來得更慢，工廠仍可能忙著消化還沒交付的舊訂單。如果新訂單沒有跟上，製造商可能放慢採購和生產，或暫緩增加班次。影響可能進而波及原物料供應商、貨運業者，以及仰賴這些企業賺取收入的家庭。服務業的表現提供了不同的觀察角度，但個別供應商無法據此判斷自家客戶的需求是否正在回升。",
-          "uncertainty": "調查衡量的是變化在企業間有多普遍，而不是產品的產量、銷量或金額。光憑生產和訂單的落差，還不能判定賣不出去的庫存正在累積。",
-          "watch": "把下期調查的訂單、生產和庫存，與官方工業生產及零售銷售數據對照，觀察需求是否正在跟上。",
+          "title": "中國工廠增產，新訂單仍疲弱",
+          "summary": "中國年底的採購經理人調查顯示，儘管生產活動增強，製造業整體活動仍在萎縮。",
+          "impact": "工廠產量與新接訂單的走勢出現落差，讓人關注製造商能否在不降價的情況下順利賣出產品。",
+          "what": "中國國家統計局公布的製造業採購經理人指數略有改善，但細看調查結果，情況較為複雜。生產活動持續擴張，新訂單卻在萎縮，就業指數也仍處於萎縮區間。製造業以外的整體商業活動則來到擴張與萎縮的分界點。這些指標來自調查，並非直接衡量工廠的產值，而是反映企業經營狀況較上月改善或惡化。這項區別很重要，因為即使工廠增產，經理人仍可能對未來需求持謹慎態度。",
+          "why": "製造商必須在確切知道客戶會買多少產品之前，就決定生產規模。如果新接訂單跟不上生產速度，企業最終可能出現產品滯銷、庫存增加的情況，也可能提供折扣或縮減生產計畫。這些決定不只影響工廠業主，也會波及供應商、物流業者和員工。對上市公司而言，增產不代表獲利就會改善。如果客戶要求降價，製造商即使出貨增加，每筆銷售賺到的錢也可能減少。資金也可能積壓在庫存或尚未收回的客戶貨款上。如果就業持續疲弱，家庭可能較難感受到景氣復甦，尤其是當企業因需求不明朗而限制招募或減少加班時。因此，這項調查有助於了解工業復甦的品質，而不只是看工廠忙不忙。",
+          "uncertainty": "這項調查無法證實整體經濟普遍出現滯銷品庫存增加的情況。工廠可能正在履行既有合約，或為預期中的需求做準備。各產業的情況也可能差異很大，總指數無法反映個別上市製造商的財務狀況。季節性調整也無法排除所有短期因素的影響。",
+          "watch": "後續調查的觀察重點是新接訂單能否隨生產活動同步增強。工業企業營收、工業生產者出廠價格、庫存及企業現金流量表，有助於判斷增產能否帶來有利潤的銷售，以及企業是否實際收到客戶支付的貨款。",
           "metricLabels": [
             {
               "id": "m1",
@@ -1671,130 +939,79 @@
             },
             {
               "id": "m2",
-              "label": "製造業採購經理人指數較前月變動"
-            },
-            {
-              "id": "m3",
               "label": "製造業生產指數"
             },
             {
-              "id": "m4",
+              "id": "m3",
               "label": "製造業新訂單指數"
+            },
+            {
+              "id": "m4",
+              "label": "製造業就業指數"
             },
             {
               "id": "m5",
               "label": "非製造業商務活動指數"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": "中國大陸股市全年表現艱難，企業募資仍見增長",
+          "summary": "新華財經的年終回顧顯示，儘管主要股價指數全年下跌，中國大陸企業透過首次公開發行股票募集的資金仍有所增加。",
+          "impact": "企業若更容易透過公開股票市場募資，就有助於籌措擴張所需的資金，但市場交易更活絡，不代表企業本身就能收到更多現金。",
+          "what": "年終回顧顯示，上海與深圳股市的合計成交金額創下紀錄，中國大陸首次公開發行股票的家數及募資金額也有所增加。報告還指出，已上市公司透過定向增發募集了可觀的資金。這些市場活動各有不同用途。首次公開發行股票讓企業向大眾投資人發售股票。定向增發則讓已上市企業向特定投資人發行證券。交易所的日常股票買賣通常只是讓現有股份在投資人之間轉手，資金並不會流入發行公司的帳戶。這也解釋了為何市場交易可以極為活絡，許多股東的投資組合價值卻在下跌。",
+          "why": "對企業而言，股權融資可以提供興建新設施、研發、收購或償還債務所需的資金，又不必像傳統貸款那樣承擔固定的還款義務。當企業營運資金吃緊時，這種融資方式尤其有用。現有股東的考量則不同。發行新股可能稀釋原有股東的持股比例，因此股東最終能否受益，取決於管理階層能否有效運用募集的資金。對家庭投資人而言，交易活絡可能讓部分投資標的更容易買賣，但光看成交金額，很難判斷上市企業本身的獲利能力。市場交易熱絡可能反映投資人看法分歧、頻繁調整投資組合或試圖降低風險曝險，也可能反映投資人對未來獲利有信心。因此，與成交金額相比，募資數據更能直接反映企業從公開市場取得資金的情況。",
+          "uncertainty": "全年數據是新華財經市場回顧中的概略彙總值，並非個別發行公司經查核的財務報表數據。首次公開發行的統計涵蓋在北京上市的企業，成交金額則涵蓋上海與深圳股市。這些總額無法證明小型企業與發展成熟的企業享有同樣有利的融資條件，也無法證明募資改善了企業的營運表現。",
+          "watch": "接下來公布的公開說明書、定向增發完成公告及募集資金使用報告，將顯示資金的去向。後續財報可望揭示獲得資金的計畫能否為營運帶來現金、改善獲利能力，或只是延後再融資壓力浮現的時間。",
+          "metricLabels": [
+            {
+              "id": "m1",
+              "label": "中國大陸首次公開發行股票家數"
             },
             {
-              "id": "m6",
-              "label": "綜合產出指數"
+              "id": "m2",
+              "label": "首次公開發行募資金額概估"
+            },
+            {
+              "id": "m3",
+              "label": "定向增發募資金額概估"
+            },
+            {
+              "id": "m4",
+              "label": "滬深股市成交金額概估"
             }
           ]
         },
         {
           "id": "f3",
-          "title": "泳池用品批發商完成收購，擴大佛州配銷網",
-          "summary": "Pool Corporation 完成收購 Team Horner，納入以佛羅里達州為主的批發配銷網。",
-          "impact": "這筆交易立即擴大了買方的營運據點，但預期的營收和獲利效益，仍取決於雙方整合得如何。",
-          "what": "Pool Corporation 向批發客戶供應泳池和戶外用品。被收購的公司以 HornerXpress 名義營運，讓買方在佛羅里達州和紐約州增加配銷據點。管理層分別估算了收購業務可貢獻的營收，以及合併後公司可增加的營業利益，其中也計入整合配銷網的效益。這些是管理層對交割後的預期，並非已實現的業績。",
-          "why": "對承包商和泳池維護業者來說，能不能就近拿到零件，可能決定維修人員需不需要再跑一趟。如果買方能管理好各據點的庫存，又不會流失客戶或打亂配送，擴大的配銷網就可能讓客戶更容易買到所需產品。對買方而言，衡量效益的方式不同：增加的營收扣掉商品、配送和整合成本後，還得有足夠的盈餘才有幫助。據點變多，也可能需要投入更多現金來備貨。",
-          "uncertainty": "交割公告未提供收購業務的營業現金流預測。能留住多少客戶、需求如何受天氣影響，以及整合營運的成本，都可能影響預期的營運效益能實現多少。",
-          "watch": "留意下次納入收購業務的公司申報文件，看看收購帶來多少貢獻、整合花了多少成本，以及庫存有何變化。",
+          "title": "年底財報解讀：美光如何將記憶體銷售成長轉化為現金",
+          "summary": "美光年底公布的財報顯示，單季營收創下新高，營業活動帶來充沛現金，公司也投入大量資金購置生產設備。",
+          "impact": "這份財報說明，記憶體晶片需求能為工廠擴建提供支撐，但股東仍須承受半導體價格及客戶支出變動帶來的風險。",
+          "what": "美光生產記憶體與儲存產品，應用於資料中心、電腦、行動裝置、車輛及工業設備。公司年底公布的財報涵蓋已結束的會計季度，並非曆年業績預測。美光公布的營收和會計獲利均較上個會計季度增加，其中雲端記憶體及核心資料中心業務對營收貢獻突出。現金流量表也顯示，日常營業活動帶來可觀的現金。區分營收與營業現金流很重要，因為營收是依會計規則認列的銷售收入，營業現金流則反映企業經營過程中的現金收支。企業可能在客戶付清貨款之前，就已認列銷售收入。",
+          "why": "記憶體是運算基礎設施不可或缺的零組件。當客戶擴建資料中心或需要技術更先進的記憶體產品時，製造商可能受惠於需求增加及有利的售價。但生產這些產品需要造價高昂的晶圓廠及專用設備。美光的營業活動能帶來充沛現金，有助於解釋公司為何不必完全依賴外部資金也能擴充產能。不過，公司的會計獲利與營業現金流仍有差異。現金流量表以獲利為基礎，針對折舊、投資收益，以及應收客戶款項與應付供應商款項的變動進行調整。當季應收帳款增加占用了現金，其他負債的變動則有助於增加現金流入。購置設備的支出另列於投資活動項下。美光也公布調整後自由現金流，並依公司自訂的方式處理資本投資及相關收入。這項指標有助於了解管理階層如何配置資金，但不應與會計獲利或未經調整的營業現金流混為一談。董事會也擴大了股票回購授權。取得授權代表公司可以回購股票，並不表示相關資金已經發放給股東。",
+          "uncertainty": "當製造商增加供給，或主要客戶調整採購計畫時，記憶體價格可能迅速變動。目前利潤率表現強勁，不保證新安裝的設備在使用年限內能帶來理想報酬。財報中的現金流也受到收付款時點影響，這些影響日後可能反轉。列為籌資活動現金流入的客戶預付款，不應誤認為日常營業活動產生的現金。管理階層對未來業績的預期，也應與已結束季度的實際業績分開看待。",
+          "watch": "下期財報應能進一步說明向客戶收款的進度能否跟上銷售成長，以及庫存是否仍在可控範圍內。其他觀察重點包括生產相關支出與營業現金流的比較、資料中心業務獲利能力的變化，以及實際股票回購情況與董事會授權的差距。這些揭露有助於判斷公司能否在持續投資的同時保有財務彈性。",
           "metricLabels": [
             {
               "id": "m1",
-              "label": "收購業務預估銷售淨額貢獻"
+              "label": "單季營收"
             },
             {
               "id": "m2",
-              "label": "收購預估帶來的營業利益增額"
-            }
-          ]
-        },
-        {
-          "id": "f4",
-          "title": "電池廠預估全年獲利成長",
-          "summary": "億緯鋰能發布初步全年業績預告，指出隨著產能擴大及新產品交付，預期歸屬股東的淨利將增加。",
-          "impact": "預告顯示獲利可望成長，但仍須看年度現金流量表，才能知道擴產除了帶來帳面獲利，是否也帶來現金。",
-          "what": "億緯鋰能生產用於消費性產品、車輛及儲能的鋰電池。公司在年末公告中列出歸屬股東淨利的預估區間，另列扣除非經常性損益後的淨利區間，也公布預期全年營收會超過的門檻。管理層把預期的業績改善歸因於產品開發、產能增加及新產品交付。這份公告是根據初步估算做出的業績預告，不是財務報表。",
-          "why": "電池廠的設備和營運所費不貲。當更多產出的電池賣得出去，維持工廠運轉的成本就能分攤到更多出貨上。不過，為了交付訂單，資金也可能卡在原料和電池成品上，客戶還可能在交貨後才付款。扣除非經常性損益後的淨利，有助於判斷預期的獲利成長是否不只來自特殊會計項目，但仍看不出公司全年實際從客戶收到了多少現金。",
-          "uncertainty": "預估數字尚未經查核，營收只提供預期會超過的門檻，不是最終總額，公告也未提供全年營業現金流數據。",
-          "watch": "在經查核的年報中，查看各業務的營收、扣除非經常性損益前後的調節明細，以及應收帳款和庫存是否占用了營運現金。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "歸屬股東淨利預估下限"
-            },
-            {
-              "id": "m2",
-              "label": "歸屬股東淨利預估上限"
+              "label": "依美國一般公認會計原則計算的淨利"
             },
             {
               "id": "m3",
-              "label": "歸屬股東淨利成長率預估下限"
+              "label": "營業活動現金流量"
             },
             {
               "id": "m4",
-              "label": "歸屬股東淨利成長率預估上限"
+              "label": "購置不動產、廠房及設備支出總額"
             },
             {
               "id": "m5",
-              "label": "扣除非經常性損益後淨利預估下限"
-            },
-            {
-              "id": "m6",
-              "label": "扣除非經常性損益後淨利預估上限"
-            },
-            {
-              "id": "m7",
-              "label": "預估營收將超過的門檻"
-            }
-          ]
-        },
-        {
-          "id": "f5",
-          "title": "中國擬訂券商衍生性金融商品新規",
-          "summary": "中國證券主管機關公開徵詢意見，內容涉及券商如何評估客戶、為衍生性金融商品估值，以及管理這些合約的風險。",
-          "impact": "草案可能改變企業取得避險工具的難易度和成本，也會要求券商採取更明確的風險控管措施。",
-          "what": "草案規範哪些客戶可以和券商交易、券商如何為合約估值，以及如何收取和管理擔保品。草案也要求券商設定內部風險限額並進行壓力測試。符合條件的客戶若使用衍生性金融商品管理商品價格、匯率或利率等風險，依更詳細的業界規則，可能免受部分資格要求限制。主管機關仍在徵詢意見，草案不是最終規則。",
-          "why": "遇到無法掌控的價格變動時，衍生性金融商品能幫助企業做規劃。例如，進口商可利用外匯避險，讓支付海外供應商的成本更容易預估。但在交易另一方的券商，仍須管理市場變動時客戶可能無法付款的風險。更明確的擔保品管理與估值做法可以降低這類風險，但客戶必須預留多少資金作為擔保，也會影響避險成本是否負擔得起。",
-          "uncertainty": "最終的資格豁免和實施細節仍未確定，因此企業還無法從草案得知取得避險工具的實際成本，也不知道券商會如何調整所提供的商品和服務。",
-          "watch": "留意最終條文及配套的業界規則，尤其是交易資格、擔保品，以及既有合約的處理方式。",
-          "metricLabels": []
-        },
-        {
-          "id": "f6",
-          "title": "財報解讀：營收與營業現金流均下滑",
-          "summary": "Nike 的季度申報文件顯示，本會計年度截至報告期末的累計營收、淨利及營業現金流，均低於上個會計年度同期。",
-          "impact": "這份文件說明，光看帳面獲利，很難判斷公司有多少現金可用於推出新產品、投資門市和支付其他開支。",
-          "what": "Nike 透過批發合作夥伴銷售運動鞋、服飾和器材，也直接賣給消費者。季度申報文件顯示，本會計年度截至報告期末的累計合併營收和獲利都下滑。公司在說明現金流時，提到薪酬、稅款等支出，以及支付供應商的款項和應收客戶款項的變動。這裡的數據是本會計年度截至報告期末的累計值，不只反映最近季度。",
-          "why": "客戶還沒付款，銷售就可能已認列為營收；公司實際付帳的時間，也可能和認列費用的期間不同。現金流量表的營業活動部分顯示，這些時間差和不涉及現金收付的會計項目，如何影響企業實際從營運取得的現金。對透過零售商銷售的品牌來說，即使公司仍有獲利，收款變慢也可能讓公司更難用銷售收入支應進貨和行銷。",
-          "uncertainty": "付款和收款的時間差可能在往後期間反轉，因此這份文件無法證明獲利與現金流的落差會持續。營業現金流也未扣除長期資產支出。",
-          "watch": "留意客戶欠款是否收回、直銷與批發通路的銷售是否回穩，以及下次申報文件中的營業現金流是否回升。",
-          "metricLabels": [
-            {
-              "id": "m1",
-              "label": "本會計年度累計營收"
-            },
-            {
-              "id": "m2",
-              "label": "上個會計年度同期營收"
-            },
-            {
-              "id": "m3",
-              "label": "本會計年度累計淨利"
-            },
-            {
-              "id": "m4",
-              "label": "上個會計年度同期淨利"
-            },
-            {
-              "id": "m5",
-              "label": "本會計年度累計營業現金流"
-            },
-            {
-              "id": "m6",
-              "label": "上個會計年度同期營業現金流"
+              "label": "公司調整後自由現金流"
             }
           ]
         }
